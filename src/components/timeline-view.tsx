@@ -28,20 +28,52 @@ const BRANCH_FILTERS = [
   { id: "all", label: "All branches" },
   { id: "sather", label: "Sather & Garden" },
   { id: "juve", label: "Juve & Morken" },
-  { id: "sparks", label: "Sparks" },
+  { id: "sparks", label: "Sparks & Wester" },
   { id: "koopman", label: "Koopman & Jasper" },
   { id: "rutar", label: "Rutar & Panichi" },
 ];
 
-function getEra(year: number): string {
-  if (year < 1800) return "Colonial & Revolutionary Era (1720 – 1799)";
-  if (year < 1850)
-    return "Norwegian Parishes & American Frontier (1800 – 1849)";
-  if (year < 1900)
-    return "Transatlantic Immigration & Prairie Homesteads (1850 – 1899)";
-  if (year < 1950) return "World Wars, Farms & Rockwall Clinic (1900 – 1949)";
-  if (year < 1995) return "Postwar Generations & Century Farm (1950 – 1994)";
-  return "Modern Era (1995 – Present)";
+function getEra(year: number): { id: string; title: string; range: string } {
+  if (year < 1800) {
+    return {
+      id: "era-1700s",
+      title: "Colonial & Revolutionary Era",
+      range: "1720 – 1799",
+    };
+  }
+  if (year < 1850) {
+    return {
+      id: "era-1800s",
+      title: "Norwegian Parishes & American Frontier",
+      range: "1800 – 1849",
+    };
+  }
+  if (year < 1900) {
+    return {
+      id: "era-1850s",
+      title: "Transatlantic Immigration & Prairie Homesteads",
+      range: "1850 – 1899",
+    };
+  }
+  if (year < 1950) {
+    return {
+      id: "era-1900s",
+      title: "World Wars, Farms & Rockwall Clinic",
+      range: "1900 – 1949",
+    };
+  }
+  if (year < 1995) {
+    return {
+      id: "era-1950s",
+      title: "Postwar Generations & Century Farm",
+      range: "1950 – 1994",
+    };
+  }
+  return {
+    id: "era-modern",
+    title: "Modern Era",
+    range: "1995 – Present",
+  };
 }
 
 export function TimelineView({
@@ -70,7 +102,6 @@ export function TimelineView({
       });
     }
 
-    // add key ancestor births not already in life_events for narrative continuity
     const eventKeys = new Set(items.map((i) => `${i.person.id}-${i.year}`));
     for (const p of archive.people) {
       if (p.birthYear && p.story && !eventKeys.has(`${p.id}-${p.birthYear}`)) {
@@ -99,14 +130,20 @@ export function TimelineView({
   }, [archive, peopleById, branch]);
 
   const groupedByEra = useMemo(() => {
-    const map = new Map<string, TimelineEntry[]>();
+    const map = new Map<
+      string,
+      {
+        meta: { id: string; title: string; range: string };
+        items: TimelineEntry[];
+      }
+    >();
     for (const entry of entries) {
-      const era = getEra(entry.year);
-      const list = map.get(era) ?? [];
-      list.push(entry);
-      map.set(era, list);
+      const meta = getEra(entry.year);
+      const bucket = map.get(meta.id) ?? { meta, items: [] };
+      bucket.items.push(entry);
+      map.set(meta.id, bucket);
     }
-    return Array.from(map.entries());
+    return Array.from(map.values());
   }, [entries]);
 
   return (
@@ -118,8 +155,8 @@ export function TimelineView({
               Family Timeline
             </h1>
             <p className="mt-1 text-ink-muted text-sm">
-              Three centuries of documented milestones from 1720 New Jersey and
-              1771 Telemark to modern Minnesota.
+              Three centuries of documented milestones across Norway, Europe,
+              colonial America, Texas, and Minnesota.
             </p>
           </div>
           <span className="text-ink-muted text-xs tabular-nums">
@@ -128,7 +165,7 @@ export function TimelineView({
         </div>
 
         {/* branch filters */}
-        <div className="no-scrollbar mb-8 flex gap-1.5 overflow-x-auto pb-1">
+        <div className="no-scrollbar mb-10 flex gap-1.5 overflow-x-auto pb-1">
           {BRANCH_FILTERS.map((f) => (
             <button
               key={f.id}
@@ -145,12 +182,19 @@ export function TimelineView({
           ))}
         </div>
 
-        <div className="space-y-10">
-          {groupedByEra.map(([era, items]) => (
-            <section key={era}>
-              <h2 className="sticky top-0 z-10 mb-4 bg-parchment-100/95 py-2 font-serif text-ink text-xl">
-                {era}
-              </h2>
+        <div className="space-y-12">
+          {groupedByEra.map(({ meta, items }) => (
+            <section key={meta.id} aria-labelledby={meta.id}>
+              <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2 border-ink/12 border-b pb-2.5">
+                <h2 id={meta.id} className="font-serif text-2xl text-ink">
+                  {meta.title}
+                </h2>
+                <span className="font-mono text-ink-muted text-xs tabular-nums">
+                  {meta.range} · {items.length}{" "}
+                  {items.length === 1 ? "event" : "events"}
+                </span>
+              </div>
+
               <div className="space-y-3 border-ink/12 border-l pl-6">
                 {items.map((item) => (
                   <button

@@ -63,12 +63,12 @@ export function FanChart({
     [index, rootId, maxGenerations, combinedSpouseId],
   );
 
-  // re-center vertically so the root medallion sits comfortably above bottom nav
+  // re-center vertically so the root medallion and 9-gen outer rings clear the bottom nav
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const h = el.clientHeight;
-    setPan({ x: 0, y: Math.round(h * 0.12) });
+    setPan({ x: 0, y: Math.round(h * 0.06) });
   }, []);
 
   const handleWheel = useCallback(
@@ -443,7 +443,7 @@ function RootMedallion({
           fontSize={9.5}
           className="font-sans"
         >
-          Sather &amp; Koopman
+          Sather Family
         </text>
       </g>
     );

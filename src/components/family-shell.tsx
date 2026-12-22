@@ -28,7 +28,7 @@ import { TimelineView } from "./timeline-view";
 
 type ActiveView = "tree" | "artifacts" | "timeline" | "places" | "summary";
 type TreeMode = "fan" | "pedigree";
-type RootPreset = "will" | "allison" | "combined" | "custom";
+type RootPreset = "sather" | "custom";
 
 interface FamilyShellProps {
   initialArchive: FamilyArchive;
@@ -41,10 +41,29 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     "gallery",
   );
   const [treeMode, setTreeMode] = useState<TreeMode>("fan");
-  const [rootPreset, setRootPreset] = useState<RootPreset>("will");
+  const [rootPreset, setRootPreset] = useState<RootPreset>("sather");
   const [rootId, setRootId] = useState<string>("william-sather");
-  const [maxGenerations, setMaxGenerations] = useState<number>(8);
-  const [fanZoom, setFanZoom] = useState<number>(0.54);
+  const index = useMemo(() => buildArchiveIndex(archive), [archive]);
+  const maxAvailableGenerations = useMemo(() => {
+    const depth = (id: string, seen = new Set<string>()): number => {
+      if (seen.has(id)) return 0;
+      seen.add(id);
+      const parents = index.parentsOf.get(id) ?? [];
+      if (parents.length === 0) return 0;
+      return 1 + Math.max(...parents.map((p) => depth(p.id, new Set(seen))));
+    };
+    const combinedMax = Math.max(
+      depth("william-sather"),
+      depth("allison-sather"),
+      8,
+    );
+    return combinedMax;
+  }, [index]);
+
+  const [maxGenerations, setMaxGenerations] = useState<number>(
+    maxAvailableGenerations,
+  );
+  const [fanZoom, setFanZoom] = useState<number>(0.48);
   const [galleryZoom, setGalleryZoom] = useState<number>(1);
   const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null);
   const [selectedArtifact, setSelectedArtifact] = useState<Artifact | null>(
@@ -57,7 +76,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   const [modeMenuOpen, setModeMenuOpen] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
 
-  const index = useMemo(() => buildArchiveIndex(archive), [archive]);
   const selectedPerson = selectedPersonId
     ? (index.byId.get(selectedPersonId) ?? null)
     : null;
@@ -111,15 +129,9 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
 
   const selectPreset = (preset: RootPreset, customId?: string) => {
     setRootPreset(preset);
-    if (preset === "will") {
+    if (preset === "sather") {
       setRootId("william-sather");
-      setMaxGenerations(8);
-    } else if (preset === "allison") {
-      setRootId("allison-sather");
-      setMaxGenerations(5);
-    } else if (preset === "combined") {
-      setRootId("william-sather");
-      setMaxGenerations(7);
+      setMaxGenerations(maxAvailableGenerations);
     } else if (customId) {
       setRootId(customId);
     }
@@ -128,10 +140,8 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
 
   const handleShowInTree = (personId: string) => {
     setActiveView("tree");
-    if (personId === "william-sather") {
-      selectPreset("will");
-    } else if (personId === "allison-sather") {
-      selectPreset("allison");
+    if (personId === "william-sather" || personId === "allison-sather") {
+      selectPreset("sather");
     } else {
       selectPreset("custom", personId);
     }
@@ -148,13 +158,9 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   };
 
   const rootLabel =
-    rootPreset === "will"
-      ? "Sather Tree"
-      : rootPreset === "allison"
-        ? "Koopman Tree"
-        : rootPreset === "combined"
-          ? "Sather & Koopman"
-          : `${index.byId.get(rootId)?.firstName ?? "Family"} Tree`;
+    rootPreset === "sather"
+      ? "Sather"
+      : `${index.byId.get(rootId)?.firstName ?? "Sather"}`;
 
   return (
     <div className="relative h-dvh w-full overflow-hidden bg-parchment-100">
@@ -166,7 +172,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               index={index}
               rootId={rootId}
               combinedSpouseId={
-                rootPreset === "combined" ? "allison-sather" : null
+                rootPreset === "sather" ? "allison-sather" : null
               }
               maxGenerations={maxGenerations}
               selectedPersonId={selectedPersonId}
@@ -241,44 +247,49 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               onKeyDown={(e) => {
                 if (e.key === "Escape") setRootMenuOpen(false);
               }}
-              className="archival-card absolute top-full left-0 mt-2 w-60 overflow-hidden rounded-2xl p-1.5"
+              className="archival-card absolute top-full left-0 mt-2 w-64 overflow-hidden rounded-2xl p-1.5"
             >
               <div className="px-3 py-1.5 font-medium text-[10px] text-ink-subtle uppercase">
-                Tree perspective
+                Family Tree
               </div>
-              {[
-                {
-                  key: "will" as const,
-                  title: "William Sather",
-                  sub: "Sather, Juve, Garden, Sparks (8 gens)",
-                },
-                {
-                  key: "allison" as const,
-                  title: "Allison Sather (née Koopman)",
-                  sub: "Koopman, Jasper, Rutar, Panichi",
-                },
-                {
-                  key: "combined" as const,
-                  title: "Will & Allison Combined",
-                  sub: "Both lineages side by side",
-                },
-              ].map((opt) => (
+              <button
+                type="button"
+                onClick={() => selectPreset("sather")}
+                className={`flex w-full flex-col rounded-xl px-3 py-2 text-left transition-colors ${
+                  rootPreset === "sather"
+                    ? "bg-parchment-200 text-ink"
+                    : "hover:bg-parchment-100"
+                }`}
+              >
+                <span className="font-serif text-ink text-sm">
+                  Sather Family
+                </span>
+                <span className="text-[11px] text-ink-muted">
+                  Will &amp; Allison — full combined lineages
+                </span>
+              </button>
+              <div className="mt-1 border-ink/8 border-t pt-1">
                 <button
-                  key={opt.key}
                   type="button"
-                  onClick={() => selectPreset(opt.key)}
-                  className={`flex w-full flex-col rounded-xl px-3 py-2 text-left transition-colors ${
-                    rootPreset === opt.key
-                      ? "bg-parchment-200 text-ink"
-                      : "hover:bg-parchment-100"
-                  }`}
+                  onClick={() => {
+                    setSelectedPersonId("william-sather");
+                    setRootMenuOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
                 >
-                  <span className="font-serif text-ink text-sm">
-                    {opt.title}
-                  </span>
-                  <span className="text-[11px] text-ink-muted">{opt.sub}</span>
+                  <span>Open Will&apos;s profile</span>
                 </button>
-              ))}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedPersonId("allison-sather");
+                    setRootMenuOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
+                >
+                  <span>Open Allison&apos;s profile</span>
+                </button>
+              </div>
               {(() => {
                 const focused =
                   rootPreset === "custom" ? index.byId.get(rootId) : null;
@@ -410,7 +421,10 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
                       }}
                       className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
                     >
-                      {[3, 4, 5, 6, 7, 8].map((g) => (
+                      {Array.from(
+                        { length: Math.max(maxAvailableGenerations - 2, 6) },
+                        (_, idx) => idx + 3,
+                      ).map((g) => (
                         <button
                           key={g}
                           type="button"
@@ -425,11 +439,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
                           }`}
                         >
                           <span>{g} generations</span>
-                          {g === 3 && (
-                            <span className="text-[10px] text-ink-subtle">
-                              Great-gp
-                            </span>
-                          )}
                         </button>
                       ))}
                     </div>
@@ -502,7 +511,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
                 <button
                   type="button"
                   onClick={() =>
-                    setActiveZoom(activeView === "artifacts" ? 1 : 0.54)
+                    setActiveZoom(activeView === "artifacts" ? 1 : 0.48)
                   }
                   className="min-w-[44px] text-center font-medium"
                   title="Reset zoom"

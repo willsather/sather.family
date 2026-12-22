@@ -289,22 +289,34 @@ export function buildFanChartWedges(
       const [father, mother] = getOrderedParents(index, person.id);
       if (father) {
         const nextQuad: LineageQuadrant =
-          generation === 1 ? (slot === 0 ? 0 : 2) : quadrant;
+          !combinedSpouseId && generation === 1
+            ? slot === 0
+              ? 0
+              : 2
+            : quadrant;
         walk(father, generation + 1, slot * 2, totalSlots * 2, nextQuad);
       }
       if (mother) {
         const nextQuad: LineageQuadrant =
-          generation === 1 ? (slot === 0 ? 1 : 3) : quadrant;
+          !combinedSpouseId && generation === 1
+            ? slot === 0
+              ? 1
+              : 3
+            : quadrant;
         walk(mother, generation + 1, slot * 2 + 1, totalSlots * 2, nextQuad);
       }
     }
   };
 
   if (combinedSpouseId) {
-    const pLeft = index.byId.get(rootId);
-    const pRight = index.byId.get(combinedSpouseId);
-    if (pLeft) walk(pLeft, 1, 0, 2, 0);
-    if (pRight) walk(pRight, 1, 1, 2, 2);
+    // unified sather family view: will & allison share the center medallion;
+    // gen 1 holds all 4 parents across the 4 archival color quadrants
+    const [wFather, wMother] = getOrderedParents(index, rootId);
+    const [aFather, aMother] = getOrderedParents(index, combinedSpouseId);
+    if (wFather) walk(wFather, 1, 0, 4, 0);
+    if (wMother) walk(wMother, 1, 1, 4, 1);
+    if (aFather) walk(aFather, 1, 2, 4, 2);
+    if (aMother) walk(aMother, 1, 3, 4, 3);
   } else {
     const [father, mother] = getOrderedParents(index, rootId);
     if (father) walk(father, 1, 0, 2, 0);

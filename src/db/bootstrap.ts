@@ -231,13 +231,20 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       await migrate(db, {
         migrationsFolder: path.join(process.cwd(), "drizzle"),
       });
-      const countResult = await db.execute(
-        sql`SELECT count(*)::int AS count FROM people`,
+      const [peopleRes, artRes] = await Promise.all([
+        db.execute(sql`SELECT count(*)::int AS count FROM people`),
+        db.execute(sql`SELECT count(*)::int AS count FROM artifacts`),
+      ]);
+      const peopleCount = Number(
+        (peopleRes.rows[0] as { count?: number } | undefined)?.count ?? 0,
       );
-      const count = Number(
-        (countResult.rows[0] as { count?: number } | undefined)?.count ?? 0,
+      const artCount = Number(
+        (artRes.rows[0] as { count?: number } | undefined)?.count ?? 0,
       );
-      if (count === 0) {
+      if (
+        peopleCount < SEED_PEOPLE.length ||
+        artCount < SEED_ARTIFACTS.length
+      ) {
         await seedArchive();
       }
     })().catch((err) => {

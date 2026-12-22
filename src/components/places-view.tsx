@@ -1,12 +1,16 @@
 "use client";
 
+import "leaflet/dist/leaflet.css";
+
+import type L from "leaflet";
 import { Compass, MapPin } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import {
   buildPlacesAndRoutes,
   formatDisplayName,
   formatLifespan,
+  type MigrationRoute,
   type PlaceCluster,
 } from "@/lib/genealogy";
 import type { FamilyArchive } from "@/lib/types";
@@ -16,418 +20,282 @@ interface PlacesViewProps {
   onSelectPerson: (personId: string) => void;
 }
 
-type MapRegion = "transatlantic" | "us" | "minnesota" | "norway";
+type RegionKey = "transatlantic" | "us" | "minnesota" | "norway" | "europe";
 
-const REGION_BOUNDS: Record<
-  MapRegion,
-  {
-    label: string;
-    minLng: number;
-    maxLng: number;
-    minLat: number;
-    maxLat: number;
-  }
+const REGION_VIEWS: Record<
+  RegionKey,
+  { label: string; center: [number, number]; zoom: number }
 > = {
-  transatlantic: {
-    label: "Transatlantic",
-    minLng: -115,
-    maxLng: 22,
-    minLat: 28,
-    maxLat: 65,
-  },
-  us: {
-    label: "United States",
-    minLng: -108,
-    maxLng: -70,
-    minLat: 30,
-    maxLat: 50,
-  },
-  minnesota: {
-    label: "Minnesota & WI",
-    minLng: -97.6,
-    maxLng: -89.2,
-    minLat: 42.5,
-    maxLat: 49.0,
-  },
-  norway: {
-    label: "Norway",
-    minLng: 5.5,
-    maxLng: 13.0,
-    minLat: 58.2,
-    maxLat: 62.5,
-  },
+  transatlantic: { label: "All", center: [48, -36], zoom: 2 },
+  us: { label: "United States", center: [41.5, -93], zoom: 4 },
+  minnesota: { label: "Minnesota", center: [46.1, -94.6], zoom: 6 },
+  norway: { label: "Norway", center: [60.6, 9.6], zoom: 6 },
+  europe: { label: "Italy & Europe", center: [50.5, 8.5], zoom: 4 },
 };
 
-const SIDE_STROKE: Record<string, string> = {
-  sather: "#8F7A5B",
-  juve: "#4F7A54",
-  sparks: "#4D7391",
-  koopman: "#9A6060",
-  rutar: "#8B5E6F",
-  shared: "#1C1B18",
+const BRANCH_STROKE: Record<string, string> = {
+  "sather-paternal": "#8F7C64",
+  "sather-maternal": "#5B748A",
+  "koopman-paternal": "#9A626A",
+  "koopman-maternal": "#7F5973",
 };
 
-// lightweight simplified coastline & reference outlines so the archival map works 100% offline with zero tile tracking
-const LAND_POLYGONS: Array<{ name: string; points: Array<[number, number]> }> =
-  [
-    {
-      name: "North America",
-      points: [
-        [-125, 49],
-        [-124, 42],
-        [-120, 34],
-        [-115, 32],
-        [-105, 31],
-        [-97, 26],
-        [-90, 29],
-        [-83, 30],
-        [-81, 25],
-        [-80, 32],
-        [-75, 35],
-        [-74, 40.5],
-        [-70, 42],
-        [-67, 45],
-        [-60, 46],
-        [-64, 49],
-        [-78, 52],
-        [-95, 55],
-        [-115, 55],
-        [-125, 49],
-      ],
-    },
-    {
-      name: "Scandinavia",
-      points: [
-        [5.0, 59.0],
-        [6.5, 58.0],
-        [8.5, 58.2],
-        [10.8, 59.1],
-        [11.5, 58.0],
-        [13.0, 55.4],
-        [16.5, 56.2],
-        [19.0, 59.5],
-        [21.0, 64.0],
-        [16.0, 66.0],
-        [11.5, 64.5],
-        [7.0, 62.6],
-        [5.0, 60.5],
-        [5.0, 59.0],
-      ],
-    },
-    {
-      name: "Western Europe & Italy",
-      points: [
-        [-5, 48],
-        [2, 51],
-        [9, 54],
-        [14, 54],
-        [16, 48],
-        [13.5, 45.6],
-        [16.5, 41.2],
-        [18.2, 40.0],
-        [15.8, 38.0],
-        [12.5, 41.8],
-        [9.0, 44.4],
-        [5.0, 43.3],
-        [-2, 43.4],
-        [-5, 48],
-      ],
-    },
-  ];
+function interpolateArc(route: MigrationRoute): Array<[number, number]> {
+  const steps = 28;
+  const pts: Array<[number, number]> = [];
+  const midLat =
+    (route.fromLat + route.toLat) / 2 +
+    Math.min(11, Math.abs(route.fromLng - route.toLng) * 0.14);
+  const midLng = (route.fromLng + route.toLng) / 2;
 
-const MN_OUTLINE: Array<[number, number]> = [
-  [-97.23, 49.0],
-  [-95.15, 49.0],
-  [-94.7, 48.7],
-  [-92.0, 48.2],
-  [-89.5, 48.0],
-  [-92.1, 46.78],
-  [-92.3, 46.0],
-  [-92.8, 45.0],
-  [-92.0, 44.4],
-  [-91.2, 43.5],
-  [-96.45, 43.5],
-  [-96.45, 45.3],
-  [-96.8, 46.2],
-  [-96.8, 47.0],
-  [-97.23, 49.0],
-];
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    const inv = 1 - t;
+    const lat =
+      inv * inv * route.fromLat + 2 * inv * t * midLat + t * t * route.toLat;
+    const lng =
+      inv * inv * route.fromLng + 2 * inv * t * midLng + t * t * route.toLng;
+    pts.push([lat, lng]);
+  }
+  return pts;
+}
 
 export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
-  const [region, setRegion] = useState<MapRegion>("transatlantic");
   const { places, routes } = useMemo(
     () => buildPlacesAndRoutes(archive),
     [archive],
   );
+  const [region, setRegion] = useState<RegionKey>("transatlantic");
   const [selectedPlace, setSelectedPlace] = useState<PlaceCluster | null>(
     () => places[0] ?? null,
   );
 
-  const bounds = REGION_BOUNDS[region];
-  const width = 920;
-  const height = 520;
+  const mapContainerRef = useRef<HTMLDivElement | null>(null);
+  const mapRef = useRef<L.Map | null>(null);
+  const markersRef = useRef<Array<{ id: string; marker: L.Marker }>>([]);
 
-  const project = (lat: number, lng: number) => {
-    const x = ((lng - bounds.minLng) / (bounds.maxLng - bounds.minLng)) * width;
-    const y =
-      ((bounds.maxLat - lat) / (bounds.maxLat - bounds.minLat)) * height;
-    return { x, y };
+  useEffect(() => {
+    let cancelled = false;
+    const container = mapContainerRef.current;
+    if (!container) return;
+
+    void import("leaflet").then((leaflet) => {
+      if (cancelled || !mapContainerRef.current) return;
+
+      const initial = REGION_VIEWS.transatlantic;
+      const map = leaflet.map(mapContainerRef.current, {
+        center: initial.center,
+        zoom: initial.zoom,
+        minZoom: 2,
+        maxZoom: 13,
+        zoomControl: false,
+        worldCopyJump: true,
+      });
+
+      leaflet.control.zoom({ position: "topright" }).addTo(map);
+
+      // single-layer esri world topo basemap (free, keyless, built-in labels)
+      leaflet
+        .tileLayer(
+          "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+          {
+            maxZoom: 16,
+            attribution: "Tiles &copy; Esri",
+          },
+        )
+        .addTo(map);
+
+      // migration geodesic arcs
+      for (const r of routes) {
+        leaflet
+          .polyline(interpolateArc(r), {
+            color: BRANCH_STROKE[r.familySide] ?? "#6B6760",
+            weight: 1.8,
+            opacity: 0.65,
+            dashArray: "5 5",
+          })
+          .bindTooltip(`${r.label}: ${r.fromLabel} → ${r.toLabel}`, {
+            sticky: true,
+          })
+          .addTo(map);
+      }
+
+      const created: Array<{ id: string; marker: L.Marker }> = [];
+      for (const pl of places) {
+        const size = Math.min(
+          34,
+          Math.round(20 + Math.sqrt(pl.people.length) * 3.4),
+        );
+        const icon = leaflet.divIcon({
+          className: "sather-map-pin",
+          html: `<div style="width:${size}px;height:${size}px" class="sather-pin-dot flex items-center justify-center rounded-full border-2 border-[#1B1A18] bg-white font-mono text-[10px] font-medium text-[#1B1A18] shadow-md transition-transform hover:scale-110">${pl.people.length}</div>`,
+          iconSize: [size, size],
+          iconAnchor: [size / 2, size / 2],
+        });
+
+        const marker = leaflet
+          .marker([pl.lat, pl.lng], { icon, title: pl.label })
+          .addTo(map);
+
+        marker.on("click", () => {
+          setSelectedPlace(pl);
+          map.flyTo([pl.lat, pl.lng], Math.max(map.getZoom(), 7), {
+            duration: 0.65,
+          });
+        });
+
+        created.push({ id: pl.id, marker });
+      }
+
+      markersRef.current = created;
+      mapRef.current = map;
+    });
+
+    return () => {
+      cancelled = true;
+      mapRef.current?.remove();
+      mapRef.current = null;
+      markersRef.current = [];
+    };
+  }, [places, routes]);
+
+  // highlight selected marker cleanly
+  useEffect(() => {
+    for (const item of markersRef.current) {
+      const root = item.marker.getElement();
+      const dot = root?.querySelector<HTMLDivElement>(".sather-pin-dot");
+      if (!dot) continue;
+      if (selectedPlace?.id === item.id) {
+        dot.style.backgroundColor = "#1B1A18";
+        dot.style.color = "#FAF9F5";
+        dot.style.borderColor = "#FAF9F5";
+      } else {
+        dot.style.backgroundColor = "#FFFFFF";
+        dot.style.color = "#1B1A18";
+        dot.style.borderColor = "#1B1A18";
+      }
+    }
+  }, [selectedPlace]);
+
+  const focusRegion = (key: RegionKey) => {
+    setRegion(key);
+    const view = REGION_VIEWS[key];
+    mapRef.current?.flyTo(view.center, view.zoom, { duration: 0.75 });
   };
 
-  const visiblePlaces = useMemo(
-    () =>
-      places.filter(
-        (p) =>
-          p.lat >= bounds.minLat - 1 &&
-          p.lat <= bounds.maxLat + 1 &&
-          p.lng >= bounds.minLng - 2 &&
-          p.lng <= bounds.maxLng + 2,
-      ),
-    [places, bounds],
-  );
-
-  const toPath = (pts: Array<[number, number]>) =>
-    `${pts
-      .map(([lng, lat], i) => {
-        const p = project(lat, lng);
-        return `${i === 0 ? "M" : "L"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
-      })
-      .join(" ")} Z`;
+  const focusPlace = (pl: PlaceCluster) => {
+    setSelectedPlace(pl);
+    mapRef.current?.flyTo([pl.lat, pl.lng], 7, { duration: 0.7 });
+  };
 
   return (
-    <div className="h-full w-full overflow-y-auto bg-parchment-100 px-4 pt-24 pb-28 sm:px-8">
+    <div className="h-full overflow-y-auto px-4 pt-20 pb-28 sm:px-8">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h1 className="text-balance font-serif text-3xl text-ink">
+            <h1 className="font-serif text-3xl text-ink tracking-tight">
               Ancestral Places &amp; Migration
             </h1>
             <p className="mt-1 text-ink-muted text-sm">
-              From Hedmark, Oppland, and Telemark in Norway — plus Marche, Italy
-              and colonial New Jersey — to Minnesota&apos;s Red River Valley,
-              Iron Range, and southwestern prairies.
+              Interactive map tracing family origins from Norway, England,
+              Germany, the Netherlands, Italy, and colonial America to Minnesota
+              and Texas.
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-ink/8 bg-white p-1 shadow-sm">
-            {(Object.keys(REGION_BOUNDS) as MapRegion[]).map((r) => (
+          <div className="flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-ink/10 bg-white p-1 shadow-sm">
+            {(Object.keys(REGION_VIEWS) as RegionKey[]).map((key) => (
               <button
-                key={r}
+                key={key}
                 type="button"
-                onClick={() => setRegion(r)}
+                onClick={() => focusRegion(key)}
                 className={`rounded-full px-3 py-1 font-medium text-xs transition-colors ${
-                  region === r
-                    ? "bg-ink text-white"
+                  region === key
+                    ? "bg-ink text-parchment-50"
                     : "text-ink-muted hover:text-ink"
                 }`}
               >
-                {REGION_BOUNDS[r].label}
+                {REGION_VIEWS[key].label}
               </button>
             ))}
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-          {/* map canvas */}
-          <div className="overflow-hidden rounded-3xl border border-ink/8 bg-[#EFECE3] shadow-sm lg:col-span-2">
-            <svg
-              viewBox={`0 0 ${width} ${height}`}
-              className="h-[380px] w-full sm:h-[480px]"
-              role="img"
-              aria-label="Family migration map"
-            >
-              {/* subtle lat/lng graticule */}
-              {[0.2, 0.4, 0.6, 0.8].map((f) => (
-                <g key={f}>
-                  <line
-                    x1={0}
-                    y1={height * f}
-                    x2={width}
-                    y2={height * f}
-                    stroke="rgba(28,27,24,0.05)"
-                    strokeDasharray="4 6"
-                  />
-                  <line
-                    x1={width * f}
-                    y1={0}
-                    x2={width * f}
-                    y2={height}
-                    stroke="rgba(28,27,24,0.05)"
-                    strokeDasharray="4 6"
-                  />
-                </g>
-              ))}
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+          {/* real interactive leaflet map */}
+          <div className="relative overflow-hidden rounded-3xl border border-ink/10 bg-parchment-200 shadow-sm lg:col-span-2">
+            <div
+              ref={mapContainerRef}
+              className="z-0 h-[500px] w-full [&_.leaflet-tile-pane]:[filter:saturate(0.32)_contrast(0.96)_brightness(1.03)]"
+            />
 
-              {/* simplified archival land masses */}
-              {LAND_POLYGONS.map((land) => (
-                <path
-                  key={land.name}
-                  d={toPath(land.points)}
-                  fill="#FAF9F5"
-                  stroke="rgba(28,27,24,0.12)"
-                  strokeWidth={1.2}
-                />
-              ))}
-
-              {/* minnesota highlight */}
-              <path
-                d={toPath(MN_OUTLINE)}
-                fill="#F2EDE0"
-                stroke="rgba(28,27,24,0.22)"
-                strokeWidth={1.3}
-              />
-
-              {/* migration arcs */}
-              {routes.map((rt) => {
-                const a = project(rt.fromLat, rt.fromLng);
-                const b = project(rt.toLat, rt.toLng);
-                const mx = (a.x + b.x) / 2;
-                const my =
-                  (a.y + b.y) / 2 -
-                  Math.min(90, Math.hypot(b.x - a.x, b.y - a.y) * 0.2);
-                const stroke = SIDE_STROKE[rt.familySide] ?? "#6B675E";
-                return (
-                  <path
-                    key={rt.id}
-                    d={`M ${a.x.toFixed(1)} ${a.y.toFixed(1)} Q ${mx.toFixed(1)} ${my.toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`}
-                    fill="none"
-                    stroke={stroke}
-                    strokeWidth={1.6}
-                    strokeOpacity={0.55}
-                    strokeDasharray="4 4"
-                  />
-                );
-              })}
-
-              {/* place pins */}
-              {visiblePlaces.map((pl) => {
-                const p = project(pl.lat, pl.lng);
-                const isSelected = selectedPlace?.id === pl.id;
-                const radius = Math.min(
-                  16,
-                  5 + Math.sqrt(pl.people.length) * 2.6,
-                );
-                const showLabel =
-                  isSelected ||
-                  region !== "transatlantic" ||
-                  pl.people.length >= 6 ||
-                  pl.country === "IT";
-                return (
-                  // biome-ignore lint/a11y/useSemanticElements: svg group cannot be an html button
-                  <g
-                    key={pl.id}
-                    role="button"
-                    tabIndex={0}
-                    aria-label={`${pl.label}, ${pl.people.length} people`}
-                    transform={`translate(${p.x.toFixed(1)}, ${p.y.toFixed(1)})`}
-                    onClick={() => setSelectedPlace(pl)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        setSelectedPlace(pl);
-                      }
-                    }}
-                    className="cursor-pointer outline-none"
-                  >
-                    <circle
-                      r={radius + 4}
-                      fill={isSelected ? "rgba(28,27,24,0.12)" : "transparent"}
-                    />
-                    <circle
-                      r={radius}
-                      fill={isSelected ? "#1C1B18" : "#FFFFFF"}
-                      stroke="#1C1B18"
-                      strokeWidth={isSelected ? 2 : 1.4}
-                    />
-                    <text
-                      y={3.5}
-                      textAnchor="middle"
-                      fontSize={9.5}
-                      fill={isSelected ? "#FFFFFF" : "#1C1B18"}
-                      className="pointer-events-none font-mono tabular-nums"
-                    >
-                      {pl.people.length}
-                    </text>
-                    {showLabel && (
-                      <text
-                        y={radius + 13}
-                        textAnchor="middle"
-                        fontSize={10}
-                        fill="#3B3831"
-                        className="pointer-events-none font-serif"
-                      >
-                        {pl.label.split(",")[0]}
-                      </text>
-                    )}
-                  </g>
-                );
-              })}
-            </svg>
-
-            {/* legend */}
-            <div className="flex flex-wrap items-center gap-4 border-ink/8 border-t bg-white/80 px-5 py-3 text-[11px] text-ink-muted">
-              <span className="inline-flex items-center gap-1.5">
+            {/* legend strip */}
+            <div className="relative z-10 flex flex-wrap items-center gap-x-4 gap-y-1 border-ink/8 border-t bg-white/95 px-4 py-2.5 text-[11px] text-ink-muted">
+              <span className="inline-flex items-center gap-1.5 font-medium text-ink">
                 <Compass className="size-3.5" />
-                Migration routes:
+                Routes:
               </span>
-              {[
-                ["sather", "Sather & Garden"],
-                ["juve", "Juve & Morken"],
-                ["sparks", "Sparks (NJ → KY → IL → TX)"],
-                ["koopman", "Koopman & Jasper"],
-                ["rutar", "Rutar & Panichi (Italy → MN)"],
-              ].map(([key, label]) => (
-                <span key={key} className="inline-flex items-center gap-1.5">
-                  <span
-                    className="inline-block size-2 rounded-full"
-                    style={{ backgroundColor: SIDE_STROKE[key] }}
-                  />
-                  {label}
-                </span>
-              ))}
+              <span className="inline-flex items-center gap-1.5">
+                <span className="size-2 rounded-full bg-[#8F7C64]" /> Sather
+                &amp; Garden
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="size-2 rounded-full bg-[#5E7B64]" /> Juve &amp;
+                Morken
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="size-2 rounded-full bg-[#5B748A]" /> Sparks
+                &amp; Wester
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="size-2 rounded-full bg-[#9A626A]" /> Koopman
+                &amp; Jasper
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="size-2 rounded-full bg-[#7F5973]" /> Rutar
+                &amp; Panichi
+              </span>
             </div>
           </div>
 
-          {/* selected place inspector */}
-          <div className="flex flex-col rounded-3xl border border-ink/8 bg-white p-5 shadow-sm">
+          {/* selected place detail panel */}
+          <div className="flex max-h-[545px] flex-col rounded-3xl border border-ink/10 bg-white p-5 shadow-sm">
             {selectedPlace ? (
               <>
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-parchment-200 px-2.5 py-0.5 font-medium text-[10px] text-ink-muted">
-                      <MapPin className="size-3" />
-                      {selectedPlace.country}
-                    </span>
-                    <h2 className="mt-2 text-balance font-serif text-ink text-xl">
-                      {selectedPlace.label}
-                    </h2>
-                    <p className="mt-0.5 font-mono text-[11px] text-ink-subtle tabular-nums">
-                      {selectedPlace.lat.toFixed(3)},{" "}
-                      {selectedPlace.lng.toFixed(3)}
-                    </p>
+                <div className="mb-3">
+                  <div className="inline-flex items-center gap-1.5 rounded-full bg-parchment-200 px-2.5 py-0.5 font-mono text-[10px] text-ink-muted uppercase">
+                    <MapPin className="size-3" />
+                    {selectedPlace.country}
                   </div>
+                  <h2 className="mt-2 font-serif text-ink text-xl leading-snug">
+                    {selectedPlace.label}
+                  </h2>
+                  <p className="mt-0.5 font-mono text-[11px] text-ink-muted">
+                    {selectedPlace.lat.toFixed(3)},{" "}
+                    {selectedPlace.lng.toFixed(3)}
+                  </p>
                 </div>
 
-                <div className="mt-4 font-medium text-ink-muted text-xs uppercase">
+                <div className="mb-2 font-medium text-[11px] text-ink-muted uppercase tracking-wider">
                   Connected ancestors ({selectedPlace.people.length})
                 </div>
-                <div className="mt-2 max-h-[360px] flex-1 space-y-2 overflow-y-auto pr-1">
+                <div className="flex-1 space-y-1.5 overflow-y-auto pr-1">
                   {selectedPlace.people.map((person) => (
                     <button
                       key={person.id}
                       type="button"
                       onClick={() => onSelectPerson(person.id)}
-                      className="flex w-full items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 px-3.5 py-2.5 text-left transition-colors hover:bg-parchment-200"
+                      className="flex w-full items-center justify-between gap-2 rounded-xl border border-ink/8 bg-parchment-50 px-3 py-2 text-left transition-colors hover:border-ink/25 hover:bg-parchment-100"
                     >
-                      <div>
-                        <div className="font-serif text-ink text-sm">
+                      <div className="min-w-0">
+                        <div className="truncate font-serif text-ink text-sm">
                           {formatDisplayName(person)}
                         </div>
-                        <div className="text-[11px] text-ink-muted tabular-nums">
+                        <div className="font-mono text-[11px] text-ink-muted">
                           {formatLifespan(person)}
                         </div>
                       </div>
-                      <span className="text-[10px] text-ink-subtle capitalize">
-                        {person.familySide}
+                      <span className="shrink-0 font-mono text-[10px] text-ink-muted capitalize">
+                        {person.familySide.replace("-", " ")}
                       </span>
                     </button>
                   ))}
@@ -435,41 +303,40 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
               </>
             ) : (
               <p className="text-ink-muted text-sm">
-                Select any pin on the map to inspect the ancestors and events
-                connected to that place.
+                Select any marker on the map to inspect the ancestors tied to
+                that place.
               </p>
             )}
           </div>
         </div>
 
-        {/* full directory of places */}
+        {/* full place directory below */}
         <div className="mt-8">
-          <h2 className="mb-3 font-serif text-ink text-xl">
+          <h3 className="mb-3 font-serif text-ink text-lg">
             All documented locations ({places.length})
-          </h2>
+          </h3>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {places.map((pl) => (
               <button
                 key={pl.id}
                 type="button"
-                onClick={() => setSelectedPlace(pl)}
+                onClick={() => focusPlace(pl)}
                 className={`rounded-2xl border p-4 text-left transition-colors ${
                   selectedPlace?.id === pl.id
                     ? "border-ink bg-white shadow-sm"
-                    : "border-ink/8 bg-white/80 hover:border-ink/25"
+                    : "border-ink/8 bg-white hover:border-ink/25"
                 }`}
               >
-                <div className="flex items-baseline justify-between gap-2">
-                  <span className="truncate font-serif text-base text-ink">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="font-serif text-base text-ink leading-snug">
                     {pl.label}
-                  </span>
-                  <span className="shrink-0 text-ink-muted text-xs tabular-nums">
+                  </div>
+                  <span className="shrink-0 font-mono text-ink-muted text-xs">
                     {pl.people.length}
                   </span>
                 </div>
-                <div className="mt-1 text-ink-subtle text-xs">
-                  {pl.events.length} recorded{" "}
-                  {pl.events.length === 1 ? "event" : "events"} · {pl.country}
+                <div className="mt-1 font-mono text-[11px] text-ink-muted">
+                  {pl.events.length} recorded events · {pl.country}
                 </div>
               </button>
             ))}

@@ -124,6 +124,7 @@ describe("genealogy graph engine", () => {
       "richard-sparks",
     );
     expect(sparksRoot.primaryLabel).toBe("6th great-grandfather");
+    expect(sparksRoot.paths.length).toBe(2);
   });
 
   it("computes generation completeness and migration routes", async () => {
@@ -133,15 +134,16 @@ describe("genealogy graph engine", () => {
     const willCov = getGenerationCompleteness(index, "william-sather", 3);
     expect(willCov[0].found).toBe(2);
     expect(willCov[1].found).toBe(4);
-    expect(willCov[2].found).toBe(6); // 6 of 8 great-grandparents (linda sparks's parents await confirmation)
+    expect(willCov[2].found).toBe(6);
 
-    const allisonCov = getGenerationCompleteness(index, "allison-sather", 3);
+    const allisonCov = getGenerationCompleteness(index, "allison-sather", 4);
     expect(allisonCov[0].found).toBe(2);
     expect(allisonCov[1].found).toBe(4);
-    expect(allisonCov[2].found).toBe(6); // 6 of 8 great-grandparents (walter rutar's parents await confirmation)
+    expect(allisonCov[2].found).toBe(8); // 8 of 8 great-grandparents verified!
+    expect(allisonCov[3].found).toBeGreaterThanOrEqual(6);
 
     const { places, routes } = buildPlacesAndRoutes(archive);
-    expect(places.length).toBeGreaterThan(10);
-    expect(routes.length).toBeGreaterThan(4);
+    expect(places.length).toBeGreaterThan(15);
+    expect(routes.length).toBeGreaterThan(8);
   });
 });

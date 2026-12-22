@@ -248,7 +248,13 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
 
   try {
     const existing = await queryArchiveFromDb();
-    if (existing) return existing;
+    if (
+      existing &&
+      existing.people.length >= SEED_PEOPLE.length &&
+      existing.artifacts.length >= SEED_ARTIFACTS.length
+    ) {
+      return existing;
+    }
 
     await ensureMigratedAndSeeded();
     return (await queryArchiveFromDb()) ?? buildSeedArchive();

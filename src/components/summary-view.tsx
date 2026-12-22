@@ -35,7 +35,7 @@ export function SummaryView({
     [index],
   );
   const allisonCoverage = useMemo(
-    () => getGenerationCompleteness(index, "allison-sather", 4),
+    () => getGenerationCompleteness(index, "allison-sather", 6),
     [index],
   );
 
@@ -79,6 +79,9 @@ export function SummaryView({
   const countryLabel = (code: string) => {
     if (code === "US") return "United States";
     if (code === "NO") return "Norway";
+    if (code === "GB") return "England (UK)";
+    if (code === "DE") return "Germany";
+    if (code === "NL") return "Netherlands";
     if (code === "IT") return "Italy";
     return code;
   };
