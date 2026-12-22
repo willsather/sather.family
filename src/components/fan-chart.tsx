@@ -172,6 +172,22 @@ export function FanChart({
             );
           })}
 
+          {/* per-wedge clip paths so labels can never bleed across borders */}
+          <defs>
+            {wedges.map((w) => (
+              <clipPath key={`clip-${w.key}`} id={`wedge-clip-${w.key}`}>
+                <path
+                  d={describeArcWedge(
+                    w.innerRadius,
+                    w.outerRadius,
+                    w.startAngle,
+                    w.endAngle,
+                  )}
+                />
+              </clipPath>
+            ))}
+          </defs>
+
           {/* ancestry wedges */}
           {wedges.map((w) => {
             const isHovered = hoveredWedge?.key === w.key;
@@ -226,7 +242,9 @@ export function FanChart({
                     isProbable && !isSelected && !isHovered ? "4 3" : undefined
                   }
                 />
-                <WedgeLabel wedge={w} zoom={zoom} />
+                <g clipPath={`url(#wedge-clip-${w.key})`}>
+                  <WedgeLabel wedge={w} zoom={zoom} />
+                </g>
               </g>
             );
           })}
@@ -269,11 +287,28 @@ export function FanChart({
   );
 }
 
+// conservative glyph width ratio for geist serif / sans so labels stay comfortably inside wedge padding
+const SERIF_CHAR_RATIO = 0.6;
+const SANS_CHAR_RATIO = 0.56;
+
+function fitText(
+  text: string,
+  maxWidth: number,
+  fontSize: number,
+  charRatio: number,
+): string {
+  const maxChars = Math.max(2, Math.floor(maxWidth / (fontSize * charRatio)));
+  if (text.length <= maxChars) return text;
+  if (maxChars <= 3) return `${text.slice(0, maxChars)}`;
+  return `${text.slice(0, maxChars - 1).trimEnd()}…`;
+}
+
 function WedgeLabel({ wedge, zoom }: { wedge: FanWedge; zoom: number }) {
   const midAngle = (wedge.startAngle + wedge.endAngle) / 2;
   const midRadius = (wedge.innerRadius + wedge.outerRadius) / 2;
   const spanDeg = wedge.endAngle - wedge.startAngle;
-  const arcLen = ((spanDeg * Math.PI) / 180) * midRadius;
+  const spanRad = (spanDeg * Math.PI) / 180;
+  const arcLen = spanRad * midRadius;
   const radialLen = wedge.outerRadius - wedge.innerRadius;
   const pos = polarToCartesian(midRadius, midAngle);
 
@@ -281,27 +316,23 @@ function WedgeLabel({ wedge, zoom }: { wedge: FanWedge; zoom: number }) {
   const useRadial = wedge.generation >= 4 && arcLen < radialLen * 1.15;
 
   const effectiveArcPx = arcLen * zoom;
-  if (effectiveArcPx < 10) return null;
+  if (effectiveArcPx < 9) return null;
 
-  const fullLabel =
-    wedge.generation <= 2
-      ? `${wedge.person.firstName} ${wedge.person.lastName}`
-      : wedge.person.maidenName &&
-          wedge.person.maidenName !== wedge.person.lastName
-        ? `${wedge.person.firstName} ${wedge.person.maidenName}`
-        : `${wedge.person.firstName} ${wedge.person.lastName}`;
+  const rawSurname =
+    wedge.generation > 2 &&
+    wedge.person.maidenName &&
+    wedge.person.maidenName !== wedge.person.lastName
+      ? wedge.person.maidenName
+      : wedge.person.lastName;
+  const displaySurname = rawSurname === "(unknown)" ? "" : rawSurname;
+  const firstName = wedge.person.firstName;
+  const fullName =
+    wedge.generation === 1 || !displaySurname
+      ? firstName
+      : `${firstName} ${displaySurname}`;
 
-  const shortName =
-    wedge.generation === 1
-      ? wedge.person.firstName
-      : fullLabel.length > 22
-        ? `${wedge.person.firstName} ${wedge.person.lastName}`
-        : fullLabel;
-
-  const lifespan = formatLifespan(wedge.person);
-  const showDates =
-    wedge.generation <= 3 ||
-    (useRadial ? effectiveArcPx >= 18 : effectiveArcPx >= 48);
+  const rawLifespan = formatLifespan(wedge.person);
+  const lifespan = rawLifespan === "Dates unknown" ? "" : rawLifespan;
 
   let rotation = midAngle;
   if (useRadial) {
@@ -311,18 +342,144 @@ function WedgeLabel({ wedge, zoom }: { wedge: FanWedge; zoom: number }) {
     rotation = midAngle + 180;
   }
 
-  const nameSize =
-    wedge.generation === 1
-      ? 15
-      : wedge.generation === 2
-        ? 13
-        : wedge.generation === 3
-          ? 11.5
-          : wedge.generation === 4
-            ? 10.5
-            : Math.max(7.5, Math.min(10, arcLen * 0.42));
+  if (!useRadial) {
+    // tangential wedge (gen 1–3): compute safe chord width at inner text baseline with generous side padding
+    const safeRadius = wedge.innerRadius + radialLen * 0.36;
+    const maxChord = Math.max(28, 2 * safeRadius * Math.sin(spanRad / 2) - 14);
+    const baseSize =
+      wedge.generation === 1 ? 15 : wedge.generation === 2 ? 12.5 : 11;
 
-  const dateSize = Math.max(7, nameSize * 0.74);
+    const singleLineWidth = fullName.length * baseSize * SERIF_CHAR_RATIO;
+    const canWrapTwoLines =
+      wedge.generation >= 2 &&
+      displaySurname !== "(unknown)" &&
+      firstName !== fullName &&
+      singleLineWidth > maxChord;
+
+    let lines: string[] = [fullName];
+    let nameSize = baseSize;
+
+    if (canWrapTwoLines) {
+      const longestWord = Math.max(firstName.length, displaySurname.length);
+      nameSize = Math.max(
+        8.5,
+        Math.min(baseSize, maxChord / (longestWord * SERIF_CHAR_RATIO)),
+      );
+      lines = [
+        fitText(firstName, maxChord, nameSize, SERIF_CHAR_RATIO),
+        fitText(displaySurname, maxChord, nameSize, SERIF_CHAR_RATIO),
+      ];
+    } else {
+      nameSize = Math.max(
+        8.5,
+        Math.min(baseSize, maxChord / (fullName.length * SERIF_CHAR_RATIO)),
+      );
+      lines = [fitText(fullName, maxChord, nameSize, SERIF_CHAR_RATIO)];
+    }
+
+    const baseDateSize = Math.max(7, nameSize * 0.76);
+    const dateSize = lifespan
+      ? Math.max(
+          6.5,
+          Math.min(
+            baseDateSize,
+            maxChord / (lifespan.length * SANS_CHAR_RATIO),
+          ),
+        )
+      : baseDateSize;
+    const showDates =
+      Boolean(lifespan) && (wedge.generation <= 3 || effectiveArcPx >= 48);
+    const lineHeight = nameSize * 1.18;
+
+    return (
+      <g
+        transform={`translate(${pos.x.toFixed(2)}, ${pos.y.toFixed(2)}) rotate(${rotation.toFixed(2)})`}
+        className="pointer-events-none"
+      >
+        {lines.length === 2 ? (
+          <>
+            <text
+              x={0}
+              y={showDates ? -lineHeight * 0.65 : -lineHeight * 0.15}
+              textAnchor="middle"
+              fill="#24221E"
+              fontSize={nameSize}
+              className="font-serif"
+            >
+              {lines[0]}
+            </text>
+            <text
+              x={0}
+              y={showDates ? lineHeight * 0.35 : lineHeight * 0.85}
+              textAnchor="middle"
+              fill="#24221E"
+              fontSize={nameSize}
+              className="font-serif"
+            >
+              {lines[1]}
+            </text>
+            {showDates && (
+              <text
+                x={0}
+                y={lineHeight * 0.35 + dateSize * 1.45}
+                textAnchor="middle"
+                fill="#5B574F"
+                fontSize={dateSize}
+                className="font-sans tabular-nums"
+              >
+                {fitText(lifespan, maxChord, dateSize, SANS_CHAR_RATIO)}
+              </text>
+            )}
+          </>
+        ) : (
+          <>
+            <text
+              x={0}
+              y={showDates ? -dateSize * 0.45 : nameSize * 0.32}
+              textAnchor="middle"
+              fill="#24221E"
+              fontSize={nameSize}
+              className="font-serif"
+            >
+              {lines[0]}
+            </text>
+            {showDates && (
+              <text
+                x={0}
+                y={dateSize * 1.15}
+                textAnchor="middle"
+                fill="#5B574F"
+                fontSize={dateSize}
+                className="font-sans tabular-nums"
+              >
+                {fitText(lifespan, maxChord, dateSize, SANS_CHAR_RATIO)}
+              </text>
+            )}
+          </>
+        )}
+      </g>
+    );
+  }
+
+  // radial wedge (gen 4+): constrain both length along the ray and thickness across the inner arc
+  const maxRayLen = Math.max(24, radialLen - 16);
+  const innerChord = 2 * (wedge.innerRadius + 10) * Math.sin(spanRad / 2) - 4;
+  if (innerChord < 7) return null;
+
+  const maxNameByBand = Math.min(10.5, innerChord * 0.56);
+  const maxNameByLen =
+    maxRayLen / (Math.max(fullName.length, 6) * SERIF_CHAR_RATIO);
+  const nameSize = Math.max(7, Math.min(maxNameByBand, maxNameByLen));
+  const dateSize = Math.max(6, Math.min(nameSize * 0.76, innerChord * 0.34));
+  const showDates =
+    Boolean(lifespan) &&
+    effectiveArcPx >= 18 &&
+    innerChord >= nameSize + dateSize + 5;
+
+  const fittedName = fitText(fullName, maxRayLen, nameSize, SERIF_CHAR_RATIO);
+  const fittedDate = showDates
+    ? fitText(lifespan, maxRayLen, dateSize, SANS_CHAR_RATIO)
+    : "";
 
   return (
     <g
@@ -331,24 +488,24 @@ function WedgeLabel({ wedge, zoom }: { wedge: FanWedge; zoom: number }) {
     >
       <text
         x={0}
-        y={showDates ? -dateSize * 0.45 : nameSize * 0.32}
+        y={showDates ? -dateSize * 0.42 : nameSize * 0.34}
         textAnchor="middle"
         fill="#24221E"
         fontSize={nameSize}
         className="font-serif"
       >
-        {shortName}
+        {fittedName}
       </text>
       {showDates && (
         <text
           x={0}
-          y={dateSize * 1.15}
+          y={dateSize * 1.12}
           textAnchor="middle"
           fill="#5B574F"
           fontSize={dateSize}
           className="font-sans tabular-nums"
         >
-          {lifespan}
+          {fittedDate}
         </text>
       )}
     </g>

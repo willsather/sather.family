@@ -354,5 +354,29 @@
     "pathname": "archive/familysearch/fs-william-koopman-wwii-1942.jpg",
     "mimeType": "image/jpeg",
     "size": 770709
+  },
+  "fs-dora-edwards-birth-1927": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-dora-edwards-birth-1927.jpg",
+    "pathname": "archive/familysearch/fs-dora-edwards-birth-1927.jpg",
+    "mimeType": "image/jpeg",
+    "size": 1330833
+  },
+  "fs-dora-edwards-death-1978": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-dora-edwards-death-1978.jpg",
+    "pathname": "archive/familysearch/fs-dora-edwards-death-1978.jpg",
+    "mimeType": "image/jpeg",
+    "size": 1044729
+  },
+  "fs-kathryn-pendley-birth-1927": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-kathryn-pendley-birth-1927.jpg",
+    "pathname": "archive/familysearch/fs-kathryn-pendley-birth-1927.jpg",
+    "mimeType": "image/jpeg",
+    "size": 822681
+  },
+  "fs-linda-edwards-1950-census": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-linda-edwards-1950-census.jpg",
+    "pathname": "archive/familysearch/fs-linda-edwards-1950-census.jpg",
+    "mimeType": "image/jpeg",
+    "size": 2127069
   }
 }

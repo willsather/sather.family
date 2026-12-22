@@ -134,7 +134,7 @@ describe("genealogy graph engine", () => {
     const willCov = getGenerationCompleteness(index, "william-sather", 3);
     expect(willCov[0].found).toBe(2);
     expect(willCov[1].found).toBe(4);
-    expect(willCov[2].found).toBe(6);
+    expect(willCov[2].found).toBe(8); // 8 of 8 great-grandparents verified!
 
     const allisonCov = getGenerationCompleteness(index, "allison-sather", 4);
     expect(allisonCov[0].found).toBe(2);
