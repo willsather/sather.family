@@ -24,49 +24,52 @@ import {
 export async function seedArchive() {
   const db = getDb();
 
-  await db
-    .insert(people)
-    .values(SEED_PEOPLE)
-    .onConflictDoUpdate({
-      target: people.id,
-      set: {
-        firstName: sql`excluded.first_name`,
-        middleName: sql`excluded.middle_name`,
-        lastName: sql`excluded.last_name`,
-        maidenName: sql`excluded.maiden_name`,
-        nickname: sql`excluded.nickname`,
-        sex: sql`excluded.sex`,
-        isLiving: sql`excluded.is_living`,
-        birthYear: sql`excluded.birth_year`,
-        birthMonth: sql`excluded.birth_month`,
-        birthDay: sql`excluded.birth_day`,
-        birthDateText: sql`excluded.birth_date_text`,
-        birthDateApprox: sql`excluded.birth_date_approx`,
-        birthPlace: sql`excluded.birth_place`,
-        birthCountry: sql`excluded.birth_country`,
-        birthLat: sql`excluded.birth_lat`,
-        birthLng: sql`excluded.birth_lng`,
-        deathYear: sql`excluded.death_year`,
-        deathMonth: sql`excluded.death_month`,
-        deathDay: sql`excluded.death_day`,
-        deathDateText: sql`excluded.death_date_text`,
-        deathDateApprox: sql`excluded.death_date_approx`,
-        deathPlace: sql`excluded.death_place`,
-        deathCountry: sql`excluded.death_country`,
-        deathLat: sql`excluded.death_lat`,
-        deathLng: sql`excluded.death_lng`,
-        burialPlace: sql`excluded.burial_place`,
-        burialLat: sql`excluded.burial_lat`,
-        burialLng: sql`excluded.burial_lng`,
-        occupation: sql`excluded.occupation`,
-        avatarUrl: sql`excluded.avatar_url`,
-        story: sql`excluded.story`,
-        notes: sql`excluded.notes`,
-        confidence: sql`excluded.confidence`,
-        familySide: sql`excluded.family_side`,
-        updatedAt: new Date(),
-      },
-    });
+  for (let i = 0; i < SEED_PEOPLE.length; i += 100) {
+    const chunk = SEED_PEOPLE.slice(i, i + 100);
+    await db
+      .insert(people)
+      .values(chunk)
+      .onConflictDoUpdate({
+        target: people.id,
+        set: {
+          firstName: sql`excluded.first_name`,
+          middleName: sql`excluded.middle_name`,
+          lastName: sql`excluded.last_name`,
+          maidenName: sql`excluded.maiden_name`,
+          nickname: sql`excluded.nickname`,
+          sex: sql`excluded.sex`,
+          isLiving: sql`excluded.is_living`,
+          birthYear: sql`excluded.birth_year`,
+          birthMonth: sql`excluded.birth_month`,
+          birthDay: sql`excluded.birth_day`,
+          birthDateText: sql`excluded.birth_date_text`,
+          birthDateApprox: sql`excluded.birth_date_approx`,
+          birthPlace: sql`excluded.birth_place`,
+          birthCountry: sql`excluded.birth_country`,
+          birthLat: sql`excluded.birth_lat`,
+          birthLng: sql`excluded.birth_lng`,
+          deathYear: sql`excluded.death_year`,
+          deathMonth: sql`excluded.death_month`,
+          deathDay: sql`excluded.death_day`,
+          deathDateText: sql`excluded.death_date_text`,
+          deathDateApprox: sql`excluded.death_date_approx`,
+          deathPlace: sql`excluded.death_place`,
+          deathCountry: sql`excluded.death_country`,
+          deathLat: sql`excluded.death_lat`,
+          deathLng: sql`excluded.death_lng`,
+          burialPlace: sql`excluded.burial_place`,
+          burialLat: sql`excluded.burial_lat`,
+          burialLng: sql`excluded.burial_lng`,
+          occupation: sql`excluded.occupation`,
+          avatarUrl: sql`excluded.avatar_url`,
+          story: sql`excluded.story`,
+          notes: sql`excluded.notes`,
+          confidence: sql`excluded.confidence`,
+          familySide: sql`excluded.family_side`,
+          updatedAt: new Date(),
+        },
+      });
+  }
 
   await db
     .insert(parentChild)

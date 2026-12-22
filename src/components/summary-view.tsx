@@ -83,6 +83,8 @@ export function SummaryView({
     if (code === "DE") return "Germany";
     if (code === "NL") return "Netherlands";
     if (code === "IT") return "Italy";
+    if (code === "PL") return "Poland";
+    if (code === "HR") return "Croatia";
     return code;
   };
 

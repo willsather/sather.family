@@ -258,5 +258,101 @@
   "col-richard-sparks-jr-portrait": {
     "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks/col-richard-sparks-jr-portrait.jpeg",
     "pathname": "family/sparks/col-richard-sparks-jr-portrait.jpeg"
+  },
+  "fs-alden-juve-wwi-1918": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-alden-juve-wwi-1918.jpg",
+    "pathname": "archive/familysearch/fs-alden-juve-wwi-1918.jpg",
+    "mimeType": "image/jpeg",
+    "size": 303751
+  },
+  "fs-alden-juve-wwii-1942": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-alden-juve-wwii-1942.jpg",
+    "pathname": "archive/familysearch/fs-alden-juve-wwii-1942.jpg",
+    "mimeType": "image/jpeg",
+    "size": 712401
+  },
+  "fs-alipio-panichi-1940-census": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-alipio-panichi-1940-census.jpg",
+    "pathname": "archive/familysearch/fs-alipio-panichi-1940-census.jpg",
+    "mimeType": "image/jpeg",
+    "size": 2474410
+  },
+  "fs-alipio-panichi-wwii-1942": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-alipio-panichi-wwii-1942.jpg",
+    "pathname": "archive/familysearch/fs-alipio-panichi-wwii-1942.jpg",
+    "mimeType": "image/jpeg",
+    "size": 492306
+  },
+  "fs-anton-rutar-ellis-1907": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-anton-rutar-ellis-1907.jpg",
+    "pathname": "archive/familysearch/fs-anton-rutar-ellis-1907.jpg",
+    "mimeType": "image/jpeg",
+    "size": 2154463
+  },
+  "fs-billie-wester-death-1959": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-billie-wester-death-1959.jpg",
+    "pathname": "archive/familysearch/fs-billie-wester-death-1959.jpg",
+    "mimeType": "image/jpeg",
+    "size": 318315
+  },
+  "fs-carl-sather-wwii-1942": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-carl-sather-wwii-1942.jpg",
+    "pathname": "archive/familysearch/fs-carl-sather-wwii-1942.jpg",
+    "mimeType": "image/jpeg",
+    "size": 640232
+  },
+  "fs-gerhard-luschen-baptism-1874": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-gerhard-luschen-baptism-1874.jpg",
+    "pathname": "archive/familysearch/fs-gerhard-luschen-baptism-1874.jpg",
+    "mimeType": "image/jpeg",
+    "size": 2540416
+  },
+  "fs-gerhard-luschen-wwi-1918": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-gerhard-luschen-wwi-1918.jpg",
+    "pathname": "archive/familysearch/fs-gerhard-luschen-wwi-1918.jpg",
+    "mimeType": "image/jpeg",
+    "size": 327078
+  },
+  "fs-gordon-juve-wwii-1940": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-gordon-juve-wwii-1940.jpg",
+    "pathname": "archive/familysearch/fs-gordon-juve-wwii-1940.jpg",
+    "mimeType": "image/jpeg",
+    "size": 848776
+  },
+  "fs-henry-koopman-1880-census": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-henry-koopman-1880-census.jpg",
+    "pathname": "archive/familysearch/fs-henry-koopman-1880-census.jpg",
+    "mimeType": "image/jpeg",
+    "size": 1667236
+  },
+  "fs-james-jasper-wwii-1942": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-james-jasper-wwii-1942.jpg",
+    "pathname": "archive/familysearch/fs-james-jasper-wwii-1942.jpg",
+    "mimeType": "image/jpeg",
+    "size": 742631
+  },
+  "fs-robert-wester-death-1957": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-robert-wester-death-1957.jpg",
+    "pathname": "archive/familysearch/fs-robert-wester-death-1957.jpg",
+    "mimeType": "image/jpeg",
+    "size": 320567
+  },
+  "fs-sherman-sparks-wwii-1940": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-sherman-sparks-wwii-1940.jpg",
+    "pathname": "archive/familysearch/fs-sherman-sparks-wwii-1940.jpg",
+    "mimeType": "image/jpeg",
+    "size": 746230
+  },
+  "fs-william-koopman-wwi-1919": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-william-koopman-wwi-1919.jpg",
+    "pathname": "archive/familysearch/fs-william-koopman-wwi-1919.jpg",
+    "mimeType": "image/jpeg",
+    "size": 532368
+  },
+  "fs-william-koopman-wwii-1942": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/familysearch/fs-william-koopman-wwii-1942.jpg",
+    "pathname": "archive/familysearch/fs-william-koopman-wwii-1942.jpg",
+    "mimeType": "image/jpeg",
+    "size": 770709
   }
 }
