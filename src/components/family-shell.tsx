@@ -1,0 +1,578 @@
+"use client";
+
+import {
+  ChevronDown,
+  Layers,
+  Maximize2,
+  Minimize2,
+  Minus,
+  Network,
+  Plus,
+  Search,
+} from "lucide-react";
+import { useCallback, useEffect, useMemo, useState } from "react";
+
+import { buildArchiveIndex, formatDisplayName } from "@/lib/genealogy";
+import type { Artifact, FamilyArchive } from "@/lib/types";
+
+import { AddModal } from "./add-modal";
+import { ArtifactLightbox } from "./artifact-lightbox";
+import { ArtifactsView } from "./artifacts-view";
+import { FanChart } from "./fan-chart";
+import { PedigreeView } from "./pedigree-view";
+import { PersonDrawer } from "./person-drawer";
+import { PlacesView } from "./places-view";
+import { SearchDialog } from "./search-dialog";
+import { SummaryView } from "./summary-view";
+import { TimelineView } from "./timeline-view";
+
+type ActiveView = "tree" | "artifacts" | "timeline" | "places" | "summary";
+type TreeMode = "fan" | "pedigree";
+type RootPreset = "will" | "allison" | "combined" | "custom";
+
+interface FamilyShellProps {
+  initialArchive: FamilyArchive;
+}
+
+export function FamilyShell({ initialArchive }: FamilyShellProps) {
+  const [archive, setArchive] = useState<FamilyArchive>(initialArchive);
+  const [activeView, setActiveView] = useState<ActiveView>("tree");
+  const [artifactsMode, setArtifactsMode] = useState<"gallery" | "index">(
+    "gallery",
+  );
+  const [treeMode, setTreeMode] = useState<TreeMode>("fan");
+  const [rootPreset, setRootPreset] = useState<RootPreset>("will");
+  const [rootId, setRootId] = useState<string>("william-sather");
+  const [maxGenerations, setMaxGenerations] = useState<number>(8);
+  const [fanZoom, setFanZoom] = useState<number>(0.54);
+  const [galleryZoom, setGalleryZoom] = useState<number>(1);
+  const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null);
+  const [selectedArtifact, setSelectedArtifact] = useState<Artifact | null>(
+    null,
+  );
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [addOpen, setAddOpen] = useState(false);
+  const [rootMenuOpen, setRootMenuOpen] = useState(false);
+  const [genMenuOpen, setGenMenuOpen] = useState(false);
+  const [modeMenuOpen, setModeMenuOpen] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+
+  const index = useMemo(() => buildArchiveIndex(archive), [archive]);
+  const selectedPerson = selectedPersonId
+    ? (index.byId.get(selectedPersonId) ?? null)
+    : null;
+
+  const refreshArchive = useCallback(async () => {
+    const res = await fetch("/api/archive", { cache: "no-store" });
+    if (res.ok) {
+      const fresh = (await res.json()) as FamilyArchive;
+      setArchive(fresh);
+    }
+  }, []);
+
+  // global keyboard shortcuts (cmd+k for search)
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearchOpen((v) => !v);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  // close dropdown popovers on outside click
+  useEffect(() => {
+    const close = () => {
+      setRootMenuOpen(false);
+      setGenMenuOpen(false);
+      setModeMenuOpen(false);
+    };
+    if (rootMenuOpen || genMenuOpen || modeMenuOpen) {
+      window.addEventListener("click", close);
+      return () => window.removeEventListener("click", close);
+    }
+  }, [rootMenuOpen, genMenuOpen, modeMenuOpen]);
+
+  const toggleFullscreen = async () => {
+    try {
+      if (!document.fullscreenElement) {
+        await document.documentElement.requestFullscreen();
+        setIsFullscreen(true);
+      } else {
+        await document.exitFullscreen();
+        setIsFullscreen(false);
+      }
+    } catch {
+      // fullscreen api unavailable in some embedded browsers
+    }
+  };
+
+  const selectPreset = (preset: RootPreset, customId?: string) => {
+    setRootPreset(preset);
+    if (preset === "will") {
+      setRootId("william-sather");
+      setMaxGenerations(8);
+    } else if (preset === "allison") {
+      setRootId("allison-sather");
+      setMaxGenerations(5);
+    } else if (preset === "combined") {
+      setRootId("william-sather");
+      setMaxGenerations(7);
+    } else if (customId) {
+      setRootId(customId);
+    }
+    setRootMenuOpen(false);
+  };
+
+  const handleShowInTree = (personId: string) => {
+    setActiveView("tree");
+    if (personId === "william-sather") {
+      selectPreset("will");
+    } else if (personId === "allison-sather") {
+      selectPreset("allison");
+    } else {
+      selectPreset("custom", personId);
+    }
+    setSelectedPersonId(personId);
+  };
+
+  const activeZoom = activeView === "artifacts" ? galleryZoom : fanZoom;
+  const setActiveZoom = (val: number) => {
+    if (activeView === "artifacts") {
+      setGalleryZoom(Math.min(1.8, Math.max(0.55, Number(val.toFixed(2)))));
+    } else {
+      setFanZoom(Math.min(2.6, Math.max(0.28, Number(val.toFixed(2)))));
+    }
+  };
+
+  const rootLabel =
+    rootPreset === "will"
+      ? "Sather Tree"
+      : rootPreset === "allison"
+        ? "Koopman Tree"
+        : rootPreset === "combined"
+          ? "Sather & Koopman"
+          : `${index.byId.get(rootId)?.firstName ?? "Family"} Tree`;
+
+  return (
+    <div className="relative h-dvh w-full overflow-hidden bg-parchment-100">
+      {/* MAIN CONTENT VIEW */}
+      <main className="h-full w-full">
+        {activeView === "tree" &&
+          (treeMode === "fan" ? (
+            <FanChart
+              index={index}
+              rootId={rootId}
+              combinedSpouseId={
+                rootPreset === "combined" ? "allison-sather" : null
+              }
+              maxGenerations={maxGenerations}
+              selectedPersonId={selectedPersonId}
+              zoom={fanZoom}
+              onZoomChange={setFanZoom}
+              onSelectPerson={setSelectedPersonId}
+            />
+          ) : (
+            <PedigreeView
+              index={index}
+              rootId={rootId}
+              maxGenerations={maxGenerations}
+              selectedPersonId={selectedPersonId}
+              onSelectPerson={setSelectedPersonId}
+            />
+          ))}
+
+        {activeView === "artifacts" && (
+          <ArtifactsView
+            artifacts={archive.artifacts}
+            peopleById={index.byId}
+            mode={artifactsMode}
+            zoom={galleryZoom}
+            onZoomChange={setGalleryZoom}
+            onSelectArtifact={setSelectedArtifact}
+            onSelectPerson={setSelectedPersonId}
+          />
+        )}
+
+        {activeView === "timeline" && (
+          <TimelineView
+            archive={archive}
+            peopleById={index.byId}
+            onSelectPerson={setSelectedPersonId}
+          />
+        )}
+
+        {activeView === "places" && (
+          <PlacesView archive={archive} onSelectPerson={setSelectedPersonId} />
+        )}
+
+        {activeView === "summary" && (
+          <SummaryView
+            archive={archive}
+            index={index}
+            onSelectPerson={setSelectedPersonId}
+          />
+        )}
+      </main>
+
+      {/* TOP LEFT: FLOATING "Family Tree v" PILL */}
+      <div className="fixed top-4 left-4 z-30">
+        <div className="relative">
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              setRootMenuOpen((v) => !v);
+            }}
+            className="archival-pill flex items-center gap-2 rounded-full px-4 py-2 text-ink transition-colors hover:bg-white"
+          >
+            <span className="font-serif text-lg italic leading-none">
+              {rootLabel}
+            </span>
+            <ChevronDown className="size-3.5 text-ink-muted" />
+          </button>
+
+          {rootMenuOpen && (
+            <div
+              role="menu"
+              onClick={(e) => e.stopPropagation()}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") setRootMenuOpen(false);
+              }}
+              className="archival-card absolute top-full left-0 mt-2 w-60 overflow-hidden rounded-2xl p-1.5"
+            >
+              <div className="px-3 py-1.5 font-medium text-[10px] text-ink-subtle uppercase">
+                Tree perspective
+              </div>
+              {[
+                {
+                  key: "will" as const,
+                  title: "William Sather",
+                  sub: "Sather, Juve, Garden, Sparks (8 gens)",
+                },
+                {
+                  key: "allison" as const,
+                  title: "Allison Sather (née Koopman)",
+                  sub: "Koopman, Jasper, Rutar, Panichi",
+                },
+                {
+                  key: "combined" as const,
+                  title: "Will & Allison Combined",
+                  sub: "Both lineages side by side",
+                },
+              ].map((opt) => (
+                <button
+                  key={opt.key}
+                  type="button"
+                  onClick={() => selectPreset(opt.key)}
+                  className={`flex w-full flex-col rounded-xl px-3 py-2 text-left transition-colors ${
+                    rootPreset === opt.key
+                      ? "bg-parchment-200 text-ink"
+                      : "hover:bg-parchment-100"
+                  }`}
+                >
+                  <span className="font-serif text-ink text-sm">
+                    {opt.title}
+                  </span>
+                  <span className="text-[11px] text-ink-muted">{opt.sub}</span>
+                </button>
+              ))}
+              {(() => {
+                const focused =
+                  rootPreset === "custom" ? index.byId.get(rootId) : null;
+                return focused ? (
+                  <div className="mt-1 border-ink/8 border-t px-3 py-2 text-[11px] text-ink-muted">
+                    Focused on{" "}
+                    <strong className="font-serif text-ink">
+                      {formatDisplayName(focused)}
+                    </strong>
+                  </div>
+                ) : null;
+              })()}
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* TOP CENTER: CONTEXTUAL ARTIFACTS GALLERY / INDEX SWITCH (IMAGE #4) */}
+      {activeView === "artifacts" && (
+        <div className="-translate-x-1/2 fixed top-4 left-1/2 z-30">
+          <div className="archival-pill flex items-center gap-1 rounded-full p-1">
+            {(
+              [
+                ["gallery", "Gallery"],
+                ["index", "Index"],
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                onClick={() => setArtifactsMode(k)}
+                className={`rounded-full px-4 py-1.5 font-medium text-xs transition-colors ${
+                  artifactsMode === k
+                    ? "bg-parchment-200 text-ink"
+                    : "text-ink-muted hover:text-ink"
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* TOP RIGHT: SEARCH & ADD PILLS */}
+      {!selectedPerson && (
+        <div className="fixed top-4 right-4 z-30 flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setSearchOpen(true)}
+            className="archival-pill flex items-center gap-2.5 rounded-full px-4 py-2 font-medium text-ink text-xs transition-colors hover:bg-white"
+          >
+            <Search className="size-3.5 text-ink-muted" />
+            <span>Search</span>
+            <kbd className="hidden rounded bg-parchment-200 px-1.5 py-0.5 font-sans text-[10px] text-ink-muted sm:inline-block">
+              ⌘K
+            </kbd>
+          </button>
+          <button
+            type="button"
+            onClick={() => setAddOpen(true)}
+            aria-label="Add person or upload artifact"
+            className="archival-pill flex size-9 items-center justify-center rounded-full text-ink transition-colors hover:bg-white"
+          >
+            <Plus className="size-4" />
+          </button>
+        </div>
+      )}
+
+      {/* BOTTOM LEFT: PRIMARY 5-TAB NAVIGATION PILL */}
+      <nav
+        aria-label="Primary archive views"
+        className="fixed bottom-4 left-4 z-30 max-w-[calc(100vw-2rem)]"
+      >
+        <div className="archival-pill no-scrollbar flex items-center gap-1 overflow-x-auto rounded-full p-1">
+          {(
+            [
+              ["tree", "Tree"],
+              ["artifacts", "Artifacts"],
+              ["timeline", "Timeline"],
+              ["places", "Places"],
+              ["summary", "Summary"],
+            ] as const
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setActiveView(id)}
+              className={`shrink-0 rounded-full px-3.5 py-1.5 font-medium text-xs transition-colors ${
+                activeView === id
+                  ? "bg-parchment-200 text-ink"
+                  : "text-ink-muted hover:text-ink"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </nav>
+
+      {/* BOTTOM RIGHT: TREE & GALLERY CONTROLS (MATCHING IMAGES #1, #2, #4) */}
+      {!selectedPerson &&
+        (activeView === "tree" ||
+          (activeView === "artifacts" && artifactsMode === "gallery")) && (
+          <div className="fixed right-4 bottom-4 z-30 hidden items-center gap-2 md:flex">
+            {activeView === "tree" && (
+              <>
+                {/* generations selector */}
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setGenMenuOpen((v) => !v);
+                      setModeMenuOpen(false);
+                    }}
+                    className="archival-pill flex items-center gap-2 rounded-full px-3.5 py-2 font-medium text-ink text-xs tabular-nums hover:bg-white"
+                  >
+                    <Layers className="size-3.5 text-ink-muted" />
+                    <span>{maxGenerations} generations</span>
+                    <ChevronDown className="size-3 text-ink-muted" />
+                  </button>
+                  {genMenuOpen && (
+                    <div
+                      role="menu"
+                      onClick={(e) => e.stopPropagation()}
+                      onKeyDown={(e) => {
+                        if (e.key === "Escape") setGenMenuOpen(false);
+                      }}
+                      className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
+                    >
+                      {[3, 4, 5, 6, 7, 8].map((g) => (
+                        <button
+                          key={g}
+                          type="button"
+                          onClick={() => {
+                            setMaxGenerations(g);
+                            setGenMenuOpen(false);
+                          }}
+                          className={`flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-xs tabular-nums ${
+                            maxGenerations === g
+                              ? "bg-parchment-200 font-medium text-ink"
+                              : "text-ink-muted hover:bg-parchment-100 hover:text-ink"
+                          }`}
+                        >
+                          <span>{g} generations</span>
+                          {g === 3 && (
+                            <span className="text-[10px] text-ink-subtle">
+                              Great-gp
+                            </span>
+                          )}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                {/* chart mode selector */}
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setModeMenuOpen((v) => !v);
+                      setGenMenuOpen(false);
+                    }}
+                    className="archival-pill flex items-center gap-2 rounded-full px-3.5 py-2 font-medium text-ink text-xs hover:bg-white"
+                  >
+                    <Network className="size-3.5 text-ink-muted" />
+                    <span>{treeMode === "fan" ? "Fan chart" : "Pedigree"}</span>
+                    <ChevronDown className="size-3 text-ink-muted" />
+                  </button>
+                  {modeMenuOpen && (
+                    <div
+                      role="menu"
+                      onClick={(e) => e.stopPropagation()}
+                      onKeyDown={(e) => {
+                        if (e.key === "Escape") setModeMenuOpen(false);
+                      }}
+                      className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
+                    >
+                      {(
+                        [
+                          ["fan", "Fan chart"],
+                          ["pedigree", "Pedigree"],
+                        ] as const
+                      ).map(([m, label]) => (
+                        <button
+                          key={m}
+                          type="button"
+                          onClick={() => {
+                            setTreeMode(m);
+                            setModeMenuOpen(false);
+                          }}
+                          className={`block w-full rounded-xl px-3 py-1.5 text-left text-xs ${
+                            treeMode === m
+                              ? "bg-parchment-200 font-medium text-ink"
+                              : "text-ink-muted hover:bg-parchment-100 hover:text-ink"
+                          }`}
+                        >
+                          {label}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </>
+            )}
+
+            {/* zoom pill */}
+            {(activeView === "artifacts" || treeMode === "fan") && (
+              <div className="archival-pill flex items-center gap-1 rounded-full px-2 py-1 text-ink text-xs tabular-nums">
+                <button
+                  type="button"
+                  onClick={() => setActiveZoom(activeZoom - 0.15)}
+                  aria-label="Zoom out"
+                  className="flex size-7 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
+                >
+                  <Minus className="size-3.5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setActiveZoom(activeView === "artifacts" ? 1 : 0.54)
+                  }
+                  className="min-w-[44px] text-center font-medium"
+                  title="Reset zoom"
+                >
+                  {Math.round(activeZoom * 100)}%
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setActiveZoom(activeZoom + 0.15)}
+                  aria-label="Zoom in"
+                  className="flex size-7 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
+                >
+                  <Plus className="size-3.5" />
+                </button>
+              </div>
+            )}
+
+            {/* fullscreen pill */}
+            <button
+              type="button"
+              onClick={toggleFullscreen}
+              aria-label={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
+              className="archival-pill flex size-9 items-center justify-center rounded-full text-ink-muted hover:bg-white hover:text-ink"
+            >
+              {isFullscreen ? (
+                <Minimize2 className="size-3.5" />
+              ) : (
+                <Maximize2 className="size-3.5" />
+              )}
+            </button>
+          </div>
+        )}
+
+      {/* PERSON DETAIL FLOATING DRAWER */}
+      <PersonDrawer
+        archive={archive}
+        index={index}
+        person={selectedPerson}
+        rootId={rootId}
+        onClose={() => setSelectedPersonId(null)}
+        onSelectPerson={setSelectedPersonId}
+        onShowInTree={handleShowInTree}
+        onSelectArtifact={setSelectedArtifact}
+        onRefreshArchive={refreshArchive}
+      />
+
+      {/* ARTIFACT LIGHTBOX WITH PARSED TEXT, TRANSLATION & ANALYSIS */}
+      <ArtifactLightbox
+        artifact={selectedArtifact}
+        peopleById={index.byId}
+        onClose={() => setSelectedArtifact(null)}
+        onSelectPerson={setSelectedPersonId}
+      />
+
+      {/* COMMAND PALETTE SEARCH */}
+      <SearchDialog
+        open={searchOpen}
+        archive={archive}
+        onClose={() => setSearchOpen(false)}
+        onSelectPerson={setSelectedPersonId}
+        onSelectArtifact={setSelectedArtifact}
+      />
+
+      {/* ADD PERSON / UPLOAD ARTIFACT MODAL */}
+      <AddModal
+        open={addOpen}
+        people={archive.people}
+        onClose={() => setAddOpen(false)}
+        onRefreshArchive={refreshArchive}
+      />
+    </div>
+  );
+}

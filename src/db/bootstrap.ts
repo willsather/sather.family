@@ -1,0 +1,249 @@
+import path from "node:path";
+import { sql } from "drizzle-orm";
+import { migrate } from "drizzle-orm/node-postgres/migrator";
+
+import { getDb } from "./index";
+import {
+  artifactPeople,
+  artifacts,
+  lifeEvents,
+  parentChild,
+  people,
+  sources,
+  unions,
+} from "./schema";
+import {
+  SEED_ARTIFACTS,
+  SEED_LIFE_EVENTS,
+  SEED_PARENT_CHILD,
+  SEED_PEOPLE,
+  SEED_SOURCES,
+  SEED_UNIONS,
+} from "./seed-data";
+
+export async function seedArchive() {
+  const db = getDb();
+
+  await db
+    .insert(people)
+    .values(SEED_PEOPLE)
+    .onConflictDoUpdate({
+      target: people.id,
+      set: {
+        firstName: sql`excluded.first_name`,
+        middleName: sql`excluded.middle_name`,
+        lastName: sql`excluded.last_name`,
+        maidenName: sql`excluded.maiden_name`,
+        nickname: sql`excluded.nickname`,
+        sex: sql`excluded.sex`,
+        isLiving: sql`excluded.is_living`,
+        birthYear: sql`excluded.birth_year`,
+        birthMonth: sql`excluded.birth_month`,
+        birthDay: sql`excluded.birth_day`,
+        birthDateText: sql`excluded.birth_date_text`,
+        birthDateApprox: sql`excluded.birth_date_approx`,
+        birthPlace: sql`excluded.birth_place`,
+        birthCountry: sql`excluded.birth_country`,
+        birthLat: sql`excluded.birth_lat`,
+        birthLng: sql`excluded.birth_lng`,
+        deathYear: sql`excluded.death_year`,
+        deathMonth: sql`excluded.death_month`,
+        deathDay: sql`excluded.death_day`,
+        deathDateText: sql`excluded.death_date_text`,
+        deathDateApprox: sql`excluded.death_date_approx`,
+        deathPlace: sql`excluded.death_place`,
+        deathCountry: sql`excluded.death_country`,
+        deathLat: sql`excluded.death_lat`,
+        deathLng: sql`excluded.death_lng`,
+        burialPlace: sql`excluded.burial_place`,
+        burialLat: sql`excluded.burial_lat`,
+        burialLng: sql`excluded.burial_lng`,
+        occupation: sql`excluded.occupation`,
+        avatarUrl: sql`excluded.avatar_url`,
+        story: sql`excluded.story`,
+        notes: sql`excluded.notes`,
+        confidence: sql`excluded.confidence`,
+        familySide: sql`excluded.family_side`,
+        updatedAt: new Date(),
+      },
+    });
+
+  await db
+    .insert(parentChild)
+    .values(
+      SEED_PARENT_CHILD.map((rel) => ({
+        parentId: rel.parentId,
+        childId: rel.childId,
+        relationshipType: rel.relationshipType ?? "biological",
+        confidence: rel.confidence ?? "verified",
+      })),
+    )
+    .onConflictDoNothing();
+
+  await db
+    .insert(unions)
+    .values(
+      SEED_UNIONS.map((u) => ({
+        id: u.id,
+        person1Id: u.person1Id,
+        person2Id: u.person2Id,
+        status: u.status,
+        startYear: u.startYear ?? null,
+        startMonth: u.startMonth ?? null,
+        startDay: u.startDay ?? null,
+        startDateText: u.startDateText ?? null,
+        startPlace: u.startPlace ?? null,
+        endYear: u.endYear ?? null,
+        endDateText: u.endDateText ?? null,
+        notes: u.notes ?? null,
+        confidence: u.confidence ?? "verified",
+      })),
+    )
+    .onConflictDoUpdate({
+      target: unions.id,
+      set: {
+        status: sql`excluded.status`,
+        startYear: sql`excluded.start_year`,
+        startMonth: sql`excluded.start_month`,
+        startDay: sql`excluded.start_day`,
+        startDateText: sql`excluded.start_date_text`,
+        startPlace: sql`excluded.start_place`,
+        endYear: sql`excluded.end_year`,
+        endDateText: sql`excluded.end_date_text`,
+        notes: sql`excluded.notes`,
+        confidence: sql`excluded.confidence`,
+      },
+    });
+
+  await db
+    .insert(lifeEvents)
+    .values(
+      SEED_LIFE_EVENTS.map((ev, idx) => ({
+        id: ev.id,
+        personId: ev.personId,
+        eventType: ev.eventType,
+        title: ev.title,
+        year: ev.year ?? null,
+        month: ev.month ?? null,
+        day: ev.day ?? null,
+        dateText: ev.dateText ?? null,
+        place: ev.place ?? null,
+        country: ev.country ?? null,
+        lat: ev.lat ?? null,
+        lng: ev.lng ?? null,
+        description: ev.description ?? null,
+        sortOrder: ev.sortOrder ?? idx,
+      })),
+    )
+    .onConflictDoUpdate({
+      target: lifeEvents.id,
+      set: {
+        eventType: sql`excluded.event_type`,
+        title: sql`excluded.title`,
+        year: sql`excluded.year`,
+        dateText: sql`excluded.date_text`,
+        place: sql`excluded.place`,
+        country: sql`excluded.country`,
+        lat: sql`excluded.lat`,
+        lng: sql`excluded.lng`,
+        description: sql`excluded.description`,
+      },
+    });
+
+  await db
+    .insert(artifacts)
+    .values(
+      SEED_ARTIFACTS.map((art) => ({
+        id: art.id,
+        title: art.title,
+        description: art.description,
+        artifactType: art.artifactType,
+        blobUrl: art.blobUrl ?? null,
+        blobPathname: art.blobPathname ?? null,
+        mimeType: art.mimeType,
+        year: art.year ?? null,
+        dateText: art.dateText ?? null,
+        place: art.place ?? null,
+        repository: art.repository ?? null,
+        transcription: art.transcription ?? null,
+        translation: art.translation ?? null,
+        analysis: art.analysis ?? null,
+        sourceUrl: art.sourceUrl ?? null,
+      })),
+    )
+    .onConflictDoUpdate({
+      target: artifacts.id,
+      set: {
+        title: sql`excluded.title`,
+        description: sql`excluded.description`,
+        artifactType: sql`excluded.artifact_type`,
+        blobUrl: sql`excluded.blob_url`,
+        blobPathname: sql`excluded.blob_pathname`,
+        year: sql`excluded.year`,
+        dateText: sql`excluded.date_text`,
+        place: sql`excluded.place`,
+        repository: sql`excluded.repository`,
+        transcription: sql`excluded.transcription`,
+        translation: sql`excluded.translation`,
+        analysis: sql`excluded.analysis`,
+        sourceUrl: sql`excluded.source_url`,
+      },
+    });
+
+  const artifactLinks = SEED_ARTIFACTS.flatMap((art) =>
+    art.personIds.map((personId) => ({ artifactId: art.id, personId })),
+  );
+  await db.insert(artifactPeople).values(artifactLinks).onConflictDoNothing();
+
+  await db
+    .insert(sources)
+    .values(
+      SEED_SOURCES.map((src) => ({
+        id: src.id,
+        personId: src.personId ?? null,
+        artifactId: src.artifactId ?? null,
+        title: src.title,
+        repository: src.repository,
+        citation: src.citation ?? null,
+        url: src.url ?? null,
+        verified: src.verified ?? true,
+      })),
+    )
+    .onConflictDoUpdate({
+      target: sources.id,
+      set: {
+        title: sql`excluded.title`,
+        repository: sql`excluded.repository`,
+        citation: sql`excluded.citation`,
+        url: sql`excluded.url`,
+        verified: sql`excluded.verified`,
+      },
+    });
+}
+
+let bootstrapPromise: Promise<void> | null = null;
+
+// applies pending drizzle migrations and seeds once when a fresh environment database is empty
+export function ensureMigratedAndSeeded(): Promise<void> {
+  if (!bootstrapPromise) {
+    bootstrapPromise = (async () => {
+      const db = getDb();
+      await migrate(db, {
+        migrationsFolder: path.join(process.cwd(), "drizzle"),
+      });
+      const countResult = await db.execute(
+        sql`SELECT count(*)::int AS count FROM people`,
+      );
+      const count = Number(
+        (countResult.rows[0] as { count?: number } | undefined)?.count ?? 0,
+      );
+      if (count === 0) {
+        await seedArchive();
+      }
+    })().catch((err) => {
+      bootstrapPromise = null;
+      throw err;
+    });
+  }
+  return bootstrapPromise;
+}
