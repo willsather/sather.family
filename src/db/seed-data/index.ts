@@ -1,4 +1,5 @@
 import blobManifest from "../blob-manifest.json";
+import type { NewPersonRow } from "../schema";
 import {
   REVIEW_ARTIFACTS,
   REVIEW_PARENT_CHILD,
@@ -121,6 +122,15 @@ const asTreeLead = <
   ),
 });
 
+const BLOBS = blobManifest as Record<string, { url: string; pathname: string }>;
+
+function withPortraitAvatar(person: NewPersonRow): NewPersonRow {
+  if (person.avatarUrl) return person;
+  const hit = BLOBS[`portrait:${person.id}`];
+  if (!hit) return person;
+  return { ...person, avatarUrl: hit.url };
+}
+
 export const SEED_PEOPLE = [
   ...PATERNAL_PEOPLE,
   ...MATERNAL_PEOPLE,
@@ -133,7 +143,7 @@ export const SEED_PEOPLE = [
   ...NORTHERN_EUROPE_PEOPLE,
   ...US_GAPS_PEOPLE,
   ...PIEDMONT_PEOPLE,
-];
+].map(withPortraitAvatar);
 
 export const SEED_PARENT_CHILD = [
   ...PARENT_CHILD,
@@ -188,8 +198,6 @@ export const SEED_UNIONS = [
   ...US_GAPS_UNIONS,
   ...PIEDMONT_UNIONS,
 ];
-const BLOBS = blobManifest as Record<string, { url: string; pathname: string }>;
-
 function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   if (artifact.blobUrl) return artifact;
   const hit = BLOBS[artifact.id];

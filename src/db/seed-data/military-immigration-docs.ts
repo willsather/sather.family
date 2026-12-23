@@ -4,6 +4,30 @@ const fsImg = (ark: string) =>
   `https://www.familysearch.org/ark:/61903/3:1:${ark}`;
 
 export const MILITARY_IMMIGRATION_ARTIFACTS: SeedArtifact[] = [
+  {
+    id: "art-doc-anthony-rutar-declaration-1938",
+    title:
+      "Anton Rutar — 1938 Declaration of Intention & Portrait (Virginia, MN #12094)",
+    description:
+      "Signed original U.S. Declaration of Intention (#12094, Certification #14-34307) establishing Anton Rutar's portrait, physical description, 'Gola, Yugoslavia' birthplace, wife Wanda, all 4 children, and exact March 5, 1907 S.S. Kroonland arrival.",
+    artifactType: "document",
+    mimeType: "image/jpeg",
+    year: 1938,
+    dateText: "May 18, 1938",
+    place: "Virginia, St. Louis County, Minnesota",
+    repository:
+      "District Court of St. Louis County, Virginia, MN (Form 2202-L-A #12094) / FamilySearch Memory 203555649",
+    transcription:
+      "Anton Rutar, Rte. 1, Gheen, St. Louis County, Minnesota … Farming - WPA Laborer, aged 50 … 5 ft 9 in, 180 lbs, Light complexion, Gray eyes, Brown & Gray hair … race Slovenian; nationality Yugoslavian. Born in Gola, Yugoslavia, on May 14, 1888. Wife Wanda, married Nov 24, 1932 at Virginia, MN; born Poland Mar 6, 1891, entered NY 1907. Children: Margaret (June 6, 1930), Anthony (March 4, 1932), Walter (November 4, 1934), Dolores (September 29, 1937). Last foreign residence: Gola, Yugoslavia. Emigrated from Antwerp, Belgium … New York, N.Y. under name Ruter, Anton, March 5, 1907 on vessel SS Kroonland.",
+    analysis:
+      "Established primary proof linking Anthony Rutar directly to the March 5, 1907 S.S. Kroonland passenger 'Ruter, Anton' and resolving his sworn birthplace/last residence as Gola, Yugoslavia (exact modern parish under cross-check against Slovenian/Croatian records).",
+    sourceUrl: "https://www.familysearch.org/memories/memory/203555649",
+    personIds: [
+      "anthony-rutar",
+      "wanda-deleski-rutar",
+      "walter-ferdinand-rutar",
+    ],
+  },
   // frisian farmhouse auction & population registers (donald roy jasper's dutch ancestors)
   {
     id: "art-doc-jasper-weerhaan-auction-1871",

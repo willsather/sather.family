@@ -247,6 +247,9 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
   }
 
   try {
+    const expectedAvatarCount = SEED_PEOPLE.filter((p) =>
+      Boolean(p.avatarUrl),
+    ).length;
     const expectedBlobCount = SEED_ARTIFACTS.filter((a) =>
       Boolean(a.blobUrl),
     ).length;
@@ -254,6 +257,8 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
     if (
       existing &&
       existing.people.length >= SEED_PEOPLE.length &&
+      existing.people.filter((p) => Boolean(p.avatarUrl)).length >=
+        expectedAvatarCount &&
       existing.artifacts.length >= SEED_ARTIFACTS.length &&
       existing.artifacts.filter((a) => Boolean(a.blobUrl)).length >=
         expectedBlobCount

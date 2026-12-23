@@ -924,7 +924,8 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthMonth: 5,
     birthDay: 14,
     birthDateText: "May 14, 1888",
-    birthPlace: "Austria (1917 card reads “Libau”; modern locality unresolved)",
+    birthPlace:
+      "Gola, Yugoslavia (Slovenian; exact modern parish under review)",
     deathYear: 1963,
     deathMonth: 5,
     deathDay: 2,
@@ -935,11 +936,11 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 47.40027,
     burialLng: -92.95824,
     story:
-      "Anton (Tony) Rutar registered in Gilbert in 1917, reporting a dependent mother and sister. He later farmed near Gheen and worked on an iron mine track gang in Hibbing. His 1942 draft card gives May 14, 1888 and Austria. The 1950 census reported Yugoslavia as his birthplace.",
+      "Anton (Tony) Rutar immigrated from Antwerp, Belgium aboard the S.S. Kroonland, arriving at New York on March 5, 1907 under the name 'Anton Ruter.' He registered in Gilbert in 1917, later farmed near Gheen, and worked on an iron mine track gang in Hibbing. His original signed May 18, 1938 Virginia, MN Declaration of Intention (#12094) includes his portrait, describes him as 5 ft 9 in, 180 lbs, light complexion, gray eyes, Slovenian/Yugoslavian, and names birthplace & last foreign residence as Gola, Yugoslavia (May 14, 1888), wife Wanda (b. Poland, Mar 6, 1891), and children Margaret, Anthony, Walter (b. Nov 4, 1934), and Dolores.",
     confidence: "verified",
     familySide: "rutar",
     notes:
-      "The Kroonland passenger is a plausible match; the original is stamped March 5, 1907, while the index says March 6. The locality is not established. Obtain the original Virginia, Minnesota, naturalization papers before assigning a birthplace or parents.",
+      "Confirmed by signed Virginia, MN Declaration of Intention #12094 (Certification #14-34307, May 18, 1938): confirms March 5, 1907 S.S. Kroonland arrival as 'Ruter, Anton.' Minor marriage-date discrepancy: MOMS index records Nov 19, 1931 vs. Nov 24, 1932 typed on 1938 declaration.",
   },
   {
     id: "wanda-deleski-rutar",

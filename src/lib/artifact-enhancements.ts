@@ -21,6 +21,33 @@ const BLOBS = blobManifest as Record<string, { url: string; pathname: string }>;
 const fullPage = (id: string) => BLOBS[`fullpage:${id}`]?.url;
 
 const ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
+  // === Naturalization & Ship manifests ===
+  "art-doc-anthony-rutar-declaration-1938": {
+    highlights: [
+      {
+        x: 26,
+        y: 31,
+        w: 61,
+        h: 3.5,
+        label: "Race Slovenian · Born Gola, Yugoslavia, May 14, 1888",
+      },
+      {
+        x: 26,
+        y: 46.5,
+        w: 62,
+        h: 5.5,
+        label:
+          "Last residence Gola · Antwerp → NY March 5, 1907, 'Ruter, Anton', SS Kroonland",
+      },
+      {
+        x: 27,
+        y: 63.5,
+        w: 22,
+        h: 19,
+        label: "Affixed portrait & signature of Anton Rutar (May 18, 1938)",
+      },
+    ],
+  },
   // === Ship manifests & emigration protocols ===
   "art-doc-maracchini-moltke-1906": {
     highlights: [
