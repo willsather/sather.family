@@ -10,6 +10,8 @@ import {
   Plus,
   Search,
 } from "lucide-react";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 import { buildArchiveIndex, formatDisplayName } from "@/lib/genealogy";
@@ -30,13 +32,31 @@ type ActiveView = "tree" | "artifacts" | "timeline" | "places" | "summary";
 type TreeMode = "fan" | "pedigree";
 type RootPreset = "sather" | "custom";
 
+const VIEW_ROUTES: ReadonlyArray<readonly [ActiveView, string, string]> = [
+  ["tree", "Tree", "/"],
+  ["artifacts", "Artifacts", "/artifacts"],
+  ["timeline", "Timeline", "/timeline"],
+  ["places", "Places", "/places"],
+  ["summary", "Summary", "/summary"],
+];
+
+function pathnameToView(pathname: string): ActiveView {
+  if (pathname.startsWith("/artifacts")) return "artifacts";
+  if (pathname.startsWith("/timeline")) return "timeline";
+  if (pathname.startsWith("/places")) return "places";
+  if (pathname.startsWith("/summary")) return "summary";
+  return "tree";
+}
+
 interface FamilyShellProps {
   initialArchive: FamilyArchive;
 }
 
 export function FamilyShell({ initialArchive }: FamilyShellProps) {
+  const pathname = usePathname();
+  const router = useRouter();
+  const activeView = pathnameToView(pathname);
   const [archive, setArchive] = useState<FamilyArchive>(initialArchive);
-  const [activeView, setActiveView] = useState<ActiveView>("tree");
   const [artifactsMode, setArtifactsMode] = useState<"gallery" | "index">(
     "gallery",
   );
@@ -138,7 +158,9 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   };
 
   const handleShowInTree = (personId: string) => {
-    setActiveView("tree");
+    if (activeView !== "tree") {
+      router.push("/");
+    }
     if (personId === "william-sather" || personId === "allison-sather") {
       selectPreset("sather");
     } else {
@@ -357,19 +379,11 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         className="fixed bottom-4 left-4 z-30 max-w-[calc(100vw-2rem)]"
       >
         <div className="archival-pill no-scrollbar flex items-center gap-1 overflow-x-auto rounded-full p-1">
-          {(
-            [
-              ["tree", "Tree"],
-              ["artifacts", "Artifacts"],
-              ["timeline", "Timeline"],
-              ["places", "Places"],
-              ["summary", "Summary"],
-            ] as const
-          ).map(([id, label]) => (
-            <button
+          {VIEW_ROUTES.map(([id, label, href]) => (
+            <Link
               key={id}
-              type="button"
-              onClick={() => setActiveView(id)}
+              href={href}
+              aria-current={activeView === id ? "page" : undefined}
               className={`shrink-0 rounded-full px-3.5 py-1.5 font-medium text-xs transition-colors ${
                 activeView === id
                   ? "bg-parchment-200 text-ink"
@@ -377,7 +391,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               }`}
             >
               {label}
-            </button>
+            </Link>
           ))}
         </div>
       </nav>

@@ -252,9 +252,12 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       await migrate(db, {
         migrationsFolder: path.join(process.cwd(), "drizzle"),
       });
-      const [peopleRes, artRes] = await Promise.all([
+      const [peopleRes, artRes, artBlobRes] = await Promise.all([
         db.execute(sql`SELECT count(*)::int AS count FROM people`),
         db.execute(sql`SELECT count(*)::int AS count FROM artifacts`),
+        db.execute(
+          sql`SELECT count(*)::int AS count FROM artifacts WHERE blob_url IS NOT NULL`,
+        ),
       ]);
       const peopleCount = Number(
         (peopleRes.rows[0] as { count?: number } | undefined)?.count ?? 0,
@@ -262,9 +265,16 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       const artCount = Number(
         (artRes.rows[0] as { count?: number } | undefined)?.count ?? 0,
       );
+      const artBlobCount = Number(
+        (artBlobRes.rows[0] as { count?: number } | undefined)?.count ?? 0,
+      );
+      const expectedBlobCount = SEED_ARTIFACTS.filter((a) =>
+        Boolean(a.blobUrl),
+      ).length;
       if (
         peopleCount < SEED_PEOPLE.length ||
-        artCount < SEED_ARTIFACTS.length
+        artCount < SEED_ARTIFACTS.length ||
+        artBlobCount < expectedBlobCount
       ) {
         await seedArchive();
       }

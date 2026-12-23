@@ -252,7 +252,7 @@ export function ArtifactsView({
                         alt={art.title}
                         loading="lazy"
                         decoding="async"
-                        className="min-h-[140px] w-full rounded-lg bg-parchment-200 object-cover"
+                        className="max-h-72 min-h-[160px] w-full rounded-lg bg-parchment-200 object-cover object-top"
                       />
                       <div className="px-2 pt-2.5 pb-1.5">
                         <div className="font-serif text-ink text-sm leading-snug">
