@@ -384,24 +384,19 @@ export const ARTIFACTS: SeedArtifact[] = [
   },
   {
     id: "doc-bark-rjukan-1869",
-    title: "Dal Parish Marriage & Bark Rjukan Emigration Record (1869)",
+    title: "Bøen family — Tinn out-migration and Rjukan voyage",
     description:
-      "Telemark church marriage entry and passenger emigration record for Peder Olsen Bøen and Gro Jonsdatter Tveten sailing to America.",
+      "Tinn parish out-migration entry names Peder Olsen, wife Gro Jonsdatter and their son Ole. The passenger-list transcription records the voyage separately.",
     artifactType: "ship_manifest",
     mimeType: "text/plain",
     year: 1869,
-    dateText: "June 7, 1869",
+    dateText: "April 12, 1869 (parish entry)",
     place: "Dal sokn, Tinn, Telemark, Norway",
     repository:
-      "Tinn Parish Registers / Tinn Soga II (pp. 624–626) / Norway Heritage",
-    transcription:
-      "Ægteviede 7 Juni 1869 i Dal Kirke: Peder Olsen Øvre Bøen (f. 14 Okt 1842) og Gro Jonsdatter Tveten (f. 17 Feb 1848). Udvandret 1869 med Bark 'Rjukan', Passager Nr. 35, med sønnen Ole (9 mdr.).",
-    translation:
-      "Married June 7, 1869 in Dal Church: Peder Olsen of Upper Bøen (born Oct 14, 1842) and Gro Jonsdatter of Tveten (born Feb 17, 1848). Emigrated 1869 aboard the Bark 'Rjukan', Passenger No. 35, with infant son Ole (9 months).",
+      "Norwegian National Archives, Tinn ministerial book, p. 371, nos. 4–6",
     analysis:
-      "Connects Edna Elenora (Boen) Juve's SSA SS-5 parent listing ('Peder O. Boen & Gro Tweten') directly to Øvre Bøen farm near Rjukan in Telemark, Norway — naming the exact vessel (Bark Rjukan) that carried Will's 3x great-grandparents across the Atlantic.",
-    sourceUrl:
-      "https://www.norwayheritage.com/snitz/pop_printer_friendly.asp?TOPIC_ID=3737",
+      "Gro is already recorded as Peder’s wife on April 12; the former June 7 marriage date is not supported. Norway-Heritage passenger list jo=1583 reports April 28 departure and June 11 arrival.",
+    sourceUrl: "https://www.digitalarkivet.no/view/289/hu00000000165528",
     personIds: ["peder-olsen-boen", "gro-tveten-boen", "edna-elenora-juve"],
   },
   {

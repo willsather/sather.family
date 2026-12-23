@@ -1362,7 +1362,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialLng: -96.66024,
     occupation: "Pioneer Farmer",
     story:
-      "Born October 14, 1842 on the Øvre Bøen farm in Dal parish, Tinn, Telemark (west of Lake Tinnsjø near Rjukan). Sold his Norwegian farm in 1868, married Gro Jonsdatter Tveten at Dal Church on June 7, 1869, and sailed for America that same year aboard the Bark Rjukan (passenger #35) with Gro and their infant son Ole. Settled in Clay County as part of the Concordia Congregation.",
+      "Born October 14, 1842 on the Øvre Bøen farm in Dal parish, Tinn, Telemark (west of Lake Tinnsjø near Rjukan). The Tinn parish register names Gro Jonsdatter as his wife in April 1869, when they left with their infant son Ole; the Rjukan passenger-list transcription records their voyage that year. Settled in Clay County as part of the Concordia Congregation.",
     confidence: "verified",
     familySide: "juve",
   },

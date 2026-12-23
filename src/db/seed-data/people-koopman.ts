@@ -292,9 +292,11 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLng: -96.33203,
     occupation: "Mason, Union Civil War Veteran & Pioneer Homesteader",
     story:
-      "Born January 5, 1828 in Bethersden, East Kent, England (christened 'Charles Heffel' March 9, 1828). Served a 7-year mason's apprenticeship before emigrating to Oneida County, New York (~1851) and marrying Jane Giles. Enlisted July 1861 in the 3rd New York Volunteer Infantry and later the 49th Wisconsin Infantry, fighting at Bull Run, South Mountain, Gettysburg, and Chickamauga! Farmed hops in Sauk County, Wisconsin until 1879, when he homesteaded Section 34 of Fountain Prairie Township, Pipestone County, Minnesota, living to age 93.",
+      "The Wisconsin roster records Charles Heathfield enlisting in Company E, 49th Wisconsin Infantry, on February 1, 1865 and leaving on disability September 9, 1865. The regiment served on guard and garrison duty in Missouri. He later farmed in Fountain Prairie Township, Pipestone County.",
     confidence: "verified",
     familySide: "koopman",
+    notes:
+      "The 1889 county biography also claims 3rd New York service and four major battles. Its battle list conflicts with those regiments’ histories; earlier service has not been independently established.",
   },
   {
     id: "jane-giles-heathfield",
@@ -615,10 +617,8 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthMonth: 6,
     birthDay: 14,
     birthDateText: "June 14, 1921",
-    birthPlace: "Edgerton / Pipestone County, Minnesota",
+    birthPlace: "Lyon, Iowa",
     birthCountry: "US",
-    birthLat: 43.8763,
-    birthLng: -96.1417,
     deathYear: 1968,
     deathMonth: 11,
     deathDay: 8,
@@ -630,7 +630,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLng: -96.18385,
     occupation: "Farmer",
     story:
-      "Born June 14, 1921 in Pipestone County, Minnesota to James Jasper and Henrietta (Visser) Jasper. Farmed north of Holland, Minnesota with wife Jeanette Lucille Slagter, raising six children in the Christian Reformed Church community before his passing at age 47.",
+      "Born June 14, 1921 in Lyon, Iowa (as recorded on his draft card), to James Jasper and Henrietta (Visser) Jasper. Farmed north of Holland, Minnesota with wife Jeanette Lucille Slagter, raising six children in the Christian Reformed Church community before his passing at age 47.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -664,7 +664,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
   },
   {
     id: "jeanette-slagter-jasper",
-    firstName: "Jeanette",
+    firstName: "Jeannette",
     middleName: "Lucille",
     lastName: "Jasper",
     maidenName: "Slagter",
@@ -673,10 +673,8 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     birthYear: 1924,
     birthDateText: "1924",
-    birthPlace: "Minnesota",
+    birthPlace: "Iowa",
     birthCountry: "US",
-    birthLat: 44.0977,
-    birthLng: -96.1839,
     deathYear: 1987,
     deathDateText: "1987",
     deathPlace: "Pipestone County, Minnesota",
@@ -685,9 +683,9 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 44.09769,
     burialLng: -96.18385,
     story:
-      "Born 1924 in Minnesota; farm homemaker north of Holland, Minnesota and mother of six children — Audrey, Donna, Barb, Dennis, David, and Steve — in the southwestern Minnesota Dutch Christian Reformed community. Died 1987 and buried beside Donald at Holland Cemetery (Find a Grave #67908557; FamilySearch ARK 1:1:QV2F-6ZSR).",
+      "Daughter of Andrew Slagter and Katie Oosterhuis, documented with them in the 1925 Iowa census. She and Donald Jasper farmed near Holland, Minnesota, and raised six children. Both reported Iowa as their birth state in 1950.",
     notes:
-      "Confirm Slagter parents' names with family or Holland Cemetery / Pipestone Star obituary.",
+      "The Minnesota death index gives May 30, 1924 and June 2, 1987; original certificate not yet checked. The original 1950 census gives Iowa, not Minnesota, as her birthplace. Exact town is unknown.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -922,10 +920,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthMonth: 5,
     birthDay: 14,
     birthDateText: "May 14, 1888",
-    birthPlace: "Gola, Koprivnica-Križevci, Croatia (Austria-Hungary)",
-    birthCountry: "HR",
-    birthLat: 46.1972,
-    birthLng: 17.0581,
+    birthPlace: "Austria (1917 card reads “Libau”; modern locality unresolved)",
     deathYear: 1963,
     deathMonth: 5,
     deathDay: 2,
@@ -936,9 +931,11 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 47.40027,
     burialLng: -92.95824,
     story:
-      "Born May 14, 1888 in Gola, Koprivnica-Križevci, Croatia (Austria-Hungary; listed as Slovenian/Austrian on his March 6, 1907 Ellis Island arrival manifest aboard the S.S. Kroonland, FamilySearch PID GQKP-5WH). Lived in Greaney (1929), Leiding Township / Gheen (1940 Census), and 2225 1st Ave West in Hibbing (1950 U.S. Census) with wife Wanda Deleski, raising fourteen children on Minnesota's Iron Range. Buried at Maple Hill Cemetery (FG #209099107).",
+      "Anton (Tony) Rutar registered in Gilbert in 1917, reporting a dependent mother and sister. He later farmed near Gheen and worked on an iron mine track gang in Hibbing. His 1942 draft card gives May 14, 1888 and Austria. The 1950 census reported Yugoslavia as his birthplace.",
     confidence: "verified",
     familySide: "rutar",
+    notes:
+      "The Kroonland passenger is a plausible match; the original is stamped March 5, 1907, while the index says March 6. The locality is not established. Obtain the original Virginia, Minnesota, naturalization papers before assigning a birthplace or parents.",
   },
   {
     id: "wanda-deleski-rutar",

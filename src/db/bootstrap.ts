@@ -1,5 +1,5 @@
 import path from "node:path";
-import { sql } from "drizzle-orm";
+import { and, eq, sql } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
 
 import { getDb } from "./index";
@@ -71,6 +71,17 @@ export async function seedArchive() {
       });
   }
 
+  // Remove the superseded biological relationship on existing databases, too.
+  await db
+    .delete(parentChild)
+    .where(
+      and(
+        eq(parentChild.parentId, "fs-william-macklin-toon-kg3w-c4s"),
+        eq(parentChild.childId, "fs-carrie-ethel-siddle-k41k-vyr"),
+        eq(parentChild.relationshipType, "biological"),
+      ),
+    );
+
   await db
     .insert(parentChild)
     .values(
@@ -81,7 +92,13 @@ export async function seedArchive() {
         confidence: rel.confidence ?? "verified",
       })),
     )
-    .onConflictDoNothing();
+    .onConflictDoUpdate({
+      target: [parentChild.parentId, parentChild.childId],
+      set: {
+        confidence: sql`excluded.confidence`,
+        relationshipType: sql`excluded.relationship_type`,
+      },
+    });
 
   await db
     .insert(unions)

@@ -166,7 +166,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Osteopathic Physician (D.O.), Inventor & Civic Founder",
     avatarUrl: blob("sherman-sparks-1986"),
     story:
-      "Born January 23, 1909 in Illinois to Ernest Melvin Sparks and Nancy J. (Peters) Sparks, and named after Union General William Tecumseh Sherman under whom his grandfather Bateman R. Sparks served in the Civil War. Earned 5+ years of college/osteopathic training (C-5 on the 1950 U.S. Census, which also recorded his grueling 84-hour workweek). Settled in Rockwall, Texas in 1946, founding the Sparks Clinic (Texas Treasure Business Award, 80th anniversary celebrated July 2026), delivering 3,000+ babies across 50 years of practice. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, founded Rockwall High School's chemistry program, helped build Rockwall Municipal Airport, and led the local Sons of the American Revolution. Memorialized on the U.S. House floor on April 18, 2002.",
+      "Born January 23, 1909 in Illinois to Ernest Melvin Sparks and Nancy J. Sparks. Family tradition connects his given name with General Sherman; Bateman’s service under Sherman is not established. Earned 5+ years of college/osteopathic training (C-5 on the 1950 U.S. Census, which also recorded his grueling 84-hour workweek). Settled in Rockwall, Texas in 1946, founding the Sparks Clinic (Texas Treasure Business Award, 80th anniversary celebrated July 2026), delivering 3,000+ babies across 50 years of practice. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, founded Rockwall High School's chemistry program, helped build Rockwall Municipal Airport, and led the local Sons of the American Revolution. Memorialized on the U.S. House floor on April 18, 2002.",
     notes: "Confirm burial cemetery in Rockwall County, TX.",
     confidence: "verified",
     familySide: "sparks",
@@ -229,7 +229,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Real Estate Broker (Urbana, IL)",
     avatarUrl: blob("ernest-sparks-brothers-portrait"),
     story:
-      "Born September 3, 1872 to Civil War veteran Bateman Ross Sparks and Catherine E. Habermeier (Sparks Family Association ID 32.4.8.8.4; FamilySearch PID LB32-JSK). Married Nancy Jane Keller and lived in Chicago, Sumpter (Cumberland Co.), Marshall (Clark Co.), and at 205 E. Illinois St., Urbana, Illinois as a real estate broker. Passed down the story of his father's Civil War service under General Sherman — inspiring the name of his son, Dr. Sherman Paul Sparks. Died June 12, 1948.",
+      "Born September 3, 1872 to Civil War veteran Bateman Ross Sparks and Catherine E. Habermeier (Sparks Family Association ID 32.4.8.8.4; FamilySearch PID LB32-JSK). Married Nancy Jane Keller and lived in Chicago, Sumpter (Cumberland Co.), Marshall (Clark Co.), and at 205 E. Illinois St., Urbana, Illinois as a real estate broker. Passed down the family story connecting his father’s Civil War service with General Sherman — inspiring the name of his son, Dr. Sherman Paul Sparks. Died June 12, 1948.",
     confidence: "verified",
     familySide: "sparks",
   },

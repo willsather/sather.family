@@ -94,7 +94,7 @@ export const EXTENDED_ARTIFACTS: SeedArtifact[] = [
     place: "Dal sokn, Tinn, Telemark, Norway",
     repository: "Wikimedia Commons (Public Domain)",
     analysis:
-      "Captures the exact mountain valley church where Peder Olsen Øvre Bøen and Gro Jonsdatter Tveten married on June 7, 1869 shortly before sailing for America on the Bark Rjukan.",
+      "Dal parish recorded the baptism of Peder and Gro’s son Ole in 1868. Their exact wedding date and church are unconfirmed.",
     sourceUrl: "https://commons.wikimedia.org/wiki/Category:Dal_kirke",
     personIds: ["peder-olsen-boen", "gro-tveten-boen", "edna-elenora-juve"],
   },
@@ -571,7 +571,7 @@ export const EXTENDED_ARTIFACTS: SeedArtifact[] = [
     transcription:
       "Line 25: Sparks, Nancy J. | Head | W | F | 74 | Widowed | Illinois | Keeping house & Self-employed Masseur (6 hrs/wk).",
     analysis:
-      "Identifies Dr. Sherman Paul Sparks's mother Nancy J. (Peters) Sparks (b. c. 1875–76, IL) at the family's long-time Urbana address and proves Ernest Melvin Sparks passed away between 1930 and April 10, 1950.",
+      "Nancy J. Sparks is listed as widowed in Urbana by April 1950. The census does not establish her maiden name or her husband’s exact death date.",
     sourceUrl: "https://1950census.archives.gov/",
     personIds: [
       "nancy-j-sparks",
@@ -796,7 +796,7 @@ export const EXTENDED_ARTIFACTS: SeedArtifact[] = [
   },
   {
     id: "art-charles-heathfield-gravestone",
-    title: "Charles Heathfield (1828–1921, Gettysburg Veteran) Gravestone",
+    title: "Charles Heathfield (1828–1921) Gravestone",
     description:
       "Headstone at Old Woodlawn Cemetery marking English immigrant and Union Civil War veteran Charles Heathfield.",
     artifactType: "gravestone",
@@ -1035,7 +1035,7 @@ export const EXTENDED_ARTIFACTS: SeedArtifact[] = [
     transcription:
       "CHARLES HEATHFIELD resides on a fine farm on section 34, Fountain Prairie township, Pipestone county... Born in East Kent, England, January 5, 1828; parents John H. and Amy (Burbridge) Heathfield... Enlisted July 1861 in the 3rd New York Volunteer Infantry and re-enlisted in the 49th Wisconsin Infantry (discharged Sept 9, 1865)... Fought at Bull Run, South Mountain, Gettysburg, and Chickamauga... Married November 18, 1851 to Miss Jane Giles, native of East Kent, England; nine living children including Mary Emma.",
     analysis:
-      "Cornerstone narrative linking Allison's Koopman line directly to East Kent, England (1798) and documenting Civil War combat at Gettysburg and Bull Run.",
+      "Published county biography, not a service record. The named regiments’ unit histories conflict with the four-battle list. The separate Wisconsin roster identifies Charles in Co. E, 49th Wisconsin Infantry, in 1865.",
     sourceUrl:
       "https://ldsgenealogy.com/MN/books/Illustrated-album-of-biography-of-Southwestern-Minnesota-containing-biographical-sketches-of-hundreds-of-prominent-old-settlers-History-of-Minnesota-embracing-an-account-of-early-exploration-part-104.htm",
     personIds: [
@@ -1101,21 +1101,20 @@ export const EXTENDED_ARTIFACTS: SeedArtifact[] = [
   },
   {
     id: "doc-1950-census-rutar-hibbing",
-    title:
-      "1950 U.S. Federal Census & Pontem Cemetery Proof — Anthony & Wanda Rutar",
+    title: "1950 U.S. census — Tony and Wanda Rutar in Hibbing",
     description:
-      "Triangulated primary proof linking Walter Ferdinand Rutar to parents Anthony & Wanda (Deleski) Rutar in Hibbing, MN.",
+      "Hibbing census, sheet 75, enumerated April 8, 1950. Household continues on the next sheet.",
     artifactType: "census",
     mimeType: "text/plain",
     year: 1950,
-    dateText: "April 1, 1950",
+    dateText: "April 8, 1950",
     place: "2225 1st Ave West, Hibbing, St. Louis County, Minnesota",
-    repository: "1950 U.S. Census / City of Hibbing Maple Hill Pontem Registry",
+    repository: "National Archives / FamilySearch, ED 69-115, sheet 75",
     transcription:
-      "1950 Census (2225 1st Ave West, Hibbing): Parents Tony & Wanda Rutar; children Josephine F. Jacobson, Anthony R. Rutar, Walter F. Rutar, Delores S. Rutar, Edward Rutar, Margaret A. Mayo, Florence Rutar.\nMaple Hill Pontem Registry: Anthony Rutar (d. 05/02/1963), Wanda Rutar (d. 12/19/1984), Walter Rutar (d. 05/13/2011); Alipio Panichi (d. 06/24/1966), Rose Panichi (d. 02/15/2003).",
+      "Tony Rutar, head, 60, Yugoslavia, iron mine track gang; Wanda, wife, 58, Poland, restaurant cook.",
     analysis:
-      "Resolves Allison's last open great-grandparent pair to 8/8 verified by cross-linking the 1950 Hibbing household with sister Margaret (Rutar) Mayo Hermann's 2021 obituary and sister Delores's SSA SS-5 form.",
-    sourceUrl: "https://hibbing.stlouis.mn.pontemsoftware.com/cmquery.php",
+      "Tony’s sample line records both parents born in Yugoslavia, no U.S. service in either world war, and 21 years married. The 1940 census reports his birthplace as Austria and names Walter as a son. Neither census identifies a European village.",
+    sourceUrl: "https://www.familysearch.org/ark:/61903/1:1:6F97-Z7PK",
     personIds: [
       "walter-ferdinand-rutar",
       "anthony-rutar",

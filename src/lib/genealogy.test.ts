@@ -37,6 +37,90 @@ describe("canonical seed dataset integrity", () => {
     }
   });
 
+  it("keeps reviewed parentage distinct from older tree leads", () => {
+    const parents = (id: string) =>
+      SEED_PARENT_CHILD.filter((rel) => rel.childId === id);
+    expect(
+      parents("jeanette-slagter-jasper")
+        .map((rel) => rel.parentId)
+        .sort(),
+    ).toEqual(["andrew-slagter", "katie-oosterhuis-slagter"]);
+    expect(
+      parents("andrew-slagter")
+        .map((rel) => rel.parentId)
+        .sort(),
+    ).toEqual(["jan-slagter-oldehove", "lutske-dijkstra"]);
+    expect(
+      parents("fs-carrie-ethel-siddle-k41k-vyr")
+        .map((rel) => rel.parentId)
+        .sort(),
+    ).toEqual(["fs-bessie-goodwin-khwf-h7n", "henry-siddle"]);
+    expect(
+      parents("alipio-panichi").find(
+        (rel) => rel.parentId === "fs-erminia-donini-g4km-cy4",
+      )?.confidence,
+    ).toBe("verified");
+    expect(
+      parents("fs-dr-thomas-gerrard-truman-greenfield-knhb-984").every(
+        (rel) => rel.confidence === "probable",
+      ),
+    ).toBe(true);
+    expect(
+      parents("fs-erminia-donini-g4km-cy4")
+        .map((rel) => rel.parentId)
+        .sort(),
+    ).toEqual(["filomena-maestrini", "giovanni-donini"]);
+    expect(
+      SEED_UNIONS.find(
+        (u) => u.id === "union-fs-fs-erminia-donini-g4-fs-pietro-panichi-ps",
+      )?.startDateText,
+    ).toBe("October 30, 1892");
+    const pairs = SEED_PARENT_CHILD.map(
+      (rel) => `${rel.parentId}:${rel.childId}`,
+    );
+    expect(new Set(pairs).size).toBe(pairs.length);
+  });
+
+  it("keeps the original Dutch parent links and provisional Italian bridge", () => {
+    const generationSizes: number[] = [];
+    let ancestors = ["jeanette-slagter-jasper"];
+    for (let i = 0; i < 5; i++) {
+      ancestors = SEED_PARENT_CHILD.filter(
+        (r) => ancestors.includes(r.childId) && r.confidence === "verified",
+      ).map((r) => r.parentId);
+      generationSizes.push(new Set(ancestors).size);
+    }
+    expect(generationSizes).toEqual([2, 4, 8, 16, 32]);
+    const italianBridge = SEED_PARENT_CHILD.filter(
+      (r) => r.childId === "fs-giuseppe-maracchini-gz8f-2n8",
+    );
+    expect(italianBridge.map((r) => r.parentId).sort()).toEqual([
+      "luigi-maracchini-montelago",
+      "maria-baiocco-montelago",
+    ]);
+    expect(italianBridge.every((r) => r.confidence === "probable")).toBe(true);
+    expect(
+      SEED_ARTIFACTS.find((a) => a.id === "art-review-maracchini-birth-1877")
+        ?.sourceUrl,
+    ).toContain("3QS7-89QS-BBK5");
+  });
+
+  it("does not restore rejected dates or places to the archive", () => {
+    expect(
+      SEED_PEOPLE.find((p) => p.id === "anthony-rutar")?.birthLat,
+    ).toBeFalsy();
+    expect(
+      SEED_PEOPLE.find((p) => p.id === "fs-catherine-fortune-lwfv-l2c")
+        ?.deathYear,
+    ).toBeNull();
+    expect(
+      SEED_UNIONS.find((u) => u.id === "union-peder-gro-boen")?.startYear,
+    ).toBeFalsy();
+    expect(
+      SEED_LIFE_EVENTS.find((e) => e.id === "ev-rutar-1950-census")?.dateText,
+    ).toBe("April 8, 1950 (sheet 75)");
+  });
+
   it("has valid union foreign keys", () => {
     for (const u of SEED_UNIONS) {
       expect(personIds.has(u.person1Id), `missing person1 ${u.person1Id}`).toBe(

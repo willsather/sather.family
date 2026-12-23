@@ -539,12 +539,9 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "peder-olsen-boen",
     person2Id: "gro-tveten-boen",
     status: "married",
-    startYear: 1869,
-    startMonth: 6,
-    startDay: 7,
-    startDateText: "June 7, 1869",
-    startPlace: "Dal Church, Tinn, Telemark, Norway",
     confidence: "verified",
+    notes:
+      "Tinn out-migration register lists Gro as Peder’s wife by April 12, 1869. The earlier June 7, 1869 claim is incompatible with that record and the voyage; original marriage date not located.",
   },
   {
     id: "union-john-anna-juve",
