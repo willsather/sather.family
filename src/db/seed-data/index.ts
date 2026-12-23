@@ -35,10 +35,31 @@ import {
   MARACCHINI_PEOPLE,
   MARACCHINI_SOURCES,
 } from "./maracchini-review";
+import {
+  NORTHERN_EUROPE_ARTIFACTS,
+  NORTHERN_EUROPE_PARENT_CHILD,
+  NORTHERN_EUROPE_PEOPLE,
+  NORTHERN_EUROPE_SOURCES,
+  NORTHERN_EUROPE_UNIONS,
+} from "./northern-europe-depth";
 import { KOOPMAN_PEOPLE } from "./people-koopman";
 import { MATERNAL_PEOPLE } from "./people-maternal";
 import { PATERNAL_PEOPLE } from "./people-paternal";
+import {
+  PIEDMONT_ARTIFACTS,
+  PIEDMONT_PARENT_CHILD,
+  PIEDMONT_PEOPLE,
+  PIEDMONT_SOURCES,
+  PIEDMONT_UNIONS,
+} from "./piedmont-depth";
 import { PARENT_CHILD, UNIONS } from "./relations";
+import {
+  US_GAPS_ARTIFACTS,
+  US_GAPS_PARENT_CHILD,
+  US_GAPS_PEOPLE,
+  US_GAPS_SOURCES,
+  US_GAPS_UNIONS,
+} from "./us-gaps-depth";
 
 // The old source-count heuristic is not evidence of verification. Retain tree
 // imports as provisional research, except identities rechecked against originals.
@@ -47,6 +68,17 @@ const reviewedIdentities = new Set([
   "fs-clara-neirotti-gz8f-flr",
   "fs-pietro-panichi-ps3g-vfs",
   "fs-erminia-donini-g4km-cy4",
+  "fs-antonio-panichi-ghdf-z42",
+  "fs-anna-petroni-ghdf-c9l",
+  "fs-vitale-petroni-ghdf-cj7",
+  "fs-francesca-petrelli-ghdf-cmf",
+  "fs-giuseppe-neirotti-g4ng-cqp",
+  "fs-maria-bretto-g4ng-hs7",
+  "fs-angelo-bretto-gshs-r8s",
+  "fs-maria-carneglia-gsh3-qf1",
+  "fs-lula-elizabeth-armstrong-l6m6-47h",
+  "fs-michael-dalesky-gss8-n2z",
+  "fs-magadaline-desota-gss8-fj2",
 ]);
 const asProvisional = <T extends { confidence?: string }>(row: T): T => ({
   ...row,
@@ -81,6 +113,9 @@ export const SEED_PEOPLE = [
   ...REVIEW_PEOPLE,
   ...DUTCH_DEPTH_PEOPLE,
   ...MARACCHINI_PEOPLE,
+  ...NORTHERN_EUROPE_PEOPLE,
+  ...US_GAPS_PEOPLE,
+  ...PIEDMONT_PEOPLE,
 ];
 
 export const SEED_PARENT_CHILD = [
@@ -93,6 +128,18 @@ export const SEED_PARENT_CHILD = [
     (p.childId === "fs-pietro-panichi-ps3g-vfs" &&
       ["fs-antonio-panichi-ghdf-z42", "fs-anna-petroni-ghdf-c9l"].includes(
         p.parentId,
+      )) ||
+    (p.childId === "fs-anna-petroni-ghdf-c9l" &&
+      ["fs-vitale-petroni-ghdf-cj7", "fs-francesca-petrelli-ghdf-cmf"].includes(
+        p.parentId,
+      )) ||
+    (p.childId === "fs-maria-bretto-g4ng-hs7" &&
+      ["fs-angelo-bretto-gshs-r8s", "fs-maria-carneglia-gsh3-qf1"].includes(
+        p.parentId,
+      )) ||
+    (p.childId === "wanda-deleski-rutar" &&
+      ["fs-michael-dalesky-gss8-n2z", "fs-magadaline-desota-gss8-fj2"].includes(
+        p.parentId,
       ))
       ? p
       : asProvisional(p),
@@ -101,17 +148,28 @@ export const SEED_PARENT_CHILD = [
   ...REVIEW_PARENT_CHILD,
   ...DUTCH_DEPTH_PARENT_CHILD,
   ...MARACCHINI_PARENT_CHILD,
+  ...NORTHERN_EUROPE_PARENT_CHILD,
+  ...US_GAPS_PARENT_CHILD,
+  ...PIEDMONT_PARENT_CHILD,
 ];
 export const SEED_UNIONS = [
   ...UNIONS,
   ...FS_UNIONS.map((u) =>
-    u.id === "union-fs-fs-erminia-donini-g4-fs-pietro-panichi-ps"
+    [
+      "union-fs-fs-erminia-donini-g4-fs-pietro-panichi-ps",
+      "union-fs-fs-clara-neirotti-gz-fs-giuseppe-maracchi",
+      "union-fs-fs-giuseppe-neirotti-fs-maria-bretto-g4ng",
+      "union-fs-fs-angelo-bretto-gsh-fs-maria-carneglia-g",
+    ].includes(u.id)
       ? u
       : asProvisional(u),
   ),
   ...LINDA_UNIONS.map(asProvisional),
   ...REVIEW_UNIONS,
   ...DUTCH_DEPTH_UNIONS,
+  ...NORTHERN_EUROPE_UNIONS,
+  ...US_GAPS_UNIONS,
+  ...PIEDMONT_UNIONS,
 ];
 export const SEED_LIFE_EVENTS = LIFE_EVENTS;
 export const SEED_ARTIFACTS = [
@@ -122,6 +180,9 @@ export const SEED_ARTIFACTS = [
   ...REVIEW_ARTIFACTS,
   ...DUTCH_DEPTH_ARTIFACTS,
   ...MARACCHINI_ARTIFACTS,
+  ...NORTHERN_EUROPE_ARTIFACTS,
+  ...US_GAPS_ARTIFACTS,
+  ...PIEDMONT_ARTIFACTS,
 ];
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -131,4 +192,7 @@ export const SEED_SOURCES = [
   ...REVIEW_SOURCES,
   ...DUTCH_DEPTH_SOURCES,
   ...MARACCHINI_SOURCES,
+  ...NORTHERN_EUROPE_SOURCES,
+  ...US_GAPS_SOURCES,
+  ...PIEDMONT_SOURCES,
 ];

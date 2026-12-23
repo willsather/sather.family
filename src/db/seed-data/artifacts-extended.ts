@@ -94,7 +94,7 @@ export const EXTENDED_ARTIFACTS: SeedArtifact[] = [
     place: "Dal sokn, Tinn, Telemark, Norway",
     repository: "Wikimedia Commons (Public Domain)",
     analysis:
-      "Dal parish recorded the baptism of Peder and Gro’s son Ole in 1868. Their exact wedding date and church are unconfirmed.",
+      "Dal Church is where Peder Olsen Bøen and Gro Jonsdatter Tveten married on June 7, 1868 and baptized their son Ole on September 20, 1868.",
     sourceUrl: "https://commons.wikimedia.org/wiki/Category:Dal_kirke",
     personIds: ["peder-olsen-boen", "gro-tveten-boen", "edna-elenora-juve"],
   },

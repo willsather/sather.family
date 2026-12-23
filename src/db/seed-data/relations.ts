@@ -539,9 +539,14 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "peder-olsen-boen",
     person2Id: "gro-tveten-boen",
     status: "married",
+    startYear: 1868,
+    startMonth: 6,
+    startDay: 7,
+    startDateText: "June 7, 1868",
+    startPlace: "Dal Church, Tinn, Telemark, Norway",
     confidence: "verified",
     notes:
-      "Tinn out-migration register lists Gro as Peder’s wife by April 12, 1869. The earlier June 7, 1869 claim is incompatible with that record and the voyage; original marriage date not located.",
+      "Established by both Tinn Ministerialbok (p. 262, no. D 4) and Dal Klokkerbok (p. 203, no. 1), resolving the earlier 1869 off-by-one error.",
   },
   {
     id: "union-john-anna-juve",
@@ -747,7 +752,13 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "alipio-panichi",
     person2Id: "rose-panichi",
     status: "married",
+    startYear: 1925,
+    startMonth: 12,
+    startDay: 7,
+    startDateText: "December 7, 1925",
+    startPlace: "St. Louis County, Minnesota",
     confidence: "verified",
+    notes: "MOMS St. Louis County Marriage Certificate 171-142.",
   },
   {
     id: "union-mons-anbior-aastad",
@@ -904,7 +915,13 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "anthony-rutar",
     person2Id: "wanda-deleski-rutar",
     status: "married",
+    startYear: 1931,
+    startMonth: 11,
+    startDay: 19,
+    startDateText: "November 19, 1931",
     startPlace: "St. Louis County, Minnesota",
     confidence: "verified",
+    notes:
+      "MOMS St. Louis County Marriage Certificate 210-158 (TONY RUTAR × WANDA RUTCHASKY).",
   },
 ];

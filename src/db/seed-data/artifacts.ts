@@ -395,7 +395,7 @@ export const ARTIFACTS: SeedArtifact[] = [
     repository:
       "Norwegian National Archives, Tinn ministerial book, p. 371, nos. 4–6",
     analysis:
-      "Gro is already recorded as Peder’s wife on April 12; the former June 7 marriage date is not supported. Norway-Heritage passenger list jo=1583 reports April 28 departure and June 11 arrival.",
+      "Gro is already recorded as Peder’s wife on April 12 (the original Dal parish books prove they married June 7, 1868, not 1869); her 15-year-old brother Nils Johnsen Tveten departed on the same day. Norway-Heritage passenger list jo=1583 reports April 28 departure and June 11 arrival.",
     sourceUrl: "https://www.digitalarkivet.no/view/289/hu00000000165528",
     personIds: ["peder-olsen-boen", "gro-tveten-boen", "edna-elenora-juve"],
   },

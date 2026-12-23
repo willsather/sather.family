@@ -115,7 +115,7 @@ describe("canonical seed dataset integrity", () => {
     ).toBeNull();
     expect(
       SEED_UNIONS.find((u) => u.id === "union-peder-gro-boen")?.startYear,
-    ).toBeFalsy();
+    ).toBe(1868);
     expect(
       SEED_LIFE_EVENTS.find((e) => e.id === "ev-rutar-1950-census")?.dateText,
     ).toBe("April 8, 1950 (sheet 75)");
@@ -229,5 +229,46 @@ describe("genealogy graph engine", () => {
     const { places, routes } = buildPlacesAndRoutes(archive);
     expect(places.length).toBeGreaterThan(15);
     expect(routes.length).toBeGreaterThan(8);
+  });
+
+  it("preserves resolved archival breakthroughs across branches", () => {
+    const byId = new Map(SEED_PEOPLE.map((p) => [p.id, p]));
+    const parentsOf = (childId: string) =>
+      SEED_PARENT_CHILD.filter((pc) => pc.childId === childId).map(
+        (pc) => pc.parentId,
+      );
+
+    // Rose Panichi 1904 birth year (MNHS 1904-25037)
+    expect(byId.get("rose-panichi")?.birthYear).toBe(1904);
+    // Gro Tveten 1849 birth & June 7, 1868 Dal marriage
+    expect(byId.get("gro-tveten-boen")?.birthYear).toBe(1849);
+    expect(parentsOf("gro-tveten-boen")).toEqual(
+      expect.arrayContaining([
+        "john-nielsen-tveten",
+        "aaste-gunnufsdatter-svadde",
+      ]),
+    );
+    // Henry Joshua Siddle -> Gen 8 Joshua Siddall Sr. (c. 1792 NC)
+    expect(byId.get("henry-siddle")?.middleName).toBe("Joshua");
+    expect(parentsOf("joshua-siddall-jr")).toEqual(
+      expect.arrayContaining(["joshua-siddall-sr", "nancy-siddall"]),
+    );
+    // Giuseppe Antonio Neirotti -> Francesco Neirotti & Teresa Malacarne -> Giovanni Neirotti
+    expect(parentsOf("fs-giuseppe-neirotti-g4ng-cqp")).toEqual(
+      expect.arrayContaining([
+        "francesco-neirotti-torino",
+        "teresa-malacarne-neirotti",
+      ]),
+    );
+    expect(parentsOf("fs-angelo-bretto-gshs-r8s")).toEqual(
+      expect.arrayContaining([
+        "domenico-bretto-montanaro",
+        "maria-ferrero-bretto",
+      ]),
+    );
+    // Vitale Petroni -> Luca Petroni & Maria Rovelli
+    expect(parentsOf("fs-vitale-petroni-ghdf-cj7")).toEqual(
+      expect.arrayContaining(["luca-petroni-cagli", "maria-rovelli-cagli"]),
+    );
   });
 });

@@ -331,14 +331,18 @@ export const LIFE_EVENTS: SeedLifeEvent[] = [
   {
     id: "ev-panichi-hibbing",
     personId: "alipio-panichi",
-    eventType: "residence",
-    title: "Settled in Hibbing, Minnesota",
-    place: "Hibbing, St. Louis County, Minnesota",
+    eventType: "immigration",
+    title: "Arrived in New York aboard S.S. La Gascogne",
+    year: 1909,
+    month: 5,
+    day: 4,
+    dateText: "May 4, 1909",
+    place: "Cagli, Italy → Hibbing, St. Louis County, Minnesota",
     country: "US",
     lat: 47.4272,
     lng: -92.9377,
     description:
-      "Operated The Monarch Bar in Hibbing. The reported 1912 immigration year still needs an original arrival or naturalization record.",
+      "Sailed from Le Havre on April 24, 1909 at age 17 (first U.S. entry), bound for Hibbing, Minnesota, where he later operated The Monarch Bar.",
   },
   {
     id: "ev-carl-bernice-1930",

@@ -233,7 +233,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     story:
       "Born July 3, 1863 in the North German settlement of Thiensville, Ozaukee County, Wisconsin. Migrated to southwestern Minnesota and married Mary Emma Heathfield on December 11, 1889 in Fountain Prairie Township, Pipestone County (Book A, p. 263). Passed away at age 44 in Pipestone.",
     notes:
-      "Check 1870/1880 Ozaukee County, WI census to identify Henry's German-born Koopmann parents.",
+      "Birth and death dates vary across records: Jul 1861 (1900 census), Jun 8, 1862 (1908 MN death index), Jul 3, 1863 (Find a Grave); death is Jun 17, 1908 in both MN death indexes vs. Jun 7 on Find a Grave. Do not merge indexed parents Gerhardt Koopman & Metta Teucher with Mequon's Oldenburg Gerhard Koopmann (1832–1905) without the original 1908 death certificate and Lutheran baptism records.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -673,7 +673,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     birthYear: 1924,
     birthDateText: "1924",
-    birthPlace: "Iowa",
+    birthPlace: "Archer, O’Brien County, Iowa (probable)",
     birthCountry: "US",
     deathYear: 1987,
     deathDateText: "1987",
@@ -685,7 +685,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     story:
       "Daughter of Andrew Slagter and Katie Oosterhuis, documented with them in the 1925 Iowa census. She and Donald Jasper farmed near Holland, Minnesota, and raised six children. Both reported Iowa as their birth state in 1950.",
     notes:
-      "The Minnesota death index gives May 30, 1924 and June 2, 1987; original certificate not yet checked. The original 1950 census gives Iowa, not Minnesota, as her birthplace. Exact town is unknown.",
+      "The Minnesota death index gives May 30, 1924 and June 2, 1987; original certificate not yet checked. The original 1950 census gives Iowa, not Minnesota, as her birthplace. A June 1924 Dutch-language newspaper notice identifies Andrew Slagter’s newborn daughter in Archer, Iowa. The civil birth act has not been checked.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -948,10 +948,10 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthMonth: 3,
     birthDay: 6,
     birthDateText: "March 6, 1891",
-    birthPlace: "Warsaw, Poland",
+    birthPlace: "Russian Poland (specific town unconfirmed)",
     birthCountry: "PL",
-    birthLat: 52.2297,
-    birthLng: 21.0122,
+    birthLat: null,
+    birthLng: null,
     deathYear: 1984,
     deathMonth: 12,
     deathDay: 19,
@@ -962,7 +962,9 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 47.40027,
     burialLng: -92.95824,
     story:
-      "Born March 6, 1891 in Warsaw, Poland to Michael Dalesky and Magadaline Desota/Lasota (FamilySearch PID KN46-L9V, 28 attached sources). Raised fourteen children with husband Anthony Rutar in Greaney, Gheen, and Hibbing, living to age 93. Buried at Maple Hill Cemetery (FG #209083931).",
+      "Born March 6, 1891 in Russian Poland to Mike and Magdalene (Lasota) Delesky; immigrated c. 1906–1907. Married Joseph Rutkoski in Fort Scott, Kansas on January 28, 1908 (widowed December 1927 in Virginia, MN), then married Anthony Rutar (~1928–1929) and raised a large blended family in Leiding Township and Hibbing, living to age 93.",
+    notes:
+      "'Warsaw' is an unverified tree lead not stated on her 1910–1950 censuses; check her companion Virginia, MN naturalization petition (Reel 46, Vol. 43, p. 91) and father Mike Delasky's naturalization for exact Polish parish.",
     confidence: "verified",
     familySide: "rutar",
   },
@@ -1072,7 +1074,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLng: -92.95824,
     occupation: "WWI Veteran & Proprietor, The Monarch Bar (Hibbing, MN)",
     story:
-      "Born December 11, 1893 in Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy to Pietro Panichi (1864–1931) and Erminia Donini (FamilySearch PID GW49-PJ1). Immigrated to the United States in 1912, served in the U.S. Army during World War I (discharged February 5, 1919), and settled on Minnesota's Mesabi Iron Range at 1833 8th Ave East in Hibbing, operating The Monarch Bar with wife Rosa Cecelia Maracchini. Died June 24, 1966; buried at Maple Hill Cemetery (Pontem ID 10449, FG #20022002).",
+      "Born December 11, 1893 in Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy to Pietro Panichi (1864–1931) and Erminia Donini (FamilySearch PID GW49-PJ1). Made his first U.S. arrival on May 4, 1909 aboard S.S. La Gascogne from Le Havre (heading to Hibbing to join Vincenzo Panichi), served in the U.S. Army during World War I (discharged February 5, 1919; 1938 Rex manifest reports Deming, NM naturalization June 24, 1918), and settled on Minnesota's Mesabi Iron Range at 1833 8th Ave East in Hibbing, operating The Monarch Bar with wife Rosa Cecelia Maracchini. Died June 24, 1966; buried at Maple Hill Cemetery (Pontem ID 10449, FG #20022002).",
     confidence: "verified",
     familySide: "rutar",
   },
@@ -1105,7 +1107,9 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 47.40027,
     burialLng: -92.95824,
     story:
-      "Born August 28, 1904 in Hibbing, Minnesota to Italian immigrants Giuseppe Maracchini and Clara Neirotti (1884–1919, daughter of Turin, Piedmont immigrants Giuseppe Neirotti & Maria Bretto; FamilySearch PID GZ8F-LQJ). Married Alipio Panichi and lived to age 98, raising Clara, Peter, Joseph, and Roseann. Died February 15, 2003 and buried beside Alipio at Maple Hill Cemetery (Pontem ID 10447, FG #20022014).",
+      "Born August 28, 1904 in St. Louis County (Hibbing), Minnesota, to Giuseppe Maracchini and Clara Neirotti (MNHS Birth Cert. 1904-25037). Married Alipio Panichi on December 7, 1925 in St. Louis County (MOMS 171-142), raising Clara, Peter, Joseph, and Roseann. Died February 15, 2003 and buried beside Alipio at Maple Hill Cemetery (Pontem ID 10447, FG #20022014).",
+    notes:
+      "Birth year resolved to 1904 by MNHS Birth Certificate 1904-25037 (superseding 1905 on the 1938 Rex manifest and Social Security index).",
     confidence: "verified",
     familySide: "rutar",
   },

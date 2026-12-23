@@ -10,6 +10,33 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "rutar",
     confidence: "verified",
+    id: "luca-petroni-cagli",
+    firstName: "Luca",
+    lastName: "Petroni",
+    sex: "Male",
+    birthPlace: "Cagli, Pesaro e Urbino, Marche, Italy",
+    birthCountry: "IT",
+    story:
+      "Named as the late father of Vitale Petroni (1808–1892) in Cagli Morti 1892, act 189.",
+  },
+  {
+    isLiving: false,
+    familySide: "rutar",
+    confidence: "verified",
+    id: "maria-rovelli-cagli",
+    firstName: "Maria",
+    lastName: "Rovelli",
+    maidenName: "Rovelli",
+    sex: "Female",
+    birthPlace: "Cagli, Pesaro e Urbino, Marche, Italy",
+    birthCountry: "IT",
+    story:
+      "Named as the late mother of Vitale Petroni (1808–1892) in Cagli Morti 1892, act 189.",
+  },
+  {
+    isLiving: false,
+    familySide: "rutar",
+    confidence: "verified",
     id: "donino-donini",
     firstName: "Donino",
     lastName: "Donini",
@@ -20,13 +47,13 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
   {
     isLiving: false,
     familySide: "rutar",
-    confidence: "probable",
+    confidence: "verified",
     id: "francesca-curati",
     firstName: "Francesca",
     lastName: "Curati",
     sex: "Female",
     story:
-      "Named in Giovanni Donini’s 1868 marriage act as his late mother. His 1922 death act instead names Felice Sabbatini; the original baptismal evidence has not yet been found.",
+      "Named as Giovanni’s mother in his 1868 banns and marriage act. Antonia Donini’s 1881 death act also records Francesca and Donino as her parents.",
   },
   {
     isLiving: false,
@@ -44,11 +71,15 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     id: "antonia-sciamanna-pieia",
-    firstName: "Antonia",
+    firstName: "Maria Antonia",
     lastName: "Sciamanna",
+    maidenName: "Sciamanna",
+    nickname: "Antonia",
     sex: "Female",
     story:
-      "Mother of Filomena Maestrini in her marriage and death acts. Lived in Pieia, parish of Massa, and died between March 1868 and September 1904.",
+      "Mother of Filomena Maestrini (and son Luigi Maestrini, d. 1897) in Cagli civil marriage and death acts. Lived in Pieia, parish of Massa, and died between March 1868 and August 1897.",
+    notes:
+      "Provisional/conflicted death candidate: Cagli Morti 1887 act 157 (an_ud3071216) records 'Maria Vittoria Sciamanna', age 84, born & died Massa #40, widow of Giuseppe Maestrini, dau. of Annibale Sciamanna & Catterina Pajoncini. Given-name conflict ('Vittoria' vs 'Antonia') requires checking unindexed 1868–1874 Cagli Morti before attaching Annibale & Catterina.",
   },
   {
     id: "giovanni-donini",
@@ -58,6 +89,10 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "rutar",
     confidence: "verified",
+    birthYear: 1838,
+    birthMonth: 10,
+    birthDay: 21,
+    birthDateText: "October 21, 1838",
     birthPlace: "Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy",
     birthCountry: "IT",
     deathYear: 1922,
@@ -67,7 +102,7 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     deathPlace: "Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy",
     deathCountry: "IT",
     notes:
-      "Ages 30 in 1868 and 84 in 1922 suggest birth circa 1837–1838. The marriage act names Francesca Curati as mother; the death act names Felice Sabbatini. This remains conflicted.",
+      "The 1868 banns quote his official birth extract and name Francesca Curati as his mother, in agreement with his marriage act. The later death act’s Felice Sabbatini entry is retained as a conflicting informant statement.",
     story:
       "Named as Erminia Donini’s father and a resident of Cagli in her original 1892 marriage act.",
   },
@@ -79,6 +114,10 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "rutar",
     confidence: "verified",
+    birthYear: 1842,
+    birthMonth: 9,
+    birthDay: 16,
+    birthDateText: "September 16, 1842",
     birthPlace: "Massa, Cagli, Pesaro e Urbino, Marche, Italy",
     birthCountry: "IT",
     deathYear: 1904,
@@ -88,7 +127,7 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     deathPlace: "Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy",
     deathCountry: "IT",
     notes:
-      "Reported ages suggest birth circa 1841–1842; original baptism not yet found.",
+      "Exact date from the birth extract quoted in the 1868 banns; the parish extract itself was not located.",
     story:
       "Named as Erminia Donini’s mother and a resident of Cagli in her original 1892 marriage act.",
   },
@@ -137,13 +176,28 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
   {
     id: "henry-siddle",
     firstName: "Henry",
+    middleName: "Joshua",
     lastName: "Siddle",
     sex: "Male",
     isLiving: false,
+    birthYear: 1879,
+    birthMonth: 11,
+    birthDateText: "November 1879",
+    birthPlace: "Lamar County, Texas",
+    birthCountry: "US",
+    birthLat: 33.66,
+    birthLng: -95.55,
+    deathYear: 1909,
+    deathDateText: "c. 1909 (memorial: Feb 18, 1909)",
+    deathDateApprox: true,
+    deathPlace: "Lamar County, Texas",
+    deathCountry: "US",
     familySide: "sparks",
     confidence: "verified",
+    story:
+      "Born November 1879 in Texas to Joshua Hudson Siddall and Melissa; enumerated as infant 'Joshua' in 1880 and newlywed farmer 'H. J. Siddle' with wife Bessie Goodwin in Lamar County in 1900. Father of Carrie Ethel Siddle.",
     notes:
-      "Named in daughter Carrie's 1973 Cooper Review obituary. His middle name and vital dates need original records.",
+      "Middle name Joshua is established by the 1880 census, his father's name, and Carrie's 1972 Texas death certificate ('Henry - Jousha Siddle'), superseding 'Jasper' on secondary memorials. Exact birth/death days (Nov 8, 1879 – Feb 18, 1909) remain cemetery-memorial leads.",
   },
   {
     ...dutch,
@@ -182,7 +236,7 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     birthDateText: "March 26, 1899",
     confidence: "verified",
     story:
-      "Born Trientje Oosterhuis to Jakob Oosterhuis and Hendrikje Tamminga. The 1925 Iowa census lists her with Andrew and their daughters. Her father's household booked passage to Iowa in 1909; the 1930 census gives a conflicting 1912 immigration year.",
+      "Born Trientje Oosterhuis to Jakob Oosterhuis and Hendrikje Tamminga. The 1925 Iowa census lists her with Andrew and their daughters. At age ten she traveled with her parents and younger sister on the Noordam, arriving in New York in May 1909, bound for Hospers, Iowa.",
     notes:
       "Slochteren birth act 95 supplies the birthplace, rather than Stedum as in the Iowa marriage index. Minnesota death index 1990-MN-001856 records January 1, 1990, not yet checked against the certificate.",
   },
@@ -290,6 +344,16 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
 
 export const REVIEW_PARENT_CHILD: SeedParentChild[] = [
   {
+    parentId: "luca-petroni-cagli",
+    childId: "fs-vitale-petroni-ghdf-cj7",
+    confidence: "verified",
+  },
+  {
+    parentId: "maria-rovelli-cagli",
+    childId: "fs-vitale-petroni-ghdf-cj7",
+    confidence: "verified",
+  },
+  {
     parentId: "donino-donini",
     childId: "giovanni-donini",
     confidence: "verified",
@@ -297,7 +361,7 @@ export const REVIEW_PARENT_CHILD: SeedParentChild[] = [
   {
     parentId: "francesca-curati",
     childId: "giovanni-donini",
-    confidence: "probable",
+    confidence: "verified",
   },
   {
     parentId: "giuseppe-maestrini-pieia",
@@ -467,6 +531,170 @@ const dawsonNews =
 
 export const REVIEW_ARTIFACTS: SeedArtifact[] = [
   {
+    id: "art-review-vitale-petroni-death-1892",
+    title: "Vitale Petroni — Cagli death act (1892)",
+    description:
+      "Original Cagli Morti 1892 act 189 records Vitale Petroni's death at Castell'Onesto #8, age 84, naming parents Luca Petroni and Maria Rovelli.",
+    artifactType: "death_record",
+    mimeType: "text/plain",
+    year: 1892,
+    dateText: "August 1, 1892",
+    place: "Castell'Onesto, Cagli, Pesaro e Urbino, Marche, Italy",
+    repository:
+      "Archivio di Stato di Pesaro, Sezione di Urbino; Cagli, Morti 1892, act 189, p. 82",
+    transcription:
+      "Castell'Onesto al numero otto … Petroni Vitale, di anni ottantaquattro, possidente … nato in Cagli, da fu Luca … e da fu Rovelli Maria … Vedovo di Petrelli Francesca.",
+    analysis:
+      "Established Gen 7 parents Luca Petroni & Maria Rovelli and proves Francesca Petrelli died before August 1, 1892.",
+    sourceUrl: "https://antenati.cultura.gov.it/ark:/12657/an_ud3074843",
+    personIds: [
+      "fs-vitale-petroni-ghdf-cj7",
+      "fs-francesca-petrelli-ghdf-cmf",
+      "luca-petroni-cagli",
+      "maria-rovelli-cagli",
+    ],
+  },
+  {
+    id: "art-review-anna-petroni-death-1908",
+    title: "Anna Petroni — Cagli death act (1908)",
+    description:
+      "Original Cagli Morti 1908 act 265 records Anna Petroni's death at Acquaviva #36, age 72, naming parents Vitale Petroni and Francesca Petrelli and living husband Antonio Panichi.",
+    artifactType: "death_record",
+    mimeType: "text/plain",
+    year: 1908,
+    dateText: "December 13, 1908",
+    place: "Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy",
+    repository:
+      "Archivio di Stato di Pesaro, Sezione di Urbino; Cagli, Morti 1908, act 265, p. 123",
+    transcription:
+      "Acquaviva al numero trentasei … Petroni Anna, di anni settantadue, contadina … nata in Cagli, da fu Vitale … e da fu Petrelli Francesca … moglie di Panichi Antonio.",
+    analysis:
+      "Established death date, parentage, and proves Antonio Panichi was still alive on December 13, 1908 (died between Dec 14, 1908 and Feb 10, 1931).",
+    sourceUrl: "https://antenati.cultura.gov.it/ark:/12657/an_ud3092885",
+    personIds: [
+      "fs-anna-petroni-ghdf-c9l",
+      "fs-antonio-panichi-ghdf-z42",
+      "fs-vitale-petroni-ghdf-cj7",
+      "fs-francesca-petrelli-ghdf-cmf",
+    ],
+  },
+  {
+    id: "art-review-cagli-donini-banns",
+    title:
+      "Giovanni Donini and Filomena Maestrini — 1868 banns and birth extracts",
+    artifactType: "marriage_record",
+    mimeType: "text/plain",
+    year: 1868,
+    dateText: "March 12, 1868",
+    place: "Cagli, Marche, Italy",
+    repository:
+      "Archivio di Stato di Pesaro, Sezione di Urbino, Cagli; Matrimoni, pubblicazioni 1868, act 11, pp. 10–11",
+    sourceUrl:
+      "https://antenati.cultura.gov.it/ark:/12657/an_ua3058553/0AAgkX9",
+    personIds: [
+      "giovanni-donini",
+      "filomena-maestrini",
+      "donino-donini",
+      "francesca-curati",
+      "giuseppe-maestrini-pieia",
+      "antonia-sciamanna-pieia",
+    ],
+    description:
+      "The banns name Donino Donini and Francesca Curati for Giovanni, and Giuseppe Maestrini and Antonia Sciamanna for Filomena. The continuation quotes the submitted birth extracts: October 21, 1838 and September 16, 1842, respectively.",
+    analysis:
+      "Continuation: https://antenati.cultura.gov.it/ark:/12657/an_ua3058553/w9JEPly. The banns and marriage agree on Francesca; both belong to the same marriage process, not two independent birth records. Corroborating household evidence comes from Antonia Donini’s death act. The underlying parish extracts were not viewed separately.",
+  },
+  {
+    id: "art-review-antonia-donini-death",
+    title: "Antonia Donini — Cagli death act",
+    artifactType: "death_record",
+    mimeType: "text/plain",
+    year: 1881,
+    dateText: "September 23, 1881",
+    repository: "Cagli Morti 1881, act 187 / Antenati",
+    sourceUrl: "https://antenati.cultura.gov.it/ark:/12657/an_ud3067186",
+    personIds: ["francesca-curati", "donino-donini"],
+    description:
+      "Names Donino Donini and Francesca Curati as the parents of Antonia Donini of Acquaviva. Giuseppe Stroppa was one of the declarants.",
+  },
+  {
+    id: "art-review-maria-donini-death",
+    title: "Maria Donini — Cagli death act",
+    artifactType: "death_record",
+    mimeType: "text/plain",
+    year: 1900,
+    dateText: "December 25, 1900",
+    repository: "Cagli Morti 1900, act 267 / Antenati",
+    sourceUrl: "https://antenati.cultura.gov.it/ark:/12657/an_ud3084681",
+    personIds: ["donino-donini", "giovanni-donini"],
+    description:
+      "Names Donino Donini and Felice Sabatini as the parents of Maria Donini, widow of Giuseppe Stroppa.",
+    analysis:
+      "Helps explain the appearance of Felice in the same extended family. The chronology of Donino’s marriages and the reason for Giovanni’s death-record discrepancy remain inferences.",
+  },
+  {
+    id: "art-review-oosterhuis-noordam-arrival",
+    title: "Katie Oosterhuis — named Noordam arrival manifest",
+    artifactType: "ship_manifest",
+    mimeType: "text/plain",
+    year: 1909,
+    dateText: "May 11, 1909",
+    place: "New York, United States",
+    repository:
+      "New York passenger arrival lists, NARA T715 roll 1263, Noordam, lines 2–5 / FamilySearch",
+    description:
+      "Lists Jacob Oosterhuis, 39; wife Hendrikje, 37; and daughters Trientje, 10, and Tiebigie (as written), 6. Last residence Stedum; destination Hospers, Iowa. The ship sailed from Rotterdam May 1.",
+    analysis:
+      "The named manifest matches the four fares in the Rotterdam booking ledger. It establishes Katie’s 1909 arrival, superseding the 1912 year in the 1930 census.",
+    sourceUrl: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9TS-318V",
+    personIds: [
+      "katie-oosterhuis-slagter",
+      "jakob-oosterhuis",
+      "hendrikje-tamminga",
+    ],
+  },
+  {
+    id: "art-review-jasper-archer-birth-notice",
+    title: "Slagter birth notices — De Volksvriend, Archer and Sanborn",
+    artifactType: "newspaper",
+    mimeType: "text/plain",
+    year: 1924,
+    dateText: "June 5, 1924",
+    place: "Archer, O’Brien County, Iowa",
+    repository:
+      "De Volksvriend, June 5, 1924, page 3 / Sioux County newspaper archive",
+    description:
+      "The Archer column announces a baby girl at A. Slagter’s and says Grandmother Haak of Sanborn was helping. The Sanborn column identifies Andrew Slagter and places his family at Archer.",
+    analysis:
+      "Strong evidence for Archer as Jeannette’s birthplace when compared with the census household and Minnesota death index. The notice does not name the child or specify the exact birth location. The civil birth certificate is still open.",
+    sourceUrl:
+      "https://siouxcounty.advantage-preservation.com/Viewer/DownloadPDFFile?PubDateId=65531416",
+    personIds: [
+      "jeanette-slagter-jasper",
+      "andrew-slagter",
+      "katie-oosterhuis-slagter",
+    ],
+  },
+  {
+    id: "art-review-panichi-rex-1938",
+    title: "Alipio and Rosa Panichi — 1938 return aboard the Rex",
+    artifactType: "ship_manifest",
+    mimeType: "text/plain",
+    year: 1938,
+    dateText: "June 8, 1938",
+    place: "New York, United States",
+    repository:
+      "New York passenger lists, S.S. Rex, U.S. citizens list, sheet 1, lines 23–24 / FamilySearch",
+    description:
+      "Alipio and Rosa Panichi of Hibbing sailed from Naples on May 31 and arrived in New York on June 8, 1938, on the U.S. citizens list.",
+    transcription:
+      "Panichi, Alipio, 45; Deming, N.M., June 24th 1918. Panichi, Rosa, 33; Aug. 28th 1905, Hibbing, Minn.",
+    analysis:
+      "Established return trip, not first immigration. The manifest reports Alipio’s naturalization in Deming on June 24, 1918; seek the court record. Rosa’s reported birth year conflicts with 1904 on her cemetery record; the manifest and the Social Security index both report 1905, but the birth register is still needed.",
+    sourceUrl: "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5FQ-TKH",
+    personIds: ["alipio-panichi", "rose-panichi"],
+  },
+  {
     id: "art-review-erminia-nati",
     title: "Erminia Teresa Donini — Cagli birth act",
     artifactType: "birth_record",
@@ -547,7 +775,7 @@ export const REVIEW_ARTIFACTS: SeedArtifact[] = [
     description:
       "Giovanni died aged 84 at Acquaviva no. 27, widower of Filomena. The informant gave his parents as Donino Donini and Felice Sabbatini.",
     analysis:
-      "Established death, spouse and consistent father. Conflicted maternity: Giovanni’s own 1868 marriage act names Francesca Curati. No biological link to Felice is asserted.",
+      "The death, spouse and father are corroborated. The later informant’s maternity claim is outweighed by Giovanni’s 1868 banns and marriage. A separate death act names Felice as the mother of Maria Donini; why Felice was named here cannot be proved.",
   },
   {
     id: "art-review-donini-panichi-marriage",
@@ -789,7 +1017,7 @@ export const REVIEW_ARTIFACTS: SeedArtifact[] = [
       "katie-oosterhuis-slagter",
     ],
     analysis:
-      "Established booking for Jacob. Katie’s inclusion is provisional; the ledger does not name the children and her 1930 census says 1912.",
+      "The booking ledger only names Jacob; the separate named New York arrival manifest confirms Katie traveled with him.",
   },
   {
     id: "art-review-oosterhuis-passage-1904",
@@ -861,7 +1089,7 @@ export const REVIEW_ARTIFACTS: SeedArtifact[] = [
     transcription:
       "Andrew Slagter, 33, head, Netherlands, immigration 1912, farmer. Kate, 31, wife, Netherlands, immigration 1912.",
     analysis:
-      "Established as a census report. Andrew’s family booking is consistent with 1912; Katie’s family booking in 1909 conflicts with the census entry.",
+      "Andrew’s booking is consistent with 1912. Katie’s 1912 response is superseded by the named 1909 arrival record; why it was reported as 1912 is unknown.",
     sourceUrl: fsRecord("XMV8-C83"),
     personIds: ["andrew-slagter", "katie-oosterhuis-slagter"],
   },
@@ -919,7 +1147,7 @@ export const REVIEW_ARTIFACTS: SeedArtifact[] = [
     transcription:
       "Donald R. Jasper, head, 28, Iowa, farmer; Jeanette L., wife, 25, Iowa; father and mother both Netherlands (sample-line answers).",
     analysis:
-      "Corrects the previously recorded Minnesota birth state; exact Iowa birthplace is still open.",
+      "Corrects the previously recorded Minnesota birth state. Contemporary newspaper notices point to Archer, Iowa; the civil birth act is still open.",
     sourceUrl: fsRecord("6FM5-XHTN"),
     personIds: [
       "donald-roy-jasper",
@@ -1068,6 +1296,16 @@ export const REVIEW_ARTIFACTS: SeedArtifact[] = [
 ];
 
 export const REVIEW_SOURCES: SeedSource[] = [
+  {
+    id: "src-review-panichi-1909-arrival-index",
+    personId: "alipio-panichi",
+    title: "Alipio Panichi — La Provence, 1909 passenger-list index",
+    repository: "New York, Book Indexes to Passenger Lists / FamilySearch",
+    url: fsRecord("Q23L-VDJS"),
+    verified: false,
+    citation:
+      "Lead: the handwritten index names Alipio alongside Arcangelo and Francesco Panichi. Need the original arrival manifest to identify the traveler and establish first arrival.",
+  },
   ...REVIEW_ARTIFACTS.map((a) => ({
     id: a.id.replace(/^art-/, "src-"),
     personId: a.personIds[0],
