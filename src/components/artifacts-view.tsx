@@ -1,13 +1,6 @@
 "use client";
 
-import {
-  FileText,
-  Languages,
-  MapPin,
-  Search,
-  Sparkles,
-  Users,
-} from "lucide-react";
+import { FileText, Languages, MapPin, Search, Users } from "lucide-react";
 import { useMemo, useState } from "react";
 
 import { formatDisplayName } from "@/lib/genealogy";
@@ -160,6 +153,8 @@ export function ArtifactsView({
                         <img
                           src={art.blobUrl}
                           alt={art.title}
+                          loading="lazy"
+                          decoding="async"
                           className="size-full object-cover"
                         />
                       ) : (
@@ -216,12 +211,6 @@ export function ArtifactsView({
                             Translated
                           </span>
                         )}
-                        {art.analysis && (
-                          <span className="inline-flex items-center gap-1 rounded-full border border-ink/10 bg-parchment-100 px-2 py-0.5 text-[10px] text-ink-muted">
-                            <Sparkles className="size-2.5" />
-                            Analyzed
-                          </span>
-                        )}
                         {linked.slice(0, 3).map((p) => (
                           <button
                             key={p.id}
@@ -261,6 +250,8 @@ export function ArtifactsView({
                       <img
                         src={art.blobUrl}
                         alt={art.title}
+                        loading="lazy"
+                        decoding="async"
                         className="min-h-[140px] w-full rounded-lg bg-parchment-200 object-cover"
                       />
                       <div className="px-2 pt-2.5 pb-1.5">
@@ -293,11 +284,6 @@ export function ArtifactsView({
                         {art.translation && (
                           <span className="inline-flex items-center gap-0.5">
                             <Languages className="size-2.5" /> Translated
-                          </span>
-                        )}
-                        {art.analysis && (
-                          <span className="inline-flex items-center gap-0.5">
-                            <Sparkles className="size-2.5" /> Analyzed
                           </span>
                         )}
                         <span className="ml-auto tabular-nums">

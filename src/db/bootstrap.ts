@@ -199,6 +199,7 @@ export async function seedArchive() {
         artifactType: sql`excluded.artifact_type`,
         blobUrl: sql`excluded.blob_url`,
         blobPathname: sql`excluded.blob_pathname`,
+        mimeType: sql`excluded.mime_type`,
         year: sql`excluded.year`,
         dateText: sql`excluded.date_text`,
         place: sql`excluded.place`,

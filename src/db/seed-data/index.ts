@@ -1,3 +1,4 @@
+import blobManifest from "../blob-manifest.json";
 import {
   REVIEW_ARTIFACTS,
   REVIEW_PARENT_CHILD,
@@ -5,7 +6,7 @@ import {
   REVIEW_SOURCES,
   REVIEW_UNIONS,
 } from "./archival-review";
-import { ARTIFACTS, SOURCES } from "./artifacts";
+import { ARTIFACTS, type SeedArtifact, SOURCES } from "./artifacts";
 import { EXTENDED_ARTIFACTS, EXTENDED_SOURCES } from "./artifacts-extended";
 import { BLM_PATENT_ARTIFACTS, BLM_PATENT_SOURCES } from "./blm-land-patents";
 import {
@@ -187,6 +188,20 @@ export const SEED_UNIONS = [
   ...US_GAPS_UNIONS,
   ...PIEDMONT_UNIONS,
 ];
+const BLOBS = blobManifest as Record<string, { url: string; pathname: string }>;
+
+function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
+  if (artifact.blobUrl) return artifact;
+  const hit = BLOBS[artifact.id];
+  if (!hit) return artifact;
+  return {
+    ...artifact,
+    blobUrl: hit.url,
+    blobPathname: hit.pathname,
+    mimeType: hit.pathname.endsWith(".png") ? "image/png" : "image/jpeg",
+  };
+}
+
 export const SEED_LIFE_EVENTS = LIFE_EVENTS;
 export const SEED_ARTIFACTS = [
   ...ARTIFACTS,
@@ -203,7 +218,7 @@ export const SEED_ARTIFACTS = [
   ...BLM_PATENT_ARTIFACTS,
   ...MODERN_VITAL_ARTIFACTS,
   ...PRESS_CLIPPING_ARTIFACTS,
-];
+].map(withBlobMedia);
 export const SEED_SOURCES = [
   ...SOURCES,
   ...EXTENDED_SOURCES,

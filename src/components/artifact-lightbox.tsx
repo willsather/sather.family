@@ -4,14 +4,18 @@ import {
   BookOpen,
   ExternalLink,
   FileText,
+  Highlighter,
   Languages,
   MapPin,
-  Sparkles,
+  Newspaper,
   Users,
   X,
+  ZoomIn,
+  ZoomOut,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 
+import { getArtifactEnhancement } from "@/lib/artifact-enhancements";
 import { formatDisplayName, formatLifespan } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
 
@@ -31,9 +35,16 @@ export function ArtifactLightbox({
   const [textTab, setTextTab] = useState<
     "analysis" | "transcription" | "translation"
   >("analysis");
+  const [viewMode, setViewMode] = useState<"clip" | "fullpage">("clip");
+  const [showHighlights, setShowHighlights] = useState(true);
+  const [zoomed, setZoomed] = useState(false);
+  const [loadedUrl, setLoadedUrl] = useState<string | null>(null);
 
   useEffect(() => {
     if (!artifact) return;
+    setViewMode("clip");
+    setShowHighlights(true);
+    setZoomed(false);
     if (artifact.analysis) setTextTab("analysis");
     else if (artifact.transcription) setTextTab("transcription");
     else if (artifact.translation) setTextTab("translation");
@@ -49,6 +60,17 @@ export function ArtifactLightbox({
   }, [artifact, onClose]);
 
   if (!artifact) return null;
+
+  const enhancement = getArtifactEnhancement(artifact.id);
+  const hasFullPage = Boolean(enhancement?.fullPageUrl);
+  const activeImageUrl =
+    viewMode === "fullpage" && enhancement?.fullPageUrl
+      ? enhancement.fullPageUrl
+      : artifact.blobUrl;
+  const activeHighlights =
+    viewMode === "fullpage"
+      ? (enhancement?.fullPageHighlights ?? [])
+      : (enhancement?.highlights ?? []);
 
   const linkedPeople = artifact.personIds
     .map((id) => peopleById.get(id))
@@ -69,34 +91,163 @@ export function ArtifactLightbox({
       />
       <div className="archival-card relative z-10 flex max-h-[90dvh] w-full max-w-5xl flex-col overflow-hidden rounded-3xl lg:flex-row">
         {/* left visual / facsimile pane */}
-        <div className="flex flex-1 flex-col items-center justify-center overflow-auto bg-parchment-200 p-6 lg:min-h-[540px]">
-          {artifact.blobUrl ? (
-            <img
-              src={artifact.blobUrl}
-              alt={artifact.title}
-              className="max-h-[65dvh] w-auto rounded-xl border border-ink/10 object-contain shadow-md"
-            />
-          ) : (
-            <div className="w-full max-w-lg rounded-xl border border-[#DDD5C4] bg-[#F7F2E4] p-7 shadow-md">
-              <div className="mb-3 flex items-center justify-between border-ink/10 border-b pb-2 text-[11px] text-ink-muted uppercase">
-                <span>{artifact.artifactType.replace("_", " ")}</span>
-                <span className="tabular-nums">
-                  {artifact.dateText ?? artifact.year ?? "Archival Record"}
-                </span>
+        <div className="flex flex-1 flex-col bg-parchment-200 lg:min-h-[540px]">
+          {activeImageUrl && (
+            <div className="flex flex-wrap items-center justify-between gap-2 border-ink/10 border-b bg-parchment-100/80 px-4 py-2.5">
+              <div className="flex flex-wrap items-center gap-1.5">
+                {hasFullPage && (
+                  <div className="inline-flex rounded-full border border-ink/12 bg-white p-0.5 text-xs">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setViewMode("clip");
+                        setZoomed(false);
+                      }}
+                      className={`rounded-full px-2.5 py-1 font-medium transition-colors ${
+                        viewMode === "clip"
+                          ? "bg-ink text-parchment-100"
+                          : "text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      {enhancement?.clipLabel ?? "Clip"}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setViewMode("fullpage");
+                        setZoomed(false);
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium transition-colors ${
+                        viewMode === "fullpage"
+                          ? "bg-ink text-parchment-100"
+                          : "text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      <Newspaper className="size-3" />
+                      {enhancement?.fullPageLabel ?? "Full page"}
+                    </button>
+                  </div>
+                )}
+
+                {activeHighlights.length > 0 && (
+                  <button
+                    type="button"
+                    aria-pressed={showHighlights}
+                    onClick={() => setShowHighlights((v) => !v)}
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-medium text-xs transition-colors ${
+                      showHighlights
+                        ? "border-amber-500/70 bg-amber-200/80 text-ink"
+                        : "border-ink/12 bg-white text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    <Highlighter className="size-3.5" />
+                    {showHighlights ? "Highlight on" : "Highlight"}
+                  </button>
+                )}
               </div>
-              <h3 className="mb-4 text-balance font-serif text-ink text-xl">
-                {artifact.title}
-              </h3>
-              <p className="whitespace-pre-line text-pretty font-serif text-ink/90 text-sm leading-relaxed">
-                {artifact.transcription ?? artifact.description}
-              </p>
-              {artifact.repository && (
-                <div className="mt-5 border-ink/10 border-t pt-3 text-ink-muted text-xs">
-                  Repository: {artifact.repository}
-                </div>
-              )}
+
+              <button
+                type="button"
+                aria-pressed={zoomed}
+                onClick={() => setZoomed((z) => !z)}
+                className="inline-flex items-center gap-1 rounded-full border border-ink/12 bg-white px-2.5 py-1 font-medium text-ink-muted text-xs transition-colors hover:text-ink"
+              >
+                {zoomed ? (
+                  <>
+                    <ZoomOut className="size-3.5" />
+                    Fit
+                  </>
+                ) : (
+                  <>
+                    <ZoomIn className="size-3.5" />
+                    Zoom
+                  </>
+                )}
+              </button>
             </div>
           )}
+
+          <div
+            className={`flex flex-1 flex-col overflow-auto p-5 ${
+              zoomed
+                ? "items-start justify-start"
+                : "items-center justify-center"
+            }`}
+          >
+            {activeImageUrl ? (
+              <>
+                <div className="relative inline-block leading-none">
+                  <img
+                    key={activeImageUrl}
+                    src={activeImageUrl}
+                    alt={
+                      viewMode === "fullpage"
+                        ? `${artifact.title} — full surrounding page`
+                        : artifact.title
+                    }
+                    fetchPriority="high"
+                    onLoad={() => setLoadedUrl(activeImageUrl)}
+                    className={
+                      zoomed
+                        ? "h-auto w-[1150px] max-w-none rounded-xl border border-ink/10 shadow-md"
+                        : "block max-h-[64dvh] w-auto max-w-full rounded-xl border border-ink/10 shadow-md"
+                    }
+                  />
+                  {showHighlights &&
+                    loadedUrl === activeImageUrl &&
+                    activeHighlights.map((h) => (
+                      <div
+                        key={`box-${h.x}-${h.y}-${h.w}-${h.h}`}
+                        title={h.label}
+                        style={{
+                          left: `${h.x}%`,
+                          top: `${h.y}%`,
+                          width: `${h.w}%`,
+                          height: `${h.h}%`,
+                        }}
+                        className="pointer-events-none absolute rounded-sm bg-amber-300/35 ring-2 ring-amber-500/90"
+                      />
+                    ))}
+                </div>
+                {showHighlights && activeHighlights.some((h) => h.label) && (
+                  <div className="mt-3 flex flex-wrap justify-center gap-2">
+                    {activeHighlights.map(
+                      (h) =>
+                        h.label && (
+                          <span
+                            key={`lbl-${h.x}-${h.y}-${h.w}-${h.h}`}
+                            className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-100/90 px-3 py-1 text-ink text-xs"
+                          >
+                            <span className="size-2 shrink-0 rounded-full bg-amber-500" />
+                            {h.label}
+                          </span>
+                        ),
+                    )}
+                  </div>
+                )}
+              </>
+            ) : (
+              <div className="w-full max-w-lg rounded-xl border border-[#DDD5C4] bg-[#F7F2E4] p-7 shadow-md">
+                <div className="mb-3 flex items-center justify-between border-ink/10 border-b pb-2 text-[11px] text-ink-muted uppercase">
+                  <span>{artifact.artifactType.replace("_", " ")}</span>
+                  <span className="tabular-nums">
+                    {artifact.dateText ?? artifact.year ?? "Archival Record"}
+                  </span>
+                </div>
+                <h3 className="mb-4 text-balance font-serif text-ink text-xl">
+                  {artifact.title}
+                </h3>
+                <p className="whitespace-pre-line text-pretty font-serif text-ink/90 text-sm leading-relaxed">
+                  {artifact.transcription ?? artifact.description}
+                </p>
+                {artifact.repository && (
+                  <div className="mt-5 border-ink/10 border-t pt-3 text-ink-muted text-xs">
+                    Repository: {artifact.repository}
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
         </div>
 
         {/* right intelligence & evidence pane */}
@@ -156,8 +307,8 @@ export function ArtifactLightbox({
                         : "text-ink-muted hover:text-ink"
                     }`}
                   >
-                    <Sparkles className="size-3.5" />
-                    Analysis
+                    <BookOpen className="size-3.5" />
+                    Notes
                   </button>
                 )}
                 {artifact.transcription && (
