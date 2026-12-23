@@ -8,7 +8,7 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 
 import { formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
@@ -17,8 +17,6 @@ interface ArtifactsViewProps {
   artifacts: Artifact[];
   peopleById: Map<string, Person>;
   mode: "gallery" | "index";
-  zoom: number;
-  onZoomChange: (zoom: number) => void;
   onSelectArtifact: (artifact: Artifact) => void;
   onSelectPerson: (personId: string) => void;
 }
@@ -26,11 +24,15 @@ interface ArtifactsViewProps {
 const TYPE_FILTERS = [
   { id: "all", label: "All" },
   { id: "photo", label: "Photographs" },
+  { id: "gravestone", label: "Gravestones" },
+  { id: "census", label: "Censuses" },
+  { id: "military", label: "Military" },
+  { id: "ship_manifest", label: "Immigration" },
+  { id: "birth_record", label: "Births" },
+  { id: "marriage_record", label: "Marriages" },
+  { id: "death_record", label: "Deaths" },
   { id: "document", label: "Documents" },
   { id: "obituary", label: "Obituaries" },
-  { id: "gravestone", label: "Gravestones" },
-  { id: "marriage_record", label: "Marriages" },
-  { id: "ship_manifest", label: "Immigration" },
   { id: "newspaper", label: "Press" },
 ];
 
@@ -38,85 +40,105 @@ export function ArtifactsView({
   artifacts,
   peopleById,
   mode,
-  zoom,
-  onZoomChange,
   onSelectArtifact,
   onSelectPerson,
 }: ArtifactsViewProps) {
   const [typeFilter, setTypeFilter] = useState("all");
   const [query, setQuery] = useState("");
-  const [pan, setPan] = useState({ x: 0, y: 0 });
-  const [isPanning, setIsPanning] = useState(false);
-  const dragRef = useRef<{
-    x: number;
-    y: number;
-    panX: number;
-    panY: number;
-    moved: boolean;
-  } | null>(null);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return artifacts.filter((a) => {
       if (typeFilter !== "all" && a.artifactType !== typeFilter) return false;
       if (!q) return true;
+      const personMatch = a.personIds.some((id) => {
+        const p = peopleById.get(id);
+        return p ? formatDisplayName(p).toLowerCase().includes(q) : false;
+      });
       return (
+        personMatch ||
         a.title.toLowerCase().includes(q) ||
         (a.description ?? "").toLowerCase().includes(q) ||
         (a.place ?? "").toLowerCase().includes(q) ||
+        (a.repository ?? "").toLowerCase().includes(q) ||
         (a.transcription ?? "").toLowerCase().includes(q) ||
         (a.translation ?? "").toLowerCase().includes(q) ||
         (a.analysis ?? "").toLowerCase().includes(q)
       );
     });
-  }, [artifacts, typeFilter, query]);
+  }, [artifacts, peopleById, typeFilter, query]);
 
-  if (mode === "index") {
-    return (
-      <div className="h-full w-full overflow-y-auto bg-parchment-100 px-4 pt-24 pb-28 sm:px-8">
-        <div className="mx-auto max-w-6xl">
-          <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <h1 className="text-balance font-serif text-3xl text-ink">
-                Archival Index
-              </h1>
-              <p className="mt-1 text-ink-muted text-sm">
-                {artifacts.length} photographs, gravestones, parish registers,
-                patents, and obituaries — with pre-parsed text, translations,
-                and analysis.
-              </p>
-            </div>
-            <div className="relative w-full sm:w-72">
-              <Search className="-translate-y-1/2 pointer-events-none absolute top-1/2 left-3.5 size-4 text-ink-muted" />
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search transcriptions & titles..."
-                className="w-full rounded-full border border-ink/10 bg-white py-2 pr-4 pl-10 text-ink text-xs outline-none focus:border-ink/40"
-              />
-            </div>
+  const countsByType = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const a of artifacts) {
+      counts.set(a.artifactType, (counts.get(a.artifactType) ?? 0) + 1);
+    }
+    return counts;
+  }, [artifacts]);
+
+  return (
+    <div className="h-full w-full overflow-y-auto bg-parchment-100 px-4 pt-24 pb-28 sm:px-8">
+      <div className="mx-auto max-w-6xl">
+        <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h1 className="text-balance font-serif text-3xl text-ink">
+              {mode === "gallery" ? "Archival Gallery" : "Archival Index"}
+            </h1>
+            <p className="mt-1 text-ink-muted text-sm tabular-nums">
+              Showing {filtered.length} of {artifacts.length} photographs, vital
+              records, censuses, draft cards, and manifests.
+            </p>
           </div>
+          <div className="relative w-full sm:w-72">
+            <Search className="-translate-y-1/2 pointer-events-none absolute top-1/2 left-3.5 size-4 text-ink-muted" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search people, places & text..."
+              className="w-full rounded-full border border-ink/10 bg-white py-2 pr-4 pl-10 text-ink text-xs outline-none focus:border-ink/40"
+            />
+          </div>
+        </div>
 
-          {/* filter chips */}
-          <div className="no-scrollbar mb-6 flex gap-1.5 overflow-x-auto pb-1">
-            {TYPE_FILTERS.map((f) => (
+        <div className="mb-6 flex flex-wrap gap-1.5">
+          {TYPE_FILTERS.filter(
+            (f) => f.id === "all" || (countsByType.get(f.id) ?? 0) > 0,
+          ).map((f) => {
+            const count =
+              f.id === "all" ? artifacts.length : (countsByType.get(f.id) ?? 0);
+            return (
               <button
                 key={f.id}
                 type="button"
                 onClick={() => setTypeFilter(f.id)}
-                className={`shrink-0 rounded-full px-3.5 py-1.5 font-medium text-xs transition-colors ${
+                className={`shrink-0 rounded-full px-3.5 py-1.5 font-medium text-xs tabular-nums transition-colors ${
                   typeFilter === f.id
                     ? "bg-ink text-white"
                     : "border border-ink/10 bg-white text-ink-muted hover:text-ink"
                 }`}
               >
-                {f.label}
+                {f.label}{" "}
+                <span
+                  className={
+                    typeFilter === f.id ? "text-white/70" : "text-ink-subtle"
+                  }
+                >
+                  {count}
+                </span>
               </button>
-            ))}
-          </div>
+            );
+          })}
+        </div>
 
-          {/* catalog list */}
+        {filtered.length === 0 ? (
+          <div className="rounded-3xl border border-ink/8 bg-white p-12 text-center">
+            <p className="font-serif text-ink text-lg">No matching artifacts</p>
+            <p className="mt-1 text-ink-muted text-xs">
+              Try clearing your search or choosing another category.
+            </p>
+          </div>
+        ) : mode === "index" ? (
           <div className="overflow-hidden rounded-3xl border border-ink/8 bg-white shadow-sm">
             <div className="divide-y divide-ink/6">
               {filtered.map((art) => {
@@ -129,7 +151,6 @@ export function ArtifactsView({
                     key={art.id}
                     className="flex flex-col gap-4 p-4 transition-colors hover:bg-parchment-100/80 sm:flex-row sm:items-center sm:p-5"
                   >
-                    {/* thumbnail */}
                     <button
                       type="button"
                       onClick={() => onSelectArtifact(art)}
@@ -226,131 +247,72 @@ export function ArtifactsView({
               })}
             </div>
           </div>
-        </div>
-      </div>
-    );
-  }
-
-  // GALLERY MODE: spatial archival canvas matching screenshot #4
-  return (
-    <div
-      onWheel={(e) => {
-        if (e.ctrlKey || e.metaKey) {
-          e.preventDefault();
-          const factor = e.deltaY < 0 ? 1.08 : 0.92;
-          onZoomChange(
-            Number(Math.min(1.8, Math.max(0.55, zoom * factor)).toFixed(2)),
-          );
-        }
-      }}
-      onPointerDown={(e) => {
-        if (e.button !== 0) return;
-        setIsPanning(true);
-        dragRef.current = {
-          x: e.clientX,
-          y: e.clientY,
-          panX: pan.x,
-          panY: pan.y,
-          moved: false,
-        };
-      }}
-      onPointerMove={(e) => {
-        if (!dragRef.current) return;
-        const dx = e.clientX - dragRef.current.x;
-        const dy = e.clientY - dragRef.current.y;
-        if (Math.hypot(dx, dy) > 4) dragRef.current.moved = true;
-        setPan({
-          x: dragRef.current.panX + dx,
-          y: dragRef.current.panY + dy,
-        });
-      }}
-      onPointerUp={() => {
-        setIsPanning(false);
-        setTimeout(() => {
-          dragRef.current = null;
-        }, 0);
-      }}
-      onPointerLeave={() => {
-        setIsPanning(false);
-        dragRef.current = null;
-      }}
-      className={`h-full w-full select-none overflow-auto bg-parchment-100 ${
-        isPanning ? "cursor-grabbing" : "cursor-grab"
-      }`}
-    >
-      <div
-        className="mx-auto max-w-[1440px] px-8 pt-24 pb-32"
-        style={{
-          transform: `translate3d(${pan.x}px, ${pan.y}px, 0) scale(${zoom})`,
-          transformOrigin: "top center",
-        }}
-      >
-        <div className="columns-1 gap-8 space-y-8 sm:columns-2 lg:columns-3 xl:columns-4">
-          {artifacts.map((art) => (
-            <div key={art.id} className="break-inside-avoid">
-              <button
-                type="button"
-                onClick={() => {
-                  if (dragRef.current?.moved) return;
-                  onSelectArtifact(art);
-                }}
-                className="group hover:-translate-y-0.5 block w-full text-left transition-transform duration-150"
-              >
-                {art.blobUrl ? (
-                  <div className="overflow-hidden rounded-md border border-ink/10 bg-white p-1.5 shadow-sm transition-shadow group-hover:shadow-md">
-                    <img
-                      src={art.blobUrl}
-                      alt={art.title}
-                      className="min-h-[140px] w-full rounded-sm bg-parchment-200 object-cover"
-                    />
-                    <div className="px-1.5 pt-2 pb-1">
-                      <div className="font-serif text-ink text-sm leading-snug">
+        ) : (
+          <div className="columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3 xl:columns-4">
+            {filtered.map((art) => (
+              <div key={art.id} className="break-inside-avoid">
+                <button
+                  type="button"
+                  onClick={() => onSelectArtifact(art)}
+                  className="group hover:-translate-y-0.5 block w-full text-left transition-transform duration-150"
+                >
+                  {art.blobUrl ? (
+                    <div className="overflow-hidden rounded-xl border border-ink/10 bg-white p-1.5 shadow-sm transition-shadow group-hover:shadow-md">
+                      <img
+                        src={art.blobUrl}
+                        alt={art.title}
+                        className="min-h-[140px] w-full rounded-lg bg-parchment-200 object-cover"
+                      />
+                      <div className="px-2 pt-2.5 pb-1.5">
+                        <div className="font-serif text-ink text-sm leading-snug">
+                          {art.title}
+                        </div>
+                        <div className="mt-1 flex items-center justify-between text-[11px] text-ink-muted tabular-nums">
+                          <span>{art.dateText ?? art.year ?? ""}</span>
+                          <span>{art.personIds.length} linked</span>
+                        </div>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="rounded-xl border border-[#DDD4C1] bg-[#F6F0DF] px-4 py-3.5 shadow-sm transition-shadow group-hover:shadow-md">
+                      <div className="flex items-center justify-between gap-2 text-[10px] text-ink-muted uppercase">
+                        <span>{art.artifactType.replace("_", " ")}</span>
+                        <span className="tabular-nums">
+                          {art.dateText ?? art.year}
+                        </span>
+                      </div>
+                      <div className="mt-1.5 font-serif text-ink text-sm leading-snug">
                         {art.title}
                       </div>
-                      <div className="mt-0.5 flex items-center justify-between text-[11px] text-ink-muted tabular-nums">
-                        <span>{art.dateText ?? art.year ?? ""}</span>
-                        <span>{art.personIds.length} linked</span>
+                      {(art.transcription || art.description) && (
+                        <p className="mt-2 line-clamp-4 font-serif text-ink/80 text-xs leading-relaxed">
+                          {art.transcription ?? art.description}
+                        </p>
+                      )}
+                      <div className="mt-3 flex flex-wrap gap-1.5 border-ink/10 border-t pt-2 text-[10px] text-ink-muted">
+                        {art.translation && (
+                          <span className="inline-flex items-center gap-0.5">
+                            <Languages className="size-2.5" /> Translated
+                          </span>
+                        )}
+                        {art.analysis && (
+                          <span className="inline-flex items-center gap-0.5">
+                            <Sparkles className="size-2.5" /> Analyzed
+                          </span>
+                        )}
+                        <span className="ml-auto tabular-nums">
+                          {art.personIds.length === 1
+                            ? "1 person"
+                            : `${art.personIds.length} people`}
+                        </span>
                       </div>
                     </div>
-                  </div>
-                ) : (
-                  /* authentic archival parchment strip card matching screenshot #4 */
-                  <div className="rounded-sm border border-[#DDD4C1] bg-[#F6F0DF] px-4 py-3.5 shadow-sm transition-shadow group-hover:shadow-md">
-                    <div className="flex items-center justify-between gap-2 text-[10px] text-ink-muted uppercase">
-                      <span>{art.artifactType.replace("_", " ")}</span>
-                      <span className="tabular-nums">
-                        {art.dateText ?? art.year}
-                      </span>
-                    </div>
-                    <div className="mt-1.5 font-serif text-ink text-sm leading-snug">
-                      {art.title}
-                    </div>
-                    {art.transcription && (
-                      <p className="mt-2 line-clamp-5 font-serif text-ink/80 text-xs leading-relaxed">
-                        {art.transcription}
-                      </p>
-                    )}
-                    <div className="mt-3 flex flex-wrap gap-1.5 border-ink/10 border-t pt-2 text-[10px] text-ink-muted">
-                      {art.translation && (
-                        <span className="inline-flex items-center gap-0.5">
-                          <Languages className="size-2.5" /> Translated
-                        </span>
-                      )}
-                      {art.analysis && (
-                        <span className="inline-flex items-center gap-0.5">
-                          <Sparkles className="size-2.5" /> Analyzed
-                        </span>
-                      )}
-                      <span className="ml-auto tabular-nums">
-                        {art.personIds.length} people
-                      </span>
-                    </div>
-                  </div>
-                )}
-              </button>
-            </div>
-          ))}
-        </div>
+                  )}
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

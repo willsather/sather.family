@@ -64,7 +64,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     maxAvailableGenerations,
   );
   const [fanZoom, setFanZoom] = useState<number>(0.48);
-  const [galleryZoom, setGalleryZoom] = useState<number>(1);
   const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null);
   const [selectedArtifact, setSelectedArtifact] = useState<Artifact | null>(
     null,
@@ -148,13 +147,8 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     setSelectedPersonId(personId);
   };
 
-  const activeZoom = activeView === "artifacts" ? galleryZoom : fanZoom;
-  const setActiveZoom = (val: number) => {
-    if (activeView === "artifacts") {
-      setGalleryZoom(Math.min(1.8, Math.max(0.55, Number(val.toFixed(2)))));
-    } else {
-      setFanZoom(Math.min(2.6, Math.max(0.28, Number(val.toFixed(2)))));
-    }
+  const setClampedFanZoom = (val: number) => {
+    setFanZoom(Math.min(2.6, Math.max(0.28, Number(val.toFixed(2)))));
   };
 
   const rootLabel =
@@ -195,8 +189,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             artifacts={archive.artifacts}
             peopleById={index.byId}
             mode={artifactsMode}
-            zoom={galleryZoom}
-            onZoomChange={setGalleryZoom}
             onSelectArtifact={setSelectedArtifact}
             onSelectPerson={setSelectedPersonId}
           />
@@ -390,160 +382,152 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         </div>
       </nav>
 
-      {/* BOTTOM RIGHT: TREE & GALLERY CONTROLS (MATCHING IMAGES #1, #2, #4) */}
-      {!selectedPerson &&
-        (activeView === "tree" ||
-          (activeView === "artifacts" && artifactsMode === "gallery")) && (
-          <div className="fixed right-4 bottom-4 z-30 hidden items-center gap-2 md:flex">
-            {activeView === "tree" && (
-              <>
-                {/* generations selector */}
-                <div className="relative">
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setGenMenuOpen((v) => !v);
-                      setModeMenuOpen(false);
-                    }}
-                    className="archival-pill flex items-center gap-2 rounded-full px-3.5 py-2 font-medium text-ink text-xs tabular-nums hover:bg-white"
-                  >
-                    <Layers className="size-3.5 text-ink-muted" />
-                    <span>{maxGenerations} generations</span>
-                    <ChevronDown className="size-3 text-ink-muted" />
-                  </button>
-                  {genMenuOpen && (
-                    <div
-                      role="menu"
-                      onClick={(e) => e.stopPropagation()}
-                      onKeyDown={(e) => {
-                        if (e.key === "Escape") setGenMenuOpen(false);
-                      }}
-                      className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
-                    >
-                      {Array.from(
-                        { length: Math.max(maxAvailableGenerations - 2, 6) },
-                        (_, idx) => idx + 3,
-                      ).map((g) => (
-                        <button
-                          key={g}
-                          type="button"
-                          onClick={() => {
-                            setMaxGenerations(g);
-                            setGenMenuOpen(false);
-                          }}
-                          className={`flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-xs tabular-nums ${
-                            maxGenerations === g
-                              ? "bg-parchment-200 font-medium text-ink"
-                              : "text-ink-muted hover:bg-parchment-100 hover:text-ink"
-                          }`}
-                        >
-                          <span>{g} generations</span>
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                </div>
-
-                {/* chart mode selector */}
-                <div className="relative">
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setModeMenuOpen((v) => !v);
-                      setGenMenuOpen(false);
-                    }}
-                    className="archival-pill flex items-center gap-2 rounded-full px-3.5 py-2 font-medium text-ink text-xs hover:bg-white"
-                  >
-                    <Network className="size-3.5 text-ink-muted" />
-                    <span>{treeMode === "fan" ? "Fan chart" : "Pedigree"}</span>
-                    <ChevronDown className="size-3 text-ink-muted" />
-                  </button>
-                  {modeMenuOpen && (
-                    <div
-                      role="menu"
-                      onClick={(e) => e.stopPropagation()}
-                      onKeyDown={(e) => {
-                        if (e.key === "Escape") setModeMenuOpen(false);
-                      }}
-                      className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
-                    >
-                      {(
-                        [
-                          ["fan", "Fan chart"],
-                          ["pedigree", "Pedigree"],
-                        ] as const
-                      ).map(([m, label]) => (
-                        <button
-                          key={m}
-                          type="button"
-                          onClick={() => {
-                            setTreeMode(m);
-                            setModeMenuOpen(false);
-                          }}
-                          className={`block w-full rounded-xl px-3 py-1.5 text-left text-xs ${
-                            treeMode === m
-                              ? "bg-parchment-200 font-medium text-ink"
-                              : "text-ink-muted hover:bg-parchment-100 hover:text-ink"
-                          }`}
-                        >
-                          {label}
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </>
-            )}
-
-            {/* zoom pill */}
-            {(activeView === "artifacts" || treeMode === "fan") && (
-              <div className="archival-pill flex items-center gap-1 rounded-full px-2 py-1 text-ink text-xs tabular-nums">
-                <button
-                  type="button"
-                  onClick={() => setActiveZoom(activeZoom - 0.15)}
-                  aria-label="Zoom out"
-                  className="flex size-7 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
-                >
-                  <Minus className="size-3.5" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() =>
-                    setActiveZoom(activeView === "artifacts" ? 1 : 0.48)
-                  }
-                  className="min-w-[44px] text-center font-medium"
-                  title="Reset zoom"
-                >
-                  {Math.round(activeZoom * 100)}%
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setActiveZoom(activeZoom + 0.15)}
-                  aria-label="Zoom in"
-                  className="flex size-7 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
-                >
-                  <Plus className="size-3.5" />
-                </button>
-              </div>
-            )}
-
-            {/* fullscreen pill */}
+      {/* bottom right: tree controls */}
+      {!selectedPerson && activeView === "tree" && (
+        <div className="fixed right-4 bottom-4 z-30 hidden items-center gap-2 md:flex">
+          {/* generations selector */}
+          <div className="relative">
             <button
               type="button"
-              onClick={toggleFullscreen}
-              aria-label={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
-              className="archival-pill flex size-9 items-center justify-center rounded-full text-ink-muted hover:bg-white hover:text-ink"
+              onClick={(e) => {
+                e.stopPropagation();
+                setGenMenuOpen((v) => !v);
+                setModeMenuOpen(false);
+              }}
+              className="archival-pill flex items-center gap-2 rounded-full px-3.5 py-2 font-medium text-ink text-xs tabular-nums hover:bg-white"
             >
-              {isFullscreen ? (
-                <Minimize2 className="size-3.5" />
-              ) : (
-                <Maximize2 className="size-3.5" />
-              )}
+              <Layers className="size-3.5 text-ink-muted" />
+              <span>{maxGenerations} generations</span>
+              <ChevronDown className="size-3 text-ink-muted" />
             </button>
+            {genMenuOpen && (
+              <div
+                role="menu"
+                onClick={(e) => e.stopPropagation()}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") setGenMenuOpen(false);
+                }}
+                className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
+              >
+                {Array.from(
+                  { length: Math.max(maxAvailableGenerations - 2, 6) },
+                  (_, idx) => idx + 3,
+                ).map((g) => (
+                  <button
+                    key={g}
+                    type="button"
+                    onClick={() => {
+                      setMaxGenerations(g);
+                      setGenMenuOpen(false);
+                    }}
+                    className={`flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-xs tabular-nums ${
+                      maxGenerations === g
+                        ? "bg-parchment-200 font-medium text-ink"
+                        : "text-ink-muted hover:bg-parchment-100 hover:text-ink"
+                    }`}
+                  >
+                    <span>{g} generations</span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
-        )}
+
+          {/* chart mode selector */}
+          <div className="relative">
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setModeMenuOpen((v) => !v);
+                setGenMenuOpen(false);
+              }}
+              className="archival-pill flex items-center gap-2 rounded-full px-3.5 py-2 font-medium text-ink text-xs hover:bg-white"
+            >
+              <Network className="size-3.5 text-ink-muted" />
+              <span>{treeMode === "fan" ? "Fan chart" : "Pedigree"}</span>
+              <ChevronDown className="size-3 text-ink-muted" />
+            </button>
+            {modeMenuOpen && (
+              <div
+                role="menu"
+                onClick={(e) => e.stopPropagation()}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") setModeMenuOpen(false);
+                }}
+                className="archival-card absolute right-0 bottom-full mb-2 w-40 rounded-2xl p-1.5"
+              >
+                {(
+                  [
+                    ["fan", "Fan chart"],
+                    ["pedigree", "Pedigree"],
+                  ] as const
+                ).map(([m, label]) => (
+                  <button
+                    key={m}
+                    type="button"
+                    onClick={() => {
+                      setTreeMode(m);
+                      setModeMenuOpen(false);
+                    }}
+                    className={`block w-full rounded-xl px-3 py-1.5 text-left text-xs ${
+                      treeMode === m
+                        ? "bg-parchment-200 font-medium text-ink"
+                        : "text-ink-muted hover:bg-parchment-100 hover:text-ink"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* zoom pill */}
+          {treeMode === "fan" && (
+            <div className="archival-pill flex items-center gap-1 rounded-full px-2 py-1 text-ink text-xs tabular-nums">
+              <button
+                type="button"
+                onClick={() => setClampedFanZoom(fanZoom - 0.15)}
+                aria-label="Zoom out"
+                className="flex size-7 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
+              >
+                <Minus className="size-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setClampedFanZoom(0.48)}
+                className="min-w-[44px] text-center font-medium"
+                title="Reset zoom"
+              >
+                {Math.round(fanZoom * 100)}%
+              </button>
+              <button
+                type="button"
+                onClick={() => setClampedFanZoom(fanZoom + 0.15)}
+                aria-label="Zoom in"
+                className="flex size-7 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
+              >
+                <Plus className="size-3.5" />
+              </button>
+            </div>
+          )}
+
+          {/* fullscreen pill */}
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            aria-label={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
+            className="archival-pill flex size-9 items-center justify-center rounded-full text-ink-muted hover:bg-white hover:text-ink"
+          >
+            {isFullscreen ? (
+              <Minimize2 className="size-3.5" />
+            ) : (
+              <Maximize2 className="size-3.5" />
+            )}
+          </button>
+        </div>
+      )}
 
       {/* PERSON DETAIL FLOATING DRAWER */}
       <PersonDrawer
