@@ -247,11 +247,16 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
   }
 
   try {
+    const expectedBlobCount = SEED_ARTIFACTS.filter((a) =>
+      Boolean(a.blobUrl),
+    ).length;
     const existing = await queryArchiveFromDb();
     if (
       existing &&
       existing.people.length >= SEED_PEOPLE.length &&
-      existing.artifacts.length >= SEED_ARTIFACTS.length
+      existing.artifacts.length >= SEED_ARTIFACTS.length &&
+      existing.artifacts.filter((a) => Boolean(a.blobUrl)).length >=
+        expectedBlobCount
     ) {
       return existing;
     }
