@@ -202,7 +202,7 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
               and Texas.
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-ink/10 bg-white p-1 shadow-sm">
+          <div className="no-scrollbar flex max-w-full shrink-0 items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full border border-ink/10 bg-white p-1 shadow-sm">
             {(Object.keys(REGION_VIEWS) as RegionKey[]).map((key) => (
               <button
                 key={key}
@@ -225,7 +225,7 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
           <div className="relative overflow-hidden rounded-3xl border border-ink/10 bg-parchment-200 shadow-sm lg:col-span-2">
             <div
               ref={mapContainerRef}
-              className="z-0 h-[500px] w-full [&_.leaflet-tile-pane]:[filter:saturate(0.32)_contrast(0.96)_brightness(1.03)]"
+              className="z-0 h-[340px] w-full sm:h-[500px] [&_.leaflet-tile-pane]:[filter:saturate(0.32)_contrast(0.96)_brightness(1.03)]"
             />
 
             {/* legend strip */}

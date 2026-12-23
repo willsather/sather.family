@@ -98,6 +98,20 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   const selectedPerson = selectedPersonId
     ? (index.byId.get(selectedPersonId) ?? null)
     : null;
+  const anyOverlayOpen = Boolean(selectedArtifact || searchOpen || addOpen);
+
+  useEffect(() => {
+    const lock = anyOverlayOpen || Boolean(selectedPerson);
+    if (!lock) return;
+    const prevHtml = document.documentElement.style.overflow;
+    const prevBody = document.body.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.documentElement.style.overflow = prevHtml;
+      document.body.style.overflow = prevBody;
+    };
+  }, [anyOverlayOpen, selectedPerson]);
 
   const refreshArchive = useCallback(async () => {
     const res = await fetch("/api/archive", { cache: "no-store" });
@@ -181,7 +195,15 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   return (
     <div className="relative h-dvh w-full overflow-hidden bg-parchment-100">
       {/* MAIN CONTENT VIEW */}
-      <main className="h-full w-full">
+      <main
+        className={`h-full w-full ${
+          anyOverlayOpen
+            ? "pointer-events-none overflow-hidden"
+            : selectedPerson
+              ? "max-sm:pointer-events-none max-sm:overflow-hidden"
+              : ""
+        }`}
+      >
         {activeView === "tree" &&
           (treeMode === "fan" ? (
             <FanChart
@@ -211,6 +233,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             artifacts={archive.artifacts}
             peopleById={index.byId}
             mode={artifactsMode}
+            onModeChange={setArtifactsMode}
             onSelectArtifact={setSelectedArtifact}
             onSelectPerson={setSelectedPersonId}
           />
@@ -237,146 +260,154 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         )}
       </main>
 
-      {/* TOP LEFT: FLOATING "Family Tree v" PILL */}
-      <div className="fixed top-4 left-4 z-30">
-        <div className="relative">
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              setRootMenuOpen((v) => !v);
-            }}
-            className="archival-pill flex items-center gap-2 rounded-full px-4 py-2 text-ink transition-colors hover:bg-white"
-          >
-            <span className="font-serif text-lg italic leading-none">
-              {rootLabel}
-            </span>
-            <ChevronDown className="size-3.5 text-ink-muted" />
-          </button>
-
-          {rootMenuOpen && (
-            <div
-              role="menu"
-              onClick={(e) => e.stopPropagation()}
-              onKeyDown={(e) => {
-                if (e.key === "Escape") setRootMenuOpen(false);
+      {/* UNIFIED FLOATING TOP BAR (ZERO OVERLAP ON MOBILE) */}
+      {!anyOverlayOpen && (
+        <header className="pointer-events-none fixed inset-x-3 top-3 z-30 flex items-center justify-between gap-2 sm:inset-x-4 sm:top-4">
+          {/* TOP LEFT: "Sather v" PILL */}
+          <div className="pointer-events-auto relative">
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setRootMenuOpen((v) => !v);
               }}
-              className="archival-card absolute top-full left-0 mt-2 w-64 overflow-hidden rounded-2xl p-1.5"
+              className="archival-pill flex items-center gap-1.5 rounded-full px-3.5 py-2 text-ink transition-colors hover:bg-white sm:gap-2 sm:px-4"
             >
-              <div className="px-3 py-1.5 font-medium text-[10px] text-ink-subtle uppercase">
-                Family Tree
-              </div>
-              <button
-                type="button"
-                onClick={() => selectPreset("sather")}
-                className={`flex w-full flex-col rounded-xl px-3 py-2 text-left transition-colors ${
-                  rootPreset === "sather"
-                    ? "bg-parchment-200 text-ink"
-                    : "hover:bg-parchment-100"
-                }`}
+              <span className="font-serif text-base italic leading-none sm:text-lg">
+                {rootLabel}
+              </span>
+              <ChevronDown className="size-3.5 text-ink-muted" />
+            </button>
+
+            {rootMenuOpen && (
+              <div
+                role="menu"
+                onClick={(e) => e.stopPropagation()}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") setRootMenuOpen(false);
+                }}
+                className="archival-card absolute top-full left-0 mt-2 w-64 overflow-hidden rounded-2xl p-1.5"
               >
-                <span className="font-serif text-ink text-sm">
-                  Sather Family
-                </span>
-                <span className="text-[11px] text-ink-muted">
-                  Will &amp; Allison — full combined lineages
-                </span>
-              </button>
-              <div className="mt-1 border-ink/8 border-t pt-1">
+                <div className="px-3 py-1.5 font-medium text-[10px] text-ink-subtle uppercase">
+                  Family Tree
+                </div>
                 <button
                   type="button"
-                  onClick={() => {
-                    setSelectedPersonId("william-sather");
-                    setRootMenuOpen(false);
-                  }}
-                  className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
+                  onClick={() => selectPreset("sather")}
+                  className={`flex w-full flex-col rounded-xl px-3 py-2 text-left transition-colors ${
+                    rootPreset === "sather"
+                      ? "bg-parchment-200 text-ink"
+                      : "hover:bg-parchment-100"
+                  }`}
                 >
-                  <span>Open Will&apos;s profile</span>
+                  <span className="font-serif text-ink text-sm">
+                    Sather Family
+                  </span>
+                  <span className="text-[11px] text-ink-muted">
+                    Will &amp; Allison — full combined lineages
+                  </span>
                 </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedPersonId("allison-sather");
-                    setRootMenuOpen(false);
-                  }}
-                  className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
-                >
-                  <span>Open Allison&apos;s profile</span>
-                </button>
+                <div className="mt-1 border-ink/8 border-t pt-1">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSelectedPersonId("william-sather");
+                      setRootMenuOpen(false);
+                    }}
+                    className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
+                  >
+                    <span>Open Will&apos;s profile</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSelectedPersonId("allison-sather");
+                      setRootMenuOpen(false);
+                    }}
+                    className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
+                  >
+                    <span>Open Allison&apos;s profile</span>
+                  </button>
+                </div>
+                {(() => {
+                  const focused =
+                    rootPreset === "custom" ? index.byId.get(rootId) : null;
+                  return focused ? (
+                    <div className="mt-1 border-ink/8 border-t px-3 py-2 text-[11px] text-ink-muted">
+                      Focused on{" "}
+                      <strong className="font-serif text-ink">
+                        {formatDisplayName(focused)}
+                      </strong>
+                    </div>
+                  ) : null;
+                })()}
               </div>
-              {(() => {
-                const focused =
-                  rootPreset === "custom" ? index.byId.get(rootId) : null;
-                return focused ? (
-                  <div className="mt-1 border-ink/8 border-t px-3 py-2 text-[11px] text-ink-muted">
-                    Focused on{" "}
-                    <strong className="font-serif text-ink">
-                      {formatDisplayName(focused)}
-                    </strong>
-                  </div>
-                ) : null;
-              })()}
+            )}
+          </div>
+
+          {/* TOP CENTER (DESKTOP): CONTEXTUAL ARTIFACTS GALLERY / INDEX SWITCH */}
+          {activeView === "artifacts" && (
+            <div className="pointer-events-auto hidden md:block">
+              <div className="archival-pill flex items-center gap-1 rounded-full p-1">
+                {(
+                  [
+                    ["gallery", "Gallery"],
+                    ["index", "Index"],
+                  ] as const
+                ).map(([k, label]) => (
+                  <button
+                    key={k}
+                    type="button"
+                    onClick={() => setArtifactsMode(k)}
+                    className={`rounded-full px-4 py-1.5 font-medium text-xs transition-colors ${
+                      artifactsMode === k
+                        ? "bg-parchment-200 text-ink"
+                        : "text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
             </div>
           )}
-        </div>
-      </div>
 
-      {/* TOP CENTER: CONTEXTUAL ARTIFACTS GALLERY / INDEX SWITCH (IMAGE #4) */}
-      {activeView === "artifacts" && (
-        <div className="-translate-x-1/2 fixed top-4 left-1/2 z-30">
-          <div className="archival-pill flex items-center gap-1 rounded-full p-1">
-            {(
-              [
-                ["gallery", "Gallery"],
-                ["index", "Index"],
-              ] as const
-            ).map(([k, label]) => (
+          {/* TOP RIGHT: SEARCH & ADD PILLS */}
+          {!selectedPerson ? (
+            <div className="pointer-events-auto flex items-center gap-1.5 sm:gap-2">
               <button
-                key={k}
                 type="button"
-                onClick={() => setArtifactsMode(k)}
-                className={`rounded-full px-4 py-1.5 font-medium text-xs transition-colors ${
-                  artifactsMode === k
-                    ? "bg-parchment-200 text-ink"
-                    : "text-ink-muted hover:text-ink"
-                }`}
+                onClick={() => setSearchOpen(true)}
+                aria-label="Search family archive"
+                className="archival-pill flex size-9 items-center justify-center rounded-full font-medium text-ink text-xs transition-colors hover:bg-white sm:size-auto sm:gap-2.5 sm:px-4 sm:py-2"
               >
-                {label}
+                <Search className="size-3.5 text-ink-muted" />
+                <span className="hidden sm:inline">Search</span>
+                <kbd className="hidden rounded bg-parchment-200 px-1.5 py-0.5 font-sans text-[10px] text-ink-muted sm:inline-block">
+                  ⌘K
+                </kbd>
               </button>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* TOP RIGHT: SEARCH & ADD PILLS */}
-      {!selectedPerson && (
-        <div className="fixed top-4 right-4 z-30 flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setSearchOpen(true)}
-            className="archival-pill flex items-center gap-2.5 rounded-full px-4 py-2 font-medium text-ink text-xs transition-colors hover:bg-white"
-          >
-            <Search className="size-3.5 text-ink-muted" />
-            <span>Search</span>
-            <kbd className="hidden rounded bg-parchment-200 px-1.5 py-0.5 font-sans text-[10px] text-ink-muted sm:inline-block">
-              ⌘K
-            </kbd>
-          </button>
-          <button
-            type="button"
-            onClick={() => setAddOpen(true)}
-            aria-label="Add person or upload artifact"
-            className="archival-pill flex size-9 items-center justify-center rounded-full text-ink transition-colors hover:bg-white"
-          >
-            <Plus className="size-4" />
-          </button>
-        </div>
+              <button
+                type="button"
+                onClick={() => setAddOpen(true)}
+                aria-label="Add person or upload artifact"
+                className="archival-pill flex size-9 items-center justify-center rounded-full text-ink transition-colors hover:bg-white"
+              >
+                <Plus className="size-4" />
+              </button>
+            </div>
+          ) : (
+            <div className="w-9 sm:w-0" />
+          )}
+        </header>
       )}
 
       {/* BOTTOM LEFT: PRIMARY 5-TAB NAVIGATION PILL */}
       <nav
         aria-label="Primary archive views"
-        className="fixed bottom-4 left-4 z-30 max-w-[calc(100vw-2rem)]"
+        className={`fixed bottom-3 left-3 z-30 max-w-[calc(100vw-1.5rem)] sm:bottom-4 sm:left-4 sm:max-w-[calc(100vw-2rem)] ${
+          anyOverlayOpen || selectedPerson ? "max-sm:hidden" : ""
+        }`}
       >
         <div className="archival-pill no-scrollbar flex items-center gap-1 overflow-x-auto rounded-full p-1">
           {VIEW_ROUTES.map(([id, label, href]) => (

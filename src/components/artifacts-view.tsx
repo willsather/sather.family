@@ -10,6 +10,7 @@ interface ArtifactsViewProps {
   artifacts: Artifact[];
   peopleById: Map<string, Person>;
   mode: "gallery" | "index";
+  onModeChange?: (mode: "gallery" | "index") => void;
   onSelectArtifact: (artifact: Artifact) => void;
   onSelectPerson: (personId: string) => void;
 }
@@ -33,6 +34,7 @@ export function ArtifactsView({
   artifacts,
   peopleById,
   mode,
+  onModeChange,
   onSelectArtifact,
   onSelectPerson,
 }: ArtifactsViewProps) {
@@ -70,13 +72,38 @@ export function ArtifactsView({
   }, [artifacts]);
 
   return (
-    <div className="h-full w-full overflow-y-auto bg-parchment-100 px-4 pt-24 pb-28 sm:px-8">
+    <div className="h-full w-full overflow-y-auto overscroll-contain bg-parchment-100 px-4 pt-20 pb-28 sm:px-8 sm:pt-24">
       <div className="mx-auto max-w-6xl">
         <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h1 className="text-balance font-serif text-3xl text-ink">
-              {mode === "gallery" ? "Archival Gallery" : "Archival Index"}
-            </h1>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h1 className="text-balance font-serif text-3xl text-ink">
+                {mode === "gallery" ? "Archival Gallery" : "Archival Index"}
+              </h1>
+              {onModeChange && (
+                <div className="inline-flex rounded-full border border-ink/10 bg-white p-0.5 md:hidden">
+                  {(
+                    [
+                      ["gallery", "Gallery"],
+                      ["index", "Index"],
+                    ] as const
+                  ).map(([k, label]) => (
+                    <button
+                      key={k}
+                      type="button"
+                      onClick={() => onModeChange(k)}
+                      className={`rounded-full px-3 py-1 font-medium text-xs transition-colors ${
+                        mode === k
+                          ? "bg-parchment-200 text-ink"
+                          : "text-ink-muted"
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
             <p className="mt-1 text-ink-muted text-sm tabular-nums">
               Showing {filtered.length} of {artifacts.length} photographs, vital
               records, censuses, draft cards, and manifests.

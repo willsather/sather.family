@@ -72,7 +72,7 @@ export function SearchDialog({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-ink/40 px-4 pt-20"
+      className="fixed inset-0 z-50 flex items-start justify-center overscroll-contain bg-ink/40 px-3 pt-12 sm:px-4 sm:pt-20"
       role="dialog"
       aria-modal="true"
       aria-label="Search family archive"
@@ -81,9 +81,9 @@ export function SearchDialog({
         type="button"
         aria-label="Close search backdrop"
         onClick={onClose}
-        className="fixed inset-0 cursor-default"
+        className="fixed inset-0 cursor-default touch-none"
       />
-      <div className="archival-card relative z-10 w-full max-w-xl overflow-hidden rounded-3xl">
+      <div className="archival-card relative z-10 flex max-h-[80dvh] w-full max-w-xl flex-col overflow-hidden rounded-3xl">
         <div className="flex items-center gap-3 border-ink/8 border-b px-5 py-3.5">
           <Search className="size-4 shrink-0 text-ink-muted" />
           <input
@@ -104,7 +104,7 @@ export function SearchDialog({
           </button>
         </div>
 
-        <div className="max-h-[60dvh] overflow-y-auto p-3">
+        <div className="min-h-0 flex-1 touch-pan-y overflow-y-auto overscroll-contain p-3">
           {results.matchedPeople.length > 0 && (
             <div>
               <div className="px-3 py-1.5 font-medium text-[11px] text-ink-muted uppercase">

@@ -140,9 +140,9 @@ export function AddModal({
         type="button"
         aria-label="Close modal backdrop"
         onClick={onClose}
-        className="fixed inset-0 cursor-default"
+        className="fixed inset-0 cursor-default touch-none"
       />
-      <div className="archival-card relative z-10 max-h-[88dvh] w-full max-w-lg overflow-y-auto rounded-3xl p-6">
+      <div className="archival-card relative z-10 max-h-[88dvh] w-full max-w-lg touch-pan-y overflow-y-auto overscroll-contain rounded-3xl p-5 sm:p-6">
         <div className="flex items-center justify-between">
           <h2 className="font-serif text-2xl text-ink">Add to Archive</h2>
           <button
