@@ -378,5 +378,141 @@
     "pathname": "archive/familysearch/fs-linda-edwards-1950-census.jpg",
     "mimeType": "image/jpeg",
     "size": 2127069
+  },
+  "blm-christian-sather-1889": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/christian-sather-1889-homestead.png",
+    "pathname": "archive/patents/christian-sather-1889-homestead.png"
+  },
+  "blm-christian-sather-1895": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/christian-sather-1895-timber.png",
+    "pathname": "archive/patents/christian-sather-1895-timber.png"
+  },
+  "blm-peder-boen-1888": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/peder-boen-1888-homestead.png",
+    "pathname": "archive/patents/peder-boen-1888-homestead.png"
+  },
+  "blm-peder-boen-1894": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/peder-boen-1894-timber.png",
+    "pathname": "archive/patents/peder-boen-1894-timber.png"
+  },
+  "blm-ole-juve-1885": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/ole-juve-1885-cash.png",
+    "pathname": "archive/patents/ole-juve-1885-cash.png"
+  },
+  "blm-torgrim-morken-1879": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/torgrim-morken-1879-cash.png",
+    "pathname": "archive/patents/torgrim-morken-1879-cash.png"
+  },
+  "blm-torgrim-morken-1884": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/torgrim-morken-1884-homestead.png",
+    "pathname": "archive/patents/torgrim-morken-1884-homestead.png"
+  },
+  "blm-siefke-bohlken-1878": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/siefke-bohlken-1878-homestead.png",
+    "pathname": "archive/patents/siefke-bohlken-1878-homestead.png"
+  },
+  "blm-charles-heathfield-1888": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/charles-heathfield-1888-homestead.png",
+    "pathname": "archive/patents/charles-heathfield-1888-homestead.png"
+  },
+  "blm-joshua-siddall-1840": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/joshua-siddall-1840-patent.png",
+    "pathname": "archive/patents/joshua-siddall-1840-patent.png"
+  },
+  "blm-nancy-siddall-1846": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/nancy-siddall-1846-patent.png",
+    "pathname": "archive/patents/nancy-siddall-1846-patent.png"
+  },
+  "blm-ezra-sparks-1835": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/ezra-sparks-1835-patent.png",
+    "pathname": "archive/patents/ezra-sparks-1835-patent.png"
+  },
+  "blm-edward-edwards-1825": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/edward-edwards-1825-patent.png",
+    "pathname": "archive/patents/edward-edwards-1825-patent.png"
+  },
+  "blm-simon-simonson-1875": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/simon-simonson-1875-homestead.png",
+    "pathname": "archive/patents/simon-simonson-1875-homestead.png"
+  },
+  "mil-bateman-sparks-1901-roster": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/military/bateman-sparks-il-ag-1901-p660.jpg",
+    "pathname": "archive/military/bateman-sparks-il-ag-1901-p660.jpg"
+  },
+  "mil-walter-sparks-1782-militia": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/military/walter-sparks-pa-1782-p344.jpg",
+    "pathname": "archive/military/walter-sparks-pa-1782-p344.jpg"
+  },
+  "land-daniel-sparks-1786-plat": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/patents/daniel-sparks-ky-1786-plat.jpg",
+    "pathname": "archive/patents/daniel-sparks-ky-1786-plat.jpg"
+  },
+  "press-panichi-monarch-bar-1936": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/panichi-monarch-bar-1936.jpg",
+    "pathname": "archive/press/panichi-monarch-bar-1936.jpg"
+  },
+  "press-panichi-boxing-1937": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/panichi-boxing-promoter-1937.jpg",
+    "pathname": "archive/press/panichi-boxing-promoter-1937.jpg"
+  },
+  "press-panichi-tribute-1966": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/panichi-duluth-tribute-1966.jpg",
+    "pathname": "archive/press/panichi-duluth-tribute-1966.jpg"
+  },
+  "press-dawson-hibbing-1923": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/dawson-mine-hibbing-1923.jpg",
+    "pathname": "archive/press/dawson-mine-hibbing-1923.jpg"
+  },
+  "press-rutar-obit-1963": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/rutar-duluth-obit-1963.jpg",
+    "pathname": "archive/press/rutar-duluth-obit-1963.jpg"
+  },
+  "press-bernice-garden-1924": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/bernice-garden-school-notes-1924.jpg",
+    "pathname": "archive/press/bernice-garden-school-notes-1924.jpg"
+  },
+  "press-torgrim-morken-1908": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/torgrim-morken-tidende-1908.jpg",
+    "pathname": "archive/press/torgrim-morken-tidende-1908.jpg"
+  },
+  "press-kassenborg-1898": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/kassenborg-affidavit-1898.jpg",
+    "pathname": "archive/press/kassenborg-affidavit-1898.jpg"
+  },
+  "press-bohlken-james-boys-1931": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/bohlken-james-boys-1931.png",
+    "pathname": "archive/press/bohlken-james-boys-1931.png"
+  },
+  "press-maria-luschen-1926": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/maria-luschen-obit-1926.png",
+    "pathname": "archive/press/maria-luschen-obit-1926.png"
+  },
+  "press-gerhard-luschen-1938": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/gerhard-luschen-obit-1938.png",
+    "pathname": "archive/press/gerhard-luschen-obit-1938.png"
+  },
+  "press-slagter-wedding-1922": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/slagter-oosterhuis-wedding-1922.png",
+    "pathname": "archive/press/slagter-oosterhuis-wedding-1922.png"
+  },
+  "press-jacobus-jasper-1896": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/jacobus-jasper-obit-1896.png",
+    "pathname": "archive/press/jacobus-jasper-obit-1896.png"
+  },
+  "press-lula-wester-1944": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/lula-wester-obit-1944.jpg",
+    "pathname": "archive/press/lula-wester-obit-1944.jpg"
+  },
+  "press-robert-wester-1957": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/robert-wester-obit-1957.jpg",
+    "pathname": "archive/press/robert-wester-obit-1957.jpg"
+  },
+  "press-billie-sparks-1959": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/billie-sparks-funeral-1959.jpg",
+    "pathname": "archive/press/billie-sparks-funeral-1959.jpg"
+  },
+  "press-heathfield-1921": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/press/heathfield-obit-1921.jpg",
+    "pathname": "archive/press/heathfield-obit-1921.jpg"
   }
 }

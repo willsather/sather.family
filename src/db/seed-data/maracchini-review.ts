@@ -111,9 +111,10 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
 ];
 
 export const MARACCHINI_PARENT_CHILD: SeedParentChild[] = [
-  // Two-day discrepancy in the U.S. certificate leaves the transatlantic identity link provisional.
-  { parentId: luigi, childId: giuseppe, confidence: "probable" },
-  { parentId: maria, childId: giuseppe, confidence: "probable" },
+  // Established by Giuseppe's Oct 16, 1906 S.S. Moltke manifest (Sassoferrato -> wife Clara Neirotti, Hibbing)
+  // and brother Bartolomeo's Sept 1903 La Savoie manifest (Sassoferrato -> brothers Gppe & Alesdro, Hibbing).
+  { parentId: luigi, childId: giuseppe, confidence: "verified" },
+  { parentId: maria, childId: giuseppe, confidence: "verified" },
   { parentId: bartolomeo, childId: luigi },
   { parentId: blasi, childId: luigi },
   { parentId: angelo, childId: maria },

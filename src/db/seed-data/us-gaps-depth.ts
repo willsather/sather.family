@@ -88,6 +88,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     ...sparks,
     id: "joshua-siddall-sr",
     firstName: "Joshua",
+    middleName: "Hudson",
     lastName: "Siddall",
     nickname: "Joshua Sr.",
     sex: "Male",

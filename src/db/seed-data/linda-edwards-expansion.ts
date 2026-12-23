@@ -58,7 +58,8 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     story:
       "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (11 attached primary sources on FamilySearch, PID GX29-42N).",
-    notes: "FamilySearch Tree PID: GX29-42N (11 primary sources attached).",
+    notes:
+      "FamilySearch Tree PID: GX29-42N. Conflicted death date: Texas Death Notices & FS report February 2, 2014 (Dallas, age 86), whereas Sparkman Hillcrest Memorial Park Find a Grave #67497212 lists October 14, 2015—verify gravestone/burial ledger.",
   },
   {
     id: "fs-edward-forrest-edwards-lrjk-ynj",

@@ -163,11 +163,16 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     deathLat: 32.9312,
     deathLng: -96.4597,
+    burialPlace:
+      "Sparkman Hillcrest Memorial Park, Dallas, Dallas County, Texas",
+    burialLat: 32.8568,
+    burialLng: -96.7697,
     occupation: "Osteopathic Physician (D.O.), Inventor & Civic Founder",
     avatarUrl: blob("sherman-sparks-1986"),
     story:
-      "Born January 23, 1909 in Illinois to Ernest Melvin Sparks and Nancy J. Sparks. Family tradition connects his given name with General Sherman; Bateman’s service under Sherman is not established. Earned 5+ years of college/osteopathic training (C-5 on the 1950 U.S. Census, which also recorded his grueling 84-hour workweek). Settled in Rockwall, Texas in 1946, founding the Sparks Clinic (Texas Treasure Business Award, 80th anniversary celebrated July 2026), delivering 3,000+ babies across 50 years of practice. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, founded Rockwall High School's chemistry program, helped build Rockwall Municipal Airport, and led the local Sons of the American Revolution. Memorialized on the U.S. House floor on April 18, 2002.",
-    notes: "Confirm burial cemetery in Rockwall County, TX.",
+      "Born January 23, 1909 in Illinois to Ernest Melvin Sparks and Nancy J. Sparks. Family tradition connects his given name with General Sherman; Bateman’s Civil War roster confirms service in the 54th Illinois (Department of Arkansas, not Sherman's march). Earned 5+ years of college/osteopathic training (C-5 on the 1950 U.S. Census, which also recorded his grueling 84-hour workweek). Settled in Rockwall, Texas in 1946, founding the Sparks Clinic (Texas Treasure Business Award, 80th anniversary celebrated July 2026), delivering 3,000+ babies across 50 years of practice. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, founded Rockwall High School's chemistry program, helped build Rockwall Municipal Airport, and led the local Sons of the American Revolution. Memorialized on the U.S. House floor on April 18, 2002; entombed at Sparkman Hillcrest Memorial Park in Dallas (FG #204469508).",
+    notes:
+      "Burial confirmed at Sparkman Hillcrest Memorial Park, Dallas (Find a Grave #204469508), beside Billie June.",
     confidence: "verified",
     familySide: "sparks",
   },

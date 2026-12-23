@@ -23,6 +23,23 @@ const ostfriesland = {
 } as const;
 
 export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
+  // kirsti monsdatter lier's father established by 1827 ringsaker marriage scan
+  {
+    isLiving: false,
+    familySide: "sather",
+    birthCountry: "NO",
+    deathCountry: "NO",
+    id: "mons-eriksen-lier",
+    firstName: "Mons",
+    lastName: "Eriksen",
+    sex: "Male",
+    birthPlace: "Lier, Ringsaker, Hedmark, Norway",
+    birthLat: 61.018,
+    birthLng: 10.618,
+    confidence: "verified",
+    story:
+      "Named as father of Kirsti Monsdatter Lier on her April 4, 1827 Ringsaker marriage entry to Johannes Monsen Aastad (Ringsaker MINI 1826–1837, p. 281, no. 11).",
+  },
   // gro jonsdatter tveten's established tinn/dal lineage (gen 6-7)
   {
     ...tinn,
@@ -224,6 +241,11 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
 
 export const NORTHERN_EUROPE_PARENT_CHILD: SeedParentChild[] = [
   {
+    parentId: "mons-eriksen-lier",
+    childId: "kirsti-mondsdatter-lier-sather",
+    confidence: "verified",
+  },
+  {
     parentId: "john-nielsen-tveten",
     childId: "gro-tveten-boen",
     confidence: "verified",
@@ -344,6 +366,108 @@ export const NORTHERN_EUROPE_UNIONS: SeedUnion[] = [
 ];
 
 export const NORTHERN_EUROPE_ARTIFACTS: SeedArtifact[] = [
+  {
+    id: "art-doc-sather-oslo-emigration-1869",
+    title:
+      "Christian & Mathia Sather — 1869 Kristiania Police Emigration Protocol",
+    description:
+      "Oslo Police Emigrant Protocol (p. 25, #422) documents Christian Sæter (agronomist, 32) and Mathia (24) contracting April 12, 1869 aboard S.S. Humber for Sparta, Wisconsin with 40 Spd. cash.",
+    artifactType: "ship_manifest",
+    mimeType: "text/plain",
+    year: 1869,
+    dateText: "April 12, 1869 (steamer April 17)",
+    place: "Kristiania (Oslo), Norway",
+    repository:
+      "Digitalarkivet, Oslo Politidistrikt Emigrantprotokoll, source 43611, p. 25, L.-No. 422",
+    transcription:
+      "422 | April 12 | Kristian Johannesen Sæter, Agronom, 32; Matea, 24; Andreas Mikkelsen Aafsæt, Arb., 20 | Ringsaker | Cash: 40 Spd. | Agent: A. Sharpe | Route: Sparta | Steamer: S.S. Humber (17/4.69) | Fare: 144 Spd.",
+    analysis:
+      "Established exact emigration contract, ship (Wilson Line S.S. Humber to Hull), agent, cash carried, and Sparta, WI destination—signed on the exact same day Peder & Gro Bøen departed Dal, Tinn.",
+    sourceUrl: "https://www.digitalarkivet.no/en/view/557/pe00000000395729",
+    personIds: ["christian-johannesen-aastad-sather", "mathia-bjorklien"],
+  },
+  {
+    id: "art-doc-sather-ringsaker-parish-scans",
+    title:
+      "Ringsaker Ministerial Books (1811–1851) — Sæther & Aastad original scans",
+    description:
+      "Five original Ringsaker parish scans document Ole & Kirsti's 1811 marriage, Peder's 1825 baptism, Johannes & Kirsti's 1827 marriage (naming father Mons Eriksen), and Christian's May 23, 1837 baptism.",
+    artifactType: "birth_record",
+    mimeType: "text/plain",
+    year: 1837,
+    dateText: "1811–1851",
+    place: "Ringsaker, Hedmark, Norway",
+    repository:
+      "Digitalarkivet, Ringsaker Ministerialbøker (1799–1860; 5 saved original scans)",
+    transcription:
+      "1827 p. 281 #11: Johannes Monsen Aastad (29, father Mons Engebretsen) × widow Kjerstie Monsdr. Lier at Nordre Sæter (40, father Mons Eriksen). 1837 f. 86 #65: Christian, b. May 23, 1837, bap. June 4, Nordre Sæther.",
+    analysis:
+      "Established Christian's exact birth day (May 23, 1837) and Kirsti's father Mons Eriksen; note Kirsti's age 40 in 1827 implies birth c. 1787 rather than 1792.",
+    sourceUrl: "https://www.digitalarkivet.no/en/view/255/pd00000010025875",
+    personIds: [
+      "christian-johannesen-aastad-sather",
+      "johannes-monsen-aastad",
+      "kirsti-mondsdatter-lier-sather",
+      "mons-eriksen-lier",
+      "ole-pederson-sather",
+    ],
+  },
+  {
+    id: "art-doc-juve-1850-double-wedding",
+    title:
+      "Ole Johnson Juve & Gunhild Kragnes — 1850 Vrådal double wedding scan",
+    description:
+      "Original Kviteseid ministerial book (p. 413, #2) establishes Ole and Gunhild married February 12, 1850 in a double wedding alongside Ole's brother Gjermund.",
+    artifactType: "marriage_record",
+    mimeType: "text/plain",
+    year: 1850,
+    dateText: "February 12, 1850",
+    place: "Vrådal, Kviteseid, Telemark, Norway",
+    repository:
+      "Digitalarkivet, Kviteseid Ministerialbok 1836–1858, p. 413, nos. 2–3",
+    transcription:
+      "No. 2, Feb 12, 1850: Ungk. Olaf Johnsen Juve (32, father John Olsen Juve) × Pige Gunhild Olsdr. Kragenæs (21, father Olaf Aamundsen Kragenæs). No. 3, same day: brother Gjermund Johnsen Juve.",
+    analysis:
+      "Corrects the earlier January 15, 1850 marriage date; accompanied by verified Vrådal baptism scans for both Ole (1817, mother Jorand Gjermundsdatter) and Gunhild (Sep 7, 1828).",
+    sourceUrl: "https://media.digitalarkivet.no/view/1381/424",
+    personIds: ["ole-johnson-juve", "gunhild-olavsdatter-kragnes-juve"],
+  },
+  {
+    id: "art-doc-morken-1867-outmigration",
+    title:
+      "Torgrim Olson Morken & family — 1846 baptism & 1867 Fyresdal emigration",
+    description:
+      "Heggland baptism register fixes Torgrim's birth as October 10, 1846; Fyresdal out-migration (p. 327, nos. 27–32) shows the entire Morken family departing March 26, 1867 for America.",
+    artifactType: "ship_manifest",
+    mimeType: "text/plain",
+    year: 1867,
+    dateText: "March 26, 1867",
+    place: "Fyresdal, Telemark, Norway",
+    repository:
+      "Digitalarkivet, Fyresdal MINI 1855–1871, p. 327, nos. 27–32 & Heggland KLOK p. 62",
+    transcription:
+      "Udflyttede 1867 (Mar 26, destination America): Ole Torgrimsen Morken (59), Gro Nilsdr (55½), and children Thone (22), Torgrim (20½), Niels (17½), Saave (11½).",
+    sourceUrl: "https://media.digitalarkivet.no/view/1361/290",
+    personIds: ["torgrim-olson-morken"],
+  },
+  {
+    id: "art-doc-mathea-sletvold-emigration-1866",
+    title:
+      "Mathea Hansdatter (Sletvoldseie) — 1847 Brøttum baptism & 1866 emigration",
+    description:
+      "Ringsaker out-migration (April 14, 1866) locks Mathea Hansdatter of Sletvoldseie (b. Oct 7, 1847) directly to her Brøttum baptism (parents Hans Larsen & Berte Hansdatter).",
+    artifactType: "birth_record",
+    mimeType: "text/plain",
+    year: 1866,
+    dateText: "October 7, 1847 & April 14, 1866",
+    place: "Brøttum, Ringsaker, Hedmark, Norway",
+    repository:
+      "Digitalarkivet, Ringsaker Out-Migration pu00000000075140 & MINI fol. 157 no. 124",
+    analysis:
+      "Established Mathea's exact Brøttum origin, Sletvoldseie farm name, parents Hans Larsen & Berte Hansdatter, April 14, 1866 departure to America, and corrected October 7, 1847 birth date.",
+    sourceUrl: "https://www.digitalarkivet.no/en/view/291/pu00000000075140",
+    personIds: ["mathea-hansdatter", "hans-sletvold", "berta-hanson-sletvold"],
+  },
   {
     id: "art-review-boen-tveten-marriage-1868",
     title: "Peder Olsen Bøen and Gro Jonsdatter Tveten — Dal marriage entry",

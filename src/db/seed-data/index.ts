@@ -7,6 +7,7 @@ import {
 } from "./archival-review";
 import { ARTIFACTS, SOURCES } from "./artifacts";
 import { EXTENDED_ARTIFACTS, EXTENDED_SOURCES } from "./artifacts-extended";
+import { BLM_PATENT_ARTIFACTS, BLM_PATENT_SOURCES } from "./blm-land-patents";
 import {
   DUTCH_DEPTH_ARTIFACTS,
   DUTCH_DEPTH_PARENT_CHILD,
@@ -36,6 +37,14 @@ import {
   MARACCHINI_SOURCES,
 } from "./maracchini-review";
 import {
+  MILITARY_IMMIGRATION_ARTIFACTS,
+  MILITARY_IMMIGRATION_SOURCES,
+} from "./military-immigration-docs";
+import {
+  MODERN_VITAL_ARTIFACTS,
+  MODERN_VITAL_SOURCES,
+} from "./modern-vital-docs";
+import {
   NORTHERN_EUROPE_ARTIFACTS,
   NORTHERN_EUROPE_PARENT_CHILD,
   NORTHERN_EUROPE_PEOPLE,
@@ -52,6 +61,10 @@ import {
   PIEDMONT_SOURCES,
   PIEDMONT_UNIONS,
 } from "./piedmont-depth";
+import {
+  PRESS_CLIPPING_ARTIFACTS,
+  PRESS_CLIPPING_SOURCES,
+} from "./press-clippings";
 import { PARENT_CHILD, UNIONS } from "./relations";
 import {
   US_GAPS_ARTIFACTS,
@@ -79,6 +92,9 @@ const reviewedIdentities = new Set([
   "fs-lula-elizabeth-armstrong-l6m6-47h",
   "fs-michael-dalesky-gss8-n2z",
   "fs-magadaline-desota-gss8-fj2",
+  "fs-meike-mike-jasper-llmh-7nf",
+  "fs-jacobus-jans-jasper-ghwh-y2r",
+  "fs-riemke-jacobs-elsma-llml-njb",
 ]);
 const asProvisional = <T extends { confidence?: string }>(row: T): T => ({
   ...row,
@@ -183,6 +199,10 @@ export const SEED_ARTIFACTS = [
   ...NORTHERN_EUROPE_ARTIFACTS,
   ...US_GAPS_ARTIFACTS,
   ...PIEDMONT_ARTIFACTS,
+  ...MILITARY_IMMIGRATION_ARTIFACTS,
+  ...BLM_PATENT_ARTIFACTS,
+  ...MODERN_VITAL_ARTIFACTS,
+  ...PRESS_CLIPPING_ARTIFACTS,
 ];
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -195,4 +215,8 @@ export const SEED_SOURCES = [
   ...NORTHERN_EUROPE_SOURCES,
   ...US_GAPS_SOURCES,
   ...PIEDMONT_SOURCES,
+  ...MILITARY_IMMIGRATION_SOURCES,
+  ...BLM_PATENT_SOURCES,
+  ...MODERN_VITAL_SOURCES,
+  ...PRESS_CLIPPING_SOURCES,
 ];

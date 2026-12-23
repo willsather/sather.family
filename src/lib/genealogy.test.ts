@@ -98,7 +98,7 @@ describe("canonical seed dataset integrity", () => {
       "luigi-maracchini-montelago",
       "maria-baiocco-montelago",
     ]);
-    expect(italianBridge.every((r) => r.confidence === "probable")).toBe(true);
+    expect(italianBridge.every((r) => r.confidence === "verified")).toBe(true);
     expect(
       SEED_ARTIFACTS.find((a) => a.id === "art-review-maracchini-birth-1877")
         ?.sourceUrl,

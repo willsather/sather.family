@@ -415,7 +415,8 @@ export const UNIONS: SeedUnion[] = [
     startDay: 29,
     startDateText: "April 29, 1995",
     startPlace: "Rockwall County, Texas",
-    notes: "Texas State File #054317 (earlier family record noted 1994).",
+    notes:
+      "Official Texas DSHS Marriage Index (marr1995-index.TXT, State File #054317) establishes April 29, 1995 (zero 1994 filing).",
     confidence: "verified",
   },
   {
@@ -424,8 +425,11 @@ export const UNIONS: SeedUnion[] = [
     person2Id: "genelle-sather",
     status: "married",
     startYear: 1960,
-    startDateText: "1960",
+    startMonth: 5,
+    startDateText: "May 1960",
     startPlace: "Minnesota",
+    notes:
+      "Established May 1960 via Detroit Lakes Tribune 50th Anniversary feature (May 12, 2010).",
     confidence: "verified",
   },
   {
@@ -567,11 +571,13 @@ export const UNIONS: SeedUnion[] = [
     person2Id: "gunhild-olavsdatter-kragnes-juve",
     status: "married",
     startYear: 1850,
-    startMonth: 1,
-    startDay: 15,
-    startDateText: "January 15, 1850",
+    startMonth: 2,
+    startDay: 12,
+    startDateText: "February 12, 1850",
     startPlace: "Vrådal, Kviteseid, Telemark, Norway",
     confidence: "verified",
+    notes:
+      "Kviteseid MINI 1836–1858, p. 413, no. 2: married February 12, 1850 in a double wedding alongside Ole's brother Gjermund Johnsen Juve (no. 3), correcting the earlier January 15 date.",
   },
   {
     id: "union-jon-jorunn-vraa",
@@ -744,7 +750,12 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "walter-ferdinand-rutar",
     person2Id: "roseann-panichi-rutar",
     status: "married",
+    startYear: 1958,
+    startMonth: 11,
+    startDay: 8,
+    startDateText: "November 8, 1958",
     startPlace: "Hibbing, St. Louis County, Minnesota",
+    notes: "MOMS St. Louis County Marriage Certificate 37000085.",
     confidence: "verified",
   },
   {
