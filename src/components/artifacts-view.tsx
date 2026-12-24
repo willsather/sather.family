@@ -1,8 +1,15 @@
 "use client";
 
 import { FileText, Languages, MapPin, Search, Users } from "lucide-react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useMemo, useState } from "react";
 
+import {
+  ARTIFACT_FILTERS,
+  getArtifactFilterFromPathname,
+  matchesArtifactFilter,
+} from "@/lib/artifact-filters";
 import { formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
 
@@ -15,21 +22,6 @@ interface ArtifactsViewProps {
   onSelectPerson: (personId: string) => void;
 }
 
-const TYPE_FILTERS = [
-  { id: "all", label: "All" },
-  { id: "photo", label: "Photographs" },
-  { id: "gravestone", label: "Gravestones" },
-  { id: "census", label: "Censuses" },
-  { id: "military", label: "Military" },
-  { id: "ship_manifest", label: "Immigration" },
-  { id: "birth_record", label: "Births" },
-  { id: "marriage_record", label: "Marriages" },
-  { id: "death_record", label: "Deaths" },
-  { id: "document", label: "Documents" },
-  { id: "obituary", label: "Obituaries" },
-  { id: "newspaper", label: "Press" },
-];
-
 export function ArtifactsView({
   artifacts,
   peopleById,
@@ -38,13 +30,14 @@ export function ArtifactsView({
   onSelectArtifact,
   onSelectPerson,
 }: ArtifactsViewProps) {
-  const [typeFilter, setTypeFilter] = useState("all");
+  const pathname = usePathname();
+  const activeFilter = getArtifactFilterFromPathname(pathname);
   const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return artifacts.filter((a) => {
-      if (typeFilter !== "all" && a.artifactType !== typeFilter) return false;
+      if (!matchesArtifactFilter(a.artifactType, activeFilter)) return false;
       if (!q) return true;
       const personMatch = a.personIds.some((id) => {
         const p = peopleById.get(id);
@@ -61,12 +54,18 @@ export function ArtifactsView({
         (a.analysis ?? "").toLowerCase().includes(q)
       );
     });
-  }, [artifacts, peopleById, typeFilter, query]);
+  }, [artifacts, peopleById, activeFilter, query]);
 
-  const countsByType = useMemo(() => {
+  const countsBySlug = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const a of artifacts) {
-      counts.set(a.artifactType, (counts.get(a.artifactType) ?? 0) + 1);
+    for (const f of ARTIFACT_FILTERS) {
+      counts.set(
+        f.slug,
+        f.types.length === 0
+          ? artifacts.length
+          : artifacts.filter((a) => matchesArtifactFilter(a.artifactType, f))
+              .length,
+      );
     }
     return counts;
   }, [artifacts]);
@@ -122,31 +121,29 @@ export function ArtifactsView({
         </div>
 
         <div className="mb-6 flex flex-wrap gap-1.5">
-          {TYPE_FILTERS.filter(
-            (f) => f.id === "all" || (countsByType.get(f.id) ?? 0) > 0,
+          {ARTIFACT_FILTERS.filter(
+            (f) => f.slug === "all" || (countsBySlug.get(f.slug) ?? 0) > 0,
           ).map((f) => {
-            const count =
-              f.id === "all" ? artifacts.length : (countsByType.get(f.id) ?? 0);
+            const count = countsBySlug.get(f.slug) ?? 0;
+            const isActive = activeFilter.slug === f.slug;
             return (
-              <button
-                key={f.id}
-                type="button"
-                onClick={() => setTypeFilter(f.id)}
+              <Link
+                key={f.slug}
+                href={f.href}
+                aria-current={isActive ? "page" : undefined}
                 className={`shrink-0 rounded-full px-3.5 py-1.5 font-medium text-xs tabular-nums transition-colors ${
-                  typeFilter === f.id
+                  isActive
                     ? "bg-ink text-white"
                     : "border border-ink/10 bg-white text-ink-muted hover:text-ink"
                 }`}
               >
                 {f.label}{" "}
                 <span
-                  className={
-                    typeFilter === f.id ? "text-white/70" : "text-ink-subtle"
-                  }
+                  className={isActive ? "text-white/70" : "text-ink-subtle"}
                 >
                   {count}
                 </span>
-              </button>
+              </Link>
             );
           })}
         </div>
