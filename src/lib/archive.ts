@@ -247,23 +247,28 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
   }
 
   try {
-    const expectedAvatarCount = SEED_PEOPLE.filter((p) =>
-      Boolean(p.avatarUrl),
-    ).length;
-    const expectedBlobCount = SEED_ARTIFACTS.filter((a) =>
-      Boolean(a.blobUrl),
-    ).length;
     const existing = await queryArchiveFromDb();
-    if (
-      existing &&
-      existing.people.length >= SEED_PEOPLE.length &&
-      existing.people.filter((p) => Boolean(p.avatarUrl)).length >=
-        expectedAvatarCount &&
-      existing.artifacts.length >= SEED_ARTIFACTS.length &&
-      existing.artifacts.filter((a) => Boolean(a.blobUrl)).length >=
-        expectedBlobCount
-    ) {
-      return existing;
+    if (existing) {
+      const dbArtById = new Map(
+        existing.artifacts.map((a) => [a.id, a.blobUrl]),
+      );
+      const dbPersonAvatarById = new Map(
+        existing.people.map((p) => [p.id, p.avatarUrl]),
+      );
+      const blobsCurrent = SEED_ARTIFACTS.every(
+        (a) => !a.blobUrl || dbArtById.get(a.id) === a.blobUrl,
+      );
+      const avatarsCurrent = SEED_PEOPLE.every(
+        (p) => !p.avatarUrl || dbPersonAvatarById.get(p.id) === p.avatarUrl,
+      );
+      if (
+        existing.people.length >= SEED_PEOPLE.length &&
+        existing.artifacts.length >= SEED_ARTIFACTS.length &&
+        blobsCurrent &&
+        avatarsCurrent
+      ) {
+        return existing;
+      }
     }
 
     await ensureMigratedAndSeeded();
