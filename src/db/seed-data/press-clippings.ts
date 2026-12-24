@@ -5,6 +5,75 @@ const BLOBS = blobManifest as Record<string, { url: string; pathname: string }>;
 const blob = (key: string) => BLOBS[key];
 
 export const PRESS_CLIPPING_ARTIFACTS: SeedArtifact[] = [
+  // historic family & veteran photographs (verified public archives)
+  {
+    id: "art-photo-wm-koopman-wwi-1919",
+    title:
+      "William Henry Koopman — WWI U.S. Army Uniform Portrait (Pipestone Honor Roll, 1919)",
+    description:
+      "Original published WWI portrait of Pvt. William Henry Koopman (Co. K, 131st Infantry, 33rd Division) in Army uniform and campaign hat from Pipestone County in the World War (1919).",
+    artifactType: "photo",
+    mimeType: "image/jpeg",
+    year: 1919,
+    dateText: "c. 1918–1919",
+    place: "Pipestone County, Minnesota",
+    repository:
+      "Pipestone County in the World War (1919), leaf 57 / Internet Archive",
+    sourceUrl:
+      "https://archive.org/details/honorrollcontain01pipe/page/n56/mode/2up",
+    personIds: ["william-henry-koopman"],
+  },
+  {
+    id: "art-photo-gulbrand-kassenborg-cabinet",
+    title:
+      "Gulbrand Gulbrandson Kassenborg (1811–1888) — Pioneer Blacksmith Studio Portrait",
+    description:
+      "19th-century studio cabinet-card portrait of Valdres, Norway pioneer blacksmith Gulbrand Gulbrandson Kassenborg, double-lineage ancestor through both the Juve and Morken lines.",
+    artifactType: "photo",
+    mimeType: "image/jpeg",
+    year: 1880,
+    dateText: "c. 1870s–1880s",
+    place: "Clay County, Minnesota",
+    repository:
+      "Concordia Lutheran Church Newsletter (June 2012, p. 4 — Along the Buffalo)",
+    sourceUrl: "https://www.concordianews.org/newsletter/2012/201206.pdf",
+    personIds: ["gulbrand-kassenborg"],
+  },
+  {
+    id: "art-photo-concordia-ladies-aid-1900",
+    title: "Concordia Ladies Aid Pioneer Women Group Photograph (c. 1898–1905)",
+    description:
+      "Labeled Concordia Lutheran Church Ladies Aid gathering at the Ole Midgarden farm featuring four confirmed direct ancestors: Gunhild (Kragnes) Juve, Gro (Tveten) Bøen, Tone (Kragnes) Kassenborg, and Anna Karine (Kassenborg) Juve Bergland.",
+    artifactType: "photo",
+    mimeType: "image/jpeg",
+    year: 1900,
+    dateText: "c. 1898–1905",
+    place: "Morken / Moland Township, Clay County, Minnesota",
+    repository: "Concordia Lutheran Church Historical Archive (gr05)",
+    sourceUrl: "https://www.concordianews.org/images/cc/photos/gr05.htm",
+    personIds: [
+      "gunhild-olavsdatter-kragnes-juve",
+      "gro-tveten-boen",
+      "tone-kragnes",
+      "anna-karine-juve",
+    ],
+  },
+  {
+    id: "art-photo-mildred-juve-1933-confirmation",
+    title:
+      "Mildred Elanor Morken (Juve) — 1933 Concordia Confirmation Class Studio Portrait",
+    description:
+      "Original studio photograph of Concordia Lutheran Church's 1933 Confirmation Class; 14-year-old Mildred Elanor Morken is seated third from left.",
+    artifactType: "photo",
+    mimeType: "image/jpeg",
+    year: 1933,
+    dateText: "1933",
+    place: "Clay County, Minnesota",
+    repository: "Concordia Lutheran Church Historical Archive (1933.htm)",
+    sourceUrl:
+      "https://www.concordianews.org/congregation/history/confirmation/1933.htm",
+    personIds: ["mildred-juve"],
+  },
   // rutar / panichi / maracchini (iron range & duluth newspapers)
   {
     id: "art-press-panichi-monarch-bar-1936",

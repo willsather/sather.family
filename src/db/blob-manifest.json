@@ -1082,5 +1082,57 @@
   "art-doc-anthony-rutar-kroonland-1907": {
     "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/originals/art-doc-anthony-rutar-kroonland-1907.jpg",
     "pathname": "archive/originals/art-doc-anthony-rutar-kroonland-1907.jpg"
+  },
+  "portrait:william-henry-koopman": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/william-henry-koopman.jpg",
+    "pathname": "archive/portraits/william-henry-koopman.jpg"
+  },
+  "portrait:mildred-juve": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/mildred-juve.jpg",
+    "pathname": "archive/portraits/mildred-juve.jpg"
+  },
+  "portrait:gulbrand-kassenborg": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/gulbrand-kassenborg.jpg",
+    "pathname": "archive/portraits/gulbrand-kassenborg.jpg"
+  },
+  "portrait:arthur-james-juve": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/arthur-james-juve.jpg",
+    "pathname": "archive/portraits/arthur-james-juve.jpg"
+  },
+  "portrait:alden-oberlin-juve": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/alden-oberlin-juve.jpg",
+    "pathname": "archive/portraits/alden-oberlin-juve.jpg"
+  },
+  "portrait:edna-elenora-juve": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/edna-elenora-juve.jpg",
+    "pathname": "archive/portraits/edna-elenora-juve.jpg"
+  },
+  "portrait:gunhild-olavsdatter-kragnes-juve": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/gunhild-olavsdatter-kragnes-juve.jpg",
+    "pathname": "archive/portraits/gunhild-olavsdatter-kragnes-juve.jpg"
+  },
+  "portrait:tone-kragnes": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/tone-kragnes.jpg",
+    "pathname": "archive/portraits/tone-kragnes.jpg"
+  },
+  "portrait:anna-karine-juve": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/anna-karine-juve.jpg",
+    "pathname": "archive/portraits/anna-karine-juve.jpg"
+  },
+  "art-photo-wm-koopman-wwi-1919": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/originals/art-photo-wm-koopman-wwi-1919.jpg",
+    "pathname": "archive/originals/art-photo-wm-koopman-wwi-1919.jpg"
+  },
+  "art-photo-gulbrand-kassenborg-cabinet": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/originals/art-photo-gulbrand-kassenborg-cabinet.jpg",
+    "pathname": "archive/originals/art-photo-gulbrand-kassenborg-cabinet.jpg"
+  },
+  "art-photo-concordia-ladies-aid-1900": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/originals/art-photo-concordia-ladies-aid-1900.jpg",
+    "pathname": "archive/originals/art-photo-concordia-ladies-aid-1900.jpg"
+  },
+  "art-photo-mildred-juve-1933-confirmation": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/originals/art-photo-mildred-juve-1933-confirmation.jpg",
+    "pathname": "archive/originals/art-photo-mildred-juve-1933-confirmation.jpg"
   }
 }
