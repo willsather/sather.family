@@ -69,6 +69,13 @@ import {
 } from "./press-clippings";
 import { PARENT_CHILD, UNIONS } from "./relations";
 import {
+  SLOVENIA_RUTAR_ARTIFACTS,
+  SLOVENIA_RUTAR_PARENT_CHILD,
+  SLOVENIA_RUTAR_PEOPLE,
+  SLOVENIA_RUTAR_SOURCES,
+  SLOVENIA_RUTAR_UNIONS,
+} from "./slovenia-rutar-depth";
+import {
   US_GAPS_ARTIFACTS,
   US_GAPS_PARENT_CHILD,
   US_GAPS_PEOPLE,
@@ -143,6 +150,7 @@ export const SEED_PEOPLE = [
   ...NORTHERN_EUROPE_PEOPLE,
   ...US_GAPS_PEOPLE,
   ...PIEDMONT_PEOPLE,
+  ...SLOVENIA_RUTAR_PEOPLE,
 ].map(withPortraitAvatar);
 
 export const SEED_PARENT_CHILD = [
@@ -178,6 +186,7 @@ export const SEED_PARENT_CHILD = [
   ...NORTHERN_EUROPE_PARENT_CHILD,
   ...US_GAPS_PARENT_CHILD,
   ...PIEDMONT_PARENT_CHILD,
+  ...SLOVENIA_RUTAR_PARENT_CHILD,
 ];
 export const SEED_UNIONS = [
   ...UNIONS,
@@ -197,6 +206,7 @@ export const SEED_UNIONS = [
   ...NORTHERN_EUROPE_UNIONS,
   ...US_GAPS_UNIONS,
   ...PIEDMONT_UNIONS,
+  ...SLOVENIA_RUTAR_UNIONS,
 ];
 function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   if (artifact.blobUrl) return artifact;
@@ -226,6 +236,7 @@ export const SEED_ARTIFACTS = [
   ...BLM_PATENT_ARTIFACTS,
   ...MODERN_VITAL_ARTIFACTS,
   ...PRESS_CLIPPING_ARTIFACTS,
+  ...SLOVENIA_RUTAR_ARTIFACTS,
 ].map(withBlobMedia);
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -242,4 +253,5 @@ export const SEED_SOURCES = [
   ...BLM_PATENT_SOURCES,
   ...MODERN_VITAL_SOURCES,
   ...PRESS_CLIPPING_SOURCES,
+  ...SLOVENIA_RUTAR_SOURCES,
 ];
