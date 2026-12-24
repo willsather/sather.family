@@ -255,17 +255,25 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
       const dbPersonAvatarById = new Map(
         existing.people.map((p) => [p.id, p.avatarUrl]),
       );
+      const dbPersonBirthById = new Map(
+        existing.people.map((p) => [p.id, p.birthDateText]),
+      );
       const blobsCurrent = SEED_ARTIFACTS.every(
         (a) => !a.blobUrl || dbArtById.get(a.id) === a.blobUrl,
       );
       const avatarsCurrent = SEED_PEOPLE.every(
         (p) => !p.avatarUrl || dbPersonAvatarById.get(p.id) === p.avatarUrl,
       );
+      const birthsCurrent = SEED_PEOPLE.every(
+        (p) =>
+          !p.birthDateText || dbPersonBirthById.get(p.id) === p.birthDateText,
+      );
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
         blobsCurrent &&
-        avatarsCurrent
+        avatarsCurrent &&
+        birthsCurrent
       ) {
         return existing;
       }

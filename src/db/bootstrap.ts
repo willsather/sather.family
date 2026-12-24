@@ -63,8 +63,8 @@ export async function seedArchive() {
           occupation: sql`excluded.occupation`,
           avatarUrl: sql`excluded.avatar_url`,
           story: sql`excluded.story`,
-          notes: sql`excluded.notes`,
-          confidence: sql`excluded.confidence`,
+          notes: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.notes} ELSE excluded.notes END`,
+          confidence: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.confidence} ELSE excluded.confidence END`,
           familySide: sql`excluded.family_side`,
           updatedAt: new Date(),
         },
@@ -253,12 +253,21 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         migrationsFolder: path.join(process.cwd(), "drizzle"),
       });
       const [peopleRows, artRows] = await Promise.all([
-        db.select({ id: people.id, avatarUrl: people.avatarUrl }).from(people),
+        db
+          .select({
+            id: people.id,
+            avatarUrl: people.avatarUrl,
+            birthDateText: people.birthDateText,
+          })
+          .from(people),
         db
           .select({ id: artifacts.id, blobUrl: artifacts.blobUrl })
           .from(artifacts),
       ]);
       const dbAvatarById = new Map(peopleRows.map((p) => [p.id, p.avatarUrl]));
+      const dbBirthById = new Map(
+        peopleRows.map((p) => [p.id, p.birthDateText]),
+      );
       const dbBlobById = new Map(artRows.map((a) => [a.id, a.blobUrl]));
       const blobsCurrent = SEED_ARTIFACTS.every(
         (a) => !a.blobUrl || dbBlobById.get(a.id) === a.blobUrl,
@@ -266,11 +275,15 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       const avatarsCurrent = SEED_PEOPLE.every(
         (p) => !p.avatarUrl || dbAvatarById.get(p.id) === p.avatarUrl,
       );
+      const birthsCurrent = SEED_PEOPLE.every(
+        (p) => !p.birthDateText || dbBirthById.get(p.id) === p.birthDateText,
+      );
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||
         !blobsCurrent ||
-        !avatarsCurrent
+        !avatarsCurrent ||
+        !birthsCurrent
       ) {
         await seedArchive();
       }

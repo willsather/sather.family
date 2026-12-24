@@ -64,8 +64,8 @@
     "pathname": "family/sparks/sherman-sparks-1986.jpeg"
   },
   "sherman-billie-sparks-1952-cornerstone": {
-    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks/sherman-billie-sparks-1952-cornerstone.jpeg",
-    "pathname": "family/sparks/sherman-billie-sparks-1952-cornerstone.jpeg"
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/clean/sherman-billie-sparks-1952-cornerstone.jpg",
+    "pathname": "archive/clean/sherman-billie-sparks-1952-cornerstone.jpg"
   },
   "brottum-kirke-historic": {
     "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/norway/brottum-kirke-historic.jpeg",
@@ -1146,5 +1146,9 @@
   "art-si-golo-1858-ursula-volek-baptism": {
     "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/clean/art-si-golo-1858-ursula-volek-baptism.jpg",
     "pathname": "archive/clean/art-si-golo-1858-ursula-volek-baptism.jpg"
+  },
+  "portrait:billie-june-wester-sparks": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/billie-june-wester-sparks.jpg",
+    "pathname": "archive/portraits/billie-june-wester-sparks.jpg"
   }
 }

@@ -256,6 +256,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             archive={archive}
             index={index}
             onSelectPerson={setSelectedPersonId}
+            onRefreshArchive={refreshArchive}
           />
         )}
       </main>
