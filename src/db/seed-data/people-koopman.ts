@@ -924,8 +924,10 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthMonth: 5,
     birthDay: 14,
     birthDateText: "May 14, 1888",
-    birthPlace:
-      "Gola, Yugoslavia (Slovenian; exact modern parish under review)",
+    birthPlace: "Golo, Ig, Carniola, Austria (now Slovenia)",
+    birthCountry: "SI",
+    birthLat: 45.9206,
+    birthLng: 14.5586,
     deathYear: 1963,
     deathMonth: 5,
     deathDay: 2,
@@ -936,11 +938,11 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 47.40027,
     burialLng: -92.95824,
     story:
-      "Anton (Tony) Rutar immigrated from Antwerp, Belgium aboard the S.S. Kroonland, arriving at New York on March 5, 1907 under the name 'Anton Ruter.' He registered in Gilbert in 1917, later farmed near Gheen, and worked on an iron mine track gang in Hibbing. His original signed May 18, 1938 Virginia, MN Declaration of Intention (#12094) includes his portrait, describes him as 5 ft 9 in, 180 lbs, light complexion, gray eyes, Slovenian/Yugoslavian, and names birthplace & last foreign residence as Gola, Yugoslavia (May 14, 1888), wife Wanda (b. Poland, Mar 6, 1891), and children Margaret, Anthony, Walter (b. Nov 4, 1934), and Dolores.",
+      "Anton (Tony) Rutar was born May 14, 1888 in the hilltop parish of Golo (Župnija Sv. Marjete na Golem), Občina Ig, ~12 km south of Ljubljana (Laibach), Slovenia. At age 18 he sailed from Antwerp aboard the S.S. Kroonland, landing at New York on March 5, 1907 under 'Anton Ruter' with $10 in his pocket, bound for Eveleth, Minnesota alongside neighbor Franz Komla of Škrilje to join Franc Hoblaj/Šteblaj (Box 528). He registered for the WWI draft in Gilbert (1917, listing a dependent mother and sister), farmed near Gheen, and worked on an iron mine track gang in Hibbing.",
     confidence: "verified",
     familySide: "rutar",
     notes:
-      "Confirmed by signed Virginia, MN Declaration of Intention #12094 (Certification #14-34307, May 18, 1938): confirms March 5, 1907 S.S. Kroonland arrival as 'Ruter, Anton.' Minor marriage-date discrepancy: MOMS index records Nov 19, 1931 vs. Nov 24, 1932 typed on 1938 declaration.",
+      "Established INS-stamped match: '14-34307 4/7-38 505' is handwritten directly above Line 2 of the March 5, 1907 S.S. Kroonland manifest (3:1:3Q9M-C95S-Z3N3-K), matching Certification No. 14-34307 on Anton's signed May 18, 1938 Virginia, MN Declaration of Intention (#12094). 'Libau' on his 1917 WWI card renders Laibach (Ljubljana); 'Gola, Yugoslavia' and 'Golje/Golpe' render Golo, Ig, Slovenia (NOT Gola, Croatia). Parents remain open (1863–1964 Golo baptism book is privacy-withheld online; Nadškofijski arhiv Ljubljana holds it).",
   },
   {
     id: "wanda-deleski-rutar",

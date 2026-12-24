@@ -22,6 +22,18 @@ const fullPage = (id: string) => BLOBS[`fullpage:${id}`]?.url;
 
 const ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
   // === Naturalization & Ship manifests ===
+  "art-doc-anthony-rutar-kroonland-1907": {
+    highlights: [
+      {
+        x: 2,
+        y: 28,
+        w: 96,
+        h: 5.5,
+        label:
+          "Line 2 [INS stamp 14-34307 4/7-38 505]: Anton Ruter (18, Slovenian, Golje [Golo]) → Eveleth, MN",
+      },
+    ],
+  },
   "art-doc-anthony-rutar-declaration-1938": {
     highlights: [
       {

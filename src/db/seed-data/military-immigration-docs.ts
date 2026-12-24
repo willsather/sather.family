@@ -5,6 +5,26 @@ const fsImg = (ark: string) =>
 
 export const MILITARY_IMMIGRATION_ARTIFACTS: SeedArtifact[] = [
   {
+    id: "art-doc-anthony-rutar-kroonland-1907",
+    title:
+      "Anton Rutar — 1907 S.S. Kroonland arrival manifest (Golo, Slovenia → Eveleth)",
+    description:
+      "Original Ellis Island arrival sheet (List 38, Sheet 43, Line 2) bearing the exact handwritten INS verification stamp '14-34307 4/7-38 505' linking directly to Anton Rutar's 1938 Virginia, MN Declaration of Intention.",
+    artifactType: "ship_manifest",
+    mimeType: "image/jpeg",
+    year: 1907,
+    dateText: "March 5, 1907 (sailed Antwerp Feb 23)",
+    place: "Ellis Island, New York, United States",
+    repository:
+      "New York Passenger Arrival Lists, S.S. Kroonland, List 38, Sheet 43, Line 2 / FamilySearch",
+    transcription:
+      "Line 2 [stamp above: 14-34307 4/7-38 505]: Anton Ruter | 18 | M | S | lab | Read/Write: Yes/Yes | Nationality: Austria | Race: Slovenian | Last residence: Golje [Golo] | Destination: Eveleth, Minn. | Paid by self | $10 | Joining: acquaintance Franc Hoblaj [Šteblaj], Eveleth Minn B 528 | Height 5'5\", Lt complexion, Bl. hair, Br. eyes | Birthplace: [ditto Golpe = Golo]. Line 1 neighbor: Franz Komla from Škrilje (same parish, Župnija Golo).",
+    analysis:
+      "Established origin in Golo (Občina Ig, ~12 km south of Ljubljana, Slovenia), NOT Gola, Croatia. Confirmed by four converging proofs: Slovenian race, Line 1 neighbor from Škrilje (constituent village of Župnija Golo), Eveleth contact Šteblaj (core Golo surname), and 1917 draft card 'Libau' (= Laibach/Ljubljana).",
+    sourceUrl: "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95S-Z3N3-K",
+    personIds: ["anthony-rutar"],
+  },
+  {
     id: "art-doc-anthony-rutar-declaration-1938",
     title:
       "Anton Rutar — 1938 Declaration of Intention & Portrait (Virginia, MN #12094)",

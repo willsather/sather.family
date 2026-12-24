@@ -107,8 +107,11 @@ describe("canonical seed dataset integrity", () => {
 
   it("does not restore rejected dates or places to the archive", () => {
     expect(
+      SEED_PEOPLE.find((p) => p.id === "anthony-rutar")?.birthCountry,
+    ).toBe("SI");
+    expect(
       SEED_PEOPLE.find((p) => p.id === "anthony-rutar")?.birthLat,
-    ).toBeFalsy();
+    ).toBeCloseTo(45.9206, 3);
     expect(
       SEED_PEOPLE.find((p) => p.id === "fs-catherine-fortune-lwfv-l2c")
         ?.deathYear,
