@@ -69,6 +69,10 @@ import {
 } from "./press-clippings";
 import { PARENT_CHILD, UNIONS } from "./relations";
 import {
+  REVWAR_SPARKS_ARTIFACTS,
+  REVWAR_SPARKS_SOURCES,
+} from "./revwar-sparks-docs";
+import {
   SLOVENIA_RUTAR_ARTIFACTS,
   SLOVENIA_RUTAR_PARENT_CHILD,
   SLOVENIA_RUTAR_PEOPLE,
@@ -237,6 +241,7 @@ export const SEED_ARTIFACTS = [
   ...MODERN_VITAL_ARTIFACTS,
   ...PRESS_CLIPPING_ARTIFACTS,
   ...SLOVENIA_RUTAR_ARTIFACTS,
+  ...REVWAR_SPARKS_ARTIFACTS,
 ].map(withBlobMedia);
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -254,4 +259,5 @@ export const SEED_SOURCES = [
   ...MODERN_VITAL_SOURCES,
   ...PRESS_CLIPPING_SOURCES,
   ...SLOVENIA_RUTAR_SOURCES,
+  ...REVWAR_SPARKS_SOURCES,
 ];

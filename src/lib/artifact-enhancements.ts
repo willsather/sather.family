@@ -222,6 +222,119 @@ const ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
       },
     ],
   },
+  "art-revwar-pa-tax-1773": {
+    highlights: [
+      {
+        x: 18,
+        y: 20,
+        w: 68,
+        h: 3,
+        label:
+          "Richard Sparks (Sr.) — 4s 0d, Rostraver Twp, 1773 (while Richard Jr. was still a Shawnee captive)",
+      },
+    ],
+  },
+  "art-revwar-pa-rangers-1778-1783": {
+    fullPageUrl: fullPage("art-revwar-pa-rangers-1778-1783"),
+    clipLabel: "Roll 1 (p. 224)",
+    fullPageLabel: "Roll 2 (p. 322)",
+    highlights: [
+      {
+        x: 18,
+        y: 68.5,
+        w: 30,
+        h: 4.5,
+        label:
+          "Capt. Thomas Moore's Rangers (1778–1783): Benj. Sparks & Richard Sparks",
+      },
+    ],
+    fullPageHighlights: [
+      {
+        x: 56,
+        y: 45,
+        w: 30,
+        h: 4.5,
+        label:
+          "2nd Roll, Capt. Thomas Moore's Co.: Benj. Sparks & Rich'd Sparks",
+      },
+    ],
+  },
+  "art-revwar-pa-tax-1783": {
+    highlights: [
+      {
+        x: 14,
+        y: 61,
+        w: 72,
+        h: 6.5,
+        label:
+          "Three consecutive lines: Benj'n (200 ac.), Richard (170 ac.) & Walter Sparks (150 ac.)",
+      },
+    ],
+  },
+  "art-revwar-pa-tax-1786": {
+    fullPageUrl: fullPage("art-revwar-pa-tax-1786"),
+    clipLabel: "1786 Tax (p. 481)",
+    fullPageLabel: "1791 Tax (p. 663)",
+    highlights: [
+      {
+        x: 15,
+        y: 26.5,
+        w: 71,
+        h: 4,
+        label:
+          "Sparks, Benj'n (3s 4d) & Sparks, Rich'd (4s 0d) — Walter already gone to Kentucky",
+      },
+    ],
+    fullPageHighlights: [
+      {
+        x: 14,
+        y: 48.5,
+        w: 72,
+        h: 3.5,
+        label:
+          "1791 Elizabeth Twp, Allegheny Co.: Sparks, Richard (9s 1d) & Benjamin (4s 2d)",
+      },
+    ],
+  },
+  "art-revwar-heitman-col-richard-sparks": {
+    highlights: [
+      {
+        x: 8,
+        y: 62.5,
+        w: 42,
+        h: 8,
+        label:
+          "Sparks, Richard. Pa. — Capt. 1791/92 → Maj. 1806 → Lt. Col. 1807 → Col. 2nd Inf. 1812 [d. July 1, 1815]",
+      },
+    ],
+  },
+  "art-revwar-waynes-legion-1792": {
+    highlights: [
+      {
+        x: 12,
+        y: 12,
+        w: 78,
+        h: 9.5,
+        label:
+          "Gen. Anthony Wayne's Sept 4, 1792 Orders: Capt. Richard Sparks, 3rd Sublegion Riflemen (yellow plumes)",
+      },
+    ],
+  },
+  "art-revwar-ky-randolph-grant-1788": {
+    fullPageUrl: fullPage("art-revwar-ky-randolph-grant-1788"),
+    clipLabel: "Grant p. 1 (p. 367)",
+    fullPageLabel: "Grant p. 2 (Randolph sig.)",
+    highlights: [
+      {
+        x: 16,
+        y: 6,
+        w: 76,
+        h: 16,
+        label:
+          "Gov. Edmund Randolph of Virginia — 100-acre Beargrass Creek grant to Daniel Sparks (May 23, 1788)",
+      },
+    ],
+  },
   "art-mil-bateman-sparks-1901-roster": {
     highlights: [
       {
