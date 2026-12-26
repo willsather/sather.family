@@ -4,6 +4,9 @@ import { z } from "zod";
 
 import { getDb, hasDatabaseConfig } from "@/db";
 import { people } from "@/db/schema";
+import type { FactVerificationMap } from "@/lib/types";
+
+const factStatusEnum = z.enum(["confirmed", "likely", "needs_check"]);
 
 const patchPersonSchema = z.object({
   firstName: z.string().min(1).max(120).optional(),
@@ -25,6 +28,14 @@ const patchPersonSchema = z.object({
   story: z.string().max(10000).optional().nullable(),
   notes: z.string().max(10000).optional().nullable(),
   confidence: z.enum(["verified", "probable", "needs_confirmation"]).optional(),
+  factVerifications: z
+    .object({
+      name: factStatusEnum.optional(),
+      birth: factStatusEnum.optional(),
+      death: factStatusEnum.optional(),
+      occupation: factStatusEnum.optional(),
+    })
+    .optional(),
 });
 
 export async function PATCH(
@@ -53,9 +64,35 @@ export async function PATCH(
     }
 
     const db = getDb();
+    const { factVerifications: incomingFacts, ...rest } = parsed.data;
+
+    let mergedFacts: FactVerificationMap | undefined;
+    if (incomingFacts) {
+      const [existing] = await db
+        .select({ factVerifications: people.factVerifications })
+        .from(people)
+        .where(eq(people.id, id));
+      if (!existing) {
+        return NextResponse.json(
+          { error: "Person not found" },
+          { status: 404 },
+        );
+      }
+      mergedFacts = {
+        ...(existing.factVerifications ?? {}),
+        ...incomingFacts,
+      };
+    }
+
     const [updated] = await db
       .update(people)
-      .set({ ...parsed.data, updatedAt: new Date() })
+      .set({
+        ...rest,
+        ...(mergedFacts !== undefined
+          ? { factVerifications: mergedFacts }
+          : {}),
+        updatedAt: new Date(),
+      })
       .where(eq(people.id, id))
       .returning();
 

@@ -414,7 +414,7 @@ describe("unified fact-by-fact verification", () => {
     expect(summary.needsAttention.length).toBeGreaterThan(0);
   });
 
-  it("marks thoroughly documented Christian Sather's core facts as confirmed", async () => {
+  it("marks thoroughly documented Christian Sather's core vital facts as confirmed while surfacing unconfirmed links honestly", async () => {
     const archive = await getFamilyArchive();
     const index = buildArchiveIndex(archive);
     const christian = index.byId.get("christian-johannesen-aastad-sather");
@@ -422,7 +422,9 @@ describe("unified fact-by-fact verification", () => {
     if (!christian) return;
 
     const summary = computePersonVerification(archive, index, christian);
-    expect(summary.overall).toBe("confirmed");
+    expect(summary.items.find((i) => i.id === "identity")?.status).toBe(
+      "confirmed",
+    );
     expect(summary.items.find((i) => i.id === "birth")?.status).toBe(
       "confirmed",
     );
@@ -432,6 +434,33 @@ describe("unified fact-by-fact verification", () => {
     expect(summary.items.find((i) => i.id === "evidence")?.status).toBe(
       "confirmed",
     );
+    expect(summary.confirmedFacts).toBeGreaterThanOrEqual(3);
+    expect(summary.progressLabel).toContain("facts confirmed");
+  });
+
+  it("honors persisted per-fact overrides independently of coarse person confidence", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+    const goldie = index.byId.get("fs-goldie-pearl-gill-kz91-n2m");
+    expect(goldie).toBeDefined();
+    if (!goldie) return;
+
+    const patched = {
+      ...goldie,
+      factVerifications: {
+        birth: "confirmed" as const,
+        death: "needs_check" as const,
+      },
+    };
+    const summary = computePersonVerification(archive, index, patched);
+    expect(summary.items.find((i) => i.id === "birth")?.status).toBe(
+      "confirmed",
+    );
+    expect(summary.items.find((i) => i.id === "death")?.status).toBe(
+      "needs_check",
+    );
+    expect(summary.overall).toBe("needs_check");
+    expect(summary.progressLabel).toContain("Needs check");
   });
 });
 

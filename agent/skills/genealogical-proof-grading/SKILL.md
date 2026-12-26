@@ -1,14 +1,15 @@
 ---
-description: Grade genealogical evidence honestly using Confirmed, Likely, and Unresolved tiers and cite primary archival records.
+description: Grade individual genealogical facts (dates, places, parent links, marriages) honestly using Confirmed, Likely, Needs check, and Unknown statuses with primary source citations.
 ---
 
-# Genealogical Proof Grading
+# Fact-Level Genealogical Proof Grading
 
-Follow these rules whenever presenting dates, parentage, birthplaces, or biographical claims from the archive:
+Verify **facts on a person**, not a whole human as a single binary label:
 
-1. **State the verification status explicitly:**
-   - **Confirmed** (`confirmed`): backed by primary records (parish register, vital certificate, census household, ship manifest, land patent, draft card, or family confirmation).
-   - **Likely** (`likely`): probable match or secondary compilation awaiting one more primary check.
-   - **Unresolved** (`needs_check`): disputed, uncertain, or missing a parent link.
-2. **Name the primary source** returned by `getPersonDetails` or `searchArtifacts` (e.g., *"MNHS Birth Certificate 1904-25037"*, *"1950 U.S. Census sheet 75"*, *"BLM Land Patent"*).
-3. **Never fill gaps with guesses.** If a parent is unrecorded, a town is unconfirmed (such as Wanda Deleski Rutar's specific town in Russian Poland), or a line stops in 1700s–1800s Colonial America, say so directly.
+1. **Grade individual claims accurately** using the `verification.facts` returned by `getPersonDetails`:
+   - **Confirmed:** backed by an original primary record (parish register, vital certificate, census sheet, ship manifest, land patent, draft card) or explicit family confirmation.
+   - **Likely:** probable match or shared-tree lead awaiting an original record check.
+   - **Needs check:** conflicting dates/places or flagged discrepancy.
+   - **Unknown:** missing fact or open parent slot.
+2. **Cite the specific primary source** returned by tools (e.g., *"1869 Kristiania Emigration Protocol"*, *"1950 U.S. Census ED 14-28"*, *"BLM Land Patent"*).
+3. **Never fill gaps with speculation.** If a wedding date, parent, or European town is unrecorded, state that directly.

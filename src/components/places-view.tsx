@@ -5,6 +5,7 @@ import "leaflet/dist/leaflet.css";
 import type L from "leaflet";
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import { COUNTRY_CENTROIDS as COUNTRY_META } from "@/lib/countries";
 import {
   buildPlacesAndRoutes,
   formatDisplayName,
@@ -46,22 +47,6 @@ const REGION_VIEWS: Record<
   minnesota: { label: "Minnesota", center: [46.3, -94.6], zoom: 6 },
   norway: { label: "Norway", center: [60.8, 9.6], zoom: 6 },
   europe: { label: "Europe", center: [51.2, 8.5], zoom: 4 },
-};
-
-const COUNTRY_META: Record<
-  string,
-  { label: string; short: string; lat: number; lng: number }
-> = {
-  US: { label: "United States", short: "USA", lat: 41.2, lng: -94.5 },
-  NO: { label: "Norway", short: "Norway", lat: 60.9, lng: 10.1 },
-  NL: { label: "Netherlands", short: "Netherlands", lat: 52.8, lng: 5.7 },
-  IT: { label: "Italy", short: "Italy", lat: 44.3, lng: 10.4 },
-  DE: { label: "Germany", short: "Germany", lat: 52.6, lng: 8.6 },
-  GB: { label: "England", short: "England", lat: 51.3, lng: 0.7 },
-  SI: { label: "Slovenia", short: "Slovenia", lat: 45.95, lng: 14.55 },
-  PL: { label: "Poland", short: "Poland", lat: 52.2, lng: 19.4 },
-  HR: { label: "Croatia", short: "Croatia", lat: 45.8, lng: 16.0 },
-  CA: { label: "Canada", short: "Canada", lat: 45.5, lng: -75.7 },
 };
 
 const US_STATES: ReadonlyArray<readonly [string, string]> = [

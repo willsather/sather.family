@@ -8,6 +8,13 @@
       "when": 1797958962630,
       "tag": "0000_big_quasimodo",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798303901413,
+      "tag": "0001_careful_george_stacy",
+      "breakpoints": true
     }
   ]
 }

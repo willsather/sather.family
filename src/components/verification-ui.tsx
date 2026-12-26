@@ -4,8 +4,8 @@ import { Check, ChevronRight } from "lucide-react";
 import { useState } from "react";
 
 import {
+  type FactConfirmAction,
   type FactStatus,
-  type LinkConfirmAction,
   type PersonVerificationSummary,
   STATUS_META,
 } from "@/lib/verification";
@@ -52,7 +52,7 @@ export function VerificationBadge({
   const meta = STATUS_META[status];
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-medium text-[11px] ${meta.pillClass}`}
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-medium text-[11px] tabular-nums ${meta.pillClass}`}
     >
       <VerificationDot status={status} size="xs" />
       <span>{label ?? meta.label}</span>
@@ -60,18 +60,31 @@ export function VerificationBadge({
   );
 }
 
+/**
+ * Honest fact-based rollup badge ("5/6 facts confirmed") instead of stamping a whole human "Verified".
+ */
+export function FactProgressBadge({
+  summary,
+}: {
+  summary: PersonVerificationSummary;
+}) {
+  return (
+    <VerificationBadge status={summary.overall} label={summary.progressLabel} />
+  );
+}
+
 export function VerificationBreakdown({
   summary,
   defaultOpen,
   onSelectPerson,
-  onConfirmLink,
+  onConfirmFact,
   compact = false,
   alwaysExpanded = false,
 }: {
   summary: PersonVerificationSummary;
   defaultOpen?: boolean;
   onSelectPerson?: (personId: string) => void;
-  onConfirmLink?: (action: LinkConfirmAction) => Promise<void>;
+  onConfirmFact?: (action: FactConfirmAction) => Promise<void>;
   compact?: boolean;
   alwaysExpanded?: boolean;
 }) {
@@ -106,7 +119,7 @@ export function VerificationBreakdown({
           <div className="font-medium text-ink text-xs">
             {summary.needsAttention.length === 0
               ? "All facts confirmed"
-              : "Verification details"}
+              : "Fact verification"}
           </div>
           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-ink-muted tabular-nums">
             {countParts.map((part) => (
@@ -130,7 +143,7 @@ export function VerificationBreakdown({
             <span className="font-medium text-ink text-xs">
               {summary.needsAttention.length === 0
                 ? "All facts confirmed"
-                : "Verification details"}
+                : "Fact verification"}
             </span>
             <span className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-ink-muted tabular-nums">
               {countParts.map((part) => (
@@ -158,8 +171,8 @@ export function VerificationBreakdown({
             const localConfirmed = Boolean(confirmedIds[item.id]);
             const status = localConfirmed ? "confirmed" : item.status;
             const meta = STATUS_META[status];
-            const canConfirmLink =
-              Boolean(item.linkAction && onConfirmLink) && !localConfirmed;
+            const canConfirm =
+              Boolean(item.confirmAction && onConfirmFact) && !localConfirmed;
 
             return (
               <div
@@ -195,15 +208,15 @@ export function VerificationBreakdown({
                   </div>
                 </div>
 
-                {canConfirmLink ? (
+                {canConfirm ? (
                   <button
                     type="button"
                     disabled={busyId === item.id}
                     onClick={async () => {
-                      if (!item.linkAction || !onConfirmLink) return;
+                      if (!item.confirmAction || !onConfirmFact) return;
                       setBusyId(item.id);
                       try {
-                        await onConfirmLink(item.linkAction);
+                        await onConfirmFact(item.confirmAction);
                         setConfirmedIds((prev) => ({
                           ...prev,
                           [item.id]: true,

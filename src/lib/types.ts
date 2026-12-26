@@ -1,3 +1,9 @@
+export type PersonFactKey = "name" | "birth" | "death" | "occupation";
+export type PersistedFactStatus = "confirmed" | "likely" | "needs_check";
+export type FactVerificationMap = Partial<
+  Record<PersonFactKey, PersistedFactStatus>
+>;
+
 export interface Person {
   id: string;
   firstName: string;
@@ -33,6 +39,7 @@ export interface Person {
   story: string | null;
   notes: string | null;
   confidence: string;
+  factVerifications: FactVerificationMap;
   familySide: string;
 }
 

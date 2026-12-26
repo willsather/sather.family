@@ -3,12 +3,15 @@ import {
   doublePrecision,
   index,
   integer,
+  jsonb,
   pgTable,
   serial,
   text,
   timestamp,
   uniqueIndex,
 } from "drizzle-orm/pg-core";
+
+import type { FactVerificationMap } from "@/lib/types";
 
 export const people = pgTable(
   "people",
@@ -51,6 +54,10 @@ export const people = pgTable(
     story: text("story"),
     notes: text("notes"),
     confidence: text("confidence").notNull().default("verified"),
+    factVerifications: jsonb("fact_verifications")
+      .$type<FactVerificationMap>()
+      .notNull()
+      .default({}),
     familySide: text("family_side").notNull().default("sather"),
 
     createdAt: timestamp("created_at", { withTimezone: true })

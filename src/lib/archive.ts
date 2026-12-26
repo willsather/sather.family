@@ -58,6 +58,7 @@ function buildSeedArchive(): FamilyArchive {
     story: p.story ?? null,
     notes: p.notes ?? null,
     confidence: p.confidence ?? "verified",
+    factVerifications: p.factVerifications ?? {},
     familySide: p.familySide ?? "sather",
   }));
 
@@ -206,6 +207,7 @@ async function queryArchiveFromDb(): Promise<FamilyArchive | null> {
       story: p.story,
       notes: p.notes,
       confidence: p.confidence,
+      factVerifications: p.factVerifications ?? {},
       familySide: p.familySide,
     })),
     parentChild: relRows.map((r) => ({
@@ -299,11 +301,11 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
     await ensureMigratedAndSeeded();
     return (await queryArchiveFromDb()) ?? buildSeedArchive();
   } catch (err) {
-    // fresh vercel postgres environments need drizzle migrations applied on first hit
+    // fresh vercel postgres environments or pending schema migrations (42P01 missing table, 42703 missing column)
     const pgCode =
       (err as { code?: string; cause?: { code?: string } })?.cause?.code ??
       (err as { code?: string })?.code;
-    if (pgCode === "42P01") {
+    if (pgCode === "42P01" || pgCode === "42703") {
       try {
         await ensureMigratedAndSeeded();
         return (await queryArchiveFromDb()) ?? buildSeedArchive();

@@ -30,13 +30,14 @@ import {
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 import {
   computePersonVerification,
+  type FactConfirmAction,
   type FactStatus,
-  type LinkConfirmAction,
+  submitFactConfirmation,
 } from "@/lib/verification";
 
 import { CountryFlag, inferCountryCode } from "./country-flag";
 import {
-  VerificationBadge,
+  FactProgressBadge,
   VerificationBreakdown,
   VerificationDot,
 } from "./verification-ui";
@@ -91,9 +92,6 @@ export function PersonDrawer({
   const [editOccupation, setEditOccupation] = useState("");
   const [editStory, setEditStory] = useState("");
   const [editNotes, setEditNotes] = useState("");
-  const [editConfidence, setEditConfidence] = useState<
-    "verified" | "probable" | "needs_confirmation"
-  >("verified");
 
   // add life event fields
   const [evType, setEvType] = useState("milestone");
@@ -240,10 +238,6 @@ export function PersonDrawer({
     setEditOccupation(person.occupation ?? "");
     setEditStory(person.story ?? "");
     setEditNotes(person.notes ?? "");
-    setEditConfidence(
-      (person.confidence as "verified" | "probable" | "needs_confirmation") ??
-        "verified",
-    );
     setErrorMsg(null);
     setIsEditing(true);
   };
@@ -269,7 +263,6 @@ export function PersonDrawer({
           occupation: editOccupation.trim() || null,
           story: editStory.trim() || null,
           notes: editNotes.trim() || null,
-          confidence: editConfidence,
         }),
       });
       const data = await res.json();
@@ -309,26 +302,14 @@ export function PersonDrawer({
     }
   };
 
-  const handleConfirmLink = async (action: LinkConfirmAction) => {
+  const handleConfirmFact = async (action: FactConfirmAction) => {
     setErrorMsg(null);
-    try {
-      const res = await fetch("/api/relations", {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...action, confidence: "verified" }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        setErrorMsg(
-          (data as { error?: string }).error ??
-            "Unable to confirm relationship",
-        );
-        return;
-      }
-      await onRefreshArchive();
-    } catch {
-      setErrorMsg("Network error confirming relationship");
+    const res = await submitFactConfirmation(action);
+    if (!res.ok) {
+      setErrorMsg(res.error ?? "Unable to save fact confirmation");
+      return;
     }
+    await onRefreshArchive();
   };
 
   const startEditingUnion = (
@@ -457,11 +438,11 @@ export function PersonDrawer({
         {/* mobile drag indicator */}
         <div className="mx-auto mt-2.5 h-1 w-10 shrink-0 rounded-full bg-ink/15 sm:hidden" />
 
-        {/* top header: unified verification badge + close button */}
+        {/* top header: honest fact-level progress badge + close button */}
         <div className="flex shrink-0 items-center justify-end gap-2 px-5 pt-3 sm:pt-4">
           {verification && (
             <div className="mr-auto">
-              <VerificationBadge status={verification.overall} />
+              <FactProgressBadge summary={verification} />
             </div>
           )}
           <button
@@ -671,35 +652,6 @@ export function PersonDrawer({
               />
               <div>
                 <label
-                  htmlFor="edit-confidence"
-                  className="mb-1 block font-medium text-[11px] text-ink-muted"
-                >
-                  Verification status
-                </label>
-                <select
-                  id="edit-confidence"
-                  value={editConfidence}
-                  onChange={(e) =>
-                    setEditConfidence(
-                      e.target.value as
-                        | "verified"
-                        | "probable"
-                        | "needs_confirmation",
-                    )
-                  }
-                  className="w-full rounded-xl border border-ink/12 bg-parchment-100 px-3 py-2 text-ink text-xs outline-none focus:border-ink"
-                >
-                  <option value="verified">Verified</option>
-                  <option value="probable">
-                    Probable — needs confirmation
-                  </option>
-                  <option value="needs_confirmation">
-                    Needs research / confirmation
-                  </option>
-                </select>
-              </div>
-              <div>
-                <label
                   htmlFor="edit-story"
                   className="mb-1 block font-medium text-[11px] text-ink-muted"
                 >
@@ -836,7 +788,7 @@ export function PersonDrawer({
                       key={person.id}
                       summary={verification}
                       onSelectPerson={onSelectPerson}
-                      onConfirmLink={handleConfirmLink}
+                      onConfirmFact={handleConfirmFact}
                     />
                   )}
 
@@ -1387,10 +1339,10 @@ export function PersonDrawer({
                 <div className="mt-5 space-y-4">
                   <div className="flex items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-4">
                     <div className="font-medium text-ink-muted text-xs">
-                      Verification status
+                      Fact verification
                     </div>
                     {verification && (
-                      <VerificationBadge status={verification.overall} />
+                      <FactProgressBadge summary={verification} />
                     )}
                   </div>
                   {person.notes ? (

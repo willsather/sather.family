@@ -1,6 +1,7 @@
 import { defineTool } from "eve/tools";
 
 import { computeHeritageBreakdown } from "../../src/lib/heritage";
+import { computePersonVerification } from "../../src/lib/verification";
 import {
   loadArchive,
   resolvePerson,
@@ -101,6 +102,8 @@ export default defineTool({
           }))
         : null;
 
+    const verification = computePersonVerification(archive, index, person);
+
     return {
       found: true as const,
       cardType: "person_detail" as const,
@@ -111,6 +114,17 @@ export default defineTool({
       burialPlace: person.burialPlace,
       story: person.story,
       notes: person.notes,
+      verification: {
+        progressLabel: verification.progressLabel,
+        confirmedFacts: verification.confirmedFacts,
+        totalFacts: verification.totalFacts,
+        facts: verification.items.map((i) => ({
+          label: i.label,
+          value: i.value,
+          status: i.status,
+          reason: i.reason,
+        })),
+      },
       parents,
       spouses,
       children,

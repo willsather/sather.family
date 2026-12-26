@@ -4,11 +4,23 @@ import {
   getVerificationTier,
   type VerificationTier,
 } from "./genealogy";
-import type { Artifact, FamilyArchive, Person } from "./types";
+import type {
+  Artifact,
+  FamilyArchive,
+  PersistedFactStatus,
+  Person,
+  PersonFactKey,
+} from "./types";
 
 export type FactStatus = VerificationTier | "unknown";
 
-export type LinkConfirmAction =
+export type FactConfirmAction =
+  | {
+      type: "person_fact";
+      personId: string;
+      factKey: PersonFactKey;
+      status?: PersistedFactStatus;
+    }
   | { type: "parent_child"; parentId: string; childId: string }
   | { type: "union"; unionId: string };
 
@@ -27,11 +39,14 @@ export interface VerificationFactItem {
   status: FactStatus;
   reason: string;
   relatedPersonId?: string;
-  linkAction?: LinkConfirmAction;
+  confirmAction?: FactConfirmAction;
 }
 
 export interface PersonVerificationSummary {
   overall: VerificationTier;
+  confirmedFacts: number;
+  totalFacts: number;
+  progressLabel: string;
   counts: Record<FactStatus, number>;
   items: VerificationFactItem[];
   needsAttention: VerificationFactItem[];
@@ -96,7 +111,8 @@ export function computePersonVerification(
 ): PersonVerificationSummary {
   const notes = person.notes ?? "";
   const lowerNotes = notes.toLowerCase();
-  const overall = getVerificationTier(person);
+  const baseTier = getVerificationTier(person);
+  const overrides = person.factVerifications ?? {};
   const familyConfirmed = notes.includes("[Family confirmed]");
   const familyDisputed = notes.includes("[Family disputed]");
 
@@ -122,23 +138,31 @@ export function computePersonVerification(
   const hasNameGap = Boolean(
     person.middleName && /^[A-Z]\.?$/.test(person.middleName.trim()),
   );
-  let nameStatus: FactStatus = overall;
+  let nameStatus: FactStatus = baseTier;
   let nameReason =
-    overall === "confirmed"
+    baseTier === "confirmed"
       ? familyConfirmed
         ? "Confirmed by family"
         : verifiedSources.length > 0
           ? "Consistent across primary records"
           : "Verified in archive"
-      : overall === "needs_check"
+      : baseTier === "needs_check"
         ? "Flagged for name or identity check"
         : "From shared tree — confirm full name & spelling";
 
-  if (familyDisputed) {
+  if (overrides.name) {
+    nameStatus = overrides.name;
+    nameReason =
+      overrides.name === "confirmed"
+        ? "Confirmed by family"
+        : overrides.name === "needs_check"
+          ? "Flagged for name check"
+          : "Marked likely";
+  } else if (familyDisputed) {
     nameStatus = "needs_check";
     nameReason = "Flagged in Quick Family Check";
   } else if (!familyConfirmed && (nameFlagged || hasNameGap)) {
-    nameStatus = overall === "needs_check" ? "needs_check" : "likely";
+    nameStatus = baseTier === "needs_check" ? "needs_check" : "likely";
     nameReason = hasNameGap
       ? `Middle initial "${person.middleName}" — confirm full middle name`
       : "Check name/maiden-name note";
@@ -162,6 +186,10 @@ export function computePersonVerification(
     value: nameParts,
     status: nameStatus,
     reason: nameReason,
+    confirmAction:
+      nameStatus !== "confirmed"
+        ? { type: "person_fact", personId: person.id, factKey: "name" }
+        : undefined,
   });
 
   // 2. Birth date & place
@@ -189,7 +217,15 @@ export function computePersonVerification(
 
   let birthStatus: FactStatus;
   let birthReason: string;
-  if (!hasBirthDate && !hasBirthPlace) {
+  if (overrides.birth) {
+    birthStatus = overrides.birth;
+    birthReason =
+      overrides.birth === "confirmed"
+        ? "Birth details confirmed"
+        : overrides.birth === "needs_check"
+          ? "Birth details flagged for check"
+          : "Marked likely";
+  } else if (!hasBirthDate && !hasBirthPlace) {
     birthStatus = "unknown";
     birthReason = "Birth date & place not recorded";
   } else if (birthConflict && !familyConfirmed) {
@@ -202,17 +238,18 @@ export function computePersonVerification(
     birthStatus = "likely";
     birthReason = "Approximate birth date";
   } else if (
-    overall === "confirmed" ||
+    baseTier === "confirmed" ||
     familyConfirmed ||
+    birthConfirmedInNotes ||
     hasArtifactType(linkedArtifacts, ["birth_record"])
   ) {
     birthStatus = "confirmed";
     birthReason = hasArtifactType(linkedArtifacts, ["birth_record"])
       ? "Verified by birth/baptism record"
-      : hasBirthEvidence
-        ? "Supported by primary records"
-        : familyConfirmed
-          ? "Confirmed by family"
+      : birthConfirmedInNotes || familyConfirmed
+        ? "Confirmed by family"
+        : hasBirthEvidence
+          ? "Supported by primary records"
           : "Verified in archive";
   } else {
     birthStatus = "likely";
@@ -235,6 +272,10 @@ export function computePersonVerification(
         .join(" · ") || "Not recorded",
     status: birthStatus,
     reason: birthReason,
+    confirmAction:
+      birthStatus !== "confirmed" && (hasBirthDate || hasBirthPlace)
+        ? { type: "person_fact", personId: person.id, factKey: "birth" }
+        : undefined,
   });
 
   // 3. Death & Burial (deceased only)
@@ -253,7 +294,15 @@ export function computePersonVerification(
 
     let deathStatus: FactStatus;
     let deathReason: string;
-    if (!hasDeathDate && !hasDeathPlace) {
+    if (overrides.death) {
+      deathStatus = overrides.death;
+      deathReason =
+        overrides.death === "confirmed"
+          ? "Death details confirmed"
+          : overrides.death === "needs_check"
+            ? "Death details flagged for check"
+            : "Marked likely";
+    } else if (!hasDeathDate && !hasDeathPlace) {
       deathStatus = "unknown";
       deathReason = "Death date & place not recorded";
     } else if (deathConflict && !familyConfirmed) {
@@ -265,7 +314,11 @@ export function computePersonVerification(
     } else if (person.deathDateApprox && !familyConfirmed) {
       deathStatus = "likely";
       deathReason = "Approximate death date";
-    } else if (overall === "confirmed" || familyConfirmed || hasDeathEvidence) {
+    } else if (
+      baseTier === "confirmed" ||
+      familyConfirmed ||
+      hasDeathEvidence
+    ) {
       deathStatus = "confirmed";
       deathReason = hasDeathEvidence
         ? "Supported by death/obituary/gravestone record"
@@ -291,6 +344,10 @@ export function computePersonVerification(
           .join(" · ") || "Not recorded",
       status: deathStatus,
       reason: deathReason,
+      confirmAction:
+        deathStatus !== "confirmed" && (hasDeathDate || hasDeathPlace)
+          ? { type: "person_fact", personId: person.id, factKey: "death" }
+          : undefined,
     });
   }
 
@@ -316,7 +373,7 @@ export function computePersonVerification(
             ? "Parent link flagged for review"
             : "Parent link probable — verify with birth/census record",
       relatedPersonId: father.id,
-      linkAction:
+      confirmAction:
         st !== "confirmed"
           ? { type: "parent_child", parentId: father.id, childId: person.id }
           : undefined,
@@ -348,7 +405,7 @@ export function computePersonVerification(
             ? "Parent link flagged for review"
             : "Parent link probable — verify with birth/census record",
       relatedPersonId: mother.id,
-      linkAction:
+      confirmAction:
         st !== "confirmed"
           ? { type: "parent_child", parentId: mother.id, childId: person.id }
           : undefined,
@@ -385,7 +442,11 @@ export function computePersonVerification(
     } else if (!hasMarriageDate) {
       st = "likely";
       reason = "Exact wedding date missing";
-    } else if (weddingFlagged && !familyConfirmed) {
+    } else if (
+      weddingFlagged &&
+      !familyConfirmed &&
+      unionTier !== "confirmed"
+    ) {
       st = "likely";
       reason = "Confirm exact wedding date & place";
     } else if (unionTier === "likely") {
@@ -409,14 +470,14 @@ export function computePersonVerification(
       status: st,
       reason,
       relatedPersonId: spouse.id,
-      linkAction:
+      confirmAction:
         unionTier !== "confirmed"
           ? { type: "union", unionId: union.id }
           : undefined,
     });
   }
 
-  // 6. Unverified child links (only surface children whose parent-child link is NOT confirmed yet)
+  // 6. Unverified child links
   const children = index.childrenOf.get(person.id) ?? [];
   for (const child of children) {
     const conf = index.parentChildConfidence.get(`${person.id}:${child.id}`);
@@ -433,7 +494,7 @@ export function computePersonVerification(
             ? "Parent-child link needs check"
             : "Parent-child link probable — verify with census/vital record",
         relatedPersonId: child.id,
-        linkAction: {
+        confirmAction: {
           type: "parent_child",
           parentId: person.id,
           childId: child.id,
@@ -480,7 +541,77 @@ export function computePersonVerification(
   };
   for (const item of items) counts[item.status] += 1;
 
+  // Honest fact-derived rollup (core facts = all items except the Records count itself)
+  const coreFacts = items.filter((i) => i.category !== "evidence");
+  const confirmedFacts = coreFacts.filter(
+    (i) => i.status === "confirmed",
+  ).length;
+  const totalFacts = coreFacts.length;
+
+  const overall: VerificationTier =
+    counts.needs_check > 0 || baseTier === "needs_check"
+      ? "needs_check"
+      : confirmedFacts === totalFacts && totalFacts > 0
+        ? "confirmed"
+        : baseTier === "confirmed" && counts.likely === 0
+          ? "confirmed"
+          : "likely";
+
+  const progressLabel =
+    counts.needs_check > 0
+      ? `Needs check · ${confirmedFacts}/${totalFacts} facts`
+      : confirmedFacts === totalFacts && totalFacts > 0
+        ? `${confirmedFacts}/${totalFacts} facts confirmed`
+        : `${confirmedFacts}/${totalFacts} facts confirmed`;
+
   const needsAttention = items.filter((i) => i.status !== "confirmed");
 
-  return { overall, counts, items, needsAttention };
+  return {
+    overall,
+    confirmedFacts,
+    totalFacts,
+    progressLabel,
+    counts,
+    items,
+    needsAttention,
+  };
+}
+
+/**
+ * Shared client helper to confirm an individual fact (either a person fact or a relationship link).
+ */
+export async function submitFactConfirmation(
+  action: FactConfirmAction,
+): Promise<{ ok: boolean; error?: string }> {
+  try {
+    if (action.type === "person_fact") {
+      const res = await fetch(`/api/people/${action.personId}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          factVerifications: {
+            [action.factKey]: action.status ?? "confirmed",
+          },
+        }),
+      });
+      if (!res.ok) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        return { ok: false, error: data.error ?? "Unable to save fact status" };
+      }
+      return { ok: true };
+    }
+
+    const res = await fetch("/api/relations", {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...action, confidence: "verified" }),
+    });
+    if (!res.ok) {
+      const data = (await res.json().catch(() => ({}))) as { error?: string };
+      return { ok: false, error: data.error ?? "Unable to save relationship" };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, error: "Network error saving confirmation" };
+  }
 }
