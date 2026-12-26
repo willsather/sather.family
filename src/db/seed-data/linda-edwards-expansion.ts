@@ -2382,9 +2382,165 @@ export const LINDA_ARTIFACTS: SeedArtifact[] = [
       "fs-dr-james-thomas-sanford-greenfield-klj2-f2g",
     ],
   },
+  {
+    id: "art-edwards-ssdi-1976",
+    title: "Social Security Death Master File — Edward Edwards (1904–1976)",
+    description:
+      "Federal Social Security Death Master File entry establishing legal first name 'Edward' for Edward Forrest Edwards: Ohio-issued SSN, born October 9, 1904, died May 1976, last residence Zip 26003 (Wheeling, West Virginia).",
+    artifactType: "death_record",
+    mimeType: "text/plain",
+    year: 1976,
+    dateText: "May 1976",
+    place: "Wheeling, Ohio County, West Virginia",
+    repository: "U.S. Social Security Administration Death Master File",
+    transcription:
+      "EDWARDS, EDWARD — SSN 302-09-XXXX (issued in Ohio) — Born: 9 October 1904 — Died: May 1976 — Last residence: West Virginia, Zip Code 26003 (Wheeling).",
+    analysis:
+      "Proves his legal first name was Edward (matching his grandfather Edward Carner Edwards, 1826–1902, and great-grandfather Edward Edwards, 1790–1827), while Dora Eugene Edwards's 1945 Ohio birth registration and 1978 Texas death certificate confirm he went by his middle name Forrest/Forest in everyday life.",
+    sourceUrl:
+      "https://sortedbyname.com/letter_e/edwards/edward_edwards_4.html",
+    personIds: ["fs-edward-forrest-edwards-lrjk-ynj"],
+  },
+  {
+    id: "art-edwards-john-nancy-gravestone",
+    title:
+      "John Edwards (1866–1952) & Nancy J. Hendershot (1871–1953) — Gravestone",
+    description:
+      "Original photograph of the shared granite headstone of John Edwards (1866–1952) and Nancy Jane Hendershot (1871–1953) at Rinard Mills Cemetery, Monroe County, Ohio (Find a Grave #129328697, whose family record lists their son 'Edward Forest Edwards, 1904–1976').",
+    artifactType: "gravestone",
+    blobUrl: blob("edwards-john-nancy-gravestone")?.url,
+    blobPathname: blob("edwards-john-nancy-gravestone")?.pathname,
+    mimeType: "image/jpeg",
+    year: 1953,
+    dateText: "1866–1952 / 1871–1953",
+    place: "Rinard Mills Cemetery, Washington Township, Monroe County, Ohio",
+    repository: "Rinard Mills Cemetery / Find a Grave (#129328697)",
+    transcription: "EDWARDS — JOHN 1866–1952 — NANCY J. 1871–1953",
+    analysis:
+      "Documents the parents of Edward Forrest Edwards (listed on Find a Grave #129328697 as 'Edward Forest Edwards, 1904–1976') at the Edwards family burial ground in Rinard Mills, just across the Washington/Monroe County border from Ludlow Township.",
+    sourceUrl: "https://www.findagrave.com/memorial/129328697/john-edwards",
+    personIds: [
+      "fs-edward-forrest-edwards-lrjk-ynj",
+      "fs-john-edwards-lrj2-sy5",
+      "fs-nancy-jane-hendershot-9z91-j71",
+    ],
+  },
+  {
+    id: "art-edwards-1950-ludlow-census",
+    title:
+      "1950 U.S. Census — John & Nancy J. Edwards Household (Ludlow Twp., OH)",
+    description:
+      "Original 1950 U.S. Federal Census sheet (Washington County, Ohio, Ludlow Township, ED 84-29, Sheet 4, State Route #26, Farm #20, enumerated May 23, 1950) showing Edward Forrest Edwards's parents John Edwards (age 83) and Nancy J. Edwards (age 78) with unmarried farmer son Cleotus C. (56).",
+    artifactType: "census",
+    blobUrl: blob("edwards-1950-ludlow-census")?.url,
+    blobPathname: blob("edwards-1950-ludlow-census")?.pathname,
+    mimeType: "image/jpeg",
+    year: 1950,
+    dateText: "May 23, 1950",
+    place: "Ludlow Township, Washington County, Ohio",
+    repository:
+      "National Archives and Records Administration (1950 Census IIIF)",
+    transcription:
+      "ED 84-29, Sheet 4, State Route #26, Dwelling 37, Farm #20: Line 27: Edwards, John (Head, W, M, 83, Mar, OH, U); Line 28: Nancy J. (Wife, W, F, 78, Mar, OH, U); Line 29: Cleotus C. (Son, W, M, 56, Nev, OH, WK 72 hrs, Farmer — Farm, O); Line 30: Henry, Norma J. (Niece, W, F, 23, Mar, OH).",
+    analysis:
+      "Original NARA 1950 census scan anchoring the Ludlow Township Edwards homestead on Ohio State Route 26 where Edward Forrest Edwards was born in October 1904.",
+    sourceUrl:
+      "https://1950census.archives.gov/search/?county=Washington&ed=84-29&state=OH",
+    personIds: [
+      "fs-john-edwards-lrj2-sy5",
+      "fs-nancy-jane-hendershot-9z91-j71",
+      "fs-edward-forrest-edwards-lrjk-ynj",
+    ],
+  },
+  {
+    id: "art-edwards-ec-gravestone",
+    title:
+      "Edward Carner Edwards (1826–1902) & Naomi McVay (1828–1907) — Gravestones",
+    description:
+      "Original photographs of the Edwards family obelisk (Find a Grave #94708114) and Naomi McVay Edwards's inscribed headstone (Find a Grave #94708141) at Rinard Mills Cemetery — the paternal grandfather for whom Edward Forrest Edwards was named two years after his 1902 death.",
+    artifactType: "gravestone",
+    blobUrl: blob("edwards-ec-obelisk-gravestone")?.url,
+    blobPathname: blob("edwards-ec-obelisk-gravestone")?.pathname,
+    mimeType: "image/jpeg",
+    year: 1907,
+    dateText: "1826–1902 / 1828–1907",
+    place: "Rinard Mills Cemetery, Washington Township, Monroe County, Ohio",
+    repository: "Rinard Mills Cemetery / Find a Grave (#94708114 & #94708141)",
+    transcription:
+      "Monument base: EDWARDS. Companion stone: NAOMI EDWARDS — DAU. OF JOHN & MARY MCVAY — BORN JAN. 5, 1828 — DIED MAY 22, 1907 — AGED 79 Y. 4 M. 17 D.",
+    analysis:
+      "Documents Edward Carner Edwards (1826–1902), whose June 1902 death preceded Edward Forrest Edwards's October 1904 birth by just over two years—explaining why John & Nancy Edwards gave their son the legal first name Edward.",
+    sourceUrl:
+      "https://www.findagrave.com/memorial/94708114/edward_carner-edwards",
+    personIds: [
+      "fs-edward-carner-edwards-974q-dc9",
+      "fs-naoma-mcvay-kdb2-z6w",
+      "fs-john-edwards-lrj2-sy5",
+      "fs-edward-forrest-edwards-lrjk-ynj",
+    ],
+  },
+  {
+    id: "art-edwards-preshia-gravestone",
+    title:
+      "Preshia Ridgeway ('Wife of Edward Edwards', 1797–1849) — Gravestone",
+    description:
+      "Original photograph of the carved marble obelisk at Rinard Mills Cemetery inscribed 'IN MEMORY OF PRESHIA RIDGEWAY, WIFE OF EDWARD EDWARDS & ISAAC FLINT, BORN JUNE 12, 1797, DIED AUG 13, 1849' — proving the multi-generational 'Edward Edwards' naming lineage.",
+    artifactType: "gravestone",
+    blobUrl: blob("edwards-preshia-gravestone")?.url,
+    blobPathname: blob("edwards-preshia-gravestone")?.pathname,
+    mimeType: "image/jpeg",
+    year: 1849,
+    dateText: "August 13, 1849",
+    place: "Rinard Mills Cemetery, Washington Township, Monroe County, Ohio",
+    repository: "Rinard Mills Cemetery / Find a Grave (#28029649)",
+    transcription:
+      "IN MEMORY OF PRESHIA RIDGEWAY — WIFE OF EDWARD EDWARDS & ISAAC FLINT — BORN JUNE 12 1797 — DIED AUG 13 1849 — AGED 52 Y. 2 M. 1 D.",
+    analysis:
+      "Physical gravestone evidence of the recurring 'Edward Edwards' name across three generations (Edward Edwards 1790–1827 → Edward Carner Edwards 1826–1902 → Edward Forrest Edwards 1904–1976).",
+    sourceUrl: "https://www.findagrave.com/memorial/28029649/preshia-edwards",
+    personIds: [
+      "fs-preshia-ridgeway-kncv-b5j",
+      "fs-edward-edwards-m8ms-z23",
+      "fs-edward-carner-edwards-974q-dc9",
+      "fs-edward-forrest-edwards-lrjk-ynj",
+    ],
+  },
 ];
 
 export const LINDA_SOURCES: SeedSource[] = [
+  {
+    id: "src-edwards-ssdi-1976",
+    personId: "fs-edward-forrest-edwards-lrjk-ynj",
+    artifactId: "art-edwards-ssdi-1976",
+    title:
+      "U.S. Social Security Death Master File — Edward Edwards (b. 9 Oct 1904, d. May 1976)",
+    repository: "U.S. Social Security Administration",
+    citation:
+      "EDWARDS, EDWARD — Ohio-issued SSN (302-09-XXXX), DOB 9 October 1904, death May 1976, last residence Zip 26003 (Wheeling, WV)",
+    url: "https://sortedbyname.com/letter_e/edwards/edward_edwards_4.html",
+  },
+  {
+    id: "src-edwards-rinard-mills-fg",
+    personId: "fs-edward-forrest-edwards-lrjk-ynj",
+    artifactId: "art-edwards-john-nancy-gravestone",
+    title:
+      "Rinard Mills Cemetery Memorials — John Edwards (1866–1952), Edward Carner Edwards (1826–1902) & Preshia Ridgeway (1797–1849)",
+    repository: "Find a Grave (Monroe County, Ohio)",
+    citation:
+      "Find a Grave #129328697 (John Edwards, listing son 'Edward Forest Edwards, 1904–1976'), #94708114 (Edward Carner Edwards), #94708141 (Naomi McVay Edwards), #28029649 (Preshia Ridgeway 'Wife of Edward Edwards')",
+    url: "https://www.findagrave.com/memorial/129328697/john-edwards",
+  },
+  {
+    id: "src-edwards-1950-ludlow-census",
+    personId: "fs-john-edwards-lrj2-sy5",
+    artifactId: "art-edwards-1950-ludlow-census",
+    title:
+      "1950 U.S. Federal Census — Ludlow Township, Washington County, Ohio (ED 84-29, Sheet 4)",
+    repository: "National Archives and Records Administration (NARA)",
+    citation:
+      "NARA 1950 Census, Ohio, Washington County, Ludlow Township, ED 84-29, Sheet 4, Lines 27–30 (John Edwards 83, Nancy J. 78, Cleotus C. 56)",
+    url: "https://1950census.archives.gov/search/?county=Washington&ed=84-29&state=OH",
+  },
   {
     id: "src-fs-linda-edwards-birth-1949",
     personId: "linda-ann-sparks",
