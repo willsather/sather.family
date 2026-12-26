@@ -2092,11 +2092,13 @@ export const LINDA_UNIONS: SeedUnion[] = [
     id: "union-linda-fs-edward-forrest--fs-goldie-pearl-gi",
     person1Id: "fs-edward-forrest-edwards-lrjk-ynj",
     person2Id: "fs-goldie-pearl-gill-kz91-n2m",
-    status: "married",
+    status: "unmarried",
     startYear: null,
     startDateText: null,
     startPlace: null,
     confidence: "verified",
+    notes:
+      "Never married (confirmed by Dora Eugene Edwards's May 18, 1945 Washington County, Ohio Delayed Birth Registration, Item 8: 'Mother married? No'); co-parents of Dora Eugene Edwards (b. June 26, 1927).",
   },
   {
     id: "union-linda-fs-ernest-neophus--fs-lena-greenfield",

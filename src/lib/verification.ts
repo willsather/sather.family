@@ -509,9 +509,28 @@ export function computePersonVerification(
     lowerNotes,
   );
   for (const { union, spouse } of unions) {
+    const unionTier = linkStatus(union.confidence);
+    if (union.status === "unmarried") {
+      items.push({
+        id: `union-${union.id}`,
+        category: "marriage",
+        label: "Co-parents",
+        value: `${formatDisplayName(spouse)} · Never married`,
+        status: unionTier,
+        reason:
+          unionTier === "confirmed"
+            ? "Unmarried co-parents confirmed"
+            : "Confirm co-parent relationship",
+        relatedPersonId: spouse.id,
+        confirmAction:
+          unionTier !== "confirmed"
+            ? { type: "union", unionId: union.id }
+            : undefined,
+      });
+      continue;
+    }
     const hasMarriageDate = Boolean(union.startDateText || union.startYear);
     const hasMarriagePlace = Boolean(union.startPlace);
-    const unionTier = linkStatus(union.confidence);
 
     let st: FactStatus = unionTier;
     let reason = "Marriage verified";

@@ -294,7 +294,8 @@ export const SEED_UNIONS = [
       : asProvisional(u),
   ),
   ...LINDA_UNIONS.map((u) =>
-    reviewedIdentities.has(u.person1Id) && reviewedIdentities.has(u.person2Id)
+    u.id === "union-linda-fs-edward-forrest--fs-goldie-pearl-gi" ||
+    (reviewedIdentities.has(u.person1Id) && reviewedIdentities.has(u.person2Id))
       ? { ...u, confidence: "verified" as const }
       : asProvisional(u),
   ),

@@ -320,6 +320,13 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       const hasRetiredArtifacts = artRows.some((a) =>
         (RETIRED_ARTIFACT_IDS as readonly string[]).includes(a.id),
       );
+      const [edwardsUnion] = await db
+        .select({ status: unions.status })
+        .from(unions)
+        .where(
+          eq(unions.id, "union-linda-fs-edward-forrest--fs-goldie-pearl-gi"),
+        );
+      const edwardsUnionCurrent = edwardsUnion?.status === "unmarried";
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||
@@ -328,7 +335,8 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         !birthsCurrent ||
         !linksCurrent ||
         !willStoryCurrent ||
-        hasRetiredArtifacts
+        hasRetiredArtifacts ||
+        !edwardsUnionCurrent
       ) {
         await seedArchive();
       }

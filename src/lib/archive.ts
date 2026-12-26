@@ -288,6 +288,10 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
       const noRetiredArtifacts = !existing.artifacts.some((a) =>
         (RETIRED_ARTIFACT_IDS as readonly string[]).includes(a.id),
       );
+      const edwardsUnionCurrent =
+        existing.unions.find(
+          (u) => u.id === "union-linda-fs-edward-forrest--fs-goldie-pearl-gi",
+        )?.status === "unmarried";
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
@@ -296,7 +300,8 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         birthsCurrent &&
         linksCurrent &&
         willStoryCurrent &&
-        noRetiredArtifacts
+        noRetiredArtifacts &&
+        edwardsUnionCurrent
       ) {
         return existing;
       }

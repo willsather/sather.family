@@ -407,8 +407,9 @@ describe("unified fact-by-fact verification", () => {
       summary.items.some(
         (i) =>
           i.category === "marriage" &&
-          i.status === "likely" &&
-          i.reason.toLowerCase().includes("missing"),
+          i.label === "Co-parents" &&
+          i.status === "confirmed" &&
+          i.value.includes("Never married"),
       ),
     ).toBe(true);
     expect(summary.needsAttention.length).toBeGreaterThan(0);

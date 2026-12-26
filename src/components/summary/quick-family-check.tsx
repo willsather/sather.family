@@ -237,7 +237,11 @@ export function QuickFamilyCheck({
 
   const currentPrimaryUnion = useMemo(() => {
     if (!currentCard) return null;
-    return index.unionsOf.get(currentCard.person.id)?.[0] ?? null;
+    return (
+      (index.unionsOf.get(currentCard.person.id) ?? []).find(
+        (u) => u.union.status !== "unmarried",
+      ) ?? null
+    );
   }, [currentCard, index]);
 
   const [draft, setDraft] = useState<InlineDraft>(() =>

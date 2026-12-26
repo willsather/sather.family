@@ -161,6 +161,7 @@ export function PersonDrawer({
     }
 
     for (const { union, spouse } of index.unionsOf.get(person.id) ?? []) {
+      if (union.status === "unmarried") continue;
       if (
         !list.some(
           (e) =>
@@ -1261,11 +1262,13 @@ export function PersonDrawer({
                                   <div className="text-[11px] text-ink-muted tabular-nums">
                                     {formatLifespan(spouse)}
                                     {" · "}
-                                    {union.status === "divorced"
-                                      ? `m. ${union.startDateText ?? ""} · div. ${union.endDateText ?? ""}`
-                                      : union.startDateText
-                                        ? `m. ${union.startDateText}`
-                                        : "Married (date missing)"}
+                                    {union.status === "unmarried"
+                                      ? "Never married · co-parents"
+                                      : union.status === "divorced"
+                                        ? `m. ${union.startDateText ?? ""} · div. ${union.endDateText ?? ""}`
+                                        : union.startDateText
+                                          ? `m. ${union.startDateText}`
+                                          : "Married (date missing)"}
                                     {union.startPlace ? (
                                       <span className="ml-1 inline-flex items-center gap-1 align-baseline">
                                         {"· "}
