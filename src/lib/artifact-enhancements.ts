@@ -520,24 +520,6 @@ const ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
       },
     ],
   },
-  "art-edwards-1950-ludlow-census": {
-    highlights: [
-      {
-        x: 7,
-        y: 63,
-        w: 88,
-        h: 6.5,
-        label:
-          "Lines 27–30: John Edwards (83), Nancy J. (78), son Cleotus C. (56, Farmer) — State Route #26, Farm #20",
-      },
-    ],
-  },
-  "art-edwards-ec-gravestone": {
-    fullPageUrl:
-      "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/edwards/gravestone-naomi-mcvay-edwards.jpg",
-    clipLabel: "EDWARDS obelisk",
-    fullPageLabel: "Naomi McVay headstone",
-  },
 };
 
 export function getArtifactEnhancement(

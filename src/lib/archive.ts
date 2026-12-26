@@ -1,7 +1,7 @@
 import { asc } from "drizzle-orm";
 
 import { getDb, hasDatabaseConfig } from "@/db";
-import { ensureMigratedAndSeeded } from "@/db/bootstrap";
+import { ensureMigratedAndSeeded, RETIRED_ARTIFACT_IDS } from "@/db/bootstrap";
 import {
   artifactPeople,
   artifacts,
@@ -285,6 +285,9 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
       const willStoryCurrent = !dbWillStory.includes(
         "created the sather.family archive",
       );
+      const noRetiredArtifacts = !existing.artifacts.some((a) =>
+        (RETIRED_ARTIFACT_IDS as readonly string[]).includes(a.id),
+      );
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
@@ -292,7 +295,8 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         avatarsCurrent &&
         birthsCurrent &&
         linksCurrent &&
-        willStoryCurrent
+        willStoryCurrent &&
+        noRetiredArtifacts
       ) {
         return existing;
       }

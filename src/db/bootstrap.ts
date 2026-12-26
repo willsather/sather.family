@@ -1,6 +1,18 @@
 import path from "node:path";
-import { and, eq, sql } from "drizzle-orm";
+import { and, eq, inArray, sql } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
+
+export const RETIRED_ARTIFACT_IDS = [
+  "art-edwards-john-nancy-gravestone",
+  "art-edwards-1950-ludlow-census",
+  "art-edwards-ec-gravestone",
+  "art-edwards-preshia-gravestone",
+] as const;
+
+export const RETIRED_SOURCE_IDS = [
+  "src-edwards-rinard-mills-fg",
+  "src-edwards-1950-ludlow-census",
+] as const;
 
 import { getDb } from "./index";
 import {
@@ -212,6 +224,11 @@ export async function seedArchive() {
       },
     });
 
+  await db.delete(sources).where(inArray(sources.id, [...RETIRED_SOURCE_IDS]));
+  await db
+    .delete(artifacts)
+    .where(inArray(artifacts.id, [...RETIRED_ARTIFACT_IDS]));
+
   const artifactLinks = SEED_ARTIFACTS.flatMap((art) =>
     art.personIds.map((personId) => ({ artifactId: art.id, personId })),
   );
@@ -300,6 +317,9 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       const willStoryCurrent = !dbWillStory.includes(
         "created the sather.family archive",
       );
+      const hasRetiredArtifacts = artRows.some((a) =>
+        (RETIRED_ARTIFACT_IDS as readonly string[]).includes(a.id),
+      );
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||
@@ -307,7 +327,8 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         !avatarsCurrent ||
         !birthsCurrent ||
         !linksCurrent ||
-        !willStoryCurrent
+        !willStoryCurrent ||
+        hasRetiredArtifacts
       ) {
         await seedArchive();
       }
