@@ -86,6 +86,13 @@ import {
   US_GAPS_SOURCES,
   US_GAPS_UNIONS,
 } from "./us-gaps-depth";
+import {
+  WAVE3_ARTIFACTS,
+  WAVE3_PARENT_CHILD,
+  WAVE3_PEOPLE,
+  WAVE3_SOURCES,
+  WAVE3_UNIONS,
+} from "./wave3-verification-depth";
 
 // The old source-count heuristic is not evidence of verification. Retain tree
 // imports as provisional research, except identities rechecked against originals.
@@ -110,6 +117,35 @@ const reviewedIdentities = new Set([
   "fs-dora-eugene-edwards-gx29-h73",
   "fs-kathryn-ann-pendley-gx29-42n",
   "fs-meike-mike-jasper-llmh-7nf",
+  // Wave 3 — Verified via original Digitalarkivet & AlleFriezen/OpenArchieven civil acts
+  "fs-jens-kristian-augustinusen-lzj2-6xs",
+  "fs-anne-olsdatter-lwvq-m1l",
+  "fs-augustinus-jensen-kdb5-x63",
+  "fs-anne-davidsdatter-khsr-4f4",
+  "fs-ole-gulbrandsen-mdyw-ymk",
+  "fs-kari-gulbrandsdatter-2wmg-4r2",
+  "fs-rasmus-johannes-ose-lvcw-zl3",
+  "fs-berthe-marie-velle-lvcw-zyl",
+  "fs-anders-colbensen-mx6h-knf",
+  "fs-berte-maria-davidsdatter-mork-mx6w-265",
+  "fs-lars-knudsen-khjr-qfl",
+  "fs-oline-severine-larsdr-mx8j-zmr",
+  "fs-antje-anna-de-vries-llmh-7jy",
+  "fs-sybe-hiddes-de-vries-k42g-rch",
+  "fs-akke-klazes-wiersma-kn7h-mbr",
+  "fs-hidde-jacobs-de-vries-lhz8-t5v",
+  "fs-antje-sybes-jorna-gvqx-bv8",
+  "fs-klaas-aukes-wiersma-2wvc-8lc",
+  "fs-klaaske-douwes-westra-l8qk-3ms",
+  "fs-dingena-van-vuren-l1pk-gdn",
+  "fs-gerrit-lems-9qyc-pq7",
+  "fs-hilligje-veldhoen-lz5b-ynb",
+  "fs-bastiaan-de-jong-2cys-zs9",
+  "fs-maria-kapteijn-kz7p-3jw",
+  "fs-jan-hendrik-jasper-9v32-my9",
+  "fs-kaatje-jans-van-den-burg-9v32-myq",
+  "fs-jacob-meikes-myke-elsma-gmt9-dhk",
+  "fs-tjamke-jacobs-hempenius-gmtm-1z9",
   "fs-jacobus-jans-jasper-ghwh-y2r",
   "fs-riemke-jacobs-elsma-llml-njb",
 ]);
@@ -163,54 +199,30 @@ export const SEED_PEOPLE = [
   ...US_GAPS_PEOPLE,
   ...PIEDMONT_PEOPLE,
   ...SLOVENIA_RUTAR_PEOPLE,
+  ...WAVE3_PEOPLE,
 ].map(withPortraitAvatar);
 
 export const SEED_PARENT_CHILD = [
   ...PARENT_CHILD,
   ...FS_PARENT_CHILD.map((p) =>
-    (p.childId === "alipio-panichi" &&
-      ["fs-erminia-donini-g4km-cy4", "fs-pietro-panichi-ps3g-vfs"].includes(
-        p.parentId,
-      )) ||
+    (reviewedIdentities.has(p.parentId) &&
+      (reviewedIdentities.has(p.childId) ||
+        [
+          "alipio-panichi",
+          "wanda-deleski-rutar",
+          "billie-june-wester-sparks",
+          "rose-panichi",
+          "james-jasper",
+          "otillia-borg-sather",
+          "mary-garden",
+          "hendrika-van-vuren-visser",
+          "pleun-lems",
+          "maria-de-jong-lems",
+        ].includes(p.childId))) ||
     (p.childId === "fs-pietro-panichi-ps3g-vfs" &&
       ["fs-antonio-panichi-ghdf-z42", "fs-anna-petroni-ghdf-c9l"].includes(
         p.parentId,
-      )) ||
-    (p.childId === "fs-anna-petroni-ghdf-c9l" &&
-      ["fs-vitale-petroni-ghdf-cj7", "fs-francesca-petrelli-ghdf-cmf"].includes(
-        p.parentId,
-      )) ||
-    (p.childId === "fs-maria-bretto-g4ng-hs7" &&
-      ["fs-angelo-bretto-gshs-r8s", "fs-maria-carneglia-gsh3-qf1"].includes(
-        p.parentId,
-      )) ||
-    (p.childId === "wanda-deleski-rutar" &&
-      ["fs-michael-dalesky-gss8-n2z", "fs-magadaline-desota-gss8-fj2"].includes(
-        p.parentId,
-      )) ||
-    (p.childId === "billie-june-wester-sparks" &&
-      [
-        "fs-robert-corbert-wester-g97v-cj6",
-        "fs-carrie-ethel-siddle-k41k-vyr",
-      ].includes(p.parentId)) ||
-    (p.childId === "rose-panichi" &&
-      [
-        "fs-giuseppe-maracchini-gz8f-2n8",
-        "fs-clara-neirotti-gz8f-flr",
-      ].includes(p.parentId)) ||
-    (p.childId === "fs-clara-neirotti-gz8f-flr" &&
-      ["fs-giuseppe-neirotti-g4ng-cqp", "fs-maria-bretto-g4ng-hs7"].includes(
-        p.parentId,
-      )) ||
-    (p.childId === "fs-meike-mike-jasper-llmh-7nf" &&
-      [
-        "fs-jacobus-jans-jasper-ghwh-y2r",
-        "fs-riemke-jacobs-elsma-llml-njb",
-      ].includes(p.parentId)) ||
-    (p.childId === "james-jasper" &&
-      p.parentId === "fs-meike-mike-jasper-llmh-7nf") ||
-    (p.childId === "fs-robert-corbert-wester-g97v-cj6" &&
-      p.parentId === "fs-lula-elizabeth-armstrong-l6m6-47h")
+      ))
       ? { ...p, confidence: "verified" as const }
       : asProvisional(p),
   ),
@@ -230,6 +242,7 @@ export const SEED_PARENT_CHILD = [
   ...US_GAPS_PARENT_CHILD,
   ...PIEDMONT_PARENT_CHILD,
   ...SLOVENIA_RUTAR_PARENT_CHILD,
+  ...WAVE3_PARENT_CHILD,
 ];
 export const SEED_UNIONS = [
   ...UNIONS,
@@ -239,8 +252,9 @@ export const SEED_UNIONS = [
       "union-fs-fs-clara-neirotti-gz-fs-giuseppe-maracchi",
       "union-fs-fs-giuseppe-neirotti-fs-maria-bretto-g4ng",
       "union-fs-fs-angelo-bretto-gsh-fs-maria-carneglia-g",
-    ].includes(u.id)
-      ? u
+    ].includes(u.id) ||
+    (reviewedIdentities.has(u.person1Id) && reviewedIdentities.has(u.person2Id))
+      ? { ...u, confidence: "verified" as const }
       : asProvisional(u),
   ),
   ...LINDA_UNIONS.map(asProvisional),
@@ -250,6 +264,7 @@ export const SEED_UNIONS = [
   ...US_GAPS_UNIONS,
   ...PIEDMONT_UNIONS,
   ...SLOVENIA_RUTAR_UNIONS,
+  ...WAVE3_UNIONS,
 ];
 function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   if (artifact.blobUrl) return artifact;
@@ -281,6 +296,7 @@ export const SEED_ARTIFACTS = [
   ...PRESS_CLIPPING_ARTIFACTS,
   ...SLOVENIA_RUTAR_ARTIFACTS,
   ...REVWAR_SPARKS_ARTIFACTS,
+  ...WAVE3_ARTIFACTS,
 ].map(withBlobMedia);
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -299,4 +315,5 @@ export const SEED_SOURCES = [
   ...PRESS_CLIPPING_SOURCES,
   ...SLOVENIA_RUTAR_SOURCES,
   ...REVWAR_SPARKS_SOURCES,
+  ...WAVE3_SOURCES,
 ];

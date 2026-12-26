@@ -492,7 +492,9 @@ export const FS_PEOPLE: NewPersonRow[] = [
     maidenName: null,
     sex: "Male",
     birthYear: 1830,
-    birthDateText: "11 June 1830",
+    birthMonth: 7,
+    birthDay: 11,
+    birthDateText: "11 July 1830",
     birthPlace: "Nannestad, Akershus, Norway",
     birthCountry: "NO",
     birthLat: 60.2167,
@@ -508,8 +510,9 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the sather branch (38 attached primary sources on FamilySearch, PID LZJ2-6XS).",
-    notes: "FamilySearch Tree PID: LZJ2-6XS (38 primary sources attached).",
+      "Born July 11, 1830 in Nannestad, Akershus, Norway (bap. Aug 1, 1830, KLOK p. 160 #784; correcting earlier June 11 index reading). Married Anne Olsdatter on March 21, 1853 in Nannestad. Departed Kristiania (Oslo) April 20, 1883 aboard the Wilson Line steamship S.S. Angelo on prepaid tickets bound for Lake Park, Minnesota, settling in adjacent Keene Township, Clay County.",
+    notes:
+      "Established via original Nannestad KLOK 1830 baptism (pd00000037074440), MINI 1853 marriage (pv00000004028993), 1875 census, and 1883 Oslo Police Emigrant Protocol (p. 391, L.-No. 2120). FamilySearch PID: LZJ2-6XS.",
   },
   {
     id: "fs-anne-olsdatter-lwvq-m1l",

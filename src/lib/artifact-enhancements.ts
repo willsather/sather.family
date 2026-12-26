@@ -335,6 +335,37 @@ const ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
       },
     ],
   },
+  // === Wave 3 Multi-Page Toggles (1950 Census, Dutch Civil & Norwegian Parish) ===
+  "art-c1950-sather-carl-keene": {
+    fullPageUrl: fullPage("art-c1950-sather-carl-keene"),
+    clipLabel: "Sheet 6 (Carl, Bernice, Marilyn)",
+    fullPageLabel: "Sheet 7 (Erling, Sylvia, Allen, Corriene, Ronald)",
+  },
+  "art-nl-1863-sybe-devries-akke-wiersma-marr": {
+    fullPageUrl: fullPage("art-nl-1863-sybe-devries-akke-wiersma-marr"),
+    clipLabel: "1863 Marriage",
+    fullPageLabel: "1834 Sybe Birth",
+  },
+  "art-nl-1825-jan-jasper-kaatje-vandenburg-marr": {
+    fullPageUrl: fullPage("art-nl-1825-jan-jasper-kaatje-vandenburg-marr"),
+    clipLabel: "1825 Marriage",
+    fullPageLabel: "1846 Barge Death",
+  },
+  "art-no-1830-jens-augustinusen-bap": {
+    fullPageUrl: fullPage("art-no-1830-jens-augustinusen-bap"),
+    clipLabel: "1830 Jens Baptism",
+    fullPageLabel: "1829 Anne Baptism",
+  },
+  "art-no-1853-jens-anne-nannestad-marr": {
+    fullPageUrl: fullPage("art-no-1853-jens-anne-nannestad-marr"),
+    clipLabel: "1853 Marriage",
+    fullPageLabel: "1829 Parents Marriage",
+  },
+  "art-no-1860-rasmus-ose-bap": {
+    fullPageUrl: fullPage("art-no-1860-rasmus-ose-bap"),
+    clipLabel: "1860 Rasmus Baptism",
+    fullPageLabel: "1852 Berthe Baptism",
+  },
   "art-mil-bateman-sparks-1901-roster": {
     highlights: [
       {
