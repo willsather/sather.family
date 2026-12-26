@@ -1125,9 +1125,9 @@ export function PersonDrawer({
                   {spouses.length > 0 && (
                     <div>
                       <h4 className="mb-2 font-medium text-ink-muted text-xs uppercase">
-                        Spouses &amp; Unions
+                        Spouses &amp; Unions ({spouses.length})
                       </h4>
-                      <div className="space-y-2">
+                      <div className="space-y-1.5">
                         {spouses.map(({ union, spouse }) => {
                           const unionFact = verification?.items.find(
                             (i) => i.id === `union-${union.id}`,
@@ -1137,30 +1137,54 @@ export function PersonDrawer({
                               key={union.id}
                               type="button"
                               onClick={() => onSelectPerson(spouse.id)}
-                              className="flex w-full items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-3 text-left transition-colors hover:bg-parchment-200"
+                              className="flex w-full items-center justify-between gap-2 rounded-2xl border border-ink/8 bg-parchment-100 p-2.5 text-left transition-colors hover:bg-parchment-200"
                             >
-                              <div className="min-w-0">
-                                <div className="flex items-center gap-2 font-serif text-base text-ink">
-                                  <span className="truncate">
-                                    {formatDisplayName(spouse)}
-                                  </span>
-                                  {unionFact && (
-                                    <VerificationDot
-                                      status={unionFact.status}
-                                      size="xs"
-                                      title={unionFact.reason}
+                              <div className="flex min-w-0 items-center gap-2.5">
+                                <div className="flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white font-serif text-ink-muted text-xs italic">
+                                  {spouse.avatarUrl ? (
+                                    <img
+                                      src={spouse.avatarUrl}
+                                      alt={formatDisplayName(spouse)}
+                                      className="size-full object-cover"
                                     />
+                                  ) : (
+                                    getInitials(spouse)
                                   )}
                                 </div>
-                                <div className="text-ink-muted text-xs tabular-nums">
-                                  {union.status === "divorced"
-                                    ? `Married ${union.startDateText ?? ""} · Divorced ${union.endDateText ?? ""}`
-                                    : union.startDateText
-                                      ? `Married ${union.startDateText}`
-                                      : "Married (date missing)"}
-                                  {union.startPlace
-                                    ? ` · ${union.startPlace}`
-                                    : ""}
+                                <div className="min-w-0">
+                                  <div className="flex items-center gap-1.5">
+                                    <span className="truncate font-serif text-ink text-sm">
+                                      {formatDisplayName(spouse)}
+                                    </span>
+                                    {unionFact && (
+                                      <VerificationDot
+                                        status={unionFact.status}
+                                        size="xs"
+                                        title={unionFact.reason}
+                                      />
+                                    )}
+                                  </div>
+                                  <div className="text-[11px] text-ink-muted tabular-nums">
+                                    {formatLifespan(spouse)}
+                                    {" · "}
+                                    {union.status === "divorced"
+                                      ? `m. ${union.startDateText ?? ""} · div. ${union.endDateText ?? ""}`
+                                      : union.startDateText
+                                        ? `m. ${union.startDateText}`
+                                        : "Married (date missing)"}
+                                    {union.startPlace ? (
+                                      <span className="ml-1 inline-flex items-center gap-1 align-baseline">
+                                        {"· "}
+                                        <CountryFlag
+                                          code={inferCountryCode(
+                                            union.startPlace,
+                                          )}
+                                          size={9}
+                                        />
+                                        <span>{union.startPlace}</span>
+                                      </span>
+                                    ) : null}
+                                  </div>
                                 </div>
                               </div>
                               <ChevronRight className="size-4 shrink-0 text-ink-muted" />
