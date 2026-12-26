@@ -23,6 +23,10 @@ import {
   formatLifespan,
   getInitials,
 } from "@/lib/genealogy";
+import {
+  computeHeritageBreakdown,
+  formatHeritagePercent,
+} from "@/lib/heritage";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 
 interface PersonDrawerProps {
@@ -186,6 +190,10 @@ export function PersonDrawer({
   const parents = person ? (index.parentsOf.get(person.id) ?? []) : [];
   const children = person ? (index.childrenOf.get(person.id) ?? []) : [];
   const spouses = person ? (index.unionsOf.get(person.id) ?? []) : [];
+  const heritage = useMemo(() => {
+    if (!person || parents.length === 0) return null;
+    return computeHeritageBreakdown(index, person.id);
+  }, [index, person, parents.length]);
   const siblings = useMemo(() => {
     if (!person) return [];
     const seen = new Map<string, Person>();
@@ -650,6 +658,54 @@ export function PersonDrawer({
                           ))}
                         </div>
                       )}
+                    </div>
+                  )}
+
+                  {/* compact pedigree heritage strip for anyone with parents in the tree */}
+                  {heritage && heritage.entries.length > 0 && (
+                    <div className="rounded-2xl border border-ink/8 bg-parchment-100/80 p-3.5">
+                      <div className="flex items-baseline justify-between gap-2">
+                        <span className="font-medium text-[11px] text-ink">
+                          Pedigree Heritage
+                        </span>
+                        <span className="text-[10px] text-ink-subtle">
+                          Paper-trail shares
+                        </span>
+                      </div>
+                      <div
+                        className="mt-2 flex h-2 w-full overflow-hidden rounded-full bg-parchment-200"
+                        role="img"
+                        aria-label={`Pedigree heritage for ${formatDisplayName(person)}`}
+                      >
+                        {heritage.entries.map((entry) => (
+                          <div
+                            key={entry.code}
+                            style={{
+                              width: `${entry.percentage}%`,
+                              backgroundColor: entry.color,
+                            }}
+                            title={`${entry.label}: ${formatHeritagePercent(entry.percentage)}`}
+                            className="h-full border-white/60 border-r last:border-r-0"
+                          />
+                        ))}
+                      </div>
+                      <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink-muted tabular-nums">
+                        {heritage.entries.slice(0, 5).map((entry) => (
+                          <span
+                            key={entry.code}
+                            className="inline-flex items-center gap-1"
+                          >
+                            <span
+                              className="size-2 shrink-0 rounded-full"
+                              style={{ backgroundColor: entry.color }}
+                            />
+                            <span className="text-ink">{entry.shortLabel}</span>
+                            <span>
+                              {formatHeritagePercent(entry.percentage)}
+                            </span>
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   )}
 

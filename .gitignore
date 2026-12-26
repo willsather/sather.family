@@ -17,6 +17,10 @@
 /.next/
 /out/
 
+# eve build output
+/.eve/
+/.output/
+
 # production
 /build
 

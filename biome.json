@@ -30,6 +30,8 @@
       "!**/node_modules",
       "!**/playwright-report",
       "!**/.next",
+      "!**/.eve",
+      "!**/.output",
       "!**/.vercel",
       "!**/.idea",
       "!**/drizzle",

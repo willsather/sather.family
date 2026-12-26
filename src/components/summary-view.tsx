@@ -27,6 +27,12 @@ import {
   getGenerationCompleteness,
   getInitials,
 } from "@/lib/genealogy";
+import {
+  computeCombinedHeritage,
+  computeHeritageBreakdown,
+  formatHeritagePercent,
+  type HeritageCountryEntry,
+} from "@/lib/heritage";
 import type { FamilyArchive, Person } from "@/lib/types";
 
 interface SummaryViewProps {
@@ -57,6 +63,23 @@ export function SummaryView({
     () => getGenerationCompleteness(index, "allison-sather", 6),
     [index],
   );
+
+  // Pedigree Heritage Breakdown selector ("william-sather" | "allison-sather" | "combined" | any personId)
+  const [heritageTarget, setHeritageTarget] = useState<string>("combined");
+  const [expandedCountry, setExpandedCountry] = useState<string | null>(null);
+
+  const heritageBreakdown = useMemo(() => {
+    if (heritageTarget === "combined") {
+      return computeCombinedHeritage(index, "william-sather", "allison-sather");
+    }
+    return computeHeritageBreakdown(index, heritageTarget);
+  }, [heritageTarget, index]);
+
+  const selectableHeritagePeople = useMemo(() => {
+    return [...archive.people]
+      .filter((p) => (index.parentsOf.get(p.id)?.length ?? 0) > 0)
+      .sort((a, b) => formatDisplayName(a).localeCompare(formatDisplayName(b)));
+  }, [archive.people, index]);
 
   const earliestYear = useMemo(() => {
     const years = archive.people
@@ -363,6 +386,144 @@ export function SummaryView({
             </span>
           </div>
         </div>
+
+        {/* PEDIGREE HERITAGE BREAKDOWN */}
+        <section className="rounded-3xl border border-ink/10 bg-white p-5 shadow-sm sm:p-7">
+          <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <h2 className="font-serif text-2xl text-ink">
+                Pedigree Heritage Breakdown
+              </h2>
+              <p className="mt-0.5 text-ink-muted text-xs">
+                Paper-trail ancestry computed from documented parent links
+                (exact 1/2<sup>n</sup> Mendelian shares) ·{" "}
+                {heritageBreakdown.subjectLabel}
+              </p>
+            </div>
+
+            {/* Person selector pills + archive dropdown */}
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex flex-wrap items-center gap-1 rounded-2xl border border-ink/10 bg-parchment-100 p-1 sm:rounded-full">
+                {(
+                  [
+                    ["william-sather", "Will Sather"],
+                    ["allison-sather", "Allison Sather"],
+                    ["combined", "Combined (Will & Ally)"],
+                  ] as const
+                ).map(([id, label]) => (
+                  <button
+                    key={id}
+                    type="button"
+                    aria-pressed={heritageTarget === id}
+                    onClick={() => {
+                      setHeritageTarget(id);
+                      setExpandedCountry(null);
+                    }}
+                    className={`rounded-full px-3 py-1 font-medium text-xs transition-colors ${
+                      heritageTarget === id
+                        ? "bg-white text-ink shadow-sm"
+                        : "text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              <label className="sr-only" htmlFor="heritage-person-select">
+                Choose any person in the archive
+              </label>
+              <select
+                id="heritage-person-select"
+                value={
+                  heritageTarget === "william-sather" ||
+                  heritageTarget === "allison-sather" ||
+                  heritageTarget === "combined"
+                    ? ""
+                    : heritageTarget
+                }
+                onChange={(e) => {
+                  if (e.target.value) {
+                    setHeritageTarget(e.target.value);
+                    setExpandedCountry(null);
+                  }
+                }}
+                className="max-w-[200px] rounded-full border border-ink/12 bg-parchment-100 px-3 py-1.5 font-medium text-ink text-xs outline-none focus:border-ink/40"
+              >
+                <option value="">
+                  Any person ({selectableHeritagePeople.length})…
+                </option>
+                {selectableHeritagePeople.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {formatDisplayName(p)}
+                    {p.birthYear ? ` (${p.birthYear})` : ""}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          {/* Stacked 100% proportional bar */}
+          <div className="mt-5">
+            <div
+              className="flex h-3.5 w-full overflow-hidden rounded-full bg-parchment-200"
+              role="img"
+              aria-label={`Pedigree heritage bar for ${heritageBreakdown.subjectLabel}`}
+            >
+              {heritageBreakdown.entries.map((entry) => (
+                <div
+                  key={entry.code}
+                  style={{
+                    width: `${entry.percentage}%`,
+                    backgroundColor: entry.color,
+                  }}
+                  title={`${entry.label}: ${formatHeritagePercent(entry.percentage)}`}
+                  className="h-full border-white/60 border-r transition-all duration-300 last:border-r-0"
+                />
+              ))}
+            </div>
+            <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] text-ink-muted">
+              {heritageBreakdown.entries.map((entry) => (
+                <span
+                  key={entry.code}
+                  className="inline-flex items-center gap-1.5 tabular-nums"
+                >
+                  <span
+                    className="size-2.5 shrink-0 rounded-full"
+                    style={{ backgroundColor: entry.color }}
+                  />
+                  <span className="font-medium text-ink">{entry.label}</span>
+                  <span>{formatHeritagePercent(entry.percentage)}</span>
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* Detailed country rows with regional shares & clickable origin ancestors */}
+          <div className="mt-6 grid grid-cols-1 gap-3.5 lg:grid-cols-2">
+            {heritageBreakdown.entries.map((entry) => (
+              <HeritageCountryCard
+                key={entry.code}
+                entry={entry}
+                expanded={expandedCountry === entry.code}
+                onToggle={() =>
+                  setExpandedCountry((prev) =>
+                    prev === entry.code ? null : entry.code,
+                  )
+                }
+                onSelectPerson={onSelectPerson}
+              />
+            ))}
+          </div>
+
+          {/* Archival honesty footnote */}
+          <p className="mt-5 rounded-2xl border border-ink/8 bg-parchment-100/80 px-4 py-3 text-[11px] text-ink-muted leading-relaxed">
+            Calculated from documented paper-trail ancestry (exact 1/2
+            <sup>n</sup> Mendelian shares). Real DNA ethnicity requires
+            uploading a personal DNA test report—genetic inheritance also varies
+            slightly around paper-trail averages.
+          </p>
+        </section>
 
         {/* INTERACTIVE TINDER-STYLE FACT VERIFICATION DECK (LATEST -> FARTHEST BACK) */}
         <section className="rounded-3xl border border-ink/10 bg-white p-5 shadow-sm sm:p-7">
@@ -812,6 +973,154 @@ export function SummaryView({
           </section>
         </div>
       </div>
+    </div>
+  );
+}
+
+function HeritageCountryCard({
+  entry,
+  expanded,
+  onToggle,
+  onSelectPerson,
+}: {
+  entry: HeritageCountryEntry;
+  expanded: boolean;
+  onToggle: () => void;
+  onSelectPerson: (personId: string) => void;
+}) {
+  const maxVisibleAncestors = expanded ? entry.ancestors.length : 4;
+  const visibleAncestors = entry.ancestors.slice(0, maxVisibleAncestors);
+  const hiddenCount = entry.ancestors.length - visibleAncestors.length;
+
+  return (
+    <div className="rounded-2xl border border-ink/8 bg-parchment-100/60 p-4">
+      <div className="flex items-baseline justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <span
+            className="size-3 shrink-0 rounded-full"
+            style={{ backgroundColor: entry.color }}
+          />
+          <h3 className="font-serif text-base text-ink">{entry.label}</h3>
+        </div>
+        <span className="font-medium font-mono text-ink text-sm tabular-nums">
+          {formatHeritagePercent(entry.percentage)}
+        </span>
+      </div>
+
+      {/* Individual percentage bar */}
+      <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-parchment-200">
+        <div
+          className="h-full rounded-full transition-all duration-300"
+          style={{
+            width: `${Math.max(entry.percentage, 1.5)}%`,
+            backgroundColor: entry.color,
+          }}
+        />
+      </div>
+
+      {/* Historical regional shares */}
+      {entry.regions.length > 0 && (
+        <div className="mt-2.5 flex flex-wrap gap-1.5">
+          {entry.regions
+            .slice(0, expanded ? entry.regions.length : 4)
+            .map((r) => (
+              <span
+                key={r.region}
+                className="inline-flex items-center gap-1 rounded-full border border-ink/8 bg-white px-2.5 py-0.5 text-[11px] text-ink-muted tabular-nums"
+              >
+                <span>{r.region}</span>
+                <span className="font-mono text-[10px] text-ink">
+                  {formatHeritagePercent(r.percentage)}
+                </span>
+              </span>
+            ))}
+        </div>
+      )}
+
+      {/* Origin / immigrant ancestor chips */}
+      {visibleAncestors.length > 0 && (
+        <div className="mt-3">
+          <div className="mb-1.5 font-medium text-[10px] text-ink-subtle uppercase tracking-wider">
+            {entry.code === "US_COLONIAL"
+              ? "Earliest documented American ancestors"
+              : "Origin / immigrant ancestors"}
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {visibleAncestors.map((anc) => (
+              <button
+                key={anc.id}
+                type="button"
+                onClick={() => onSelectPerson(anc.id)}
+                className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-1 text-left text-[11px] text-ink transition-colors hover:border-ink/35 hover:bg-parchment-50"
+                title={
+                  anc.birthPlace
+                    ? `${anc.name} · ${anc.birthPlace} (Gen ${anc.generation})`
+                    : `${anc.name} (Gen ${anc.generation})`
+                }
+              >
+                <span
+                  className={`size-1.5 shrink-0 rounded-full ${
+                    anc.verificationTier === "confirmed"
+                      ? "bg-emerald-600"
+                      : anc.verificationTier === "likely"
+                        ? "bg-amber-500"
+                        : "bg-rose-500"
+                  }`}
+                />
+                <span className="font-serif text-xs">{anc.name}</span>
+                <span className="font-mono text-[10px] text-ink-muted tabular-nums">
+                  {formatHeritagePercent(anc.percentage)}
+                </span>
+              </button>
+            ))}
+            {hiddenCount > 0 && (
+              <button
+                type="button"
+                onClick={onToggle}
+                className="rounded-full border border-ink/10 bg-parchment-200/70 px-2.5 py-1 font-medium text-[11px] text-ink-muted hover:text-ink"
+              >
+                +{hiddenCount} more
+              </button>
+            )}
+            {expanded && entry.ancestors.length > 4 && (
+              <button
+                type="button"
+                onClick={onToggle}
+                className="rounded-full border border-ink/10 bg-parchment-200/70 px-2.5 py-1 font-medium text-[11px] text-ink-muted hover:text-ink"
+              >
+                Show fewer
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Missing parent slots for UNKNOWN bucket */}
+      {entry.missingSlots && entry.missingSlots.length > 0 && (
+        <div className="mt-3">
+          <div className="mb-1.5 font-medium text-[10px] text-ink-subtle uppercase tracking-wider">
+            Open parent slots
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {entry.missingSlots.map((slot) => (
+              <button
+                key={`${slot.childId}-${slot.role}-${slot.generation}`}
+                type="button"
+                onClick={() => onSelectPerson(slot.childId)}
+                className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-1 text-[11px] text-ink-muted transition-colors hover:border-ink/30 hover:text-ink"
+              >
+                <span>
+                  {slot.role} of{" "}
+                  <span className="font-serif text-ink">{slot.childName}</span>
+                </span>
+                <span className="font-mono text-[10px] tabular-nums">
+                  {formatHeritagePercent(slot.percentage)}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

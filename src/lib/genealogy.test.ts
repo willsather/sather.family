@@ -17,6 +17,11 @@ import {
   findRelationshipPaths,
   getGenerationCompleteness,
 } from "./genealogy";
+import {
+  computeCombinedHeritage,
+  computeHeritageBreakdown,
+  formatHeritagePercent,
+} from "./heritage";
 
 describe("canonical seed dataset integrity", () => {
   const personIds = new Set(SEED_PEOPLE.map((p) => p.id));
@@ -273,5 +278,111 @@ describe("genealogy graph engine", () => {
     expect(parentsOf("fs-vitale-petroni-ghdf-cj7")).toEqual(
       expect.arrayContaining(["luca-petroni-cagli", "maria-rovelli-cagli"]),
     );
+  });
+});
+
+describe("pedigree heritage breakdown engine", () => {
+  it("computes exact 50% Norwegian heritage for Will Sather and sums to 100.0%", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+
+    const will = computeHeritageBreakdown(index, "william-sather");
+    expect(will.totalPercentage).toBeCloseTo(100, 6);
+
+    const byCode = new Map(will.entries.map((e) => [e.code, e]));
+    expect(byCode.get("NO")?.percentage).toBeCloseTo(50, 6);
+    expect(byCode.get("DE")?.percentage).toBeCloseTo(4.6875, 6);
+    expect(byCode.get("US_COLONIAL")?.percentage).toBeGreaterThan(40);
+    expect(byCode.get("UNKNOWN")?.percentage).toBeCloseTo(1.3671875, 6);
+
+    // Pedigree collapse: Andreas Kassenborg & Tone Kragnes appear twice on paternal line
+    const kassenborg = byCode
+      .get("NO")
+      ?.ancestors.find((a) => a.id === "andreas-gulbrandson-kassenborg");
+    expect(kassenborg?.occurrences).toBe(2);
+    expect(kassenborg?.percentage).toBeCloseTo(3.125, 6);
+
+    // Specific Norwegian historical regions extracted
+    const noRegions = byCode.get("NO")?.regions.map((r) => r.region) ?? [];
+    expect(noRegions).toEqual(
+      expect.arrayContaining(["Hedmark, Norway", "Telemark, Norway"]),
+    );
+  });
+
+  it("computes exact European paper-trail shares for Allison Sather and sums to 100.0%", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+
+    const allison = computeHeritageBreakdown(index, "allison-sather");
+    expect(allison.totalPercentage).toBeCloseTo(100, 6);
+    expect(allison.unknownPercentage).toBe(0);
+
+    const byCode = new Map(allison.entries.map((e) => [e.code, e]));
+    expect(byCode.get("NL")?.percentage).toBeCloseTo(25, 6);
+    expect(byCode.get("IT")?.percentage).toBeCloseTo(25, 6);
+    expect(byCode.get("DE")?.percentage).toBeCloseTo(18.75, 6);
+    expect(byCode.get("SI")?.percentage).toBeCloseTo(12.5, 6);
+    expect(byCode.get("PL")?.percentage).toBeCloseTo(12.5, 6);
+    expect(byCode.get("GB")?.percentage).toBeCloseTo(6.25, 6);
+
+    // Historical regions include Friesland, Groningen, Marche, Piedmont, Ostfriesland, Kent, Carniola
+    expect(byCode.get("NL")?.regions.map((r) => r.region)).toEqual(
+      expect.arrayContaining([
+        "Friesland, Netherlands",
+        "Groningen, Netherlands",
+      ]),
+    );
+    expect(byCode.get("IT")?.regions.map((r) => r.region)).toEqual(
+      expect.arrayContaining(["Marche, Italy", "Piedmont, Italy"]),
+    );
+    expect(byCode.get("DE")?.regions.map((r) => r.region)).toEqual(
+      expect.arrayContaining(["Ostfriesland, Germany"]),
+    );
+    expect(byCode.get("GB")?.regions.map((r) => r.region)).toEqual(
+      expect.arrayContaining(["Kent, England"]),
+    );
+    expect(byCode.get("SI")?.regions.map((r) => r.region)).toEqual(
+      expect.arrayContaining(["Carniola, Slovenia"]),
+    );
+  });
+
+  it("computes 50/50 combined Mendelian heritage for Will & Allison summing to 100.0%", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+
+    const combined = computeCombinedHeritage(
+      index,
+      "william-sather",
+      "allison-sather",
+    );
+    expect(combined.totalPercentage).toBeCloseTo(100, 6);
+
+    const byCode = new Map(combined.entries.map((e) => [e.code, e]));
+    expect(byCode.get("NO")?.percentage).toBeCloseTo(25, 6);
+    expect(byCode.get("NL")?.percentage).toBeCloseTo(12.5, 6);
+    expect(byCode.get("IT")?.percentage).toBeCloseTo(12.5, 6);
+    expect(byCode.get("DE")?.percentage).toBeCloseTo(11.71875, 6);
+    expect(byCode.get("SI")?.percentage).toBeCloseTo(6.25, 6);
+    expect(byCode.get("PL")?.percentage).toBeCloseTo(6.25, 6);
+    expect(byCode.get("GB")?.percentage).toBeCloseTo(3.125, 6);
+    expect(byCode.get("UNKNOWN")?.percentage).toBeCloseTo(0.68359375, 6);
+  });
+
+  it("always sums to 100.0% for every person in the archive and formats percentages cleanly", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+
+    for (const person of archive.people) {
+      const breakdown = computeHeritageBreakdown(index, person.id);
+      expect(
+        breakdown.totalPercentage,
+        `total heritage for ${person.id}`,
+      ).toBeCloseTo(100, 6);
+    }
+
+    expect(formatHeritagePercent(50)).toBe("50%");
+    expect(formatHeritagePercent(12.5)).toBe("12.5%");
+    expect(formatHeritagePercent(6.25)).toBe("6.25%");
+    expect(formatHeritagePercent(43.9453125)).toBe("43.9%");
   });
 });

@@ -20,6 +20,7 @@ import type { Artifact, FamilyArchive } from "@/lib/types";
 import { AddModal } from "./add-modal";
 import { ArtifactLightbox } from "./artifact-lightbox";
 import { ArtifactsView } from "./artifacts-view";
+import { ChatView } from "./chat-view";
 import { FanChart } from "./fan-chart";
 import { PedigreeView } from "./pedigree-view";
 import { PersonDrawer } from "./person-drawer";
@@ -28,7 +29,13 @@ import { SearchDialog } from "./search-dialog";
 import { SummaryView } from "./summary-view";
 import { TimelineView } from "./timeline-view";
 
-type ActiveView = "tree" | "artifacts" | "timeline" | "places" | "summary";
+type ActiveView =
+  | "tree"
+  | "artifacts"
+  | "timeline"
+  | "places"
+  | "summary"
+  | "chat";
 type TreeMode = "fan" | "pedigree";
 type RootPreset = "sather" | "custom";
 
@@ -38,6 +45,7 @@ const VIEW_ROUTES: ReadonlyArray<readonly [ActiveView, string, string]> = [
   ["timeline", "Timeline", "/timeline"],
   ["places", "Places", "/places"],
   ["summary", "Summary", "/summary"],
+  ["chat", "Ask", "/chat"],
 ];
 
 function pathnameToView(pathname: string): ActiveView {
@@ -45,6 +53,7 @@ function pathnameToView(pathname: string): ActiveView {
   if (pathname.startsWith("/timeline")) return "timeline";
   if (pathname.startsWith("/places")) return "places";
   if (pathname.startsWith("/summary")) return "summary";
+  if (pathname.startsWith("/chat")) return "chat";
   return "tree";
 }
 
@@ -264,6 +273,15 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             onRefreshArchive={refreshArchive}
           />
         )}
+
+        {activeView === "chat" && (
+          <ChatView
+            archive={archive}
+            index={index}
+            onSelectPerson={setSelectedPersonId}
+            onSelectArtifact={setSelectedArtifact}
+          />
+        )}
       </main>
 
       {/* UNIFIED FLOATING TOP BAR (ZERO OVERLAP ON MOBILE) */}
@@ -436,20 +454,20 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         </header>
       )}
 
-      {/* BOTTOM LEFT: PRIMARY 5-TAB NAVIGATION PILL */}
+      {/* BOTTOM LEFT: PRIMARY 6-TAB NAVIGATION PILL */}
       <nav
         aria-label="Primary archive views"
         className={`fixed bottom-3 left-3 z-30 max-w-[calc(100vw-1.5rem)] sm:bottom-4 sm:left-4 sm:max-w-[calc(100vw-2rem)] ${
           anyOverlayOpen || selectedPerson ? "max-sm:hidden" : ""
         }`}
       >
-        <div className="archival-pill no-scrollbar flex items-center gap-1 overflow-x-auto rounded-full p-1">
+        <div className="archival-pill no-scrollbar flex items-center gap-0.5 overflow-x-auto rounded-full p-1 sm:gap-1">
           {VIEW_ROUTES.map(([id, label, href]) => (
             <Link
               key={id}
               href={href}
               aria-current={activeView === id ? "page" : undefined}
-              className={`shrink-0 rounded-full px-3.5 py-1.5 font-medium text-xs transition-colors ${
+              className={`shrink-0 rounded-full px-2.5 py-1.5 font-medium text-xs transition-colors sm:px-3.5 ${
                 activeView === id
                   ? "bg-parchment-200 text-ink"
                   : "text-ink-muted hover:text-ink"
