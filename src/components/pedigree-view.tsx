@@ -8,6 +8,7 @@ import {
   formatLifespan,
   getInitials,
   getOrderedParents,
+  getVerificationTier,
 } from "@/lib/genealogy";
 import type { Person } from "@/lib/types";
 
@@ -15,6 +16,7 @@ interface PedigreeViewProps {
   index: ArchiveIndex;
   rootId: string;
   maxGenerations: number;
+  colorMode: "lineage" | "confidence";
   selectedPersonId: string | null;
   onSelectPerson: (personId: string) => void;
 }
@@ -41,6 +43,7 @@ export function PedigreeView({
   index,
   rootId,
   maxGenerations,
+  colorMode,
   selectedPersonId,
   onSelectPerson,
 }: PedigreeViewProps) {
@@ -174,12 +177,19 @@ export function PedigreeView({
               <div className="space-y-2.5">
                 {col.people.map(({ person, branch }) => {
                   const selected = selectedPersonId === person.id;
+                  const tier = getVerificationTier(person);
                   const tone =
-                    branch === "paternal"
-                      ? "bg-[#EFE9DE]"
-                      : branch === "maternal"
-                        ? "bg-[#E2ECF3]"
-                        : "bg-white";
+                    colorMode === "confidence"
+                      ? tier === "confirmed"
+                        ? "bg-[#DFEFE2]"
+                        : tier === "likely"
+                          ? "bg-[#F8E9C2]"
+                          : "bg-[#F6D6D2]"
+                      : branch === "paternal"
+                        ? "bg-[#EFE9DE]"
+                        : branch === "maternal"
+                          ? "bg-[#E2ECF3]"
+                          : "bg-white";
                   return (
                     <button
                       key={person.id}

@@ -268,12 +268,24 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         (p) =>
           !p.birthDateText || dbPersonBirthById.get(p.id) === p.birthDateText,
       );
+      const dbLinkConfByKey = new Map(
+        existing.parentChild.map((r) => [
+          `${r.parentId}->${r.childId}`,
+          r.confidence,
+        ]),
+      );
+      const linksCurrent = SEED_PARENT_CHILD.every(
+        (r) =>
+          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) ===
+          (r.confidence ?? "verified"),
+      );
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
         blobsCurrent &&
         avatarsCurrent &&
-        birthsCurrent
+        birthsCurrent &&
+        linksCurrent
       ) {
         return existing;
       }

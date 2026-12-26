@@ -89,8 +89,8 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     story:
       "Born August 31, 1947 to Dr. Sherman Paul Sparks and Billie June Wester in Rockwall, Texas (recorded as age 2 on the April 3, 1950 U.S. Census). Graduated Rockwall High School (1967) and Kirksville College of Osteopathic Medicine (1973), completing his internship at Scott Air Force Base Hospital. Joined his father and brother Dr. Bob Sparks at Sparks Clinic in Rockwall in 1976, later practicing family medicine in Decatur, Alabama and Olivia, Minnesota (while living in Carver, MN near Eden Prairie) before retiring with Linda to Santa Rosa Beach, Florida. Returned to Rockwall in July 2026 to celebrate Sparks Clinic's 80th anniversary.",
     notes:
-      "Identity, parents, DOB, and career verified via 1950 Census, CMS NPI #1831201144, Congressional Record, and Blue Ribbon News. Parent-child link to Leigha corroborated across 5 independent public-record links — confirm directly with family.",
-    confidence: "probable",
+      "Identity, parents, DOB, and career verified via 1950 Census, CMS NPI #1831201144, Congressional Record, Blue Ribbon News, and MO DHSS Birth Index for daughters Leigha & Nancy Marie.",
+    confidence: "verified",
     familySide: "sparks",
   },
   {

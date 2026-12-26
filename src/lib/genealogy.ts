@@ -2,6 +2,8 @@ import type { FamilyArchive, LifeEvent, Person, UnionLink } from "./types";
 
 export type LineageQuadrant = 0 | 1 | 2 | 3;
 
+export type VerificationTier = "confirmed" | "likely" | "needs_check";
+
 export interface FanWedge {
   key: string;
   person: Person;
@@ -9,6 +11,23 @@ export interface FanWedge {
   slot: number; // 0-indexed within generation
   totalSlots: number;
   startAngle: number; // degrees, 0 = straight up (-90 in svg coords)
+  endAngle: number;
+  innerRadius: number;
+  outerRadius: number;
+  quadrant: LineageQuadrant;
+  linkConfidence: string;
+  verificationTier: VerificationTier;
+}
+
+export interface EmptyFanSlot {
+  key: string;
+  childId: string;
+  childName: string;
+  role: "Father" | "Mother";
+  generation: number;
+  slot: number;
+  totalSlots: number;
+  startAngle: number;
   endAngle: number;
   innerRadius: number;
   outerRadius: number;
@@ -100,6 +119,7 @@ export interface ArchiveIndex {
   byId: Map<string, Person>;
   parentsOf: Map<string, Person[]>;
   childrenOf: Map<string, Person[]>;
+  parentChildConfidence: Map<string, string>;
   unionsOf: Map<string, Array<{ union: UnionLink; spouse: Person }>>;
   eventsOf: Map<string, LifeEvent[]>;
 }
@@ -112,11 +132,16 @@ export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
 
   const parentsOf = new Map<string, Person[]>();
   const childrenOf = new Map<string, Person[]>();
+  const parentChildConfidence = new Map<string, string>();
 
   for (const rel of archive.parentChild) {
     const parent = byId.get(rel.parentId);
     const child = byId.get(rel.childId);
     if (!parent || !child) continue;
+    parentChildConfidence.set(
+      `${parent.id}->${child.id}`,
+      rel.confidence ?? "verified",
+    );
 
     const pList = parentsOf.get(child.id) ?? [];
     if (!pList.some((x) => x.id === parent.id)) {
@@ -169,7 +194,14 @@ export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
     eventsOf.set(ev.personId, list);
   }
 
-  return { byId, parentsOf, childrenOf, unionsOf, eventsOf };
+  return {
+    byId,
+    parentsOf,
+    childrenOf,
+    parentChildConfidence,
+    unionsOf,
+    eventsOf,
+  };
 }
 
 export function getOrderedParents(
@@ -223,6 +255,58 @@ export function getWedgeFill(
   return `rgb(${nr}, ${ng}, ${nb})`;
 }
 
+export function getVerificationTier(
+  person: Person,
+  linkConfidence?: string | null,
+): VerificationTier {
+  const notes = person.notes ?? "";
+  if (
+    person.confidence === "needs_confirmation" ||
+    linkConfidence === "needs_confirmation" ||
+    notes.includes("[Family disputed")
+  ) {
+    return "needs_check";
+  }
+  if (person.confidence === "probable" || linkConfidence === "probable") {
+    return "likely";
+  }
+  return "confirmed";
+}
+
+const CONFIDENCE_PALETTE: Record<
+  VerificationTier,
+  { base: [number, number, number]; label: string }
+> = {
+  confirmed: { base: [164, 206, 173], label: "Confirmed" },
+  likely: { base: [242, 209, 134], label: "Likely" },
+  needs_check: { base: [235, 168, 160], label: "Needs confirmation" },
+};
+
+export function getConfidenceWedgeFill(
+  tier: VerificationTier,
+  generation: number,
+  isHovered: boolean,
+  isSelected: boolean,
+): string {
+  const [r, g, b] = CONFIDENCE_PALETTE[tier].base;
+  const t = Math.min((generation - 1) * 0.055, 0.34);
+  let nr = Math.round(r + (248 - r) * t);
+  let ng = Math.round(g + (246 - g) * t);
+  let nb = Math.round(b + (240 - b) * t);
+
+  if (isSelected) {
+    nr = Math.max(0, nr - 28);
+    ng = Math.max(0, ng - 28);
+    nb = Math.max(0, nb - 28);
+  } else if (isHovered) {
+    nr = Math.max(0, nr - 16);
+    ng = Math.max(0, ng - 16);
+    nb = Math.max(0, nb - 16);
+  }
+
+  return `rgb(${nr}, ${ng}, ${nb})`;
+}
+
 export function getRingRadii(generation: number): {
   inner: number;
   outer: number;
@@ -251,14 +335,50 @@ export function buildFanChartWedges(
   rootId: string,
   maxGenerations: number,
   combinedSpouseId?: string | null,
-): { wedges: FanWedge[]; maxObservedGen: number; outerMostRadius: number } {
+): {
+  wedges: FanWedge[];
+  emptySlots: EmptyFanSlot[];
+  maxObservedGen: number;
+  outerMostRadius: number;
+} {
   const wedges: FanWedge[] = [];
+  const emptySlots: EmptyFanSlot[] = [];
   let maxObservedGen = 0;
   const totalSpan = 216; // -108 deg to +108 deg, matches the wide graceful fan arc
   const startDeg = -totalSpan / 2;
 
+  const pushEmpty = (
+    child: Person,
+    role: "Father" | "Mother",
+    generation: number,
+    slot: number,
+    totalSlots: number,
+    quadrant: LineageQuadrant,
+  ) => {
+    if (generation > maxGenerations) return;
+    const span = totalSpan / totalSlots;
+    const wStart = startDeg + slot * span;
+    const wEnd = wStart + span;
+    const { inner, outer } = getRingRadii(generation);
+    emptySlots.push({
+      key: `empty-${child.id}-${role}-${generation}-${slot}`,
+      childId: child.id,
+      childName: formatDisplayName(child),
+      role,
+      generation,
+      slot,
+      totalSlots,
+      startAngle: wStart,
+      endAngle: wEnd,
+      innerRadius: inner,
+      outerRadius: outer,
+      quadrant,
+    });
+  };
+
   const walk = (
     person: Person,
+    childId: string,
     generation: number,
     slot: number,
     totalSlots: number,
@@ -271,6 +391,8 @@ export function buildFanChartWedges(
     const wStart = startDeg + slot * span;
     const wEnd = wStart + span;
     const { inner, outer } = getRingRadii(generation);
+    const linkConfidence =
+      index.parentChildConfidence.get(`${person.id}->${childId}`) ?? "verified";
 
     wedges.push({
       key: `${person.id}-${generation}-${slot}`,
@@ -283,27 +405,54 @@ export function buildFanChartWedges(
       innerRadius: inner,
       outerRadius: outer,
       quadrant,
+      linkConfidence,
+      verificationTier: getVerificationTier(person, linkConfidence),
     });
 
     if (generation < maxGenerations) {
       const [father, mother] = getOrderedParents(index, person.id);
+      const nextFatherQuad: LineageQuadrant =
+        !combinedSpouseId && generation === 1 ? (slot === 0 ? 0 : 2) : quadrant;
+      const nextMotherQuad: LineageQuadrant =
+        !combinedSpouseId && generation === 1 ? (slot === 0 ? 1 : 3) : quadrant;
+
       if (father) {
-        const nextQuad: LineageQuadrant =
-          !combinedSpouseId && generation === 1
-            ? slot === 0
-              ? 0
-              : 2
-            : quadrant;
-        walk(father, generation + 1, slot * 2, totalSlots * 2, nextQuad);
+        walk(
+          father,
+          person.id,
+          generation + 1,
+          slot * 2,
+          totalSlots * 2,
+          nextFatherQuad,
+        );
+      } else {
+        pushEmpty(
+          person,
+          "Father",
+          generation + 1,
+          slot * 2,
+          totalSlots * 2,
+          nextFatherQuad,
+        );
       }
       if (mother) {
-        const nextQuad: LineageQuadrant =
-          !combinedSpouseId && generation === 1
-            ? slot === 0
-              ? 1
-              : 3
-            : quadrant;
-        walk(mother, generation + 1, slot * 2 + 1, totalSlots * 2, nextQuad);
+        walk(
+          mother,
+          person.id,
+          generation + 1,
+          slot * 2 + 1,
+          totalSlots * 2,
+          nextMotherQuad,
+        );
+      } else {
+        pushEmpty(
+          person,
+          "Mother",
+          generation + 1,
+          slot * 2 + 1,
+          totalSlots * 2,
+          nextMotherQuad,
+        );
       }
     }
   };
@@ -313,19 +462,19 @@ export function buildFanChartWedges(
     // gen 1 holds all 4 parents across the 4 archival color quadrants
     const [wFather, wMother] = getOrderedParents(index, rootId);
     const [aFather, aMother] = getOrderedParents(index, combinedSpouseId);
-    if (wFather) walk(wFather, 1, 0, 4, 0);
-    if (wMother) walk(wMother, 1, 1, 4, 1);
-    if (aFather) walk(aFather, 1, 2, 4, 2);
-    if (aMother) walk(aMother, 1, 3, 4, 3);
+    if (wFather) walk(wFather, rootId, 1, 0, 4, 0);
+    if (wMother) walk(wMother, rootId, 1, 1, 4, 1);
+    if (aFather) walk(aFather, combinedSpouseId, 1, 2, 4, 2);
+    if (aMother) walk(aMother, combinedSpouseId, 1, 3, 4, 3);
   } else {
     const [father, mother] = getOrderedParents(index, rootId);
-    if (father) walk(father, 1, 0, 2, 0);
-    if (mother) walk(mother, 1, 1, 2, 2);
+    if (father) walk(father, rootId, 1, 0, 2, 0);
+    if (mother) walk(mother, rootId, 1, 1, 2, 2);
   }
 
   const effectiveGen = Math.max(maxObservedGen, 3);
   const { outer } = getRingRadii(effectiveGen);
-  return { wedges, maxObservedGen, outerMostRadius: outer };
+  return { wedges, emptySlots, maxObservedGen, outerMostRadius: outer };
 }
 
 export function polarToCartesian(

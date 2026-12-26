@@ -252,12 +252,12 @@ export const PARENT_CHILD: SeedParentChild[] = [
   {
     parentId: "randal-paul-sparks",
     childId: "leigha-sather",
-    confidence: "probable",
+    confidence: "verified",
   },
   {
     parentId: "linda-ann-sparks",
     childId: "leigha-sather",
-    confidence: "probable",
+    confidence: "verified",
   },
   {
     parentId: "randal-paul-sparks",
@@ -287,7 +287,7 @@ export const PARENT_CHILD: SeedParentChild[] = [
   {
     parentId: "nancy-j-sparks",
     childId: "sherman-paul-sparks",
-    confidence: "probable",
+    confidence: "verified",
   },
   {
     parentId: "martha-j-peters",
@@ -379,12 +379,12 @@ export const PARENT_CHILD: SeedParentChild[] = [
   {
     parentId: "walter-ferdinand-rutar",
     childId: "joleen-koopman",
-    confidence: "probable",
+    confidence: "verified",
   },
   {
     parentId: "roseann-panichi-rutar",
     childId: "joleen-koopman",
-    confidence: "probable",
+    confidence: "verified",
   },
   { parentId: "anthony-rutar", childId: "walter-ferdinand-rutar" },
   { parentId: "wanda-deleski-rutar", childId: "walter-ferdinand-rutar" },

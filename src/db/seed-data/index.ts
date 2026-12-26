@@ -105,6 +105,10 @@ const reviewedIdentities = new Set([
   "fs-lula-elizabeth-armstrong-l6m6-47h",
   "fs-michael-dalesky-gss8-n2z",
   "fs-magadaline-desota-gss8-fj2",
+  "fs-robert-corbert-wester-g97v-cj6",
+  "fs-carrie-ethel-siddle-k41k-vyr",
+  "fs-dora-eugene-edwards-gx29-h73",
+  "fs-kathryn-ann-pendley-gx29-42n",
   "fs-meike-mike-jasper-llmh-7nf",
   "fs-jacobus-jans-jasper-ghwh-y2r",
   "fs-riemke-jacobs-elsma-llml-njb",
@@ -147,7 +151,11 @@ export const SEED_PEOPLE = [
   ...MATERNAL_PEOPLE,
   ...KOOPMAN_PEOPLE,
   ...FS_PEOPLE.map((p) => (reviewedIdentities.has(p.id) ? p : asTreeLead(p))),
-  ...LINDA_PEOPLE.map(asTreeLead),
+  ...LINDA_PEOPLE.map((p) =>
+    reviewedIdentities.has(p.id)
+      ? { ...p, confidence: "verified" as const }
+      : asTreeLead(p),
+  ),
   ...REVIEW_PEOPLE,
   ...DUTCH_DEPTH_PEOPLE,
   ...MARACCHINI_PEOPLE,
@@ -179,11 +187,42 @@ export const SEED_PARENT_CHILD = [
     (p.childId === "wanda-deleski-rutar" &&
       ["fs-michael-dalesky-gss8-n2z", "fs-magadaline-desota-gss8-fj2"].includes(
         p.parentId,
-      ))
-      ? p
+      )) ||
+    (p.childId === "billie-june-wester-sparks" &&
+      [
+        "fs-robert-corbert-wester-g97v-cj6",
+        "fs-carrie-ethel-siddle-k41k-vyr",
+      ].includes(p.parentId)) ||
+    (p.childId === "rose-panichi" &&
+      [
+        "fs-giuseppe-maracchini-gz8f-2n8",
+        "fs-clara-neirotti-gz8f-flr",
+      ].includes(p.parentId)) ||
+    (p.childId === "fs-clara-neirotti-gz8f-flr" &&
+      ["fs-giuseppe-neirotti-g4ng-cqp", "fs-maria-bretto-g4ng-hs7"].includes(
+        p.parentId,
+      )) ||
+    (p.childId === "fs-meike-mike-jasper-llmh-7nf" &&
+      [
+        "fs-jacobus-jans-jasper-ghwh-y2r",
+        "fs-riemke-jacobs-elsma-llml-njb",
+      ].includes(p.parentId)) ||
+    (p.childId === "james-jasper" &&
+      p.parentId === "fs-meike-mike-jasper-llmh-7nf") ||
+    (p.childId === "fs-robert-corbert-wester-g97v-cj6" &&
+      p.parentId === "fs-lula-elizabeth-armstrong-l6m6-47h")
+      ? { ...p, confidence: "verified" as const }
       : asProvisional(p),
   ),
-  ...LINDA_PARENT_CHILD.map(asProvisional),
+  ...LINDA_PARENT_CHILD.map((p) =>
+    p.childId === "linda-ann-sparks" &&
+    [
+      "fs-dora-eugene-edwards-gx29-h73",
+      "fs-kathryn-ann-pendley-gx29-42n",
+    ].includes(p.parentId)
+      ? { ...p, confidence: "verified" as const }
+      : asProvisional(p),
+  ),
   ...REVIEW_PARENT_CHILD,
   ...DUTCH_DEPTH_PARENT_CHILD,
   ...MARACCHINI_PARENT_CHILD,

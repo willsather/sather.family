@@ -766,7 +766,8 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     confidence: "probable",
     story:
       "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (2 attached primary sources on FamilySearch, PID LHGJ-ZVC).",
-    notes: "FamilySearch Tree PID: LHGJ-ZVC (2 primary sources attached).",
+    notes:
+      "FamilySearch Tree PID: LHGJ-ZVC (2 primary sources attached). GPS chronology flag: 1809 birth vs. Nov 2, 1822 Maury Co., TN marriage implies age 13 — verify original 1822 marriage bond and birth year.",
   },
   {
     id: "fs-john-calvert-lavender-lrmx-7mk",

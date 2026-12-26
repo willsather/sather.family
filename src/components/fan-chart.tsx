@@ -6,12 +6,15 @@ import {
   type ArchiveIndex,
   buildFanChartWedges,
   describeArcWedge,
+  type EmptyFanSlot,
   type FanWedge,
   formatDisplayName,
   formatLifespan,
+  getConfidenceWedgeFill,
   getInitials,
   getWedgeFill,
   polarToCartesian,
+  type VerificationTier,
 } from "@/lib/genealogy";
 import type { Person } from "@/lib/types";
 
@@ -20,6 +23,7 @@ interface FanChartProps {
   rootId: string;
   combinedSpouseId?: string | null;
   maxGenerations: number;
+  colorMode: "lineage" | "confidence";
   selectedPersonId: string | null;
   zoom: number;
   onZoomChange: (zoom: number) => void;
@@ -32,6 +36,7 @@ export function FanChart({
   rootId,
   combinedSpouseId,
   maxGenerations,
+  colorMode,
   selectedPersonId,
   zoom,
   onZoomChange,
@@ -49,19 +54,45 @@ export function FanChart({
   } | null>(null);
 
   const [hoveredWedge, setHoveredWedge] = useState<FanWedge | null>(null);
+  const [hoveredEmpty, setHoveredEmpty] = useState<EmptyFanSlot | null>(null);
+  const [tierFilter, setTierFilter] = useState<
+    VerificationTier | "unknown" | null
+  >(null);
   const [tooltipPos, setTooltipPos] = useState<{ x: number; y: number } | null>(
     null,
   );
+
+  // Reset tier spotlight when leaving verification mode
+  useEffect(() => {
+    if (colorMode !== "confidence") setTierFilter(null);
+  }, [colorMode]);
 
   const rootPerson = index.byId.get(rootId);
   const spousePerson = combinedSpouseId
     ? index.byId.get(combinedSpouseId)
     : (index.unionsOf.get(rootId)?.[0]?.spouse ?? null);
 
-  const { wedges, outerMostRadius } = useMemo(
+  const { wedges, emptySlots, outerMostRadius } = useMemo(
     () => buildFanChartWedges(index, rootId, maxGenerations, combinedSpouseId),
     [index, rootId, maxGenerations, combinedSpouseId],
   );
+
+  const tierCounts = useMemo(() => {
+    let confirmed = 0;
+    let likely = 0;
+    let needs_check = 0;
+    for (const w of wedges) {
+      if (w.verificationTier === "confirmed") confirmed++;
+      else if (w.verificationTier === "likely") likely++;
+      else needs_check++;
+    }
+    return {
+      confirmed,
+      likely,
+      needs_check,
+      unknown: emptySlots.length,
+    };
+  }, [wedges, emptySlots]);
 
   // re-center vertically so the root medallion and 9-gen outer rings clear the bottom nav
   useEffect(() => {
@@ -135,6 +166,7 @@ export function FanChart({
       onPointerLeave={() => {
         handlePointerUp();
         setHoveredWedge(null);
+        setHoveredEmpty(null);
       }}
       className={`relative h-full w-full select-none overflow-hidden bg-parchment-100 ${
         isPanning ? "cursor-grabbing" : "cursor-grab"
@@ -188,23 +220,105 @@ export function FanChart({
             ))}
           </defs>
 
+          {/* unknown / missing immediate parent slots (shown in Verification mode) */}
+          {colorMode === "confidence" &&
+            emptySlots.map((slot) => {
+              const isHovered = hoveredEmpty?.key === slot.key;
+              const isDimmed = tierFilter != null && tierFilter !== "unknown";
+              const pathD = describeArcWedge(
+                slot.innerRadius,
+                slot.outerRadius,
+                slot.startAngle,
+                slot.endAngle,
+              );
+              const midAngle = (slot.startAngle + slot.endAngle) / 2;
+              const midRadius = (slot.innerRadius + slot.outerRadius) / 2;
+              const spanRad =
+                ((slot.endAngle - slot.startAngle) * Math.PI) / 180;
+              const showQ = spanRad * midRadius * zoom >= 11;
+              const pos = polarToCartesian(midRadius, midAngle);
+
+              return (
+                // biome-ignore lint/a11y/useSemanticElements: svg group cannot be an html button
+                <g
+                  key={slot.key}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`Unknown ${slot.role} of ${slot.childName} (Generation ${slot.generation})`}
+                  style={{ opacity: isDimmed ? 0.16 : 1 }}
+                  onMouseEnter={() => {
+                    setHoveredWedge(null);
+                    setHoveredEmpty(slot);
+                  }}
+                  onMouseLeave={() => setHoveredEmpty(null)}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    handleWedgeClick(slot.childId);
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      onSelectPerson(slot.childId);
+                    }
+                  }}
+                  className="cursor-pointer outline-none transition-opacity"
+                >
+                  <path
+                    d={pathD}
+                    fill={
+                      isHovered
+                        ? "rgba(214,207,194,0.85)"
+                        : "rgba(237,232,222,0.72)"
+                    }
+                    stroke={
+                      isHovered
+                        ? "rgba(28,27,24,0.55)"
+                        : "rgba(128,120,108,0.45)"
+                    }
+                    strokeWidth={isHovered ? 1.5 : 1}
+                    strokeDasharray="4 3"
+                  />
+                  {showQ && (
+                    <text
+                      x={pos.x}
+                      y={pos.y}
+                      textAnchor="middle"
+                      dominantBaseline="central"
+                      fill="rgba(110,104,94,0.65)"
+                      fontSize={Math.max(8, Math.min(13, 16 - slot.generation))}
+                      className="pointer-events-none font-serif"
+                    >
+                      ?
+                    </text>
+                  )}
+                </g>
+              );
+            })}
+
           {/* ancestry wedges */}
           {wedges.map((w) => {
             const isHovered = hoveredWedge?.key === w.key;
             const isSelected = selectedPersonId === w.person.id;
+            const isDimmed =
+              colorMode === "confidence" &&
+              tierFilter != null &&
+              tierFilter !== w.verificationTier;
             const pathD = describeArcWedge(
               w.innerRadius,
               w.outerRadius,
               w.startAngle,
               w.endAngle,
             );
-            const fill = getWedgeFill(
-              w.quadrant,
-              w.generation,
-              isHovered,
-              isSelected,
-            );
-            const isProbable = w.person.confidence !== "verified";
+            const fill =
+              colorMode === "confidence"
+                ? getConfidenceWedgeFill(
+                    w.verificationTier,
+                    w.generation,
+                    isHovered,
+                    isSelected,
+                  )
+                : getWedgeFill(w.quadrant, w.generation, isHovered, isSelected);
+            const isProbable = w.verificationTier !== "confirmed";
 
             return (
               // biome-ignore lint/a11y/useSemanticElements: svg group cannot be an html button
@@ -213,7 +327,11 @@ export function FanChart({
                 role="button"
                 tabIndex={0}
                 aria-label={`${formatDisplayName(w.person)}, ${formatLifespan(w.person)}`}
-                onMouseEnter={() => setHoveredWedge(w)}
+                style={{ opacity: isDimmed ? 0.2 : 1 }}
+                onMouseEnter={() => {
+                  setHoveredEmpty(null);
+                  setHoveredWedge(w);
+                }}
                 onMouseLeave={() => setHoveredWedge(null)}
                 onClick={(e) => {
                   e.stopPropagation();
@@ -225,7 +343,7 @@ export function FanChart({
                     onSelectPerson(w.person.id);
                   }
                 }}
-                className="cursor-pointer outline-none"
+                className="cursor-pointer outline-none transition-opacity"
               >
                 <path
                   d={pathD}
@@ -261,8 +379,73 @@ export function FanChart({
         </svg>
       </div>
 
-      {/* floating dark hover tooltip pill matching reference */}
-      {hoveredWedge && tooltipPos && !isPanning && (
+      {/* Interactive Verification Legend & Tier Spotlight Bar (Verification Mode) */}
+      {colorMode === "confidence" && (
+        <div
+          onPointerDown={(e) => e.stopPropagation()}
+          className="-translate-x-1/2 fixed bottom-16 left-1/2 z-20 max-w-[calc(100vw-1.5rem)] md:bottom-4"
+        >
+          <div className="archival-pill no-scrollbar flex items-center gap-1 overflow-x-auto rounded-full p-1 text-[11px] tabular-nums">
+            {(
+              [
+                [
+                  "confirmed",
+                  "Confirmed",
+                  tierCounts.confirmed,
+                  "bg-[#76AD82]",
+                ],
+                ["likely", "Likely", tierCounts.likely, "bg-[#E2B24E]"],
+                ...(tierCounts.needs_check > 0
+                  ? ([
+                      [
+                        "needs_check",
+                        "Needs check",
+                        tierCounts.needs_check,
+                        "bg-[#D6786E]",
+                      ],
+                    ] as const)
+                  : []),
+                [
+                  "unknown",
+                  "Unknown",
+                  tierCounts.unknown,
+                  "border border-dashed border-ink/50 bg-[#EDE8DE]",
+                ],
+              ] as const
+            ).map(([key, label, count, swatch]) => {
+              const active = tierFilter === key;
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() =>
+                    setTierFilter((prev) => (prev === key ? null : key))
+                  }
+                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-2.5 py-1 font-medium transition-colors ${
+                    active
+                      ? "bg-ink text-parchment-100"
+                      : "text-ink-muted hover:bg-parchment-200/70 hover:text-ink"
+                  }`}
+                >
+                  <span
+                    className={`size-2.5 shrink-0 rounded-full ${swatch}`}
+                  />
+                  <span>{label}</span>
+                  <span
+                    className={active ? "text-white/75" : "text-ink-subtle"}
+                  >
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* floating dark hover tooltip pill */}
+      {(hoveredWedge || hoveredEmpty) && tooltipPos && !isPanning && (
         <div
           className="-translate-x-1/2 -translate-y-full pointer-events-none fixed z-30 rounded-full bg-ink px-3.5 py-1.5 text-white text-xs shadow-lg"
           style={{
@@ -270,16 +453,39 @@ export function FanChart({
             top: Math.max(48, tooltipPos.y - 16),
           }}
         >
-          <span className="font-medium">
-            {formatDisplayName(hoveredWedge.person)}
-          </span>
-          <span className="ml-2 text-white/70 tabular-nums">
-            {formatLifespan(hoveredWedge.person)}
-          </span>
-          {hoveredWedge.person.confidence !== "verified" && (
-            <span className="ml-2 rounded-full bg-white/15 px-1.5 py-0.5 text-[10px] text-amber-200">
-              Confirm
-            </span>
+          {hoveredWedge ? (
+            <>
+              <span className="font-medium">
+                {formatDisplayName(hoveredWedge.person)}
+              </span>
+              <span className="ml-2 text-white/70 tabular-nums">
+                {formatLifespan(hoveredWedge.person)}
+              </span>
+              {hoveredWedge.verificationTier === "confirmed" ? (
+                <span className="ml-2 rounded-full bg-emerald-400/20 px-1.5 py-0.5 text-[10px] text-emerald-200">
+                  Confirmed
+                </span>
+              ) : hoveredWedge.verificationTier === "likely" ? (
+                <span className="ml-2 rounded-full bg-amber-300/20 px-1.5 py-0.5 text-[10px] text-amber-200">
+                  Likely
+                </span>
+              ) : (
+                <span className="ml-2 rounded-full bg-rose-400/25 px-1.5 py-0.5 text-[10px] text-rose-200">
+                  Needs check
+                </span>
+              )}
+            </>
+          ) : (
+            hoveredEmpty && (
+              <>
+                <span className="font-medium">
+                  Unknown {hoveredEmpty.role} of {hoveredEmpty.childName}
+                </span>
+                <span className="ml-2 text-white/70">
+                  Gen {hoveredEmpty.generation} gap · click to inspect
+                </span>
+              </>
+            )
           )}
         </div>
       )}

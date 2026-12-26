@@ -252,7 +252,7 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       await migrate(db, {
         migrationsFolder: path.join(process.cwd(), "drizzle"),
       });
-      const [peopleRows, artRows] = await Promise.all([
+      const [peopleRows, artRows, linkRows] = await Promise.all([
         db
           .select({
             id: people.id,
@@ -263,12 +263,22 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         db
           .select({ id: artifacts.id, blobUrl: artifacts.blobUrl })
           .from(artifacts),
+        db
+          .select({
+            parentId: parentChild.parentId,
+            childId: parentChild.childId,
+            confidence: parentChild.confidence,
+          })
+          .from(parentChild),
       ]);
       const dbAvatarById = new Map(peopleRows.map((p) => [p.id, p.avatarUrl]));
       const dbBirthById = new Map(
         peopleRows.map((p) => [p.id, p.birthDateText]),
       );
       const dbBlobById = new Map(artRows.map((a) => [a.id, a.blobUrl]));
+      const dbLinkConfByKey = new Map(
+        linkRows.map((r) => [`${r.parentId}->${r.childId}`, r.confidence]),
+      );
       const blobsCurrent = SEED_ARTIFACTS.every(
         (a) => !a.blobUrl || dbBlobById.get(a.id) === a.blobUrl,
       );
@@ -278,12 +288,18 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       const birthsCurrent = SEED_PEOPLE.every(
         (p) => !p.birthDateText || dbBirthById.get(p.id) === p.birthDateText,
       );
+      const linksCurrent = SEED_PARENT_CHILD.every(
+        (r) =>
+          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) ===
+          (r.confidence ?? "verified"),
+      );
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||
         !blobsCurrent ||
         !avatarsCurrent ||
-        !birthsCurrent
+        !birthsCurrent ||
+        !linksCurrent
       ) {
         await seedArchive();
       }

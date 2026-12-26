@@ -61,6 +61,9 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     "gallery",
   );
   const [treeMode, setTreeMode] = useState<TreeMode>("fan");
+  const [treeColorMode, setTreeColorMode] = useState<"lineage" | "confidence">(
+    "lineage",
+  );
   const [rootPreset, setRootPreset] = useState<RootPreset>("sather");
   const [rootId, setRootId] = useState<string>("william-sather");
   const index = useMemo(() => buildArchiveIndex(archive), [archive]);
@@ -213,6 +216,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
                 rootPreset === "sather" ? "allison-sather" : null
               }
               maxGenerations={maxGenerations}
+              colorMode={treeColorMode}
               selectedPersonId={selectedPersonId}
               zoom={fanZoom}
               onZoomChange={setFanZoom}
@@ -223,6 +227,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               index={index}
               rootId={rootId}
               maxGenerations={maxGenerations}
+              colorMode={treeColorMode}
               selectedPersonId={selectedPersonId}
               onSelectPerson={setSelectedPersonId}
             />
@@ -345,6 +350,34 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               </div>
             )}
           </div>
+
+          {/* TOP CENTER: TREE LINEAGE / VERIFICATION TOGGLE */}
+          {activeView === "tree" && (
+            <div className="pointer-events-auto">
+              <div className="archival-pill flex items-center gap-0.5 rounded-full p-1 sm:gap-1">
+                {(
+                  [
+                    ["lineage", "Lineage"],
+                    ["confidence", "Verification"],
+                  ] as const
+                ).map(([k, label]) => (
+                  <button
+                    key={k}
+                    type="button"
+                    aria-pressed={treeColorMode === k}
+                    onClick={() => setTreeColorMode(k)}
+                    className={`rounded-full px-2.5 py-1.5 font-medium text-[11px] transition-colors sm:px-3.5 sm:text-xs ${
+                      treeColorMode === k
+                        ? "bg-parchment-200 text-ink"
+                        : "text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* TOP CENTER (DESKTOP): CONTEXTUAL ARTIFACTS GALLERY / INDEX SWITCH */}
           {activeView === "artifacts" && (
