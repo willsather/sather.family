@@ -21,6 +21,7 @@ import {
   formatFullName,
   formatLifespan,
   getInitials,
+  getParentChildConfidence,
   getVerificationTier,
 } from "@/lib/genealogy";
 import {
@@ -1189,7 +1190,7 @@ export function PersonDrawer({
                     statusFor={(p) =>
                       getVerificationTier(
                         p,
-                        index.parentChildConfidence.get(`${p.id}:${person.id}`),
+                        getParentChildConfidence(index, p.id, person.id),
                       )
                     }
                   />
@@ -1280,7 +1281,7 @@ export function PersonDrawer({
                     statusFor={(p) =>
                       getVerificationTier(
                         p,
-                        index.parentChildConfidence.get(`${person.id}:${p.id}`),
+                        getParentChildConfidence(index, person.id, p.id),
                       )
                     }
                   />

@@ -3,6 +3,7 @@ import {
   formatDisplayName,
   formatFullName,
   getOrderedParents,
+  getParentChildConfidence,
   getVerificationTier,
   type VerificationTier,
 } from "./genealogy";
@@ -565,9 +566,7 @@ export function computeHeritageBreakdown(
       } else {
         const nextPath = new Set(path);
         nextPath.add(father.id);
-        const conf = index.parentChildConfidence.get(
-          `${father.id}->${current.id}`,
-        );
+        const conf = getParentChildConfidence(index, father.id, current.id);
         walk(father, halfWeight, generation + 1, nextPath, conf);
       }
     } else {
@@ -586,9 +585,7 @@ export function computeHeritageBreakdown(
       } else {
         const nextPath = new Set(path);
         nextPath.add(mother.id);
-        const conf = index.parentChildConfidence.get(
-          `${mother.id}->${current.id}`,
-        );
+        const conf = getParentChildConfidence(index, mother.id, current.id);
         walk(mother, halfWeight, generation + 1, nextPath, conf);
       }
     } else {

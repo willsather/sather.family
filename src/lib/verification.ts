@@ -1,6 +1,7 @@
 import {
   type ArchiveIndex,
   formatDisplayName,
+  getParentChildConfidence,
   getVerificationTier,
   type VerificationTier,
 } from "./genealogy";
@@ -358,7 +359,7 @@ export function computePersonVerification(
     parents.find((p) => p.sex === "Female" && p.id !== father?.id) ?? null;
 
   if (father) {
-    const conf = index.parentChildConfidence.get(`${father.id}:${person.id}`);
+    const conf = getParentChildConfidence(index, father.id, person.id);
     const st = linkStatus(conf);
     items.push({
       id: `parent-${father.id}`,
@@ -390,7 +391,7 @@ export function computePersonVerification(
   }
 
   if (mother) {
-    const conf = index.parentChildConfidence.get(`${mother.id}:${person.id}`);
+    const conf = getParentChildConfidence(index, mother.id, person.id);
     const st = linkStatus(conf);
     items.push({
       id: `parent-${mother.id}`,
@@ -480,7 +481,7 @@ export function computePersonVerification(
   // 6. Unverified child links
   const children = index.childrenOf.get(person.id) ?? [];
   for (const child of children) {
-    const conf = index.parentChildConfidence.get(`${person.id}:${child.id}`);
+    const conf = getParentChildConfidence(index, person.id, child.id);
     const st = linkStatus(conf);
     if (st !== "confirmed") {
       items.push({

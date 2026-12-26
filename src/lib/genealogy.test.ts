@@ -438,6 +438,22 @@ describe("unified fact-by-fact verification", () => {
     expect(summary.progressLabel).toContain("facts confirmed");
   });
 
+  it("reads verified parent-child links via canonical key format so confirmed links stay confirmed", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+    const will = index.byId.get("william-sather");
+    expect(will).toBeDefined();
+    if (!will) return;
+
+    const summary = computePersonVerification(archive, index, will);
+    expect(
+      summary.items.find((i) => i.id === "parent-michael-sather")?.status,
+    ).toBe("confirmed");
+    expect(
+      summary.items.find((i) => i.id === "parent-leigha-sather")?.status,
+    ).toBe("confirmed");
+  });
+
   it("honors persisted per-fact overrides independently of coarse person confidence", async () => {
     const archive = await getFamilyArchive();
     const index = buildArchiveIndex(archive);

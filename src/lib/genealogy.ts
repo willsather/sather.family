@@ -124,6 +124,14 @@ export interface ArchiveIndex {
   eventsOf: Map<string, LifeEvent[]>;
 }
 
+export function getParentChildConfidence(
+  index: ArchiveIndex,
+  parentId: string,
+  childId: string,
+): string | undefined {
+  return index.parentChildConfidence.get(`${parentId}->${childId}`);
+}
+
 export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
   const byId = new Map<string, Person>();
   for (const p of archive.people) {
