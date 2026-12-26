@@ -540,4 +540,33 @@ describe("chat markdown recursive parser", () => {
     );
     expect(rawYears).toEqual([]);
   });
+
+  it("maps fact-confirmation ratios cleanly along the red-to-green spectrum", async () => {
+    const { getFactSpectrumColor } = await import("./verification");
+    const makeSummary = (
+      confirmedFacts: number,
+      totalFacts: number,
+      needsCheck = 0,
+    ) => ({
+      overall: "likely" as const,
+      items: [],
+      needsAttention: [],
+      counts: {
+        confirmed: confirmedFacts,
+        likely: totalFacts - confirmedFacts - needsCheck,
+        needs_check: needsCheck,
+        missing: 0,
+      },
+      confirmedFacts,
+      totalFacts,
+      headline: `${confirmedFacts}/${totalFacts} facts confirmed`,
+    });
+
+    expect(getFactSpectrumColor(makeSummary(0, 5)).fill).toBe("#c4625b");
+    expect(getFactSpectrumColor(makeSummary(3, 6)).fill).toBe("#d8b464");
+    expect(getFactSpectrumColor(makeSummary(6, 6)).fill).toBe("#6f9f78");
+    expect(
+      getFactSpectrumColor(makeSummary(5, 6, 1)).ratio,
+    ).toBeLessThanOrEqual(0.35);
+  });
 });

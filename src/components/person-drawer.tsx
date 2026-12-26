@@ -288,7 +288,7 @@ export function PersonDrawer({
     }
   };
 
-  const handleSetAvatarFromUrl = async (url: string) => {
+  const handleSetAvatarFromUrl = async (url: string | null) => {
     setSaving(true);
     setErrorMsg(null);
     try {
@@ -548,13 +548,25 @@ export function PersonDrawer({
                 <span className="font-medium text-ink text-xs">
                   Choose portrait from artifacts
                 </span>
-                <button
-                  type="button"
-                  onClick={() => fileInputRef.current?.click()}
-                  className="font-medium text-[11px] text-ink underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
-                >
-                  Upload new…
-                </button>
+                <div className="flex items-center gap-3">
+                  {person.avatarUrl && (
+                    <button
+                      type="button"
+                      disabled={saving}
+                      onClick={() => void handleSetAvatarFromUrl(null)}
+                      className="font-medium text-[11px] text-rose-700 underline decoration-rose-300 underline-offset-2 hover:text-rose-900 disabled:opacity-50"
+                    >
+                      Remove portrait
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => fileInputRef.current?.click()}
+                    className="font-medium text-[11px] text-ink underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
+                  >
+                    Upload new…
+                  </button>
+                </div>
               </div>
               <div className="no-scrollbar mt-2.5 flex gap-2 overflow-x-auto pb-1">
                 {imageArtifacts.map((art) => {
@@ -565,9 +577,14 @@ export function PersonDrawer({
                       type="button"
                       disabled={saving}
                       onClick={() =>
-                        art.blobUrl && void handleSetAvatarFromUrl(art.blobUrl)
+                        art.blobUrl &&
+                        void handleSetAvatarFromUrl(active ? null : art.blobUrl)
                       }
-                      title={art.title}
+                      title={
+                        active
+                          ? `Click to remove portrait (${art.title})`
+                          : art.title
+                      }
                       className={`relative size-14 shrink-0 overflow-hidden rounded-xl border-2 transition-transform hover:scale-105 ${
                         active ? "border-[#4D8059]" : "border-ink/10"
                       }`}
@@ -925,17 +942,19 @@ export function PersonDrawer({
                                   onClick={(e) => {
                                     e.stopPropagation();
                                     if (art.blobUrl) {
-                                      void handleSetAvatarFromUrl(art.blobUrl);
+                                      void handleSetAvatarFromUrl(
+                                        isAvatar ? null : art.blobUrl,
+                                      );
                                     }
                                   }}
                                   title={
                                     isAvatar
-                                      ? "Current profile portrait"
+                                      ? "Click to remove profile portrait"
                                       : "Use as profile portrait"
                                   }
-                                  className={`absolute inset-x-1 bottom-1 flex items-center justify-center gap-1 rounded-lg px-1.5 py-0.5 font-medium text-[9.5px] backdrop-blur-sm transition-opacity ${
+                                  className={`absolute inset-x-1 bottom-1 flex items-center justify-center gap-1 rounded-lg px-1.5 py-0.5 font-medium text-[9.5px] backdrop-blur-sm transition-all ${
                                     isAvatar
-                                      ? "bg-[#4D8059]/90 text-white opacity-100"
+                                      ? "bg-[#4D8059]/90 text-white opacity-100 hover:bg-rose-700/90"
                                       : "bg-ink/75 text-white opacity-0 focus:opacity-100 group-hover:opacity-100"
                                   }`}
                                 >

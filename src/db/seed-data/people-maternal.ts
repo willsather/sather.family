@@ -27,6 +27,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     notes:
       "DOB August 4, 1971 & Missouri birth established via MO DHSS Birth Index (MOBI-1970-1979-131827; sister Nancy Marie MOBI-1970-1979-212763). Texas Vital Marriage Index (#054317) establishes April 29, 1995 in Rockwall County, TX.",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -40,14 +41,16 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     isLiving: true,
     birthYear: 1975,
     birthMonth: 12,
-    birthDateText: "December 1975",
+    birthDay: 2,
+    birthDateText: "December 2, 1975",
     birthCountry: "US",
     occupation: "Clinical Neurologist (M.D.), Penn Medicine",
     story:
-      "Board-certified neurologist at Penn Medicine Lancaster General Health Neuroscience Institute specializing in memory disorders and dementia, continuing the Sparks family's multi-generation physician legacy. Earned her M.D. in Alabama (Class of 2003) and married Eric Fix Hussar in Birmingham, Alabama.",
+      "Born December 2, 1975 to Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks. Board-certified neurologist at Penn Medicine Lancaster General Health Neuroscience Institute specializing in memory disorders and dementia. Earned her M.D. in Alabama (Class of 2003), married Eric Hussar on March 29, 2003, and mother of Alex (b. July 8, 2006), Wesley (b. September 18, 2007), and twins Cora Lee and Anna Kathryn (b. January 31, 2009).",
     notes:
-      "Probable younger sister of Leigha Sather based on CMS NPI records and family residence clusters — confirm with family.",
-    confidence: "probable",
+      "Birth date (Dec 2, 1975), marriage to Eric Hussar (Mar 29, 2003), and children confirmed by Kathryn (Pendley) Edwards's family date questionnaire and Texas Birth Index.",
+    confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -55,18 +58,21 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     firstName: "William",
     middleName: "Ernest",
     lastName: "Sparks",
+    nickname: "Billy",
     sex: "Male",
     isLiving: true,
     birthYear: 1977,
     birthMonth: 1,
-    birthDateText: "January 1977",
+    birthDay: 25,
+    birthDateText: "January 25, 1977",
     birthCountry: "US",
     occupation: "Energy & Appellate Attorney (J.D.)",
     story:
-      "Attorney admitted to the Texas Bar (2004), Colorado Bar (2008), and U.S. Supreme Court, practicing energy and appellate litigation in The Woodlands / Spring, Texas. His middle name honors his great-grandfather Ernest Melvin Sparks.",
+      "Born January 25, 1977 to Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks. Attorney admitted to the Texas Bar (2004), Colorado Bar (2008), and U.S. Supreme Court, practicing energy and appellate litigation in The Woodlands / Spring, Texas. Married Jackie on March 8, 2008; father of Andersen (b. May 8, 2010).",
     notes:
-      "Probable younger brother of Leigha Sather based on Randal & Bobby Sparks public-record family links — confirm with family.",
-    confidence: "probable",
+      "Birth date (Jan 25, 1977), marriage to Jackie (Mar 8, 2008), and child Andersen (May 8, 2010) confirmed by Kathryn (Pendley) Edwards's family date questionnaire and Texas Birth Index.",
+    confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -91,6 +97,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     notes:
       "Identity, parents, DOB, and career verified via 1950 Census, CMS NPI #1831201144, Congressional Record, Blue Ribbon News, and MO DHSS Birth Index for daughters Leigha & Nancy Marie.",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -110,8 +117,9 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     birthLat: 32.7767,
     birthLng: -96.797,
     story:
-      "Born October 29, 1949 in Dallas, Texas to Dora Eugene Edwards (1927–1978, originally from New Matamoras, Ohio) and Kathryn Ann Pendley (1927–2014, Midlothian, Texas; verified via Texas Birth Index ARK V8CS-9Z7 and April 11, 1950 Dallas Census). Married Dr. Randal Paul Sparks; mother of Leigha Ann, Nancy Marie (1972–1975), Terra Lee, and William Ernest Sparks. Lived in Kirksville (MO), Rockwall (TX), Decatur (AL), Carver (MN), and retired with Randy to Santa Rosa Beach, Florida.",
+      "Born October 29, 1949 in Dallas, Texas to Dora Eugene Edwards (1927–1978, originally from New Matamoras, Ohio) and Kathryn Ann Pendley (1927–2014, Midlothian, Texas; verified via Texas Birth Index ARK V8CS-9Z7 and April 11, 1950 Dallas Census); sister of Danny, Bill, Patti, and Mike Edwards. Married Dr. Randal Paul Sparks on January 22, 1971; mother of Leigha Ann, Nancy Marie (1972–1975), Terra Lee, and William Ernest Sparks. Lived in Kirksville (MO), Rockwall (TX), Decatur (AL), Carver (MN), and retired with Randy to Santa Rosa Beach, Florida.",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {

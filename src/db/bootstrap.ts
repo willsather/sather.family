@@ -77,7 +77,7 @@ export async function seedArchive() {
           story: sql`excluded.story`,
           notes: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.notes} ELSE excluded.notes END`,
           confidence: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.confidence} ELSE excluded.confidence END`,
-          factVerifications: sql`COALESCE(${people.factVerifications}, '{}'::jsonb)`,
+          factVerifications: sql`COALESCE(excluded.fact_verifications, '{}'::jsonb) || COALESCE(${people.factVerifications}, '{}'::jsonb)`,
           familySide: sql`excluded.family_side`,
           updatedAt: new Date(),
         },

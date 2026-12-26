@@ -95,6 +95,87 @@ export const STATUS_META: Record<
   },
 };
 
+export interface FactSpectrumColor {
+  fill: string;
+  hoverFill: string;
+  stroke: string;
+  ratio: number;
+  label: string;
+}
+
+type RgbTuple = readonly [number, number, number];
+
+export const FACT_SPECTRUM_STOPS: ReadonlyArray<{
+  stop: number;
+  hex: string;
+  rgb: RgbTuple;
+}> = [
+  { stop: 0.0, hex: "#C4625B", rgb: [196, 98, 91] },
+  { stop: 0.25, hex: "#D48660", rgb: [212, 134, 96] },
+  { stop: 0.5, hex: "#D8B464", rgb: [216, 180, 100] },
+  { stop: 0.75, hex: "#9DB072", rgb: [157, 176, 114] },
+  { stop: 1.0, hex: "#6F9F78", rgb: [111, 159, 120] },
+];
+
+const INK_RGB: RgbTuple = [28, 27, 24];
+
+function toHex(rgb: RgbTuple): string {
+  const clampByte = (v: number) => Math.max(0, Math.min(255, Math.round(v)));
+  return `#${rgb
+    .map((v) => clampByte(v).toString(16).padStart(2, "0"))
+    .join("")}`;
+}
+
+function lerpRgb(a: RgbTuple, b: RgbTuple, t: number): RgbTuple {
+  return [
+    a[0] + (b[0] - a[0]) * t,
+    a[1] + (b[1] - a[1]) * t,
+    a[2] + (b[2] - a[2]) * t,
+  ];
+}
+
+function interpolateSpectrumRgb(ratio: number): RgbTuple {
+  const clamped = Math.max(0, Math.min(1, ratio));
+  for (let i = 0; i < FACT_SPECTRUM_STOPS.length - 1; i++) {
+    const low = FACT_SPECTRUM_STOPS[i];
+    const high = FACT_SPECTRUM_STOPS[i + 1];
+    if (clamped <= high.stop) {
+      const span = high.stop - low.stop;
+      const t = span > 0 ? (clamped - low.stop) / span : 0;
+      return lerpRgb(low.rgb, high.rgb, t);
+    }
+  }
+  return FACT_SPECTRUM_STOPS[FACT_SPECTRUM_STOPS.length - 1].rgb;
+}
+
+/**
+ * Computes a continuous archival green-to-red spectrum color for a person's
+ * fact-verification ratio. Any person with `needs_check` items is pulled toward
+ * the warm coral/red end (capped at 0.35) so disputed records stand out clearly.
+ */
+export function getFactSpectrumColor(
+  summary: PersonVerificationSummary,
+): FactSpectrumColor {
+  const rawRatio =
+    summary.totalFacts > 0
+      ? Math.max(0, Math.min(1, summary.confirmedFacts / summary.totalFacts))
+      : 0;
+  const effectiveRatio =
+    summary.counts.needs_check > 0 ? Math.min(rawRatio, 0.35) : rawRatio;
+
+  const baseRgb = interpolateSpectrumRgb(effectiveRatio);
+  const hoverRgb = lerpRgb(baseRgb, INK_RGB, 0.14);
+  const strokeRgb = lerpRgb(baseRgb, INK_RGB, 0.26);
+
+  return {
+    fill: toHex(baseRgb),
+    hoverFill: toHex(hoverRgb),
+    stroke: toHex(strokeRgb),
+    ratio: effectiveRatio,
+    label: summary.progressLabel,
+  };
+}
+
 function hasArtifactType(artifacts: Artifact[], types: string[]): boolean {
   return artifacts.some((a) => types.includes(a.artifactType));
 }
@@ -106,7 +187,7 @@ function linkStatus(conf: string | null | undefined): FactStatus {
 }
 
 export function computePersonVerification(
-  archive: FamilyArchive,
+  archive: Pick<FamilyArchive, "artifacts" | "sources"> | null | undefined,
   index: ArchiveIndex,
   person: Person,
 ): PersonVerificationSummary {
@@ -117,11 +198,11 @@ export function computePersonVerification(
   const familyConfirmed = notes.includes("[Family confirmed]");
   const familyDisputed = notes.includes("[Family disputed]");
 
-  const linkedArtifacts = archive.artifacts.filter((a) =>
+  const linkedArtifacts = (archive?.artifacts ?? []).filter((a) =>
     a.personIds.includes(person.id),
   );
   const linkedArtifactIds = new Set(linkedArtifacts.map((a) => a.id));
-  const linkedSources = archive.sources.filter(
+  const linkedSources = (archive?.sources ?? []).filter(
     (s) =>
       s.personId === person.id ||
       (s.artifactId != null && linkedArtifactIds.has(s.artifactId)),

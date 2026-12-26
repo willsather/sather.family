@@ -417,9 +417,14 @@ export function ArtifactLightbox({
                           <button
                             type="button"
                             disabled={settingAvatarFor === p.id}
-                            title={`Use this image as ${formatDisplayName(p)}'s profile photo`}
+                            title={
+                              isCurrentAvatar || justSaved
+                                ? `Click to remove ${formatDisplayName(p)}'s profile photo`
+                                : `Use this image as ${formatDisplayName(p)}'s profile photo`
+                            }
                             onClick={async () => {
                               if (!artifact.blobUrl) return;
+                              const removing = isCurrentAvatar || justSaved;
                               setSettingAvatarFor(p.id);
                               try {
                                 const res = await fetch(`/api/people/${p.id}`, {
@@ -428,11 +433,13 @@ export function ArtifactLightbox({
                                     "Content-Type": "application/json",
                                   },
                                   body: JSON.stringify({
-                                    avatarUrl: artifact.blobUrl,
+                                    avatarUrl: removing
+                                      ? null
+                                      : artifact.blobUrl,
                                   }),
                                 });
                                 if (res.ok) {
-                                  setAvatarSavedFor(p.id);
+                                  setAvatarSavedFor(removing ? null : p.id);
                                   if (onRefreshArchive) {
                                     await onRefreshArchive();
                                   }
@@ -443,7 +450,7 @@ export function ArtifactLightbox({
                             }}
                             className={`inline-flex items-center gap-1 border-ink/10 border-l px-2.5 py-1 font-medium text-[10.5px] transition-colors ${
                               isCurrentAvatar || justSaved
-                                ? "bg-[#EDF4EE] text-[#2F5538]"
+                                ? "bg-[#EDF4EE] text-[#2F5538] hover:bg-rose-50 hover:text-rose-800"
                                 : "text-ink-muted hover:bg-white hover:text-ink"
                             }`}
                           >

@@ -9,30 +9,107 @@ import type { SeedParentChild, SeedUnion } from "./relations";
  * compiled for her daughter Linda Ann (Edwards) Sparks.
  */
 export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
-  // ---- Dora Eugene & Kathryn Ann (Pendley) Edwards's eldest child ----
+  // ---- Dora Eugene & Kathryn Ann (Pendley) Edwards's children (all 5 documented in Kathryn's questionnaire) ----
   {
     id: "kb-danny-edwards",
     firstName: "Danny",
     lastName: "Edwards",
     nickname: "Dan",
     sex: "Male",
-    isLiving: true,
+    isLiving: false,
     birthYear: 1948,
-    birthDateText: "1948",
-    birthDateApprox: true,
+    birthMonth: 11,
+    birthDay: 6,
+    birthDateText: "November 6, 1948",
+    birthPlace: "Dallas, Dallas County, Texas, United States",
+    birthCountry: "US",
+    birthLat: 32.7767,
+    birthLng: -96.797,
+    deathYear: 1989,
+    deathMonth: 3,
+    deathDateText: "March 1989",
+    deathCountry: "US",
+    familySide: "sparks",
+    confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
+    story:
+      "Eldest child of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, and older brother of Linda Ann (Edwards) Sparks. Born November 6, 1948 (walked at 10 months); enumerated at age 1 in the April 11, 1950 Dallas Census. Married Sandra in 1970 (father of Elizabeth, b. October 24, 1974) and Carol in 1982; died in March 1989.",
+    notes:
+      "Dates Nov 6, 1948 – March 1989, marriages to Sandra (1970) & Carol (1982), and daughter Elizabeth (Oct 24, 1974) confirmed by Kathryn's handwritten family date questionnaire.",
+  },
+  {
+    id: "kb-bill-edwards",
+    firstName: "Bill",
+    lastName: "Edwards",
+    nickname: "Billy",
+    sex: "Male",
+    isLiving: true,
+    birthYear: 1955,
+    birthMonth: 4,
+    birthDay: 27,
+    birthDateText: "April 27, 1955",
     birthPlace: "Dallas, Dallas County, Texas, United States",
     birthCountry: "US",
     birthLat: 32.7767,
     birthLng: -96.797,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Eldest child of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, and older brother of Linda Ann (Edwards) Sparks. Kathryn wrote in her San Diego memoir that she was pregnant with Dan during their April 1948 train ride home to 1500 Apple Street, Dallas; enumerated as age 1 ('Danny, son') in the April 11, 1950 Dallas U.S. Census (ED 259-218, Sheet 4).",
+      "Son of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born April 27, 1955 while the family lived on Grafton Street in Dallas. Married Lindsay (b. June 26, 1951) on October 10, 2009.",
     notes:
-      "Confirmed by Kathryn's 1948 memoir ('pregnant with Dan') and April 11, 1950 Dallas Census (ED 259-218, Sheet 4, Line 24: 'Danny, son, age 1, b. Texas'). Confirm exact birth date and middle name with family.",
+      "DOB April 27, 1955 and marriage to Lindsay (b. June 26, 1951) on Oct 10, 2009 confirmed by Kathryn's handwritten family date questionnaire and Linda's childhood notes.",
+  },
+  {
+    id: "kb-patti-edwards",
+    firstName: "Patti",
+    lastName: "Edwards",
+    sex: "Female",
+    isLiving: true,
+    birthYear: 1962,
+    birthMonth: 1,
+    birthDay: 3,
+    birthDateText: "January 3, 1962",
+    birthPlace: "Dallas, Dallas County, Texas, United States",
+    birthCountry: "US",
+    birthLat: 32.7767,
+    birthLng: -96.797,
+    familySide: "sparks",
+    confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
+    story:
+      "Twin daughter of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards (twin sister of Mike Edwards), born January 3, 1962.",
+    notes:
+      "DOB January 3, 1962 (twin with Mike Edwards) confirmed by Kathryn's handwritten family date questionnaire.",
+  },
+  {
+    id: "kb-mike-edwards",
+    firstName: "Mike",
+    lastName: "Edwards",
+    sex: "Male",
+    isLiving: true,
+    birthYear: 1962,
+    birthMonth: 1,
+    birthDay: 3,
+    birthDateText: "January 3, 1962",
+    birthPlace: "Dallas, Dallas County, Texas, United States",
+    birthCountry: "US",
+    birthLat: 32.7767,
+    birthLng: -96.797,
+    familySide: "sparks",
+    confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
+    story:
+      "Twin son of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards (twin brother of Patti Edwards), born January 3, 1962. Married Lynda (b. October 12, 1960) on May 7, 1994; father of Miranda Kathryn (b. July 20, 1995) and Maggie / Margaret Courtney (b. June 21, 1997).",
+    notes:
+      "DOB January 3, 1962, marriage to Lynda (May 7, 1994), and daughters Miranda Kathryn & Margaret Courtney ('Maggie') confirmed by Kathryn's handwritten family date questionnaire.",
   },
 
-  // ---- Kathryn Ann Pendley's 4 siblings (children of Ernest Neophus Pendley & Lena Greenfield) ----
+  // ---- Kathryn Ann Pendley's 4 siblings + spouses ----
   {
     id: "kb-eugene-bud-pendley",
     firstName: "Eugene",
@@ -57,10 +134,47 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Son of Ernest Neophus Pendley and Lena Greenfield, and brother of Kathryn Ann (Pendley) Edwards (known to Linda Sparks as 'Uncle Bud' and in childhood photos as 'Buddy'). Photographed with his grandmother Granny Lu (Luticia Lavender Greenfield) right before enlisting in the U.S. Navy in 1942.",
+      "Son of Ernest Neophus Pendley and Lena Greenfield, and brother of Kathryn Ann (Pendley) Edwards ('Uncle Bud' / 'Buddy'). Photographed with Granny Lu right before enlisting in the U.S. Navy in 1942; married Fairy Lee Plant (1922–2001).",
     notes:
-      "Verified via SSA NUMIDENT (born Sep 9, 1925, Midlothian, Ellis Co., TX to Earnest Pendley & Lena Greenfield; died Sep 7, 2004, Zip 75143) and Kathryn's memory book ('Uncle Bud — last picture before enlisted in Navy 42').",
+      "Verified via SSA NUMIDENT, Kathryn's memory book, and Kathryn's sibling date sheet (born 9-9-1925, died 9-7-2004).",
+  },
+  {
+    id: "kb-fairy-plant-pendley",
+    firstName: "Fairy",
+    middleName: "Lee",
+    lastName: "Pendley",
+    maidenName: "Plant",
+    sex: "Female",
+    isLiving: false,
+    birthYear: 1922,
+    birthMonth: 11,
+    birthDay: 9,
+    birthDateText: "November 9, 1922",
+    birthPlace: "Giddings, Lee County, Texas, United States",
+    birthCountry: "US",
+    deathYear: 2001,
+    deathMonth: 8,
+    deathDay: 11,
+    deathDateText: "August 11, 2001",
+    deathPlace: "Texas, United States",
+    deathCountry: "US",
+    familySide: "sparks",
+    confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
+    story:
+      "Wife of Eugene M. ('Uncle Bud') Pendley; born November 9, 1922 in Giddings, Lee County, Texas and died August 11, 2001.",
+    notes:
+      "Dates Nov 9, 1922 – Aug 2001 on Kathryn's sibling sheet; exact Aug 11, 2001 death and maiden name Fairy Lee Plant corroborated by SSA NUMIDENT.",
   },
   {
     id: "kb-naomi-pendley",
@@ -75,10 +189,11 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     birthLng: -96.9945,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: { name: "confirmed" },
     story:
       "Elder sister of Kathryn Ann (Pendley) Edwards and daughter of Ernest Neophus Pendley and Lena Greenfield. Featured throughout Kathryn's memory book as a child with Granny Lu, Aunt Mary, Buddy, Louine, and five-year-old Kathryn.",
     notes:
-      "Documented across 4 captioned photographs in Kathryn's memory book ('Me about 5, Naomi & Granny Lu', 'Naomi, Buddy, Aunt Mary', 'Mother holding Buddy & Louine in front - Naomi on left'). Confirm exact birth/death dates and married surname.",
+      "Documented across 4 captioned photographs in Kathryn's memory book. Confirm exact birth/death dates and married surname.",
   },
   {
     id: "kb-louine-pendley",
@@ -87,16 +202,30 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     maidenName: "Pendley",
     sex: "Female",
     isLiving: false,
+    birthYear: 1923,
+    birthMonth: 4,
+    birthDay: 18,
+    birthDateText: "April 18, 1923",
     birthPlace: "Texas, United States",
     birthCountry: "US",
     birthLat: 32.7767,
     birthLng: -96.797,
+    deathYear: 2007,
+    deathMonth: 5,
+    deathDay: 30,
+    deathDateText: "May 30, 2007",
+    deathCountry: "US",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Sister of Kathryn Ann (Pendley) Edwards and daughter of Ernest Neophus Pendley and Lena Greenfield. Lived at 1500 Apple Street in Dallas with Mother Lena, Kathryn, and Delaine, and went skating at Fair Park the night Kathryn met Dora Eugene ('Gene') Edwards.",
+      "Elder sister of Kathryn Ann (Pendley) Edwards and daughter of Ernest Neophus Pendley and Lena Greenfield (April 18, 1923 – May 30, 2007). Lived at 1500 Apple Street in Dallas with Mother Lena, Kathryn, and Delaine; accompanied Kathryn to the Fair Park skating rink the night Kathryn met Gene Edwards. Married Arnold (March 26, 1924 – March 27, 2011).",
     notes:
-      "Documented in Kathryn's handwritten memoir (1500 Apple St., Fair Park skating rink) and childhood/adult photographs ('Delaine, Jerry, Louine'). Confirm exact birth/death dates and married surname.",
+      "Exact dates April 18, 1923 – May 30, 2007 and husband Arnold (Mar 26, 1924 – Mar 27, 2011) confirmed by Kathryn's family genealogy sheet.",
   },
   {
     id: "kb-delaine-pendley",
@@ -111,10 +240,11 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     birthLng: -96.797,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: { name: "confirmed" },
     story:
-      "Sister of Kathryn Ann (Pendley) Edwards and daughter of Ernest Neophus Pendley and Lena Greenfield. Lived at 1500 Apple Street in Dallas with Mother Lena, Louine, and Kathryn, and accompanied Kathryn and Louine to the Fair Park skating rink the evening Kathryn met Gene Edwards.",
+      "Sister of Kathryn Ann (Pendley) Edwards and daughter of Ernest Neophus Pendley and Lena Greenfield. Lived at 1500 Apple Street and Bigelow in Dallas with Mother Lena and Louine, went skating at Fair Park the night Kathryn met Gene Edwards, and taught Gene how to drive when he bought his first car (a 1955 blue Ford).",
     notes:
-      "Documented in Kathryn's handwritten memoir and captioned family photos ('Buddy, Aunt Mary, Mother, Delaine, me, Louine'; 'Delaine, Jerry, Louine'). Confirm exact birth/death dates and married surname.",
+      "Documented in Kathryn's memoir, Linda's childhood notes ('Delaine taught my Dad to drive'), and family photos. Confirm exact birth/death dates.",
   },
 
   // ---- Lena Greenfield's 4 full siblings (children of Dr. J. T. S. Greenfield & Luticia "Granny Lu" Lavender) ----
@@ -139,6 +269,11 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
       "Eldest child of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and elder sister of Lena (Greenfield) Pendley. Photographed in the Ovilla one-room schoolhouse class portrait (c. 1900) and throughout Kathryn's memory book with Granny Lu, Lena, Earl, Duke, and Tom.",
     notes:
@@ -153,22 +288,32 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     sex: "Male",
     isLiving: false,
     birthYear: 1892,
-    birthDateText: "1892",
+    birthMonth: 9,
+    birthDay: 24,
+    birthDateText: "September 24, 1892",
     birthPlace: "Williamsport, Maury County, Tennessee, United States",
     birthCountry: "US",
     birthLat: 35.6987,
     birthLng: -87.2325,
     deathYear: 1968,
-    deathDateText: "1968",
+    deathMonth: 9,
+    deathDay: 30,
+    deathDateText: "September 30, 1968",
     deathPlace: "Texas, United States",
     deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     occupation: "Farmer · WWI U.S. Army Private",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and Kathryn Ann Pendley's favorite uncle ('Sweetie'), who bought her bus ticket to San Diego in 1947 to join Gene Edwards. Inducted into the U.S. Army on August 26, 1918 at Waxahachie, Texas (Serial #3978499, Private, 28th Co., 7th Bn., 165th Depot Brigade; 5'10½\", blue eyes, light hair, farmer) and honorably discharged February 4, 1919 at Camp Travis, Texas.",
+      "Son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and Kathryn Ann Pendley's favorite uncle ('Sweetie'), who bought her bus ticket to San Diego in 1947 to join Gene Edwards. Born September 24, 1892 in Williamsport, Tennessee; inducted into the U.S. Army on August 26, 1918 at Waxahachie, Texas (Serial #3978499, Private, 28th Co., 7th Bn., 165th Depot Brigade; 5'10½\", blue eyes, light hair, farmer) and honorably discharged February 4, 1919 at Camp Travis, Texas. Died September 30, 1968.",
     notes:
-      "Full name Thomas Gurod Greenfield and WWI service verified by original Feb 4, 1919 Honorable Discharge & Enlistment Record in Kathryn's memory book (enlisted age 25 in Aug 1918 -> b. 1892/1893; family tree records 1892–1968).",
+      "Full name Thomas Gurod Greenfield, exact dates Sep 24, 1892 – Sep 30, 1968, and WWI service confirmed by original Feb 4, 1919 Honorable Discharge and Shiloh Cemetery ledger.",
   },
   {
     id: "kb-earl-moore-greenfield",
@@ -191,6 +336,11 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     occupation: "WWI U.S. Navy Veteran",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
       "Son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and brother of Lena (Greenfield) Pendley. Served in the U.S. Navy during World War I (photographed in sailor dress uniform in Kathryn's memory book) and married Aunt Kathryn.",
     notes:
@@ -206,6 +356,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: { name: "confirmed" },
     story:
       "Wife of Earl Moore ('Uncle Earl') Greenfield, photographed in Kathryn's memory book alongside Uncle Tom, Uncle Earl, Witt Lavender, and her brother Jack.",
     notes:
@@ -220,84 +371,159 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     sex: "Male",
     isLiving: false,
     birthYear: 1898,
-    birthDateText: "1898",
+    birthMonth: 3,
+    birthDay: 8,
+    birthDateText: "March 8, 1898",
     birthPlace: "Williamsport, Maury County, Tennessee, United States",
     birthCountry: "US",
     birthLat: 35.6987,
     birthLng: -87.2325,
     deathYear: 1969,
-    deathDateText: "1969",
+    deathMonth: 9,
+    deathDay: 11,
+    deathDateText: "September 11, 1969",
     deathPlace: "Texas, United States",
     deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Youngest son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and brother of Lena (Greenfield) Pendley. Known in the family as 'Uncle Duke'; father of sons Bobby and Harold Greenfield.",
+      "Youngest son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and brother of Lena (Greenfield) Pendley (March 8, 1898 – September 11, 1969). Known in the family as 'Uncle Duke'; father of sons Bobby and Harold Greenfield.",
     notes:
-      "Uncle Duke in Kathryn's memory book (with sons Bobby & Harold, Granny Lu, and Uncle Tom); full name Dewey Lee Greenfield (1898–1969) corroborated by Greenfield family records.",
+      "Exact dates March 8, 1898 – September 11, 1969 confirmed by Shiloh Cemetery ledger and Kathryn's memory book.",
   },
 
-  // ---- Luticia ("Granny Lu") Lavender's 7 siblings (all 8 sworn in the April 30, 1932 Affidavit) ----
+  // ---- Luticia ("Granny Lu") Lavender's 7 siblings + spouses ----
   {
     id: "kb-wence-c-lavender",
-    firstName: "Wence",
+    firstName: "Winston",
     middleName: "C.",
     lastName: "Lavender",
+    nickname: "Wence",
     sex: "Male",
     isLiving: false,
+    birthYear: 1867,
+    birthDateText: "1867",
     birthPlace: "Maury County, Tennessee, United States",
     birthCountry: "US",
+    deathYear: 1937,
+    deathDateText: "1937",
+    deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Son of John Calvert Lavender and Mary Frances ('Babe') Potts, and brother of Luticia ('Granny Lu') Lavender Greenfield. Listed first among the eight living Lavender children in the April 30, 1932 sworn heirship affidavit, then residing in Carnegie, Oklahoma.",
+      "Eldest son of John Calvert Lavender and Mary Frances ('Babe') Potts, and elder brother of Luticia ('Granny Lu') Lavender Greenfield (1867–1937; married Hattie, 1877–1938). Listed first among the eight living Lavender children in the April 30, 1932 sworn heirship affidavit ('Wence C. Lavender, Carnegie, Oklahoma').",
     notes:
-      "Named as #1 living child in April 30, 1932 Freestone Co., TX sworn affidavit: 'Wence C. Lavender, Carnegie, Oklahoma'.",
+      "Confirmed by April 30, 1932 sworn affidavit ('Wence C. Lavender') and Shiloh Cemetery ledger ('Winston C. Lavender, 1867/1937 - Father; Hattie 1877/1938 - Mother').",
   },
   {
     id: "kb-p-l-lavender",
-    firstName: "P.",
+    firstName: "Pete",
     middleName: "L.",
     lastName: "Lavender",
+    nickname: "P. L.",
     sex: "Male",
     isLiving: false,
+    birthYear: 1873,
+    birthMonth: 1,
+    birthDay: 8,
+    birthDateText: "January 8, 1873",
     birthPlace: "Maury County, Tennessee, United States",
     birthCountry: "US",
+    deathYear: 1963,
+    deathMonth: 9,
+    deathDay: 21,
+    deathDateText: "September 21, 1963",
+    deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Child of John Calvert Lavender and Mary Frances ('Babe') Potts, and sibling of Luticia ('Granny Lu') Lavender Greenfield. Residing on Route #2, Midlothian, Texas in April 1932.",
+      "Son of John Calvert Lavender and Mary Frances ('Babe') Potts, and brother of Luticia ('Granny Lu') Lavender Greenfield (January 8, 1873 – September 21, 1963; married Carrie, Sep 12, 1882 – Dec 21, 1962). Resided on Route #2, Midlothian, Texas in April 1932.",
     notes:
-      "Named as #3 living child in April 30, 1932 sworn affidavit: 'P. L. Lavender, Midlothian, Texas, R#2'. Confirm full given names.",
+      "Confirmed by April 30, 1932 sworn affidavit ('P. L. Lavender, Midlothian, Texas, R#2') and Shiloh Cemetery ledger ('Pete Lavender, 8 Jan 1873 / 21 Sep 1963').",
   },
   {
     id: "kb-viola-lavender-cox",
     firstName: "Viola",
+    middleName: "Frances",
     lastName: "Cox",
     maidenName: "Lavender",
     nickname: "Aunt Viola",
     sex: "Female",
     isLiving: false,
-    birthYear: 1882,
+    birthYear: 1881,
     birthMonth: 5,
     birthDay: 1,
-    birthDateText: "May 1, 1882",
+    birthDateText: "May 1, 1881",
     birthPlace: "Williamsport, Maury County, Tennessee, United States",
     birthCountry: "US",
     birthLat: 35.6987,
     birthLng: -87.2325,
     deathYear: 1968,
     deathMonth: 7,
-    deathDay: 15,
-    deathDateText: "July 15, 1968",
+    deathDay: 11,
+    deathDateText: "July 11, 1968",
     deathPlace: "Midlothian, Ellis County, Texas, United States",
     deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Daughter of John Calvert Lavender and Mary Frances ('Babe') Potts, and sister of Luticia ('Granny Lu') Lavender Greenfield. Widowed by 1932 on Route #2, Midlothian, Texas; mother of daughters Mary Elizabeth and Selma, photographed with Granny Lu and Aunt Dena ('3 Sisters') in Kathryn's memory book.",
+      "Daughter of John Calvert Lavender and Mary Frances ('Babe') Potts, and sister of Luticia ('Granny Lu') Lavender Greenfield. Married James Frank Cox (Oct 5, 1880 – Feb 27, 1925); widowed by 1932 on Route #2, Midlothian, Texas; mother of daughters Mary Elizabeth and Selma, photographed with Granny Lu and Aunt Dena ('3 Sisters') in Kathryn's memory book.",
     notes:
-      "Verified by April 30, 1932 sworn affidavit ('Viola (Lavender) Cox, widow, Midlothian, Texas, R#2'), Kathryn's memory book photos, and SSA NUMIDENT (b. May 1, 1882, Williamsport, TN to John C. Lavender & Mary Potts; d. Jul 15, 1968, Zip 76065).",
+      "Shiloh Cemetery ledger records 'Viola Frances Cox, 1 May 1881 / 11 Jul 1968' (SSA NUMIDENT records May 1, 1882 – July 15, 1968); also confirmed by April 30, 1932 sworn affidavit & memory book photos.",
+  },
+  {
+    id: "kb-james-frank-cox",
+    firstName: "James",
+    middleName: "Frank",
+    lastName: "Cox",
+    sex: "Male",
+    isLiving: false,
+    birthYear: 1880,
+    birthMonth: 10,
+    birthDay: 5,
+    birthDateText: "October 5, 1880",
+    birthCountry: "US",
+    deathYear: 1925,
+    deathMonth: 2,
+    deathDay: 27,
+    deathDateText: "February 27, 1925",
+    deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
+    familySide: "sparks",
+    confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
+    story:
+      "Husband of Viola Frances ('Aunt Viola') Lavender Cox; October 5, 1880 – February 27, 1925, buried at Shiloh Cemetery, Ovilla, Texas.",
+    notes:
+      "Dates confirmed by Shiloh Cemetery ledger in Kathryn's family papers.",
   },
   {
     id: "kb-j-b-lavender",
@@ -310,6 +536,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: { name: "confirmed" },
     story:
       "Child of John Calvert Lavender and Mary Frances ('Babe') Potts, and sibling of Luticia ('Granny Lu') Lavender Greenfield. Residing on Route #2, Midlothian, Texas in April 1932.",
     notes:
@@ -337,16 +564,22 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     deathDateText: "September 29, 1951",
     deathPlace: "Midlothian, Ellis County, Texas, United States",
     deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "One of the Lavender triplets (Grover, Witt, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger brother of Granny Lu. Resided on Route #2, Midlothian, Texas; married Gena Sollman.",
+      "One of the Lavender triplets (Grover, Whit, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger brother of Granny Lu. Resided on Route #2, Midlothian, Texas; married Gena Sollman (Aug 20, 1898 – Feb 23, 1960); father of WWII Marine PFC J. C. Lavender (Feb 5, 1926 – Apr 27, 1993).",
     notes:
-      "Verified by April 30, 1932 sworn affidavit (#6 'G. C. Lavender'), Kathryn's memory book ('Grover on left — one of triplets, they were Grover, Witt, & Dena'), Ellis Co. cemetery index (1887–1951), and SSA NUMIDENT (b. Aug 23, 1887, TN; d. Sep 29, 1951).",
+      "Confirmed by April 30, 1932 sworn affidavit, Kathryn's memory book, Shiloh Cemetery ledger (23 Aug 1887 – 29 Sep 1951), and SSA NUMIDENT.",
   },
   {
     id: "kb-witt-t-lavender",
-    firstName: "Witt",
+    firstName: "Whit",
     middleName: "T.",
     lastName: "Lavender",
     nickname: "Witt",
@@ -360,16 +593,28 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     birthLat: 35.6987,
     birthLng: -87.2325,
+    deathYear: 1959,
+    deathMonth: 12,
+    deathDay: 6,
+    deathDateText: "December 6, 1959",
+    deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "One of the Lavender triplets (Grover, Witt, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger brother of Granny Lu. Resided on Route #2, Midlothian, Texas and photographed outdoors with Uncle Tom and Uncle Earl Greenfield.",
+      "One of the Lavender triplets (Grover, Whit, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger brother of Granny Lu (died December 6, 1959). Resided on Route #2, Midlothian, Texas and photographed outdoors with Uncle Tom and Uncle Earl Greenfield.",
     notes:
-      "Verified by April 30, 1932 sworn affidavit (#7 'W. T. Lavender, Midlothian, Texas, R#2') and Kathryn's memory book ('triplets: Grover, Witt, & Dena'; photo with Uncle Tom & Uncle Earl).",
+      "Exact dates August 23, 1887 – December 6, 1959 confirmed by Shiloh Cemetery ledger ('Whit T. Lavender'), April 30, 1932 sworn affidavit ('W. T. Lavender'), and Kathryn's memory book.",
   },
   {
     id: "kb-dena-lavender-petty",
     firstName: "Dena",
+    middleName: "Frances",
     lastName: "Petty",
     maidenName: "Lavender",
     nickname: "Aunt Dena",
@@ -383,12 +628,53 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     birthLat: 35.6987,
     birthLng: -87.2325,
+    deathYear: 1982,
+    deathMonth: 12,
+    deathDay: 6,
+    deathDateText: "December 6, 1982",
+    deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "One of the Lavender triplets (Grover, Witt, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger sister of Luticia ('Granny Lu') Lavender Greenfield. Resided on Route #3, Lewisville, Texas in 1932 and photographed with Granny Lu and Aunt Viola ('3 Sisters') as well as in a later color portrait with Granny Lu.",
+      "One of the Lavender triplets (Grover, Whit, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger sister of Luticia ('Granny Lu') Lavender Greenfield (died December 6, 1982). Married General Archibald Petty (Dec 2, 1885 – Nov 19, 1978); resided on Route #3, Lewisville, Texas in 1932 and photographed with Granny Lu and Aunt Viola ('3 Sisters') as well as in a later color portrait with Granny Lu.",
     notes:
-      "Verified by April 30, 1932 sworn affidavit (#8 'Dena (Lavender) Petty, Louisville [Lewisville], Texas, R#3') and Kathryn's memory book (spelled 'Dena' and 'Deana').",
+      "Full name Dena Frances Petty and exact dates August 23, 1887 – December 6, 1982 confirmed by Shiloh Cemetery ledger, April 30, 1932 sworn affidavit, and Kathryn's memory book.",
+  },
+  {
+    id: "kb-general-archibald-petty",
+    firstName: "General",
+    middleName: "Archibald",
+    lastName: "Petty",
+    sex: "Male",
+    isLiving: false,
+    birthYear: 1885,
+    birthMonth: 12,
+    birthDay: 2,
+    birthDateText: "December 2, 1885",
+    birthCountry: "US",
+    deathYear: 1978,
+    deathMonth: 11,
+    deathDay: 19,
+    deathDateText: "November 19, 1978",
+    deathCountry: "US",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
+    familySide: "sparks",
+    confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
+    story:
+      "Husband of triplet Dena Frances ('Aunt Dena') Lavender Petty; December 2, 1885 – November 19, 1978, buried at Shiloh Cemetery, Ovilla, Texas.",
+    notes:
+      "Dates confirmed by Shiloh Cemetery ledger in Kathryn's family papers.",
   },
 
   // ---- Potts / Humphrey ancestors & relatives sworn in the April 30, 1932 Affidavit ----
@@ -429,17 +715,26 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
 ];
 
 export const KATHRYN_BOOK_PARENT_CHILD: SeedParentChild[] = [
-  // Danny Edwards -> Dora & Kathryn
-  {
-    parentId: "fs-dora-eugene-edwards-gx29-h73",
-    childId: "kb-danny-edwards",
-    confidence: "verified",
-  },
-  {
-    parentId: "fs-kathryn-ann-pendley-gx29-42n",
-    childId: "kb-danny-edwards",
-    confidence: "verified",
-  },
+  // All 4 newly added children of Dora & Kathryn (Danny, Bill, Patti, Mike)
+  ...(
+    [
+      "kb-danny-edwards",
+      "kb-bill-edwards",
+      "kb-patti-edwards",
+      "kb-mike-edwards",
+    ] as const
+  ).flatMap((childId) => [
+    {
+      parentId: "fs-dora-eugene-edwards-gx29-h73",
+      childId,
+      confidence: "verified" as const,
+    },
+    {
+      parentId: "fs-kathryn-ann-pendley-gx29-42n",
+      childId,
+      confidence: "verified" as const,
+    },
+  ]),
 
   // Kathryn's 4 Pendley siblings -> Ernest Neophus Pendley & Lena Greenfield
   ...(
@@ -534,6 +829,31 @@ export const KATHRYN_BOOK_UNIONS: SeedUnion[] = [
     status: "married",
     confidence: "verified",
     notes: "Documented in Kathryn's memory book ('Aunt Kathryn, Earl's wife').",
+  },
+  {
+    id: "union-kb-bud-fairy-pendley",
+    person1Id: "kb-eugene-bud-pendley",
+    person2Id: "kb-fairy-plant-pendley",
+    status: "married",
+    confidence: "verified",
+    notes:
+      "Confirmed by Kathryn's sibling genealogy sheet ('Uncle Bud & Fairy').",
+  },
+  {
+    id: "union-kb-viola-james-cox",
+    person1Id: "kb-viola-lavender-cox",
+    person2Id: "kb-james-frank-cox",
+    status: "married",
+    confidence: "verified",
+    notes: "Confirmed by Shiloh Cemetery ledger & 1932 sworn affidavit.",
+  },
+  {
+    id: "union-kb-dena-general-petty",
+    person1Id: "kb-dena-lavender-petty",
+    person2Id: "kb-general-archibald-petty",
+    status: "married",
+    confidence: "verified",
+    notes: "Confirmed by Shiloh Cemetery ledger & 1932 sworn affidavit.",
   },
 ];
 
@@ -1446,6 +1766,145 @@ export const KATHRYN_BOOK_ARTIFACTS: SeedArtifact[] = [
     personIds: [
       "fs-dora-eugene-edwards-gx29-h73",
       "fs-kathryn-ann-pendley-gx29-42n",
+    ],
+  },
+  {
+    id: "art-kb-notes-linda-childhood",
+    title:
+      "Handwritten Childhood Notes — Linda Edwards's Early Years in Dallas (909 Parkview, Al St. & Grafton St., Front & Back)",
+    description:
+      "Combined front and back scan of Linda Ann (Edwards) Sparks's handwritten family notes recalling 909 Parkview behind Mrs. Johnson's house, Dad walking to sell shoes on East Grand, Granny Lena at Lerner's Dress Store, moving to Al Street and Grafton Street when brother Bill was born, Dad working nights at GM and building a wooden bench back seat in their 1955 blue Ford, and Aunt Delaine teaching Dad to drive.",
+    artifactType: "letter",
+    blobKey: "kb-notes-linda-childhood",
+    mimeType: "image/jpeg",
+    year: 1955,
+    dateText: "c. 1949–1957",
+    place: "Dallas, Dallas County, Texas",
+    repository: "Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)",
+    transcription:
+      "FRONT: 'Linda — Dallas home behind Mrs. Johnson's house, 909 Parkview — off East Grand & Samuel Park — Dad working selling shoes on East Grand. No car, walked to work — laundromat in red wagon. Dan was only 1 year old — walked at 10 months. No sewing machine, hand-made white batiste dress to bring home in. Dr. Harold had thought would be a girl. Granny Lena, Delaine, Louine (in high school) all lived close by on Bigelow. Granny Lena working downtown at Lerner's Dress Store. Train vacation to Ohio — moved to Al Street duplex. Daddy worked at a mattress company — freight & warehouse; next worked LaFrance selling material & shipping. Mother started bookkeeping at Western Auto... moved to house on Grafton St. Bill was born. I took care of Bill. Dad slept during day and worked nights at GM — bought first car 1955 — Blue Ford Demo model, no back seat — Dad built a bench'\nBACK: 'for back seat. Bill was 9 months took trip to Ohio — Billy. Delaine taught my Dad to drive. Learned to ride my bike into cars & scrubs. Linda in kindergarten — forced me to eat tomatoes — got sick & never liked tomatoes. First grade — cried a lot. 2nd: Harry Stone, Sarah Zumalt.'",
+    personIds: [
+      "linda-ann-sparks",
+      "fs-dora-eugene-edwards-gx29-h73",
+      "fs-kathryn-ann-pendley-gx29-42n",
+      "kb-danny-edwards",
+      "kb-bill-edwards",
+      "fs-lena-greenfield-kzpb-cyv",
+      "kb-delaine-pendley",
+      "kb-louine-pendley",
+    ],
+  },
+  {
+    id: "art-kb-notes-forrest-edwards-ohio-wv",
+    title:
+      "Handwritten Family Notes — Forrest Edwards & Golda (Gill) Relatives in Marietta, OH & Wheeling, WV",
+    description:
+      "Handwritten family tree scratch sheet recording Forrest Edwards and Golda's Ohio & West Virginia relatives ('Marietta Ohio / Wheeling W.Va', corroborating Forrest Edwards's Wheeling SSDI record) plus Dallas street & employer notes ('Apple / Bennett back porch apt. Nabisco / Haskell - Aunt Mary').",
+    artifactType: "letter",
+    blobKey: "kb-notes-forrest-edwards-ohio-wv",
+    mimeType: "image/jpeg",
+    year: 1977,
+    dateText: "1968 / 1977 notes",
+    place: "Marietta, Ohio · Wheeling, West Virginia · Dallas, Texas",
+    repository: "Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)",
+    transcription:
+      "'1968 / 1977 — Bump — Clarence Edwards (Mary) · Forest Edwards · Norma, Billy, Big John, Uncle Larry · Golda – Fred · Delbert / Mary (Steven), Charles / Carolyn (Cheryl, Cynthia, Craig), Carolyn -> Oregon (2 daughters, Tylene), David, Jean · Marietta Ohio / Wheeling W.VA · William Morris / Aunt Mary Naomi · Apple · Bennett back porch apt. Nabisco · Haskell - Aunt Mary.'",
+    personIds: [
+      "fs-edward-forrest-edwards-lrjk-ynj",
+      "fs-goldie-pearl-gill-kz91-n2m",
+      "fs-dora-eugene-edwards-gx29-h73",
+      "linda-ann-sparks",
+    ],
+  },
+  {
+    id: "art-kb-notes-five-gen-dates",
+    title:
+      "Family Date Cards — Granny Lena (1896–1984), Granny Lou (1870–1973) & Summer 1971 Five-Generation Ages",
+    description:
+      "Combined scan of two handwritten family date cards confirming Granny Lena (May 18, 1896 – Nov. 24, 1984), Granny Lou (9-11-1870 – 10-17-73), and the Summer 1971 five-generation milestone when Leigha Sather was 3 months old (Granny Lu 100, Lena 75, Kathryn 44, Linda 22, Leigha 3 months).",
+    artifactType: "document",
+    blobKey: "kb-notes-five-gen-dates",
+    mimeType: "image/jpeg",
+    year: 1971,
+    dateText: "Summer 1971 / 1984",
+    place: "Dallas, Texas",
+    repository: "Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)",
+    transcription:
+      "LEFT CARD: 'Granny Lena: May 18, 1896 – Nov. 24, 1984 · Granny Lou: 9-11-1870 – 10-17-73.'\nRIGHT CARD (5-Generation Ages, Summer 1971): 'Granny Lu 9-12-1871 (100) died 1973 · Lena 5-18-1896 (75) 1984 · Kathryn 11-25-1927 (44) · Linda (22) Summer of 1971 · Leigha 3 months.'",
+    personIds: [
+      "fs-luticia-lutitia-lavendar-k2qq-y8b",
+      "fs-lena-greenfield-kzpb-cyv",
+      "fs-kathryn-ann-pendley-gx29-42n",
+      "linda-ann-sparks",
+      "leigha-sather",
+    ],
+  },
+  {
+    id: "art-kb-notes-family-dates-questionnaire",
+    title:
+      "Kathryn Ann (Pendley) Edwards — 3-Page Handwritten Family Birth, Marriage & Death Date Questionnaire",
+    description:
+      "Combined 3-page family tree questionnaire filled out in Kathryn's hand confirming exact dates across four generations: Gene & Kathryn's June 18, 1947 Ottumwa marriage, Gene's Sparkman Hillcrest burial, Dan's Nov 6, 1948 – March 1989 dates, Linda & Randy's Jan 22, 1971 wedding, Terra (Dec 2, 1975), Billy (Jan 25, 1977), Bill (Apr 27, 1955), twins Patti & Mike (Jan 3, 1962), Louine (1923–2007), Uncle Bud (1925–2004), and Fairy (1922–2001).",
+    artifactType: "document",
+    blobKey: "kb-notes-family-dates-questionnaire",
+    mimeType: "image/jpeg",
+    year: 2011,
+    dateText: "c. 2011",
+    place: "Dallas, Texas",
+    repository: "Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)",
+    transcription:
+      "PAGE 1: Marriage June 18, 1947, Ottumwa, Iowa · Gene June 26, 1927 – July 12, 1978, Sparkman Hillcrest · Dan Nov 6, 1948 – March 1989 (m. Sandra 1970, Carol 1982; Elizabeth Oct 24, 1974) · Linda m. Jan 22, 1971 · Leigha Aug 4, 1971, m. Michael Sather Apr 29, 1995 (Will Jan 6, 2000; Ben May 16, 2002; Jonathan May 10, 2004) · Nancy Aug 21, 1972 – July 24, 1975 · Terra Dec 2, 1975, m. Eric Hussar Mar 29, 2003.\nPAGE 2: Alex Jul 8, 2006; Wesley Sep 18, 2007; Cora Lee & Anna Kathryn Jan 31, 2009 · Billy Jan 25, 1977, m. Jackie (b. May 16) Mar 8, 2008 (Andersen May 8, 2010) · Bill Apr 27, 1955, m. Lindsay (b. Jun 26, 1951) Oct 10, 2009 · Patti Jan 3, 1962 · Mike Jan 3, 1962, m. Lynda (b. Oct 12, 1960) May 7, 1994 (Miranda Kathryn Jul 20, 1995; Maggie / Margaret Courtney Jun 21, 1997).\nPAGE 3 (Kathryn's siblings): Louine Apr 18, 1923 – May 30, 2007 (Arnold Mar 26, 1924 – Mar 27, 2011) · Uncle Bud Sep 9, 1925 – Sep 7, 2004 (Fairy Nov 9, 1922 – Aug 2001) · Kathryn 11-25-27.",
+    personIds: [
+      "fs-kathryn-ann-pendley-gx29-42n",
+      "fs-dora-eugene-edwards-gx29-h73",
+      "kb-danny-edwards",
+      "linda-ann-sparks",
+      "randal-paul-sparks",
+      "leigha-sather",
+      "nancy-marie-sparks",
+      "terra-hussar",
+      "william-ernest-sparks",
+      "kb-bill-edwards",
+      "kb-patti-edwards",
+      "kb-mike-edwards",
+      "kb-louine-pendley",
+      "kb-eugene-bud-pendley",
+      "kb-fairy-plant-pendley",
+    ],
+  },
+  {
+    id: "art-kb-notes-shiloh-cemetery-table",
+    title:
+      "Shiloh / Ovilla Cemetery Family Master Date Table — Pendley, Petty, Greenfield, Lavender & Cox",
+    description:
+      "Typed cemetery transcription sheet from Kathryn's family papers documenting exact gravestone birth/death dates and military markers for Milburn Pendley (Spanish-American War, Pvt 4 TX Inf), Florence, Ernest, Lena, Granny Lu, Thomas G. & Dewey Lee Greenfield, John C. & Mary Lavender, Winston, Pete, Grover, Whit, Dena & General Archibald Petty, and Viola & James Frank Cox.",
+    artifactType: "document",
+    blobKey: "kb-notes-shiloh-cemetery-table",
+    mimeType: "image/jpeg",
+    year: 1995,
+    dateText: "1833–1993 burials",
+    place: "Shiloh Cemetery, Ovilla, Ellis County, Texas",
+    repository: "Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)",
+    transcription:
+      "PENDLEY: Zelma E. (30 Jan 1913) · Elsi (Dec 1901 / Jul 1970) · Earnest N. (24 Aug 1900 / 6 May 1976) · Milburn (11 Aug 1874 / 19 Oct 1948 - Pvt 4 TX Inf Sp Am War) · Florence (07 Dec 1882 / 19 Dec 1958) · Lena Greenfield (18 May 1896 / 24 Nov 1984).\nPETTY: General Archibald (2 Dec 1885 / 19 Nov 1978) · Dena Frances (23 Aug 1887 / 6 Dec 1982).\nGREENFIELD: Dewey Lee (8 Mar 1898 / 11 Sep 1969) · Thomas G. (24 Sep 1892 / 30 Sep 1968 - TX Pvt 28 Co 165 Depot Brig WWI) · Luticia (11 Sep 1870 / 17 Oct 1973).\nLAVENDER: Geo. C. (d. 21 Sep 1868, age 35y 14d) · Grover C. (23 Aug 1887 / 29 Sep 1951) · Gena (20 Aug 1898 / 23 Feb 1960) · J. C. (5 Feb 1926 / 27 Apr 1993 - PFC USMC WWII) · Betty Jo (23 Jun 1931) · Hattie (1877/1938) · Winston C. (1867/1937) · Whit T. (23 Aug 1887 / 6 Dec 1959) · Pete (8 Jan 1873 / 21 Sep 1963) · Carrie (12 Sep 1882 / 21 Dec 1962) · J. C. (Mar 1833 / Aug 1921) · Mary (Mar 1847 / Jun 1911 - wf of J.C.).\nCOX: James Frank (5 Oct 1880 / 27 Feb 1925) · Viola Frances (1 May 1881 / 11 Jul 1968) · Maggie (27 Oct 1884 / 5 Dec 1977) · Robert Ewell (1920–1921) · Bulah (1895) · Mary Frances (1865–1917) · Bacil True (1899–1911) · Frank Lynn (1922–1991).",
+    personIds: [
+      "fs-milburn-pendley-klyd-5lh",
+      "fs-florence-earl-tune-lz5q-s53",
+      "fs-ernest-neophus-pendley-knzg-dvx",
+      "fs-lena-greenfield-kzpb-cyv",
+      "fs-luticia-lutitia-lavendar-k2qq-y8b",
+      "kb-thomas-gurod-greenfield",
+      "kb-dewey-duke-greenfield",
+      "fs-john-calvert-lavender-lrmx-7mk",
+      "fs-mary-frances-potts-lhdy-g5f",
+      "kb-wence-c-lavender",
+      "kb-p-l-lavender",
+      "kb-grover-c-lavender",
+      "kb-witt-t-lavender",
+      "kb-dena-lavender-petty",
+      "kb-general-archibald-petty",
+      "kb-viola-lavender-cox",
+      "kb-james-frank-cox",
     ],
   },
 ];

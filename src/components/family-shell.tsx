@@ -220,6 +220,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         {activeView === "tree" &&
           (treeMode === "fan" ? (
             <FanChart
+              archive={archive}
               index={index}
               rootId={rootId}
               combinedSpouseId={

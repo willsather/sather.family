@@ -30,11 +30,17 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     deathLat: 32.8439,
     deathLng: -97.1428,
-    burialPlace: "Dallas, Dallas, Texas, United States",
-    occupation: "U.S. Navy Veteran · Warehouse Checker / Commercial Operator",
+    burialPlace: "Sparkman Hillcrest Memorial Park, Dallas, Texas",
+    occupation:
+      "U.S. Navy Veteran · Warehouse Checker / GM / Commercial Operator",
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
       "Born June 26, 1927 in New Matamoras, Washington County, Ohio to Forrest ('Edward Forrest') Edwards and Goldie Pearl Gill. Left high school as a senior and enlisted in the U.S. Navy on June 23, 1945 at Marietta, Ohio (Serial #570 85 85), serving at NTC Great Lakes, NAS Dallas (Grand Prairie), USNPFS/NAS Ottumwa, Iowa—where he cooked in the Commissary and played End (#43, 6'0\", 160 lbs) for the 1946 Ottumwa Naval Pre-Flight Seahawks football team—and NTC San Diego. Met Kathryn Ann Pendley at the Fair Park skating rink in Dallas, became engaged on Valentine's Day 1947, and married her on June 18, 1947 at NAS Ottumwa during the 1947 Iowa flood. Honorably discharged from active duty April 27, 1948 (WWII Victory Medal) and U.S. Naval Reserve April 27, 1953 (7 yrs 10 mos 5 days total service). Father of Danny (b. 1948) and Linda Ann (Edwards) Sparks (b. 1949); lived at 308 Fuller Dr., Euless, Texas.",
     notes:
@@ -68,6 +74,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
       "Born November 25, 1927 in Midlothian, Ellis County, Texas to Ernest Neophus Pendley and Lena Greenfield; grew up alongside siblings Naomi, Eugene ('Bud'), Louine, and Delaine and grandmother Granny Lu (Luticia Lavender Greenfield). While living at 1500 Apple Street in Dallas, she met U.S. Navy sailor Dora Eugene ('Gene') Edwards at the Fair Park skating rink, became engaged on Valentine's Day 1947, and braved a flooded train trip through Kansas City to marry him on June 18, 1947 at Naval Air Station Ottumwa, Iowa. Mother of Danny and Linda Ann (Edwards) Sparks; preserved a 47-page family memory book of handwritten memoirs, photographs, and original Civil War, WWI, and WWII records for Linda.",
     notes:
@@ -152,9 +159,15 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (24 attached primary sources on FamilySearch, PID KNZG-DVX).",
-    notes: "FamilySearch Tree PID: KNZG-DVX (24 primary sources attached).",
+      "Born August 24, 1900 in Sterrett, Ellis County, Texas to Spanish-American War veteran Milburn Pendley and Florence Earl Tune. Engaged in 1919 to Lena Greenfield; father of Naomi, Louine, Eugene ('Bud'), Kathryn Ann, and Delaine Pendley. Died May 6, 1976 in Dallas and buried at Shiloh Cemetery, Ovilla, Texas.",
+    notes:
+      "FamilySearch Tree PID: KNZG-DVX; exact dates Aug 24, 1900 – May 6, 1976 confirmed by Shiloh Cemetery ledger and SSA Death Master File.",
   },
   {
     id: "fs-lena-greenfield-kzpb-cyv",
@@ -179,10 +192,15 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Born May 18, 1896 in Williamsport, Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender; sister of Mary, Thomas ('Sweetie'), Earl, and Dewey ('Duke') Greenfield. Engaged in 1919 to Ernest Neophus Pendley; mother of Naomi, Eugene ('Bud'), Louine, Kathryn Ann, and Delaine Pendley. Lived at 1500 Apple Street in Dallas, where her daughters and newlywed Gene & Kathryn stayed after WWII.",
+      "Born May 18, 1896 in Williamsport, Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender; sister of Mary, Thomas ('Sweetie'), Earl, and Dewey ('Duke') Greenfield. Engaged in 1919 to Ernest Neophus Pendley; mother of Naomi, Louine, Eugene ('Bud'), Kathryn Ann, and Delaine Pendley. Lived at 1500 Apple Street and later Bigelow in Dallas while working downtown at Lerner's Dress Store.",
     notes:
-      "FamilySearch Tree PID: KZPB-CYV; verified by 1919 engagement portrait, 1927 Kathryn Pendley birth certificate, SSA NUMIDENT (son Eugene M. Pendley), and Kathryn's memory book.",
+      "FamilySearch Tree PID: KZPB-CYV; exact dates May 18, 1896 – November 24, 1984 confirmed by Kathryn's family date cards, Shiloh Cemetery ledger, 1919 engagement portrait, and 1927 birth certificate.",
   },
   {
     id: "fs-john-edwards-lrj2-sy5",
@@ -301,24 +319,35 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     maidenName: null,
     sex: "Male",
     birthYear: 1874,
-    birthDateText: "11 August 1874",
+    birthMonth: 8,
+    birthDay: 11,
+    birthDateText: "August 11, 1874",
     birthPlace: "Kentucky, United States",
     birthCountry: "US",
     birthLat: 37.5,
     birthLng: -85.25,
     deathYear: 1948,
-    deathDateText: "19 October 1948",
+    deathMonth: 10,
+    deathDay: 19,
+    deathDateText: "October 19, 1948",
     deathPlace: "Dallas, Dallas, Texas, United States",
     deathCountry: "US",
     deathLat: 32.7767,
     deathLng: -96.797,
-    burialPlace: "Ovilla, Ellis, Texas, United States",
+    burialPlace: "Shiloh Cemetery, Ovilla, Ellis, Texas, United States",
+    occupation: "Spanish-American War Veteran (Pvt., 4th Texas Infantry)",
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (23 attached primary sources on FamilySearch, PID KLYD-5LH).",
-    notes: "FamilySearch Tree PID: KLYD-5LH (23 primary sources attached).",
+      "Born August 11, 1874 in Kentucky; served as a Private in the 4th Texas Infantry during the Spanish-American War. Married Florence Earl Tune on December 3, 1899 in Ellis County, Texas; father of Ernest Neophus Pendley. Died October 19, 1948 in Dallas and buried at Shiloh Cemetery, Ovilla, Ellis County, Texas.",
+    notes:
+      "FamilySearch Tree PID: KLYD-5LH; exact dates and Spanish-American War service ('Pvt 4 TX Inf Sp Am War') confirmed by Shiloh/Ovilla cemetery ledger in Kathryn's family papers.",
   },
   {
     id: "fs-florence-earl-tune-lz5q-s53",
@@ -328,13 +357,17 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     maidenName: "Tune",
     sex: "Female",
     birthYear: 1882,
-    birthDateText: "8 December 1882",
+    birthMonth: 12,
+    birthDay: 7,
+    birthDateText: "December 7, 1882",
     birthPlace: "Ovilla, Ellis, Texas, United States",
     birthCountry: "US",
     birthLat: 32.5264,
     birthLng: -96.8861,
     deathYear: 1958,
-    deathDateText: "19 December 1958",
+    deathMonth: 12,
+    deathDay: 19,
+    deathDateText: "December 19, 1958",
     deathPlace: "Dallas, Dallas, Texas, United States",
     deathCountry: "US",
     deathLat: 32.7767,
@@ -343,9 +376,15 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (18 attached primary sources on FamilySearch, PID LZ5Q-S53).",
-    notes: "FamilySearch Tree PID: LZ5Q-S53 (18 primary sources attached).",
+      "Born December 7, 1882 in Ovilla, Ellis County, Texas to Abe Looney Tune and Annie B. Shull. Married Spanish-American War veteran Milburn Pendley on December 3, 1899 in Ellis County; mother of Ernest Neophus Pendley. Died December 19, 1958 in Dallas and buried at Shiloh Cemetery, Ovilla.",
+    notes:
+      "FamilySearch Tree PID: LZ5Q-S53 (FS listed Dec 8, 1882; updated to Dec 7, 1882 per Shiloh/Ovilla cemetery ledger in Kathryn's family papers).",
   },
   {
     id: "fs-dr-james-thomas-sanford-greenfield-klj2-f2g",
@@ -371,6 +410,11 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
       "Physician ('J. T. S. Greenfield, M.D.') of Greenfield Bend, Maury County, Tennessee, son of Dr. Gerrard Truman Greenfield and Kerenhappuch Turner Sandford. Married Luticia ('Granny Lu') Lavender on June 19, 1890 in Maury County (Book W-7, Page 18, License 82); father of Mary, Thomas Gurod ('Sweetie'), Earl Moore, Lena, and Dewey Lee ('Duke') Greenfield.",
     notes:
@@ -404,10 +448,15 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Beloved 'Granny Lu' — lived 103 years (1870–1973). Born in Williamsport, Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts, one of eight Lavender children alongside Wence, P. L., Viola (Cox), J. B., and triplets Grover, Witt, and Dena (Petty). Married Dr. James Thomas Sanford Greenfield on June 19, 1890 in Maury County, Tennessee; after his 1899 death she moved with her five children (Mary, Thomas 'Sweetie', Earl, Lena, and Dewey 'Duke') to Midlothian/Ovilla and Dallas, Texas.",
+      "Beloved 'Granny Lu' — lived 103 years (September 11, 1870 – October 17, 1973). Born in Williamsport, Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts, one of eight Lavender children alongside Winston ('Wence'), Pete ('P. L.'), Viola (Cox), J. B., and triplets Grover, Whit, and Dena (Petty). Married Dr. James Thomas Sanford Greenfield on June 19, 1890 in Maury County, Tennessee; after his 1899 death she moved with her five children (Mary, Thomas 'Sweetie', Earl, Lena, and Dewey 'Duke') to Midlothian/Ovilla and Dallas, Texas. Photographed across five living generations with Lena, Kathryn, Linda, and 3-month-old Leigha in Summer 1971.",
     notes:
-      "FamilySearch Tree PID: K2QQ-Y8B (earlier spelled 'Lavendar'; 1890 marriage certificate & 1932 sworn affidavit establish 'Lavender'). Minor SSA NUMIDENT discrepancies: lists birth as Sep 11, 1870 / Sep 11, 1871 and death as Oct 15, 1973 vs. FS Oct 17, 1973.",
+      "FamilySearch Tree PID: K2QQ-Y8B (earlier spelled 'Lavendar'; 1890 marriage certificate & 1932 sworn affidavit establish 'Lavender'). Dates Sep 11, 1870 – Oct 17, 1973 confirmed by both family date card and Shiloh Cemetery ledger (noting 1971 5-gen card wrote 9-12-1871 and NUMIDENT wrote Oct 15, 1973).",
   },
   {
     id: "fs-edward-carner-edwards-974q-dc9",
@@ -799,12 +848,14 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     maidenName: null,
     sex: "Male",
     birthYear: 1833,
-    birthDateText: "October 1833",
+    birthMonth: 3,
+    birthDateText: "March 1833",
     birthPlace: "Tennessee, United States",
     birthCountry: "US",
     birthLat: 35.75,
     birthLng: -86.25,
     deathYear: 1921,
+    deathMonth: 8,
     deathDateText: "August 1921",
     deathPlace: null,
     deathCountry: null,
@@ -815,10 +866,15 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Born in Tennessee (c. 1833), farmer of Williamsport, Maury County, Tennessee. Served in the Civil War as a Private in Captain Carter Berkley's Company K, 2nd Regiment U.S. Volunteer Infantry (enrolled October 13, 1864; honorably discharged November 7, 1865 at Fort Leavenworth, Kansas; 6'0½\", dark complexion, gray eyes, black hair). Married Mary Frances ('Babe') Potts on January 8, 1867 in Maury County; father of eight children (Wence, Luticia 'Granny Lu', P. L., Viola, J. B., and triplets Grover, Witt, and Dena). Later moved to Ellis County, Texas and buried in Shiloh Cemetery, Ovilla.",
+      "Born March 1833 in Tennessee, farmer of Williamsport, Maury County, Tennessee. Served in the Civil War as a Private in Captain Carter Berkley's Company K, 2nd Regiment U.S. Volunteer Infantry (enrolled October 13, 1864; honorably discharged November 7, 1865 at Fort Leavenworth, Kansas; 6'0½\", dark complexion, gray eyes, black hair). Married Mary Frances ('Babe') Potts on January 8, 1867 in Maury County; father of eight children (Winston 'Wence', Luticia 'Granny Lu', Pete 'P. L.', Viola, J. B., and triplets Grover, Whit, and Dena). Later moved to Ellis County, Texas and buried in Shiloh Cemetery, Ovilla.",
     notes:
-      "Verified by original Nov 7, 1865 Fort Leavenworth Civil War Honorable Discharge & Sep 23, 1868 Oath of Identity (Pension Ctf 691,058 / Claim 295,881) and April 30, 1932 sworn Potts–Lavender affidavit.",
+      "Verified by original Nov 7, 1865 Fort Leavenworth Civil War Honorable Discharge & Sep 23, 1868 Oath of Identity (Pension Ctf 691,058 / Claim 295,881), April 30, 1932 sworn Potts–Lavender affidavit, and Shiloh Cemetery ledger ('J.C. Lavender, Mar 1833 / Aug 1921'; FS earlier listed Oct 1833).",
   },
   {
     id: "fs-mary-frances-potts-lhdy-g5f",
@@ -828,14 +884,16 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     maidenName: "Potts",
     nickname: "Babe",
     sex: "Female",
-    birthYear: 1844,
-    birthDateText: "March 1844",
+    birthYear: 1847,
+    birthMonth: 3,
+    birthDateText: "March 1847",
     birthPlace: "Maury, Tennessee, United States",
     birthCountry: "US",
     birthLat: 35.63333,
     birthLng: -87.06667,
     deathYear: 1911,
-    deathDateText: "1 June 1911",
+    deathMonth: 6,
+    deathDateText: "June 1911",
     deathPlace: "Ellis, Texas, United States",
     deathCountry: "US",
     deathLat: 32.35,
@@ -844,10 +902,15 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "sparks",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     story:
-      "Known as Mary ('Babe') Potts; married Civil War veteran John Calvert Lavender on January 8, 1867 in Maury County, Tennessee. Mother of eight children—Wence, Luticia ('Granny Lu'), P. L., Viola, J. B., and triplets Grover, Witt, and Dena—and buried at Shiloh Cemetery, Ovilla, Ellis County, Texas.",
+      "Known as Mary ('Babe') Potts; married Civil War veteran John Calvert Lavender on January 8, 1867 in Maury County, Tennessee. Mother of eight children—Winston ('Wence'), Luticia ('Granny Lu'), Pete ('P. L.'), Viola, J. B., and triplets Grover, Whit, and Dena—and buried at Shiloh Cemetery, Ovilla, Ellis County, Texas.",
     notes:
-      "Generational conflict to check: the April 30, 1932 sworn affidavit of 91-year-old Mrs. Martha Potts Byers states Mary ('Babe') Potts was her niece, daughter of her sister Polly Potts (making Mary the granddaughter of John Potts & Patsy Humphrey Potts, with siblings Frances & William), whereas FamilySearch PID LHDY-G5F links Mary directly as daughter of John Calvin Potts & Martha 'Patsey' Humphrey.",
+      "Shiloh Cemetery ledger records 'Mary Lavender, Mar 1847 / Jun 1911, wf of J.C.' (updated from FS Mar 1844). Generational conflict to check: the April 30, 1932 sworn affidavit of 91-year-old Mrs. Martha Potts Byers states Mary ('Babe') Potts was her niece, daughter of her sister Polly Potts (granddaughter of John Potts & Patsy Humphrey Potts), whereas FamilySearch PID LHDY-G5F links Mary directly as daughter of John Calvin Potts & Martha 'Patsey' Humphrey.",
   },
   {
     id: "fs-edward-edwards-m8ms-z23",

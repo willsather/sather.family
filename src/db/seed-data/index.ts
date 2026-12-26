@@ -159,6 +159,8 @@ const reviewedIdentities = new Set([
   // Kathryn (Pendley) Edwards Family Memory Book — verified via original certificates, discharges & sworn 1932 affidavit
   "fs-ernest-neophus-pendley-knzg-dvx",
   "fs-lena-greenfield-kzpb-cyv",
+  "fs-milburn-pendley-klyd-5lh",
+  "fs-florence-earl-tune-lz5q-s53",
   "fs-dr-james-thomas-sanford-greenfield-klj2-f2g",
   "fs-luticia-lutitia-lavendar-k2qq-y8b",
   "fs-john-calvert-lavender-lrmx-7mk",

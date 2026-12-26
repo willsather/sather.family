@@ -663,7 +663,13 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "randal-paul-sparks",
     person2Id: "linda-ann-sparks",
     status: "married",
+    startYear: 1971,
+    startMonth: 1,
+    startDay: 22,
+    startDateText: "January 22, 1971",
     confidence: "verified",
+    notes:
+      "Wedding date January 22, 1971 confirmed by Kathryn (Pendley) Edwards's handwritten family date questionnaire.",
   },
   {
     id: "union-sherman-billie-sparks",

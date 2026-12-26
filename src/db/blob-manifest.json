@@ -1562,5 +1562,35 @@
     "pathname": "archive/kathryn-book/artifacts/kb-potts-lavender-affidavit-1932.jpg",
     "size": 857645,
     "contentType": "image/jpeg"
+  },
+  "kb-notes-family-dates-questionnaire": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-family-dates-questionnaire.jpg",
+    "pathname": "archive/kathryn-book/notes/kb-notes-family-dates-questionnaire.jpg",
+    "size": 200702,
+    "contentType": "image/jpeg"
+  },
+  "kb-notes-five-gen-dates": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-five-gen-dates.jpg",
+    "pathname": "archive/kathryn-book/notes/kb-notes-five-gen-dates.jpg",
+    "size": 662721,
+    "contentType": "image/jpeg"
+  },
+  "kb-notes-forrest-edwards-ohio-wv": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-forrest-edwards-ohio-wv.jpg",
+    "pathname": "archive/kathryn-book/notes/kb-notes-forrest-edwards-ohio-wv.jpg",
+    "size": 542735,
+    "contentType": "image/jpeg"
+  },
+  "kb-notes-linda-childhood": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-linda-childhood.jpg",
+    "pathname": "archive/kathryn-book/notes/kb-notes-linda-childhood.jpg",
+    "size": 581047,
+    "contentType": "image/jpeg"
+  },
+  "kb-notes-shiloh-cemetery-table": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-shiloh-cemetery-table.jpg",
+    "pathname": "archive/kathryn-book/notes/kb-notes-shiloh-cemetery-table.jpg",
+    "size": 718637,
+    "contentType": "image/jpeg"
   }
 }
