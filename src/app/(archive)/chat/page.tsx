@@ -1,9 +1,5 @@
-import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "Ask the Archive — Sather Family Tree",
-};
-
-export default function ChatPage() {
-  return null;
+export default function ChatRedirectPage() {
+  redirect("/ask");
 }

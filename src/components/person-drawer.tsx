@@ -8,6 +8,7 @@ import {
   ChevronRight,
   ExternalLink,
   GitBranch,
+  Info,
   MapPin,
   Pencil,
   Plus,
@@ -28,6 +29,8 @@ import {
   formatHeritagePercent,
 } from "@/lib/heritage";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
+
+import { CountryFlag } from "./country-flag";
 
 interface PersonDrawerProps {
   archive: FamilyArchive;
@@ -661,21 +664,36 @@ export function PersonDrawer({
                     </div>
                   )}
 
-                  {/* compact pedigree heritage strip for anyone with parents in the tree */}
+                  {/* clean borderless heritage strip for anyone with parents in the tree */}
                   {heritage && heritage.entries.length > 0 && (
-                    <div className="rounded-2xl border border-ink/8 bg-parchment-100/80 p-3.5">
-                      <div className="flex items-baseline justify-between gap-2">
-                        <span className="font-medium text-[11px] text-ink">
-                          Pedigree Heritage
+                    <div className="border-ink/8 border-b pb-4">
+                      <div className="flex items-center gap-1.5">
+                        <span className="font-medium text-ink text-xs">
+                          Heritage
                         </span>
-                        <span className="text-[10px] text-ink-subtle">
-                          Paper-trail shares
+                        <span className="group relative inline-flex items-center">
+                          <button
+                            type="button"
+                            aria-label="How heritage is calculated"
+                            className="inline-flex size-4 items-center justify-center rounded-full text-ink-subtle transition-colors hover:text-ink focus:text-ink focus:outline-none"
+                          >
+                            <Info className="size-3" />
+                          </button>
+                          <span
+                            role="tooltip"
+                            className="-translate-x-1/2 pointer-events-none absolute bottom-full left-1/2 z-30 mb-1.5 w-60 rounded-xl bg-ink px-3 py-2 text-[11px] text-parchment-50 leading-snug opacity-0 shadow-lg transition-opacity group-focus-within:opacity-100 group-hover:opacity-100"
+                          >
+                            Estimated from documented ancestors&apos; birth
+                            countries by halving each parent&apos;s share per
+                            generation (exact 1/2<sup>n</sup> shares, not DNA
+                            testing).
+                          </span>
                         </span>
                       </div>
                       <div
-                        className="mt-2 flex h-2 w-full overflow-hidden rounded-full bg-parchment-200"
+                        className="mt-2 flex h-1.5 w-full overflow-hidden rounded-full bg-parchment-200"
                         role="img"
-                        aria-label={`Pedigree heritage for ${formatDisplayName(person)}`}
+                        aria-label={`Heritage for ${formatDisplayName(person)}`}
                       >
                         {heritage.entries.map((entry) => (
                           <div
@@ -689,16 +707,13 @@ export function PersonDrawer({
                           />
                         ))}
                       </div>
-                      <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink-muted tabular-nums">
+                      <div className="mt-2.5 flex flex-wrap gap-x-3.5 gap-y-1.5 text-ink-muted text-xs tabular-nums">
                         {heritage.entries.slice(0, 5).map((entry) => (
                           <span
                             key={entry.code}
-                            className="inline-flex items-center gap-1"
+                            className="inline-flex items-center gap-1.5"
                           >
-                            <span
-                              className="size-2 shrink-0 rounded-full"
-                              style={{ backgroundColor: entry.color }}
-                            />
+                            <CountryFlag code={entry.code} size={11} />
                             <span className="text-ink">{entry.shortLabel}</span>
                             <span>
                               {formatHeritagePercent(entry.percentage)}

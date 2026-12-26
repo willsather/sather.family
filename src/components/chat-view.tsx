@@ -5,16 +5,13 @@ import { activeTurn } from "eve/events";
 import { type EveMessagePart, useEveAgent } from "eve/react";
 import {
   ArrowRight,
-  BookOpen,
+  ChevronRight,
   FileText,
   GitBranch,
   Loader2,
-  MapPin,
   RotateCcw,
   Send,
-  Sparkles,
   Square,
-  Users,
 } from "lucide-react";
 import {
   type FormEvent,
@@ -26,9 +23,16 @@ import {
   useState,
 } from "react";
 
-import type { ArchiveIndex, VerificationTier } from "@/lib/genealogy";
-import { formatHeritagePercent, type HeritageBreakdown } from "@/lib/heritage";
+import {
+  type ArchiveIndex,
+  formatDisplayName,
+  formatFullName,
+  type VerificationTier,
+} from "@/lib/genealogy";
+import type { HeritageBreakdown } from "@/lib/heritage";
 import type { Artifact, FamilyArchive } from "@/lib/types";
+
+import { HeritageTable } from "./heritage-table";
 
 interface ChatViewProps {
   archive: FamilyArchive;
@@ -42,13 +46,8 @@ interface PersonCardOutput {
   name: string;
   fullName: string;
   lifespan: string;
-  birthYear: number | null;
-  deathYear: number | null;
   birthPlace: string | null;
-  birthCountry: string | null;
-  occupation: string | null;
   avatarUrl: string | null;
-  familySide: string;
   verificationTier: VerificationTier;
   verificationLabel: "Confirmed" | "Likely" | "Unresolved";
 }
@@ -58,13 +57,8 @@ interface ArtifactCardOutput {
   title: string;
   artifactType: string;
   year: number | null;
-  dateText: string | null;
   place: string | null;
-  repository: string | null;
   blobUrl: string | null;
-  sourceUrl: string | null;
-  description: string | null;
-  linkedPeople: Array<{ id: string; name: string }>;
 }
 
 interface KinshipOutput {
@@ -89,32 +83,6 @@ interface HeritageOutput {
   footnote: string;
 }
 
-interface PeopleOutput {
-  cardType: "people";
-  totalMatches: number;
-  people: PersonCardOutput[];
-}
-
-interface PersonDetailOutput {
-  found: true;
-  cardType: "person_detail";
-  person: PersonCardOutput;
-  parents: PersonCardOutput[];
-  spouses: Array<{
-    person: PersonCardOutput;
-    status: string;
-    marriageDate: string | null;
-    marriagePlace: string | null;
-  }>;
-  artifacts: ArtifactCardOutput[];
-}
-
-interface ArtifactsOutput {
-  cardType: "artifacts";
-  totalMatches: number;
-  artifacts: ArtifactCardOutput[];
-}
-
 interface SummaryOutput {
   cardType: "summary";
   totals: {
@@ -135,36 +103,28 @@ type SavedChat = {
   session?: ClientSessionState;
 };
 
-const STORAGE_KEY = "sather-family-archive-chat-v1";
+const STORAGE_KEY = "sather-family-archive-chat-v2";
 
 const STARTER_QUESTIONS: ReadonlyArray<{
   label: string;
   prompt: string;
-  tag: string;
 }> = [
   {
-    tag: "Heritage",
-    label: "Will & Allison's combined heritage",
-    prompt:
-      "What is Will and Allison's combined pedigree heritage breakdown, and which historical regions do their immigrant ancestors come from?",
+    label: "Who immigrated to the USA on Will's dad's side?",
+    prompt: "Who immigrated to the USA on Will's dad's side?",
   },
   {
-    tag: "Kinship",
-    label: "Will's paths to Richard Sparks",
-    prompt:
-      "How is Will Sather related to Richard Sparks? Show all family paths.",
+    label: "What is Will's heritage breakdown?",
+    prompt: "What is Will Sather's heritage breakdown?",
   },
   {
-    tag: "Ancestors",
-    label: "Norwegian immigrants from Hedmark & Telemark",
-    prompt:
-      "Show me the documented Norwegian immigrant ancestors from Hedmark and Telemark.",
+    label: "How is Will related to Richard Sparks?",
+    prompt: "How is Will Sather related to Richard Sparks?",
   },
   {
-    tag: "Documents",
-    label: "Land patents, manifests & draft cards",
+    label: "Find original land patents and ship manifests",
     prompt:
-      "Find historical documents in the archive like BLM land patents, ship manifests, or draft cards.",
+      "What original BLM land patents and ship manifests are in the archive?",
   },
 ];
 
@@ -193,6 +153,31 @@ export function ChatView({
     () => new Map(archive.artifacts.map((a) => [a.id, a])),
     [archive.artifacts],
   );
+
+  // Build exact-name lookup for graceful inline auto-linking of bold person names
+  const personIdByName = useMemo(() => {
+    const map = new Map<string, string>();
+    const collisions = new Set<string>();
+    const register = (key: string, id: string) => {
+      const norm = key.trim().toLowerCase();
+      if (!norm) return;
+      const existing = map.get(norm);
+      if (existing && existing !== id) {
+        collisions.add(norm);
+      } else {
+        map.set(norm, id);
+      }
+    };
+    for (const p of archive.people) {
+      register(formatDisplayName(p), p.id);
+      register(formatFullName(p), p.id);
+      if (p.maidenName) {
+        register(`${p.firstName} ${p.maidenName}`, p.id);
+      }
+    }
+    for (const c of collisions) map.delete(c);
+    return map;
+  }, [archive.people]);
 
   const agent = useEveAgent({
     initialEvents: saved.events ?? [],
@@ -257,12 +242,10 @@ export function ChatView({
     inputRef.current?.focus();
   };
 
-  const handleOpenArtifact = useCallback(
-    (card: ArtifactCardOutput) => {
-      const full = artifactsById.get(card.id);
-      if (full) {
-        onSelectArtifact(full);
-      }
+  const handleOpenArtifactById = useCallback(
+    (artifactId: string) => {
+      const full = artifactsById.get(artifactId);
+      if (full) onSelectArtifact(full);
     },
     [artifactsById, onSelectArtifact],
   );
@@ -271,29 +254,24 @@ export function ChatView({
     <div className="flex h-full w-full flex-col bg-parchment-100">
       {/* Scrollable conversation stream */}
       <div className="flex-1 overflow-y-auto overscroll-contain px-4 pt-16 pb-6 sm:px-6 sm:pt-20">
-        <div className="mx-auto flex w-full max-w-3xl flex-col gap-5">
-          {/* Header strip */}
-          <div className="flex items-start justify-between gap-3 border-ink/8 border-b pb-4">
+        <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
+          {/* Clean header */}
+          <div className="flex items-end justify-between gap-3 border-ink/8 border-b pb-4">
             <div>
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-0.5 font-medium text-[10px] text-ink-muted uppercase tracking-wider">
-                <Sparkles className="size-3 text-ink-muted" />
-                Grounded Archive Assistant
-              </div>
-              <h1 className="mt-2 font-serif text-2xl text-ink sm:text-3xl">
-                Ask the Sather Family Archive
+              <h1 className="font-serif text-2xl text-ink sm:text-3xl">
+                Ask the Family Archive
               </h1>
-              <p className="mt-1 text-ink-muted text-xs leading-relaxed sm:text-sm">
-                Every answer queries {archive.people.length} documented people,{" "}
-                {archive.artifacts.length} artifacts, and{" "}
-                {archive.sources.length} primary sources—citing verification
-                status honestly.
+              <p className="mt-1 text-ink-muted text-xs sm:text-sm">
+                Search {archive.people.length} people,{" "}
+                {archive.artifacts.length} documents, and{" "}
+                {archive.sources.length} primary sources.
               </p>
             </div>
             {agent.messages.length > 0 && (
               <button
                 type="button"
                 onClick={handleNewChat}
-                className="archival-pill inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 font-medium text-ink-muted text-xs transition-colors hover:bg-white hover:text-ink"
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-ink/10 bg-white px-3 py-1.5 font-medium text-ink-muted text-xs transition-colors hover:border-ink/25 hover:text-ink"
               >
                 <RotateCcw className="size-3" />
                 <span className="hidden sm:inline">New chat</span>
@@ -301,39 +279,29 @@ export function ChatView({
             )}
           </div>
 
-          {/* Empty state with starter question chips */}
+          {/* Starter questions */}
           {agent.messages.length === 0 && (
-            <div className="space-y-3 py-2">
-              <p className="font-medium text-[11px] text-ink-subtle uppercase tracking-wider">
-                Try asking
-              </p>
-              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                {STARTER_QUESTIONS.map((item) => (
-                  <button
-                    key={item.label}
-                    type="button"
-                    disabled={isResuming}
-                    onClick={() => void submitPrompt(item.prompt)}
-                    className="group flex flex-col justify-between gap-2 rounded-2xl border border-ink/10 bg-white p-4 text-left shadow-sm transition-all hover:border-ink/30 hover:bg-parchment-50 disabled:opacity-50"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="rounded-full bg-parchment-200 px-2 py-0.5 font-medium text-[10px] text-ink-muted">
-                        {item.tag}
-                      </span>
-                      <ArrowRight className="size-3.5 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
-                    </div>
-                    <span className="font-serif text-base text-ink leading-snug">
-                      {item.label}
-                    </span>
-                  </button>
-                ))}
-              </div>
+            <div className="divide-y divide-ink/8 border-ink/8 border-b">
+              {STARTER_QUESTIONS.map((item) => (
+                <button
+                  key={item.label}
+                  type="button"
+                  disabled={isResuming}
+                  onClick={() => void submitPrompt(item.prompt)}
+                  className="group flex w-full items-center justify-between gap-3 py-3.5 text-left transition-colors hover:text-ink disabled:opacity-50"
+                >
+                  <span className="font-serif text-base text-ink/90 group-hover:text-ink">
+                    {item.label}
+                  </span>
+                  <ArrowRight className="size-4 shrink-0 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                </button>
+              ))}
             </div>
           )}
 
           {/* Conversation messages */}
-          <div className="space-y-4">
-            {agent.messages.map((message) => {
+          <div className="space-y-6">
+            {agent.messages.map((message, idx) => {
               const isUser = message.role === "user";
               if (isUser) {
                 const userText = message.parts
@@ -342,57 +310,42 @@ export function ChatView({
                   .join("\n");
                 return (
                   <div key={message.id} className="flex justify-end">
-                    <div className="max-w-[85%] rounded-2xl rounded-br-sm border border-ink/10 bg-parchment-200/90 px-4 py-2.5 text-ink text-sm leading-relaxed sm:max-w-[75%]">
+                    <div className="max-w-[85%] rounded-2xl bg-parchment-200/90 px-4 py-2.5 text-ink text-sm leading-relaxed sm:max-w-[75%]">
                       {userText}
                     </div>
                   </div>
                 );
               }
 
+              const isLastMessage = idx === agent.messages.length - 1;
               return (
-                <article
+                <AssistantTurnView
                   key={message.id}
-                  className="rounded-3xl border border-ink/8 bg-white p-4 shadow-sm sm:p-5"
-                >
-                  <div className="mb-2 flex items-center gap-2 text-[11px] text-ink-subtle">
-                    <span className="font-serif text-ink text-xs italic">
-                      Archivist
-                    </span>
-                    <span>·</span>
-                    <span>Grounded in primary records</span>
-                  </div>
-
-                  <div className="space-y-3.5">
-                    {message.parts.map((part, idx) => (
-                      <MessagePartView
-                        key={partKey(part, idx)}
-                        part={part}
-                        onSelectPerson={onSelectPerson}
-                        onOpenArtifact={handleOpenArtifact}
-                      />
-                    ))}
-                  </div>
-                </article>
+                  parts={message.parts}
+                  isStreaming={isBusy && isLastMessage}
+                  personIdByName={personIdByName}
+                  onSelectPerson={onSelectPerson}
+                  onOpenArtifactById={handleOpenArtifactById}
+                />
               );
             })}
 
-            {/* Streaming indicator */}
-            {isBusy && (
-              <div className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white px-3.5 py-1.5 text-ink-muted text-xs shadow-sm">
-                <Loader2 className="size-3.5 animate-spin text-ink" />
-                <span>Consulting the family archive…</span>
-              </div>
-            )}
+            {/* Streaming indicator before first assistant message appears */}
+            {isBusy &&
+              agent.messages[agent.messages.length - 1]?.role === "user" && (
+                <div className="inline-flex items-center gap-2 text-ink-muted text-xs">
+                  <Loader2 className="size-3.5 animate-spin text-ink-muted" />
+                  <span>Searching archive…</span>
+                </div>
+              )}
 
             {/* Error banner */}
             {agent.error && (
               <div
                 role="alert"
-                className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-rose-900 text-xs leading-relaxed"
+                className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-rose-900 text-xs leading-relaxed"
               >
-                <strong className="font-semibold">
-                  Could not reach the archive assistant:
-                </strong>{" "}
+                <strong className="font-semibold">Error:</strong>{" "}
                 {agent.error.message}
               </div>
             )}
@@ -414,7 +367,7 @@ export function ChatView({
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
             disabled={isResuming}
-            placeholder="Ask about an ancestor, heritage %, kinship path, or document…"
+            placeholder="Ask about an ancestor, heritage %, kinship, or document…"
             aria-label="Ask the family archive"
             className="min-w-0 flex-1 bg-transparent text-ink text-sm outline-none placeholder:text-ink-subtle"
           />
@@ -445,527 +398,339 @@ export function ChatView({
   );
 }
 
-function partKey(part: EveMessagePart, idx: number): string {
-  if (part.type === "tool") return `tool-${part.callId}`;
-  if ("id" in part && typeof part.id === "string" && part.id.length > 0) {
-    return `${part.type}-${part.id}`;
-  }
-  return `${part.type}-${idx}`;
-}
+type ToolPart = Extract<EveMessagePart, { type: "tool" }>;
 
-function MessagePartView({
-  part,
+function AssistantTurnView({
+  parts,
+  isStreaming,
+  personIdByName,
   onSelectPerson,
-  onOpenArtifact,
+  onOpenArtifactById,
 }: {
-  part: EveMessagePart;
+  parts: readonly EveMessagePart[];
+  isStreaming: boolean;
+  personIdByName: Map<string, string>;
   onSelectPerson: (personId: string) => void;
-  onOpenArtifact: (artifact: ArtifactCardOutput) => void;
+  onOpenArtifactById: (artifactId: string) => void;
 }) {
-  if (part.type === "text") {
-    if (!part.text.trim()) return null;
-    return <ArchivalMarkdown text={part.text} />;
+  const [traceOpen, setTraceOpen] = useState(false);
+  const [docsOpen, setDocsOpen] = useState(false);
+
+  // Find index of the last tool call so intermediate narration before tool calls stays hidden in trace
+  let lastToolIdx = -1;
+  for (let i = 0; i < parts.length; i++) {
+    const part = parts[i];
+    if (part?.type === "tool" && part.kind !== "skill") {
+      lastToolIdx = i;
+    }
   }
 
-  if (part.type === "tool") {
-    // Hide internal skill loads once completed to keep the transcript crisp
-    if (part.kind === "skill") {
-      if (part.state === "running" || part.state === "requested") {
-        return (
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-parchment-100 px-2.5 py-1 text-[11px] text-ink-muted">
-            <Loader2 className="size-3 animate-spin" />
-            <span>Applying archival guide…</span>
-          </div>
-        );
-      }
-      return null;
-    }
+  const toolCalls: ToolPart[] = [];
+  const runningTools: ToolPart[] = [];
+  const heritageResults: HeritageOutput[] = [];
+  const kinshipResults: KinshipOutput[] = [];
+  const summaryResults: SummaryOutput[] = [];
+  const referencedArtifacts = new Map<string, ArtifactCardOutput>();
 
+  for (const part of parts) {
+    if (part.type !== "tool" || part.kind === "skill") continue;
+    toolCalls.push(part);
     if (
-      part.state === "streaming" ||
+      part.state === "running" ||
       part.state === "requested" ||
-      part.state === "running"
+      part.state === "streaming"
     ) {
-      return (
-        <div className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-parchment-100 px-3 py-1 text-ink-muted text-xs">
-          <Loader2 className="size-3 animate-spin text-ink" />
-          <span>{part.label || part.name}…</span>
-        </div>
-      );
+      runningTools.push(part);
     }
-
-    if (part.state === "failed") {
-      return (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-rose-800 text-xs">
-          Tool error ({part.name}):{" "}
-          {part.error?.message ?? "Unable to read archive"}
-        </div>
-      );
-    }
-
     if (
       part.state === "completed" &&
       part.output &&
       typeof part.output === "object"
     ) {
-      return (
-        <ToolOutputCard
-          output={part.output as Record<string, unknown>}
-          onSelectPerson={onSelectPerson}
-          onOpenArtifact={onOpenArtifact}
-        />
-      );
+      const out = part.output as Record<string, unknown>;
+      if (out.cardType === "heritage" && out.found === true) {
+        heritageResults.push(out as unknown as HeritageOutput);
+      } else if (out.cardType === "kinship" && out.found === true) {
+        kinshipResults.push(out as unknown as KinshipOutput);
+      } else if (out.cardType === "summary") {
+        summaryResults.push(out as unknown as SummaryOutput);
+      } else if (out.cardType === "artifacts" && Array.isArray(out.artifacts)) {
+        for (const a of out.artifacts as ArtifactCardOutput[]) {
+          if (a?.id) referencedArtifacts.set(a.id, a);
+        }
+      }
     }
   }
 
-  return null;
-}
+  // Final answer text = text parts after the last tool call (or all text parts if no tools ran yet)
+  const finalTextParts = parts
+    .filter(
+      (p, i) =>
+        p.type === "text" && p.text.trim().length > 0 && i > lastToolIdx,
+    )
+    .map((p) => (p.type === "text" ? p.text : ""));
+  const finalText = finalTextParts.join("\n\n").trim();
 
-function ToolOutputCard({
-  output,
-  onSelectPerson,
-  onOpenArtifact,
-}: {
-  output: Record<string, unknown>;
-  onSelectPerson: (personId: string) => void;
-  onOpenArtifact: (artifact: ArtifactCardOutput) => void;
-}) {
-  const cardType = output.cardType;
-
-  if (cardType === "people") {
-    const data = output as unknown as PeopleOutput;
-    if (!Array.isArray(data.people) || data.people.length === 0) return null;
-    return (
-      <div className="space-y-2">
-        <div className="flex items-center justify-between text-[11px] text-ink-subtle">
-          <span className="font-medium uppercase tracking-wider">
-            Archive People
-          </span>
-          <span className="tabular-nums">
-            Showing {data.people.length} of {data.totalMatches}
-          </span>
-        </div>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {data.people.map((person) => (
-            <PersonCardItem
-              key={person.id}
-              person={person}
-              onSelectPerson={onSelectPerson}
-            />
-          ))}
-        </div>
-      </div>
-    );
-  }
-
-  if (cardType === "person_detail") {
-    const data = output as unknown as PersonDetailOutput;
-    if (!data.person) return null;
-    return (
-      <div className="space-y-2.5">
-        <PersonCardItem
-          person={data.person}
-          onSelectPerson={onSelectPerson}
-          featured
-        />
-        {data.artifacts && data.artifacts.length > 0 && (
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {data.artifacts.slice(0, 4).map((art) => (
-              <ArtifactCardItem
-                key={art.id}
-                artifact={art}
-                onOpenArtifact={onOpenArtifact}
-              />
-            ))}
-          </div>
-        )}
-      </div>
-    );
-  }
-
-  if (cardType === "artifacts") {
-    const data = output as unknown as ArtifactsOutput;
-    if (!Array.isArray(data.artifacts) || data.artifacts.length === 0) {
-      return null;
-    }
-    return (
-      <div className="space-y-2">
-        <div className="flex items-center justify-between text-[11px] text-ink-subtle">
-          <span className="font-medium uppercase tracking-wider">
-            Historical Artifacts &amp; Documents
-          </span>
-          <span className="tabular-nums">
-            Showing {data.artifacts.length} of {data.totalMatches}
-          </span>
-        </div>
-        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-          {data.artifacts.map((art) => (
-            <ArtifactCardItem
-              key={art.id}
-              artifact={art}
-              onOpenArtifact={onOpenArtifact}
-            />
-          ))}
-        </div>
-      </div>
-    );
-  }
-
-  if (cardType === "heritage") {
-    const data = output as unknown as HeritageOutput;
-    if (!data.breakdown) return null;
-    return (
-      <HeritageCardItem
-        breakdown={data.breakdown}
-        footnote={data.footnote}
-        onSelectPerson={onSelectPerson}
-      />
-    );
-  }
-
-  if (cardType === "kinship") {
-    const data = output as unknown as KinshipOutput;
-    if (!data.from || !data.target) return null;
-    return <KinshipCardItem data={data} onSelectPerson={onSelectPerson} />;
-  }
-
-  if (cardType === "summary") {
-    const data = output as unknown as SummaryOutput;
-    if (!data.totals) return null;
-    return (
-      <div className="grid grid-cols-2 gap-2 rounded-2xl border border-ink/8 bg-parchment-100/70 p-3 sm:grid-cols-4">
-        <MiniStat
-          icon={<Users className="size-3.5" />}
-          label="People"
-          value={String(data.totals.people)}
-          sub={`${data.totals.confirmedPeople} confirmed`}
-        />
-        <MiniStat
-          icon={<FileText className="size-3.5" />}
-          label="Artifacts"
-          value={String(data.totals.artifacts)}
-          sub={`${data.totals.artifactsWithMedia} scans/photos`}
-        />
-        <MiniStat
-          icon={<BookOpen className="size-3.5" />}
-          label="Sources"
-          value={String(data.totals.sources)}
-          sub="Primary records"
-        />
-        <MiniStat
-          icon={<MapPin className="size-3.5" />}
-          label="Earliest"
-          value={data.earliestBirthYear ? `c. ${data.earliestBirthYear}` : "—"}
-          sub="Documented birth"
-        />
-      </div>
-    );
-  }
-
-  return null;
-}
-
-function VerificationBadge({
-  tier,
-  label,
-}: {
-  tier: VerificationTier;
-  label: string;
-}) {
-  const styles =
-    tier === "confirmed"
-      ? "border-emerald-200/80 bg-emerald-50 text-emerald-800"
-      : tier === "likely"
-        ? "border-amber-200/80 bg-amber-50 text-amber-800"
-        : "border-rose-200/80 bg-rose-50 text-rose-800";
+  const docsList = Array.from(referencedArtifacts.values());
+  const failedTools = toolCalls.filter((t) => t.state === "failed");
 
   return (
-    <span
-      className={`inline-flex shrink-0 items-center rounded-full border px-2 py-0.5 font-medium text-[10px] ${styles}`}
-    >
-      {label}
-    </span>
-  );
-}
-
-function initialsFromName(name: string): string {
-  const parts = name.trim().split(/\s+/);
-  if (parts.length === 0) return "?";
-  const a = parts[0]?.[0] ?? "";
-  const b = parts[parts.length - 1]?.[0] ?? "";
-  return `${a}${b}`.toUpperCase();
-}
-
-function PersonCardItem({
-  person,
-  onSelectPerson,
-  featured = false,
-}: {
-  person: PersonCardOutput;
-  onSelectPerson: (personId: string) => void;
-  featured?: boolean;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={() => onSelectPerson(person.id)}
-      className={`group flex w-full items-center gap-3 rounded-2xl border border-ink/10 bg-parchment-100/70 p-3 text-left transition-all hover:border-ink/30 hover:bg-parchment-50 ${
-        featured ? "bg-parchment-100" : ""
-      }`}
-    >
-      <div className="flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-white font-serif text-ink text-sm">
-        {person.avatarUrl ? (
-          <img
-            src={person.avatarUrl}
-            alt={person.name}
-            className="size-full object-cover"
-          />
-        ) : (
-          <span>{initialsFromName(person.name)}</span>
-        )}
-      </div>
-      <div className="min-w-0 flex-1">
-        <div className="flex items-center justify-between gap-2">
-          <span className="truncate font-serif text-base text-ink group-hover:underline">
-            {person.name}
-          </span>
-          <VerificationBadge
-            tier={person.verificationTier}
-            label={person.verificationLabel}
-          />
-        </div>
-        <div className="mt-0.5 truncate text-[11px] text-ink-muted tabular-nums">
-          {person.lifespan}
-        </div>
-        {person.birthPlace && (
-          <div className="mt-0.5 flex items-center gap-1 truncate text-[11px] text-ink-subtle">
-            <MapPin className="size-3 shrink-0" />
-            <span className="truncate">{person.birthPlace}</span>
-          </div>
-        )}
-      </div>
-    </button>
-  );
-}
-
-function ArtifactCardItem({
-  artifact,
-  onOpenArtifact,
-}: {
-  artifact: ArtifactCardOutput;
-  onOpenArtifact: (artifact: ArtifactCardOutput) => void;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={() => onOpenArtifact(artifact)}
-      className="group flex w-full items-center gap-3 rounded-2xl border border-ink/10 bg-parchment-100/70 p-2.5 text-left transition-all hover:border-ink/30 hover:bg-parchment-50"
-    >
-      <div className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-ink/10 bg-[#F7F2E4]">
-        {artifact.blobUrl ? (
-          <img
-            src={artifact.blobUrl}
-            alt={artifact.title}
-            className="size-full object-cover transition-transform group-hover:scale-105"
-          />
-        ) : (
-          <FileText className="size-5 text-ink-subtle" />
-        )}
-      </div>
-      <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-1.5">
-          <span className="rounded-full bg-white px-2 py-0.5 font-medium text-[10px] text-ink-muted capitalize">
-            {artifact.artifactType}
-          </span>
-          {artifact.year && (
-            <span className="font-mono text-[10px] text-ink-subtle tabular-nums">
-              {artifact.year}
-            </span>
-          )}
-        </div>
-        <div className="mt-1 line-clamp-2 font-serif text-ink text-sm leading-snug group-hover:underline">
-          {artifact.title}
-        </div>
-        {artifact.place && (
-          <div className="mt-0.5 truncate text-[11px] text-ink-subtle">
-            {artifact.place}
-          </div>
-        )}
-      </div>
-    </button>
-  );
-}
-
-function HeritageCardItem({
-  breakdown,
-  footnote,
-  onSelectPerson,
-}: {
-  breakdown: HeritageBreakdown;
-  footnote: string;
-  onSelectPerson: (personId: string) => void;
-}) {
-  return (
-    <div className="rounded-2xl border border-ink/10 bg-parchment-100/70 p-4">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
+    <div className="space-y-4">
+      {/* Compact hidden-by-default tool activity row */}
+      {(toolCalls.length > 0 || isStreaming) && (
         <div>
-          <div className="font-medium text-[10px] text-ink-subtle uppercase tracking-wider">
-            Pedigree Heritage Breakdown
-          </div>
-          <div className="font-serif text-ink text-lg">
-            {breakdown.subjectLabel}
-          </div>
-        </div>
-        <span className="rounded-full bg-white px-2.5 py-0.5 font-mono text-[11px] text-ink-muted tabular-nums">
-          Paper trail · 100%
-        </span>
-      </div>
-
-      {/* Stacked color bar */}
-      <div className="mt-3 flex h-3 w-full overflow-hidden rounded-full bg-parchment-200">
-        {breakdown.entries.map((entry) => (
-          <div
-            key={entry.code}
-            style={{
-              width: `${entry.percentage}%`,
-              backgroundColor: entry.color,
-            }}
-            title={`${entry.label}: ${formatHeritagePercent(entry.percentage)}`}
-            className="h-full border-white/60 border-r last:border-r-0"
-          />
-        ))}
-      </div>
-
-      {/* Country rows */}
-      <div className="mt-3.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
-        {breakdown.entries.map((entry) => (
-          <div
-            key={entry.code}
-            className="rounded-xl border border-ink/8 bg-white p-2.5"
-          >
-            <div className="flex items-baseline justify-between gap-2">
-              <div className="flex items-center gap-2">
-                <span
-                  className="size-2.5 shrink-0 rounded-full"
-                  style={{ backgroundColor: entry.color }}
-                />
-                <span className="font-medium text-ink text-xs">
-                  {entry.label}
-                </span>
-              </div>
-              <span className="font-medium font-mono text-ink text-xs tabular-nums">
-                {formatHeritagePercent(entry.percentage)}
+          {runningTools.length > 0 || (isStreaming && !finalText) ? (
+            <div className="inline-flex items-center gap-2 text-ink-muted text-xs">
+              <Loader2 className="size-3 animate-spin" />
+              <span>
+                {runningTools[runningTools.length - 1]?.label ||
+                  formatToolName(
+                    runningTools[runningTools.length - 1]?.name ?? "",
+                  ) ||
+                  "Searching archive"}
+                …
               </span>
             </div>
-
-            {entry.regions.length > 0 && (
-              <div className="mt-1.5 flex flex-wrap gap-1">
-                {entry.regions.slice(0, 3).map((r) => (
-                  <span
-                    key={r.region}
-                    className="rounded-full bg-parchment-100 px-2 py-0.5 text-[10px] text-ink-muted"
-                  >
-                    {r.region} ({formatHeritagePercent(r.percentage)})
+          ) : (
+            toolCalls.length > 0 && (
+              <div>
+                <button
+                  type="button"
+                  onClick={() => setTraceOpen((v) => !v)}
+                  className="inline-flex items-center gap-1 text-ink-subtle text-xs transition-colors hover:text-ink"
+                >
+                  <ChevronRight
+                    className={`size-3 transition-transform ${traceOpen ? "rotate-90" : ""}`}
+                  />
+                  <span>
+                    Checked {toolCalls.length}{" "}
+                    {toolCalls.length === 1 ? "source" : "sources"}
                   </span>
-                ))}
+                </button>
+                {traceOpen && (
+                  <ul className="mt-1.5 space-y-1 border-ink/10 border-l pl-3 text-[11px] text-ink-muted">
+                    {toolCalls.map((t) => (
+                      <li key={t.callId} className="flex items-center gap-2">
+                        <span className="font-mono text-ink/75">
+                          {formatToolName(t.name)}
+                        </span>
+                        <span className="text-ink-subtle">
+                          {t.state === "completed" ? "done" : t.state}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
-            )}
+            )
+          )}
+        </div>
+      )}
 
-            {entry.ancestors.length > 0 && (
-              <div className="mt-2 flex flex-wrap gap-1">
-                {entry.ancestors.slice(0, 3).map((anc) => (
-                  <button
-                    key={anc.id}
-                    type="button"
-                    onClick={() => onSelectPerson(anc.id)}
-                    className="inline-flex items-center gap-1 rounded-full border border-ink/10 bg-parchment-50 px-2 py-0.5 font-serif text-[11px] text-ink transition-colors hover:border-ink/35"
-                  >
-                    <span>{anc.name}</span>
-                    <span className="font-mono text-[10px] text-ink-muted">
-                      {formatHeritagePercent(anc.percentage)}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            )}
+      {/* Failed tools warning */}
+      {failedTools.map((t) => (
+        <div
+          key={t.callId}
+          className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-rose-800 text-xs"
+        >
+          Unable to run {formatToolName(t.name)}:{" "}
+          {t.error?.message ?? "archive error"}
+        </div>
+      ))}
+
+      {/* Full-width bespoke expandable Heritage Table */}
+      {heritageResults.map((h) => (
+        <div
+          key={`heritage-${h.breakdown.subjectLabel}`}
+          className="w-full border-ink/10 border-y py-4"
+        >
+          <div className="mb-3 flex items-baseline justify-between gap-2">
+            <h3 className="font-serif text-ink text-lg">
+              {h.breakdown.subjectLabel}
+            </h3>
+            <span className="text-[11px] text-ink-subtle">
+              Click a row to expand
+            </span>
           </div>
-        ))}
-      </div>
+          <HeritageTable
+            breakdown={h.breakdown}
+            onSelectPerson={onSelectPerson}
+            compact
+          />
+        </div>
+      ))}
 
-      <p className="mt-3 text-[11px] text-ink-muted leading-relaxed">
-        {footnote}
-      </p>
+      {/* Full-width bespoke expandable Kinship Path */}
+      {kinshipResults.map((k) => (
+        <KinshipAccordion
+          key={`kinship-${k.from.id}-${k.target.id}`}
+          data={k}
+          onSelectPerson={onSelectPerson}
+        />
+      ))}
+
+      {/* Full-width concise Archive Summary strip */}
+      {summaryResults.map((s, idx) => (
+        <div
+          key={`summary-${idx}-${s.totals.people}`}
+          className="grid w-full grid-cols-2 gap-4 border-ink/10 border-y py-3.5 sm:grid-cols-4"
+        >
+          <div>
+            <div className="text-[11px] text-ink-muted">People</div>
+            <div className="mt-0.5 font-serif text-ink text-xl tabular-nums">
+              {s.totals.people}
+            </div>
+          </div>
+          <div>
+            <div className="text-[11px] text-ink-muted">Confirmed</div>
+            <div className="mt-0.5 font-serif text-ink text-xl tabular-nums">
+              {s.totals.confirmedPeople}
+            </div>
+          </div>
+          <div>
+            <div className="text-[11px] text-ink-muted">Documents</div>
+            <div className="mt-0.5 font-serif text-ink text-xl tabular-nums">
+              {s.totals.artifacts}
+            </div>
+          </div>
+          <div>
+            <div className="text-[11px] text-ink-muted">Sources</div>
+            <div className="mt-0.5 font-serif text-ink text-xl tabular-nums">
+              {s.totals.sources}
+            </div>
+          </div>
+        </div>
+      ))}
+
+      {/* Main clean prose response with clickable inline person & document links */}
+      {finalText && (
+        <ArchivalMarkdown
+          text={finalText}
+          personIdByName={personIdByName}
+          onSelectPerson={onSelectPerson}
+          onOpenArtifactById={onOpenArtifactById}
+        />
+      )}
+
+      {/* Full-width expandable documents accordion (only when searchArtifacts returned docs) */}
+      {docsList.length > 0 && finalText && (
+        <div className="w-full border-ink/8 border-t pt-2.5">
+          <button
+            type="button"
+            onClick={() => setDocsOpen((v) => !v)}
+            className="inline-flex items-center gap-1.5 font-medium text-ink-muted text-xs transition-colors hover:text-ink"
+          >
+            <ChevronRight
+              className={`size-3.5 transition-transform ${docsOpen ? "rotate-90" : ""}`}
+            />
+            <FileText className="size-3.5" />
+            <span>Referenced documents ({docsList.length})</span>
+          </button>
+          {docsOpen && (
+            <div className="mt-2.5 divide-y divide-ink/8 border-ink/8 border-t">
+              {docsList.map((art) => (
+                <button
+                  key={art.id}
+                  type="button"
+                  onClick={() => onOpenArtifactById(art.id)}
+                  className="flex w-full items-center gap-3 py-2.5 text-left transition-colors hover:bg-parchment-200/40"
+                >
+                  <div className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-parchment-200 text-ink-muted">
+                    {art.blobUrl ? (
+                      <img
+                        src={art.blobUrl}
+                        alt={art.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="size-full object-cover"
+                      />
+                    ) : (
+                      <FileText className="size-4" />
+                    )}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="truncate font-serif text-ink text-sm">
+                      {art.title}
+                    </div>
+                    <div className="truncate text-[11px] text-ink-muted">
+                      {[art.year, art.place].filter(Boolean).join(" · ")}
+                    </div>
+                  </div>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 }
 
-function KinshipCardItem({
+function KinshipAccordion({
   data,
   onSelectPerson,
 }: {
   data: KinshipOutput;
   onSelectPerson: (personId: string) => void;
 }) {
+  const [showAllPaths, setShowAllPaths] = useState(false);
+  const visiblePaths = showAllPaths ? data.paths : data.paths.slice(0, 1);
+
   return (
-    <div className="rounded-2xl border border-ink/10 bg-parchment-100/70 p-4">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="inline-flex items-center gap-1.5">
-          <GitBranch className="size-3.5 text-ink-muted" />
+    <div className="w-full border-ink/10 border-y py-3.5">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <GitBranch className="size-4 text-ink-muted" />
           <span className="font-serif text-base text-ink">
-            {data.from.name} → {data.target.name}
-          </span>
-        </div>
-        <div className="flex items-center gap-1.5">
-          <span className="rounded-full bg-white px-2.5 py-0.5 font-medium text-[11px] text-ink shadow-sm">
             {data.primaryLabel}
           </span>
           {data.hasPedigreeCollapse && (
-            <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 font-medium text-[10px] text-amber-800">
-              {data.pathCount} paths
+            <span className="text-ink-muted text-xs">
+              · {data.pathCount} paths
             </span>
           )}
         </div>
+        {data.paths.length > 1 && (
+          <button
+            type="button"
+            onClick={() => setShowAllPaths((v) => !v)}
+            className="inline-flex items-center gap-1 font-medium text-ink-muted text-xs hover:text-ink"
+          >
+            <ChevronRight
+              className={`size-3 transition-transform ${showAllPaths ? "rotate-90" : ""}`}
+            />
+            {showAllPaths
+              ? "Hide alternate paths"
+              : `Show all ${data.paths.length} paths`}
+          </button>
+        )}
       </div>
 
-      <div className="mt-3 space-y-2.5">
-        {data.paths.slice(0, 3).map((path, pathIdx) => (
+      <div className="mt-2.5 space-y-2">
+        {visiblePaths.map((p, idx) => (
           <div
-            key={path.nodes.map((n) => n.id).join("-")}
-            className="rounded-xl border border-ink/8 bg-white p-3"
+            key={`${p.label}-${idx}`}
+            className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs"
           >
-            <div className="mb-1.5 font-medium text-[10px] text-ink-subtle uppercase tracking-wider">
-              Path {pathIdx + 1} · {path.label}
-            </div>
-            <div className="flex flex-wrap items-center gap-1.5">
-              {path.nodes.map((node, nodeIdx) => (
-                <Fragment key={`${pathIdx}-${node.id}`}>
-                  <button
-                    type="button"
-                    onClick={() => onSelectPerson(node.id)}
-                    className="inline-flex items-center gap-1 rounded-full border border-ink/10 bg-parchment-100 px-2.5 py-1 text-left transition-colors hover:border-ink/35 hover:bg-parchment-50"
-                  >
-                    <span className="font-serif text-ink text-xs">
-                      {node.name}
-                    </span>
-                    {node.birthYear && (
-                      <span className="font-mono text-[10px] text-ink-subtle tabular-nums">
-                        {node.birthYear}
-                      </span>
-                    )}
-                  </button>
-                  {nodeIdx < path.nodes.length - 1 && (
-                    <span className="inline-flex items-center gap-0.5 text-[10px] text-ink-subtle">
-                      <ArrowRight className="size-3" />
-                      {path.steps[nodeIdx] ? (
-                        <span className="hidden sm:inline">
-                          {path.steps[nodeIdx]}
-                        </span>
-                      ) : null}
-                    </span>
-                  )}
-                </Fragment>
-              ))}
-            </div>
+            {data.paths.length > 1 && (
+              <span className="mr-1 font-mono text-[10px] text-ink-subtle">
+                #{idx + 1}
+              </span>
+            )}
+            {p.nodes.map((node, nodeIdx) => (
+              <Fragment key={`${idx}-${node.id}-${nodeIdx}`}>
+                <button
+                  type="button"
+                  onClick={() => onSelectPerson(node.id)}
+                  className="font-serif text-[13px] text-ink underline decoration-ink/25 underline-offset-2 transition-colors hover:decoration-ink"
+                >
+                  {node.name}
+                </button>
+                {nodeIdx < p.nodes.length - 1 && (
+                  <span className="text-ink-subtle">→</span>
+                )}
+              </Fragment>
+            ))}
           </div>
         ))}
       </div>
@@ -973,78 +738,75 @@ function KinshipCardItem({
   );
 }
 
-function MiniStat({
-  icon,
-  label,
-  value,
-  sub,
-}: {
-  icon: React.ReactNode;
-  label: string;
-  value: string;
-  sub: string;
-}) {
-  return (
-    <div className="rounded-xl bg-white p-2.5">
-      <div className="flex items-center justify-between text-ink-subtle">
-        <span className="font-medium text-[10px] uppercase">{label}</span>
-        {icon}
-      </div>
-      <div className="mt-1 font-serif text-ink text-lg tabular-nums">
-        {value}
-      </div>
-      <div className="text-[10px] text-ink-muted">{sub}</div>
-    </div>
-  );
+function formatToolName(name: string): string {
+  switch (name) {
+    case "searchPeople":
+      return "Searching people";
+    case "getPersonDetails":
+      return "Checking profile";
+    case "findRelationship":
+      return "Tracing relationship";
+    case "getHeritage":
+      return "Calculating heritage";
+    case "searchArtifacts":
+      return "Searching documents";
+    case "getArchiveSummary":
+      return "Checking archive summary";
+    default:
+      return name || "Searching archive";
+  }
 }
 
-// Lightweight, safe archival markdown renderer for concise assistant responses
-function ArchivalMarkdown({ text }: { text: string }) {
-  const blocks = text
-    .trim()
-    .split(/\n{2,}/)
-    .filter((b) => b.trim().length > 0);
-
+function ArchivalMarkdown({
+  text,
+  personIdByName,
+  onSelectPerson,
+  onOpenArtifactById,
+}: {
+  text: string;
+  personIdByName: Map<string, string>;
+  onSelectPerson: (personId: string) => void;
+  onOpenArtifactById: (artifactId: string) => void;
+}) {
+  const blocks = text.trim().split(/\n{2,}/);
   return (
-    <div className="space-y-2.5 text-pretty text-ink/90 text-sm leading-relaxed">
+    <div className="space-y-3 text-ink/90 text-sm leading-relaxed">
       {blocks.map((block, bIdx) => {
-        const lines = block.split("\n").map((l) => l.trimEnd());
-        const isBulletList = lines.every((l) => /^\s*[-*•]\s+/.test(l));
-        const isOrderedList = lines.every((l) => /^\s*\d+\.\s+/.test(l));
+        const lines = block
+          .split("\n")
+          .map((l) => l.trimEnd())
+          .filter((l) => l.trim().length > 0);
+        const isBulletList =
+          lines.length > 0 && lines.every((l) => /^[-*•]\s+/.test(l.trim()));
 
         if (isBulletList) {
           return (
             <ul
-              key={`ul-${bIdx}-${block.slice(0, 16)}`}
-              className="list-disc space-y-1 pl-5"
+              key={`ul-${bIdx}-${lines[0]?.slice(0, 16) ?? ""}`}
+              className="list-disc space-y-2 pl-5"
             >
               {lines.map((line, lIdx) => (
-                <li key={`li-${lIdx}-${line.slice(0, 12)}`}>
-                  <InlineFormatted text={line.replace(/^\s*[-*•]\s+/, "")} />
+                <li key={`li-${lIdx}-${line.slice(0, 16)}`}>
+                  <InlineMarkdown
+                    text={line.trim().replace(/^[-*•]\s+/, "")}
+                    personIdByName={personIdByName}
+                    onSelectPerson={onSelectPerson}
+                    onOpenArtifactById={onOpenArtifactById}
+                  />
                 </li>
               ))}
             </ul>
           );
         }
 
-        if (isOrderedList) {
-          return (
-            <ol
-              key={`ol-${bIdx}-${block.slice(0, 16)}`}
-              className="list-decimal space-y-1 pl-5"
-            >
-              {lines.map((line, lIdx) => (
-                <li key={`oli-${lIdx}-${line.slice(0, 12)}`}>
-                  <InlineFormatted text={line.replace(/^\s*\d+\.\s+/, "")} />
-                </li>
-              ))}
-            </ol>
-          );
-        }
-
         return (
           <p key={`p-${bIdx}-${block.slice(0, 16)}`}>
-            <InlineFormatted text={lines.join(" ")} />
+            <InlineMarkdown
+              text={lines.join(" ")}
+              personIdByName={personIdByName}
+              onSelectPerson={onSelectPerson}
+              onOpenArtifactById={onOpenArtifactById}
+            />
           </p>
         );
       })}
@@ -1052,38 +814,117 @@ function ArchivalMarkdown({ text }: { text: string }) {
   );
 }
 
-function InlineFormatted({ text }: { text: string }) {
-  // Parse **bold**, *italic*, and `code` tokens cleanly
-  const tokens = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g);
+function InlineMarkdown({
+  text,
+  personIdByName,
+  onSelectPerson,
+  onOpenArtifactById,
+}: {
+  text: string;
+  personIdByName: Map<string, string>;
+  onSelectPerson: (personId: string) => void;
+  onOpenArtifactById: (artifactId: string) => void;
+}) {
+  // Matches [label](url), **bold**, *italic*, or `code`
+  const tokenRe = /(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+  const parts = text.split(tokenRe);
+
   return (
     <>
-      {tokens.map((token, idx) => {
-        const key = `t-${idx}-${token.slice(0, 10)}`;
-        if (token.startsWith("**") && token.endsWith("**")) {
+      {parts.map((part, idx) => {
+        if (!part) return null;
+
+        // Markdown link: [Label](#person/id) or [Label](#artifact/id) or external URL
+        const linkMatch = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (linkMatch) {
+          const [, label, href] = linkMatch;
+          if (href.startsWith("#person/") || href.startsWith("person:")) {
+            const personId = href.replace(/^(#person\/|person:)/, "");
+            return (
+              <button
+                key={`pl-${idx}-${personId}`}
+                type="button"
+                onClick={() => onSelectPerson(personId)}
+                className="inline font-medium text-ink underline decoration-ink/35 underline-offset-2 transition-colors hover:decoration-ink"
+              >
+                {label}
+              </button>
+            );
+          }
+          if (href.startsWith("#artifact/") || href.startsWith("artifact:")) {
+            const artifactId = href.replace(/^(#artifact\/|artifact:)/, "");
+            return (
+              <button
+                key={`al-${idx}-${artifactId}`}
+                type="button"
+                onClick={() => onOpenArtifactById(artifactId)}
+                className="inline font-medium text-ink underline decoration-ink/35 decoration-dotted underline-offset-2 transition-colors hover:decoration-ink"
+              >
+                {label}
+              </button>
+            );
+          }
           return (
-            <strong key={key} className="font-semibold text-ink">
-              {token.slice(2, -2)}
+            <a
+              key={`ext-${idx}-${href}`}
+              href={href}
+              target="_blank"
+              rel="noreferrer"
+              className="underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
+            >
+              {label}
+            </a>
+          );
+        }
+
+        // Bold text — if it matches an exact unique person name in the archive, make it a clickable inline link!
+        if (part.startsWith("**") && part.endsWith("**")) {
+          const inner = part.slice(2, -2);
+          const matchedId = personIdByName.get(inner.trim().toLowerCase());
+          if (matchedId) {
+            return (
+              <button
+                key={`bp-${idx}-${matchedId}`}
+                type="button"
+                onClick={() => onSelectPerson(matchedId)}
+                className="inline font-semibold text-ink underline decoration-ink/35 underline-offset-2 transition-colors hover:decoration-ink"
+              >
+                {inner}
+              </button>
+            );
+          }
+          return (
+            <strong
+              key={`b-${idx}-${inner.slice(0, 12)}`}
+              className="font-semibold text-ink"
+            >
+              {inner}
             </strong>
           );
         }
-        if (token.startsWith("*") && token.endsWith("*")) {
+
+        if (part.startsWith("*") && part.endsWith("*")) {
           return (
-            <em key={key} className="italic">
-              {token.slice(1, -1)}
+            <em key={`i-${idx}-${part.slice(1, 13)}`} className="italic">
+              {part.slice(1, -1)}
             </em>
           );
         }
-        if (token.startsWith("`") && token.endsWith("`")) {
+
+        if (part.startsWith("`") && part.endsWith("`")) {
           return (
             <code
-              key={key}
+              key={`c-${idx}-${part.slice(1, 13)}`}
               className="rounded bg-parchment-200 px-1 py-0.5 font-mono text-[12px] text-ink"
             >
-              {token.slice(1, -1)}
+              {part.slice(1, -1)}
             </code>
           );
         }
-        return <Fragment key={key}>{token}</Fragment>;
+
+        return (
+          <Fragment key={`t-${idx}-${part.slice(0, 12)}`}>{part}</Fragment>
+        );
       })}
     </>
   );

@@ -45,7 +45,7 @@ const VIEW_ROUTES: ReadonlyArray<readonly [ActiveView, string, string]> = [
   ["timeline", "Timeline", "/timeline"],
   ["places", "Places", "/places"],
   ["summary", "Summary", "/summary"],
-  ["chat", "Ask", "/chat"],
+  ["chat", "Ask", "/ask"],
 ];
 
 function pathnameToView(pathname: string): ActiveView {
@@ -53,7 +53,8 @@ function pathnameToView(pathname: string): ActiveView {
   if (pathname.startsWith("/timeline")) return "timeline";
   if (pathname.startsWith("/places")) return "places";
   if (pathname.startsWith("/summary")) return "summary";
-  if (pathname.startsWith("/chat")) return "chat";
+  if (pathname.startsWith("/ask") || pathname.startsWith("/chat"))
+    return "chat";
   return "tree";
 }
 

@@ -7,12 +7,13 @@ import {
   CheckCircle2,
   ChevronDown,
   ChevronUp,
-  Database,
   ExternalLink,
   FileText,
   Globe,
+  Info,
   MapPin,
   RotateCcw,
+  Search,
   SkipForward,
   Users,
   X,
@@ -30,10 +31,11 @@ import {
 import {
   computeCombinedHeritage,
   computeHeritageBreakdown,
-  formatHeritagePercent,
-  type HeritageCountryEntry,
 } from "@/lib/heritage";
 import type { FamilyArchive, Person } from "@/lib/types";
+
+import { CountryFlag } from "./country-flag";
+import { HeritageTable } from "./heritage-table";
 
 interface SummaryViewProps {
   archive: FamilyArchive;
@@ -44,9 +46,69 @@ interface SummaryViewProps {
 
 interface ReviewItem {
   person: Person;
-  generation: number; // 1 = Will/Allison, 2 = parents, 3 = grandparents, ..., 99 = collateral
+  generation: number;
   parentsLabel: string;
   spousesLabel: string;
+}
+
+interface InlineDraft {
+  middleName: string;
+  birthDateText: string;
+  birthPlace: string;
+  deathDateText: string;
+  deathPlace: string;
+  occupation: string;
+  noteInput: string;
+}
+
+function buildInlineDraft(person: Person): InlineDraft {
+  return {
+    middleName: person.middleName ?? "",
+    birthDateText: person.birthDateText ?? "",
+    birthPlace: person.birthPlace ?? "",
+    deathDateText: person.deathDateText ?? "",
+    deathPlace: person.deathPlace ?? "",
+    occupation: person.occupation ?? "",
+    noteInput: "",
+  };
+}
+
+function isFieldFlagged(
+  person: Person,
+  field:
+    | "middleName"
+    | "birthDateText"
+    | "birthPlace"
+    | "deathDateText"
+    | "deathPlace"
+    | "occupation",
+): boolean {
+  const n = (person.notes ?? "").toLowerCase();
+  if (field === "middleName") {
+    return !person.middleName || /middle\s*name|initial/.test(n);
+  }
+  if (field === "birthDateText") {
+    return !person.birthDateText || /birth\s*date|dob|birthday/.test(n);
+  }
+  if (field === "birthPlace") {
+    return !person.birthPlace || /birth\s*place|born\s+in|town|county/.test(n);
+  }
+  if (field === "deathDateText") {
+    return (
+      !person.isLiving &&
+      (!person.deathDateText || /death\s*date|died|gravestone/.test(n))
+    );
+  }
+  if (field === "deathPlace") {
+    return (
+      !person.isLiving &&
+      (!person.deathPlace || /death\s*place|buried|cemetery/.test(n))
+    );
+  }
+  if (field === "occupation") {
+    return /occupation|role|career|job/.test(n);
+  }
+  return false;
 }
 
 export function SummaryView({
@@ -64,9 +126,49 @@ export function SummaryView({
     [index],
   );
 
-  // Pedigree Heritage Breakdown selector ("william-sather" | "allison-sather" | "combined" | any personId)
-  const [heritageTarget, setHeritageTarget] = useState<string>("combined");
-  const [expandedCountry, setExpandedCountry] = useState<string | null>(null);
+  // BFS distance from Will Sather (0 = Will, 1 = Ally/parents/siblings, 2 = grandparents, ...)
+  const distanceFromWill = useMemo(() => {
+    const dist = new Map<string, number>();
+    const queue: Array<[string, number]> = [["william-sather", 0]];
+    dist.set("william-sather", 0);
+    while (queue.length > 0) {
+      const next = queue.shift();
+      if (!next) break;
+      const [id, d] = next;
+      const neighbors: string[] = [];
+      for (const p of index.parentsOf.get(id) ?? []) neighbors.push(p.id);
+      for (const c of index.childrenOf.get(id) ?? []) neighbors.push(c.id);
+      for (const u of index.unionsOf.get(id) ?? []) neighbors.push(u.spouse.id);
+      for (const nid of neighbors) {
+        if (!dist.has(nid)) {
+          dist.set(nid, d + 1);
+          queue.push([nid, d + 1]);
+        }
+      }
+    }
+    return dist;
+  }, [index]);
+
+  // Heritage selector — defaults to Will Sather; custom searchable dropdown sorted closest -> farthest
+  const [heritageTarget, setHeritageTarget] =
+    useState<string>("william-sather");
+  const [personMenuOpen, setPersonMenuOpen] = useState(false);
+  const [personQuery, setPersonQuery] = useState("");
+  const dropdownRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!personMenuOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (
+        dropdownRef.current &&
+        !dropdownRef.current.contains(e.target as Node)
+      ) {
+        setPersonMenuOpen(false);
+      }
+    };
+    window.addEventListener("pointerdown", onPointerDown);
+    return () => window.removeEventListener("pointerdown", onPointerDown);
+  }, [personMenuOpen]);
 
   const heritageBreakdown = useMemo(() => {
     if (heritageTarget === "combined") {
@@ -75,11 +177,70 @@ export function SummaryView({
     return computeHeritageBreakdown(index, heritageTarget);
   }, [heritageTarget, index]);
 
-  const selectableHeritagePeople = useMemo(() => {
-    return [...archive.people]
+  const heritageDropdownOptions = useMemo(() => {
+    const peopleWithParents = archive.people
       .filter((p) => (index.parentsOf.get(p.id)?.length ?? 0) > 0)
-      .sort((a, b) => formatDisplayName(a).localeCompare(formatDisplayName(b)));
-  }, [archive.people, index]);
+      .sort((a, b) => {
+        // Pin Will first, Allison second
+        if (a.id === "william-sather") return -1;
+        if (b.id === "william-sather") return 1;
+        if (a.id === "allison-sather") return -1;
+        if (b.id === "allison-sather") return 1;
+        const da = distanceFromWill.get(a.id) ?? 99;
+        const db = distanceFromWill.get(b.id) ?? 99;
+        if (da !== db) return da - db;
+        const ya = a.birthYear ?? -9999;
+        const yb = b.birthYear ?? -9999;
+        if (ya !== yb) return yb - ya;
+        return formatDisplayName(a).localeCompare(formatDisplayName(b));
+      });
+
+    const items: Array<{
+      id: string;
+      label: string;
+      meta: string;
+    }> = [];
+
+    for (const p of peopleWithParents) {
+      const d = distanceFromWill.get(p.id);
+      const meta =
+        p.id === "william-sather"
+          ? "Default"
+          : p.id === "allison-sather"
+            ? "Spouse"
+            : d != null
+              ? `${p.birthYear ?? ""}${p.birthYear ? " · " : ""}Gen ${d + 1}`
+              : String(p.birthYear ?? "");
+      items.push({
+        id: p.id,
+        label: formatDisplayName(p),
+        meta,
+      });
+      // Insert Combined right after Allison
+      if (p.id === "allison-sather") {
+        items.push({
+          id: "combined",
+          label: "Will & Allison (Combined)",
+          meta: "Both trees",
+        });
+      }
+    }
+    return items;
+  }, [archive.people, distanceFromWill, index]);
+
+  const filteredHeritageOptions = useMemo(() => {
+    const q = personQuery.trim().toLowerCase();
+    if (!q) return heritageDropdownOptions;
+    return heritageDropdownOptions.filter(
+      (opt) =>
+        opt.label.toLowerCase().includes(q) ||
+        opt.meta.toLowerCase().includes(q),
+    );
+  }, [heritageDropdownOptions, personQuery]);
+
+  const activeHeritageOption =
+    heritageDropdownOptions.find((o) => o.id === heritageTarget) ??
+    heritageDropdownOptions[0];
 
   const earliestYear = useMemo(() => {
     const years = archive.people
@@ -128,7 +289,6 @@ export function SummaryView({
         queue.push([parent.id, gen + 1]);
       }
     }
-    // Also place siblings of Gen 1–4 people at their sibling's generation
     for (const p of archive.people) {
       if (map.has(p.id)) continue;
       const parents = index.parentsOf.get(p.id) ?? [];
@@ -145,7 +305,6 @@ export function SummaryView({
   // Build verification deck ordered LATEST -> FARTHEST BACK
   const reviewItems = useMemo<ReviewItem[]>(() => {
     const candidates = archive.people.filter((p) => {
-      // Skip items already explicitly marked by family review
       const notes = p.notes ?? "";
       if (
         notes.includes("[Family confirmed]") ||
@@ -171,14 +330,12 @@ export function SummaryView({
         };
       })
       .sort((a, b) => {
-        // 1. Living people first, then most recent generation first (Gen 1 -> Gen 2 -> Gen 3 -> ...)
         if (a.person.isLiving !== b.person.isLiving) {
           return a.person.isLiving ? -1 : 1;
         }
         if (a.generation !== b.generation) {
           return a.generation - b.generation;
         }
-        // 2. Within same generation, latest birth year -> earliest birth year
         const ya = a.person.birthYear ?? a.person.deathYear ?? -9999;
         const yb = b.person.birthYear ?? b.person.deathYear ?? -9999;
         if (ya !== yb) return yb - ya;
@@ -188,7 +345,7 @@ export function SummaryView({
       });
   }, [archive.people, generationById, index]);
 
-  // Interactive Tinder-like deck state
+  // Interactive deck state
   const [skippedIds, setSkippedIds] = useState<string[]>([]);
   const [decidedIds, setDecidedIds] = useState<
     Record<string, "confirm" | "deny">
@@ -196,12 +353,10 @@ export function SummaryView({
   const [history, setHistory] = useState<
     Array<{ id: string; action: "confirm" | "deny" | "skip" }>
   >([]);
-  const [noteInput, setNoteInput] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const [listExpanded, setListExpanded] = useState(false);
 
-  // Drag/swipe state for tactile card interaction
   const [dragX, setDragX] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [exitDir, setExitDir] = useState<"left" | "right" | "skip" | null>(
@@ -222,14 +377,48 @@ export function SummaryView({
 
   const currentCard = deckQueue[0] ?? null;
   const nextCard = deckQueue[1] ?? null;
-
   const reviewedCount = Object.keys(decidedIds).length;
+
+  // Inline editable draft synchronized to currentCard
+  const [draft, setDraft] = useState<InlineDraft>(() =>
+    currentCard
+      ? buildInlineDraft(currentCard.person)
+      : {
+          middleName: "",
+          birthDateText: "",
+          birthPlace: "",
+          deathDateText: "",
+          deathPlace: "",
+          occupation: "",
+          noteInput: "",
+        },
+  );
+
+  const _currentCardId = currentCard?.person.id ?? null;
+  useEffect(() => {
+    if (currentCard) {
+      setDraft(buildInlineDraft(currentCard.person));
+    }
+  }, [currentCard]);
+
+  const hasInlineEdits = useMemo(() => {
+    if (!currentCard) return false;
+    const p = currentCard.person;
+    return (
+      draft.middleName.trim() !== (p.middleName ?? "") ||
+      draft.birthDateText.trim() !== (p.birthDateText ?? "") ||
+      draft.birthPlace.trim() !== (p.birthPlace ?? "") ||
+      draft.deathDateText.trim() !== (p.deathDateText ?? "") ||
+      draft.deathPlace.trim() !== (p.deathPlace ?? "") ||
+      draft.occupation.trim() !== (p.occupation ?? "")
+    );
+  }, [currentCard, draft]);
 
   const handleAction = useCallback(
     async (action: "confirm" | "deny" | "skip") => {
       if (!currentCard || submitting) return;
       const target = currentCard.person;
-      const extraNote = noteInput.trim();
+      const extraNote = draft.noteInput.trim();
 
       setExitDir(
         action === "confirm" ? "right" : action === "deny" ? "left" : "skip",
@@ -242,7 +431,6 @@ export function SummaryView({
             target.id,
           ]);
           setHistory((prev) => [...prev, { id: target.id, action: "skip" }]);
-          setNoteInput("");
           setExitDir(null);
           setDragX(0);
         }, 160);
@@ -256,15 +444,34 @@ export function SummaryView({
           : `[Family disputed${extraNote ? `: ${extraNote}` : ""}]`;
       const mergedNotes = target.notes ? `${target.notes}\n${stamp}` : stamp;
 
+      const payload: Record<string, unknown> = {
+        confidence: action === "confirm" ? "verified" : "needs_confirmation",
+        notes: mergedNotes,
+      };
+      if (draft.middleName.trim() !== (target.middleName ?? "")) {
+        payload.middleName = draft.middleName.trim() || null;
+      }
+      if (draft.birthDateText.trim() !== (target.birthDateText ?? "")) {
+        payload.birthDateText = draft.birthDateText.trim() || null;
+      }
+      if (draft.birthPlace.trim() !== (target.birthPlace ?? "")) {
+        payload.birthPlace = draft.birthPlace.trim() || null;
+      }
+      if (draft.deathDateText.trim() !== (target.deathDateText ?? "")) {
+        payload.deathDateText = draft.deathDateText.trim() || null;
+      }
+      if (draft.deathPlace.trim() !== (target.deathPlace ?? "")) {
+        payload.deathPlace = draft.deathPlace.trim() || null;
+      }
+      if (draft.occupation.trim() !== (target.occupation ?? "")) {
+        payload.occupation = draft.occupation.trim() || null;
+      }
+
       try {
         const res = await fetch(`/api/people/${target.id}`, {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            confidence:
-              action === "confirm" ? "verified" : "needs_confirmation",
-            notes: mergedNotes,
-          }),
+          body: JSON.stringify(payload),
         });
         if (!res.ok) {
           const data = (await res.json().catch(() => ({}))) as {
@@ -276,7 +483,9 @@ export function SummaryView({
         } else {
           setToast(
             action === "confirm"
-              ? `Confirmed ${formatDisplayName(target)}`
+              ? hasInlineEdits
+                ? `Saved & confirmed ${formatDisplayName(target)}`
+                : `Confirmed ${formatDisplayName(target)}`
               : `Flagged ${formatDisplayName(target)} for correction`,
           );
           if (onRefreshArchive) {
@@ -286,7 +495,6 @@ export function SummaryView({
         setDecidedIds((prev) => ({ ...prev, [target.id]: action }));
         setSkippedIds((prev) => prev.filter((id) => id !== target.id));
         setHistory((prev) => [...prev, { id: target.id, action }]);
-        setNoteInput("");
       } catch {
         setToast("Network error saving review — please retry.");
       } finally {
@@ -295,7 +503,7 @@ export function SummaryView({
         setDragX(0);
       }
     },
-    [currentCard, noteInput, onRefreshArchive, submitting],
+    [currentCard, draft, hasInlineEdits, onRefreshArchive, submitting],
   );
 
   const handleUndo = useCallback(() => {
@@ -314,14 +522,12 @@ export function SummaryView({
     setToast("Rewound last card");
   }, [history]);
 
-  // Clear toast automatically
   useEffect(() => {
     if (!toast) return;
     const t = setTimeout(() => setToast(null), 2600);
     return () => clearTimeout(t);
   }, [toast]);
 
-  // Keyboard shortcuts: Left = Deny, Down = Skip, Right = Confirm
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName;
@@ -366,166 +572,122 @@ export function SummaryView({
 
   return (
     <div className="h-full w-full overflow-y-auto overscroll-contain bg-parchment-100 px-4 pt-20 pb-28 sm:px-8 sm:pt-24">
-      <div className="mx-auto max-w-6xl space-y-8">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h1 className="text-balance font-serif text-3xl text-ink">
-              Archive Summary
-            </h1>
-            <p className="mt-1 text-ink-muted text-sm">
-              Quickly confirm or flag family details starting from the latest
-              generations back, plus archive coverage and origins.
-            </p>
-          </div>
-          <div className="inline-flex items-center gap-2 self-start rounded-full border border-ink/10 bg-white px-3.5 py-1.5 text-ink-muted text-xs shadow-sm">
-            <Database className="size-3.5" />
-            <span>
-              {archive.storageMode === "postgres"
-                ? "Vercel Postgres + Vercel Blob connected"
-                : "Vercel Blob connected · Canonical archive active"}
-            </span>
-          </div>
+      <div className="mx-auto max-w-5xl space-y-8">
+        <div>
+          <h1 className="text-balance font-serif text-3xl text-ink">
+            Archive Summary
+          </h1>
+          <p className="mt-1 text-ink-muted text-sm">
+            Heritage breakdown, quick family verification, and archive coverage.
+          </p>
         </div>
 
-        {/* PEDIGREE HERITAGE BREAKDOWN */}
+        {/* HERITAGE — Concise expandable table with Geist flags & custom closest-first person dropdown */}
         <section className="rounded-3xl border border-ink/10 bg-white p-5 shadow-sm sm:p-7">
-          <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-            <div>
-              <h2 className="font-serif text-2xl text-ink">
-                Pedigree Heritage Breakdown
-              </h2>
-              <p className="mt-0.5 text-ink-muted text-xs">
-                Paper-trail ancestry computed from documented parent links
-                (exact 1/2<sup>n</sup> Mendelian shares) ·{" "}
-                {heritageBreakdown.subjectLabel}
-              </p>
-            </div>
-
-            {/* Person selector pills + archive dropdown */}
-            <div className="flex flex-wrap items-center gap-2">
-              <div className="inline-flex flex-wrap items-center gap-1 rounded-2xl border border-ink/10 bg-parchment-100 p-1 sm:rounded-full">
-                {(
-                  [
-                    ["william-sather", "Will Sather"],
-                    ["allison-sather", "Allison Sather"],
-                    ["combined", "Combined (Will & Ally)"],
-                  ] as const
-                ).map(([id, label]) => (
-                  <button
-                    key={id}
-                    type="button"
-                    aria-pressed={heritageTarget === id}
-                    onClick={() => {
-                      setHeritageTarget(id);
-                      setExpandedCountry(null);
-                    }}
-                    className={`rounded-full px-3 py-1 font-medium text-xs transition-colors ${
-                      heritageTarget === id
-                        ? "bg-white text-ink shadow-sm"
-                        : "text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    {label}
-                  </button>
-                ))}
-              </div>
-
-              <label className="sr-only" htmlFor="heritage-person-select">
-                Choose any person in the archive
-              </label>
-              <select
-                id="heritage-person-select"
-                value={
-                  heritageTarget === "william-sather" ||
-                  heritageTarget === "allison-sather" ||
-                  heritageTarget === "combined"
-                    ? ""
-                    : heritageTarget
-                }
-                onChange={(e) => {
-                  if (e.target.value) {
-                    setHeritageTarget(e.target.value);
-                    setExpandedCountry(null);
-                  }
-                }}
-                className="max-w-[200px] rounded-full border border-ink/12 bg-parchment-100 px-3 py-1.5 font-medium text-ink text-xs outline-none focus:border-ink/40"
-              >
-                <option value="">
-                  Any person ({selectableHeritagePeople.length})…
-                </option>
-                {selectableHeritagePeople.map((p) => (
-                  <option key={p.id} value={p.id}>
-                    {formatDisplayName(p)}
-                    {p.birthYear ? ` (${p.birthYear})` : ""}
-                  </option>
-                ))}
-              </select>
-            </div>
-          </div>
-
-          {/* Stacked 100% proportional bar */}
-          <div className="mt-5">
-            <div
-              className="flex h-3.5 w-full overflow-hidden rounded-full bg-parchment-200"
-              role="img"
-              aria-label={`Pedigree heritage bar for ${heritageBreakdown.subjectLabel}`}
-            >
-              {heritageBreakdown.entries.map((entry) => (
-                <div
-                  key={entry.code}
-                  style={{
-                    width: `${entry.percentage}%`,
-                    backgroundColor: entry.color,
-                  }}
-                  title={`${entry.label}: ${formatHeritagePercent(entry.percentage)}`}
-                  className="h-full border-white/60 border-r transition-all duration-300 last:border-r-0"
-                />
-              ))}
-            </div>
-            <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] text-ink-muted">
-              {heritageBreakdown.entries.map((entry) => (
-                <span
-                  key={entry.code}
-                  className="inline-flex items-center gap-1.5 tabular-nums"
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-2">
+              <h2 className="font-serif text-2xl text-ink">Heritage</h2>
+              <span className="group relative inline-flex items-center">
+                <button
+                  type="button"
+                  aria-label="How heritage is calculated"
+                  className="inline-flex size-5 items-center justify-center rounded-full text-ink-subtle transition-colors hover:text-ink focus:text-ink focus:outline-none"
                 >
-                  <span
-                    className="size-2.5 shrink-0 rounded-full"
-                    style={{ backgroundColor: entry.color }}
-                  />
-                  <span className="font-medium text-ink">{entry.label}</span>
-                  <span>{formatHeritagePercent(entry.percentage)}</span>
+                  <Info className="size-3.5" />
+                </button>
+                <span
+                  role="tooltip"
+                  className="-translate-x-1/2 pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 w-64 rounded-xl bg-ink px-3 py-2 text-[11px] text-parchment-50 leading-snug opacity-0 shadow-lg transition-opacity group-focus-within:opacity-100 group-hover:opacity-100"
+                >
+                  Calculated from documented ancestors&apos; birth countries by
+                  halving each parent&apos;s share per generation (exact 1/2
+                  <sup>n</sup> shares, not DNA testing). Click any row to see
+                  regions and ancestors.
                 </span>
-              ))}
+              </span>
+            </div>
+
+            {/* Single custom searchable person dropdown sorted closest to Will -> farthest */}
+            <div ref={dropdownRef} className="relative">
+              <button
+                type="button"
+                aria-haspopup="listbox"
+                aria-expanded={personMenuOpen}
+                onClick={() => {
+                  setPersonMenuOpen((v) => !v);
+                  setPersonQuery("");
+                }}
+                className="inline-flex w-full min-w-[220px] items-center justify-between gap-2 rounded-full border border-ink/12 bg-parchment-100 px-3.5 py-2 text-left font-medium text-ink text-xs transition-colors hover:border-ink/30 sm:w-auto"
+              >
+                <span className="truncate">
+                  {activeHeritageOption?.label ?? "Will Sather"}
+                </span>
+                <ChevronDown
+                  className={`size-3.5 shrink-0 text-ink-muted transition-transform ${
+                    personMenuOpen ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+
+              {personMenuOpen && (
+                <div className="absolute right-0 z-30 mt-1.5 w-72 overflow-hidden rounded-2xl border border-ink/12 bg-white shadow-xl">
+                  <div className="flex items-center gap-2 border-ink/8 border-b px-3 py-2">
+                    <Search className="size-3.5 shrink-0 text-ink-subtle" />
+                    <input
+                      type="text"
+                      value={personQuery}
+                      onChange={(e) => setPersonQuery(e.target.value)}
+                      placeholder="Filter people…"
+                      className="w-full bg-transparent text-ink text-xs outline-none placeholder:text-ink-subtle"
+                    />
+                  </div>
+                  <div className="max-h-72 overflow-y-auto overscroll-contain py-1">
+                    {filteredHeritageOptions.map((opt) => {
+                      const active = opt.id === heritageTarget;
+                      return (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          aria-pressed={active}
+                          onClick={() => {
+                            setHeritageTarget(opt.id);
+                            setPersonMenuOpen(false);
+                          }}
+                          className={`flex w-full items-center justify-between gap-2 px-3.5 py-2 text-left text-xs transition-colors ${
+                            active
+                              ? "bg-parchment-200/80 font-medium text-ink"
+                              : "text-ink/85 hover:bg-parchment-100"
+                          }`}
+                        >
+                          <span className="truncate">{opt.label}</span>
+                          {opt.meta && (
+                            <span className="shrink-0 font-mono text-[10px] text-ink-subtle">
+                              {opt.meta}
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                    {filteredHeritageOptions.length === 0 && (
+                      <div className="px-3.5 py-4 text-center text-ink-subtle text-xs">
+                        No matching people
+                      </div>
+                    )}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
 
-          {/* Detailed country rows with regional shares & clickable origin ancestors */}
-          <div className="mt-6 grid grid-cols-1 gap-3.5 lg:grid-cols-2">
-            {heritageBreakdown.entries.map((entry) => (
-              <HeritageCountryCard
-                key={entry.code}
-                entry={entry}
-                expanded={expandedCountry === entry.code}
-                onToggle={() =>
-                  setExpandedCountry((prev) =>
-                    prev === entry.code ? null : entry.code,
-                  )
-                }
-                onSelectPerson={onSelectPerson}
-              />
-            ))}
+          <div className="mt-5">
+            <HeritageTable
+              breakdown={heritageBreakdown}
+              onSelectPerson={onSelectPerson}
+            />
           </div>
-
-          {/* Archival honesty footnote */}
-          <p className="mt-5 rounded-2xl border border-ink/8 bg-parchment-100/80 px-4 py-3 text-[11px] text-ink-muted leading-relaxed">
-            Calculated from documented paper-trail ancestry (exact 1/2
-            <sup>n</sup> Mendelian shares). Real DNA ethnicity requires
-            uploading a personal DNA test report—genetic inheritance also varies
-            slightly around paper-trail averages.
-          </p>
         </section>
 
-        {/* INTERACTIVE TINDER-STYLE FACT VERIFICATION DECK (LATEST -> FARTHEST BACK) */}
+        {/* QUICK FAMILY CHECK — Inline editable profile card */}
         <section className="rounded-3xl border border-ink/10 bg-white p-5 shadow-sm sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -533,7 +695,7 @@ export function SummaryView({
                 Quick Family Check
               </h2>
               <p className="mt-0.5 text-ink-muted text-xs">
-                Ordered from most recent generations back · swipe or use{" "}
+                Edit details inline or swipe ·{" "}
                 <kbd className="rounded bg-parchment-200 px-1.5 py-0.5 font-sans text-[10px] text-ink">
                   ←
                 </kbd>{" "}
@@ -574,7 +736,6 @@ export function SummaryView({
 
           {currentCard ? (
             <div className="mx-auto mt-6 max-w-xl">
-              {/* stacked card deck */}
               <div className="relative pb-2">
                 {nextCard && (
                   <div
@@ -587,7 +748,7 @@ export function SummaryView({
                   onPointerDown={(e) => {
                     if (
                       (e.target as HTMLElement).closest(
-                        "button, input, textarea, a",
+                        "button, input, textarea, a, label",
                       )
                     ) {
                       return;
@@ -623,9 +784,8 @@ export function SummaryView({
                       : "transform 180ms ease, opacity 180ms ease",
                     opacity: exitDir ? 0 : 1,
                   }}
-                  className="relative select-none rounded-3xl border border-ink/12 bg-[#FDFBF6] p-5 shadow-md sm:p-6"
+                  className="relative rounded-3xl border border-ink/12 bg-[#FDFBF6] p-5 shadow-md sm:p-6"
                 >
-                  {/* swipe stamps */}
                   {dragX > 45 && (
                     <span className="pointer-events-none absolute top-4 right-4 rounded-xl border-2 border-emerald-600 bg-emerald-50/95 px-3 py-1 font-bold text-emerald-700 text-xs uppercase tracking-wider">
                       Confirm
@@ -638,31 +798,42 @@ export function SummaryView({
                   )}
 
                   {/* card metadata header */}
-                  <div className="flex flex-wrap items-center gap-2 text-[11px]">
-                    <span className="rounded-full bg-ink px-2.5 py-0.5 font-medium text-parchment-100 tabular-nums">
-                      {currentCard.generation <= 12
-                        ? `Gen ${currentCard.generation}`
-                        : "Extended family"}
-                    </span>
-                    <span className="rounded-full border border-ink/10 bg-white px-2.5 py-0.5 font-medium text-ink-muted capitalize">
-                      {currentCard.person.familySide} branch
-                    </span>
-                    {currentCard.person.confidence !== "verified" ? (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 font-medium text-amber-900">
-                        <AlertCircle className="size-3" />
-                        Needs confirmation
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="rounded-full bg-ink px-2.5 py-0.5 font-medium text-parchment-100 tabular-nums">
+                        {currentCard.generation <= 12
+                          ? `Gen ${currentCard.generation}`
+                          : "Extended family"}
                       </span>
-                    ) : (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 font-medium text-emerald-800">
-                        <CheckCircle2 className="size-3" />
-                        Open note
+                      <span className="rounded-full border border-ink/10 bg-white px-2.5 py-0.5 font-medium text-ink-muted capitalize">
+                        {currentCard.person.familySide} branch
                       </span>
-                    )}
+                      {currentCard.person.confidence !== "verified" ? (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 font-medium text-amber-900">
+                          <AlertCircle className="size-3" />
+                          Needs confirmation
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 font-medium text-emerald-800">
+                          <CheckCircle2 className="size-3" />
+                          Open note
+                        </span>
+                      )}
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => onSelectPerson(currentCard.person.id)}
+                      className="inline-flex items-center gap-1 font-medium text-ink-muted text-xs hover:text-ink"
+                      title="Open full profile & sources"
+                    >
+                      <ExternalLink className="size-3.5" />
+                      <span>Full profile</span>
+                    </button>
                   </div>
 
-                  {/* portrait + name */}
+                  {/* portrait + name + family context */}
                   <div className="mt-4 flex items-center gap-4">
-                    <div className="flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-parchment-200 font-serif text-ink-muted text-xl italic">
+                    <div className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-parchment-200 font-serif text-ink-muted text-lg italic">
                       {currentCard.person.avatarUrl ? (
                         <img
                           src={currentCard.person.avatarUrl}
@@ -680,109 +851,119 @@ export function SummaryView({
                       <p className="mt-0.5 text-ink-muted text-xs tabular-nums">
                         {formatLifespan(currentCard.person)}
                         {currentCard.person.isLiving ? " · Living" : ""}
+                        {currentCard.parentsLabel
+                          ? ` · Parents: ${currentCard.parentsLabel}`
+                          : ""}
+                        {currentCard.spousesLabel
+                          ? ` · Spouse: ${currentCard.spousesLabel}`
+                          : ""}
                       </p>
                     </div>
                   </div>
 
-                  {/* key facts to verify */}
-                  <div className="mt-4 space-y-2 rounded-2xl border border-ink/8 bg-white p-4 text-xs">
-                    {(currentCard.person.birthDateText ||
-                      currentCard.person.birthPlace) && (
-                      <div className="flex items-start gap-2 text-ink/85">
-                        <span className="w-16 shrink-0 font-medium text-ink-muted">
-                          Born
-                        </span>
-                        <span>
-                          {[
-                            currentCard.person.birthDateText,
-                            currentCard.person.birthPlace,
-                          ]
-                            .filter(Boolean)
-                            .join(" — ")}
-                        </span>
-                      </div>
-                    )}
-                    {(currentCard.person.deathDateText ||
-                      currentCard.person.deathPlace) && (
-                      <div className="flex items-start gap-2 text-ink/85">
-                        <span className="w-16 shrink-0 font-medium text-ink-muted">
-                          Died
-                        </span>
-                        <span>
-                          {[
-                            currentCard.person.deathDateText,
-                            currentCard.person.deathPlace,
-                          ]
-                            .filter(Boolean)
-                            .join(" — ")}
-                        </span>
-                      </div>
-                    )}
-                    {currentCard.parentsLabel && (
-                      <div className="flex items-start gap-2 text-ink/85">
-                        <span className="w-16 shrink-0 font-medium text-ink-muted">
-                          Parents
-                        </span>
-                        <span>{currentCard.parentsLabel}</span>
-                      </div>
-                    )}
-                    {currentCard.spousesLabel && (
-                      <div className="flex items-start gap-2 text-ink/85">
-                        <span className="w-16 shrink-0 font-medium text-ink-muted">
-                          Spouse
-                        </span>
-                        <span>{currentCard.spousesLabel}</span>
-                      </div>
-                    )}
-                    {currentCard.person.occupation && (
-                      <div className="flex items-start gap-2 text-ink/85">
-                        <span className="w-16 shrink-0 font-medium text-ink-muted">
-                          Role
-                        </span>
-                        <span>{currentCard.person.occupation}</span>
-                      </div>
-                    )}
-                  </div>
-
                   {/* exact note / question */}
                   {currentCard.person.notes && (
-                    <div className="mt-3 rounded-2xl border border-amber-300/50 bg-amber-50/70 p-3.5 text-ink/90 text-xs leading-relaxed">
-                      <div className="mb-1 font-semibold text-[10px] text-amber-900 uppercase tracking-wide">
+                    <div className="mt-4 rounded-2xl border border-amber-300/60 bg-amber-50/75 px-3.5 py-2.5 text-ink/90 text-xs leading-relaxed">
+                      <div className="mb-0.5 font-semibold text-[10px] text-amber-900 uppercase tracking-wide">
                         Item to verify
                       </div>
                       {currentCard.person.notes}
                     </div>
                   )}
 
-                  {/* optional quick note / correction */}
-                  <div className="mt-3 flex items-center gap-2">
+                  {/* inline editable fields */}
+                  <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                    <InlineEditField
+                      label="Middle name"
+                      value={draft.middleName}
+                      placeholder="Add middle name…"
+                      flagged={isFieldFlagged(currentCard.person, "middleName")}
+                      onChange={(v) =>
+                        setDraft((d) => ({ ...d, middleName: v }))
+                      }
+                    />
+                    <InlineEditField
+                      label="Birth date"
+                      value={draft.birthDateText}
+                      placeholder="e.g. January 10, 2000"
+                      flagged={isFieldFlagged(
+                        currentCard.person,
+                        "birthDateText",
+                      )}
+                      onChange={(v) =>
+                        setDraft((d) => ({ ...d, birthDateText: v }))
+                      }
+                    />
+                    <InlineEditField
+                      label="Birth place"
+                      value={draft.birthPlace}
+                      placeholder="City, County, State"
+                      flagged={isFieldFlagged(currentCard.person, "birthPlace")}
+                      onChange={(v) =>
+                        setDraft((d) => ({ ...d, birthPlace: v }))
+                      }
+                    />
+                    <InlineEditField
+                      label="Occupation / Role"
+                      value={draft.occupation}
+                      placeholder="Add occupation…"
+                      flagged={isFieldFlagged(currentCard.person, "occupation")}
+                      onChange={(v) =>
+                        setDraft((d) => ({ ...d, occupation: v }))
+                      }
+                    />
+                    {!currentCard.person.isLiving && (
+                      <>
+                        <InlineEditField
+                          label="Death date"
+                          value={draft.deathDateText}
+                          placeholder="e.g. May 2, 1963"
+                          flagged={isFieldFlagged(
+                            currentCard.person,
+                            "deathDateText",
+                          )}
+                          onChange={(v) =>
+                            setDraft((d) => ({ ...d, deathDateText: v }))
+                          }
+                        />
+                        <InlineEditField
+                          label="Death place"
+                          value={draft.deathPlace}
+                          placeholder="City, County, State"
+                          flagged={isFieldFlagged(
+                            currentCard.person,
+                            "deathPlace",
+                          )}
+                          onChange={(v) =>
+                            setDraft((d) => ({ ...d, deathPlace: v }))
+                          }
+                        />
+                      </>
+                    )}
+                  </div>
+
+                  {/* optional quick note */}
+                  <div className="mt-3">
                     <input
                       type="text"
-                      value={noteInput}
-                      onChange={(e) => setNoteInput(e.target.value)}
-                      placeholder="Optional note or correction (e.g. exact date, spelling)..."
-                      className="w-full rounded-full border border-ink/12 bg-white px-3.5 py-2 text-ink text-xs outline-none focus:border-ink/40"
+                      value={draft.noteInput}
+                      onChange={(e) =>
+                        setDraft((d) => ({ ...d, noteInput: e.target.value }))
+                      }
+                      placeholder="Optional note (e.g. wedding date, source, extra context)…"
+                      className="w-full rounded-xl border border-ink/10 bg-white px-3 py-2 text-ink text-xs outline-none focus:border-ink/40"
                     />
-                    <button
-                      type="button"
-                      onClick={() => onSelectPerson(currentCard.person.id)}
-                      className="inline-flex shrink-0 items-center gap-1 rounded-full border border-ink/12 bg-white px-3 py-2 font-medium text-ink-muted text-xs hover:text-ink"
-                      title="Open full profile & sources"
-                    >
-                      <ExternalLink className="size-3.5" />
-                      <span className="hidden sm:inline">Profile</span>
-                    </button>
                   </div>
                 </div>
               </div>
 
-              {/* Tinder-style Confirm / Skip / Deny action buttons */}
-              <div className="mt-5 flex items-center justify-center gap-5">
+              {/* Action buttons */}
+              <div className="mt-5 flex items-center justify-center gap-4">
                 <button
                   type="button"
                   disabled={submitting}
                   onClick={() => void handleAction("deny")}
-                  className="flex items-center gap-2 rounded-full border border-rose-200 bg-rose-50 px-5 py-3 font-medium text-rose-800 text-xs shadow-sm transition-all hover:scale-105 hover:bg-rose-100 disabled:opacity-50"
+                  className="flex items-center gap-2 rounded-full border border-rose-200 bg-rose-50 px-5 py-2.5 font-medium text-rose-800 text-xs shadow-sm transition-all hover:bg-rose-100 disabled:opacity-50"
                 >
                   <X className="size-4" />
                   Deny
@@ -791,7 +972,7 @@ export function SummaryView({
                   type="button"
                   disabled={submitting}
                   onClick={() => void handleAction("skip")}
-                  className="flex items-center gap-1.5 rounded-full border border-ink/12 bg-parchment-100 px-4 py-2.5 font-medium text-ink-muted text-xs transition-all hover:scale-105 hover:text-ink disabled:opacity-50"
+                  className="flex items-center gap-1.5 rounded-full border border-ink/12 bg-parchment-100 px-4 py-2.5 font-medium text-ink-muted text-xs transition-all hover:text-ink disabled:opacity-50"
                 >
                   <SkipForward className="size-3.5" />
                   Skip
@@ -800,10 +981,10 @@ export function SummaryView({
                   type="button"
                   disabled={submitting}
                   onClick={() => void handleAction("confirm")}
-                  className="flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-600 px-5 py-3 font-medium text-white text-xs shadow-sm transition-all hover:scale-105 hover:bg-emerald-700 disabled:opacity-50"
+                  className="flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-600 px-5 py-2.5 font-medium text-white text-xs shadow-sm transition-all hover:bg-emerald-700 disabled:opacity-50"
                 >
                   <Check className="size-4" />
-                  Confirm
+                  {hasInlineEdits ? "Save & Confirm" : "Confirm"}
                 </button>
               </div>
             </div>
@@ -896,7 +1077,7 @@ export function SummaryView({
             icon={<FileText className="size-4" />}
             label="Artifacts & Docs"
             value={String(archive.artifacts.length)}
-            sub={`${archive.artifacts.filter((a) => a.blobUrl).length} stored in Blob`}
+            sub={`${archive.artifacts.filter((a) => a.blobUrl).length} original scans`}
           />
           <StatCard
             icon={<BookOpen className="size-4" />}
@@ -935,15 +1116,16 @@ export function SummaryView({
                 const pct = Math.round((count / archive.people.length) * 100);
                 return (
                   <div key={code}>
-                    <div className="flex justify-between text-xs">
-                      <span className="font-medium text-ink">
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="inline-flex items-center gap-2 font-medium text-ink">
+                        <CountryFlag code={code} size={12} />
                         {countryLabel(code)}
                       </span>
                       <span className="text-ink-muted tabular-nums">
                         {count} ({pct}%)
                       </span>
                     </div>
-                    <div className="mt-1 h-2 overflow-hidden rounded-full bg-parchment-200">
+                    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-parchment-200">
                       <div
                         className="h-full rounded-full bg-ink/70"
                         style={{ width: `${pct}%` }}
@@ -977,151 +1159,39 @@ export function SummaryView({
   );
 }
 
-function HeritageCountryCard({
-  entry,
-  expanded,
-  onToggle,
-  onSelectPerson,
+function InlineEditField({
+  label,
+  value,
+  placeholder,
+  flagged,
+  onChange,
 }: {
-  entry: HeritageCountryEntry;
-  expanded: boolean;
-  onToggle: () => void;
-  onSelectPerson: (personId: string) => void;
+  label: string;
+  value: string;
+  placeholder: string;
+  flagged: boolean;
+  onChange: (value: string) => void;
 }) {
-  const maxVisibleAncestors = expanded ? entry.ancestors.length : 4;
-  const visibleAncestors = entry.ancestors.slice(0, maxVisibleAncestors);
-  const hiddenCount = entry.ancestors.length - visibleAncestors.length;
-
   return (
-    <div className="rounded-2xl border border-ink/8 bg-parchment-100/60 p-4">
-      <div className="flex items-baseline justify-between gap-2">
-        <div className="flex items-center gap-2">
-          <span
-            className="size-3 shrink-0 rounded-full"
-            style={{ backgroundColor: entry.color }}
-          />
-          <h3 className="font-serif text-base text-ink">{entry.label}</h3>
-        </div>
-        <span className="font-medium font-mono text-ink text-sm tabular-nums">
-          {formatHeritagePercent(entry.percentage)}
-        </span>
-      </div>
-
-      {/* Individual percentage bar */}
-      <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-parchment-200">
-        <div
-          className="h-full rounded-full transition-all duration-300"
-          style={{
-            width: `${Math.max(entry.percentage, 1.5)}%`,
-            backgroundColor: entry.color,
-          }}
-        />
-      </div>
-
-      {/* Historical regional shares */}
-      {entry.regions.length > 0 && (
-        <div className="mt-2.5 flex flex-wrap gap-1.5">
-          {entry.regions
-            .slice(0, expanded ? entry.regions.length : 4)
-            .map((r) => (
-              <span
-                key={r.region}
-                className="inline-flex items-center gap-1 rounded-full border border-ink/8 bg-white px-2.5 py-0.5 text-[11px] text-ink-muted tabular-nums"
-              >
-                <span>{r.region}</span>
-                <span className="font-mono text-[10px] text-ink">
-                  {formatHeritagePercent(r.percentage)}
-                </span>
-              </span>
-            ))}
-        </div>
-      )}
-
-      {/* Origin / immigrant ancestor chips */}
-      {visibleAncestors.length > 0 && (
-        <div className="mt-3">
-          <div className="mb-1.5 font-medium text-[10px] text-ink-subtle uppercase tracking-wider">
-            {entry.code === "US_COLONIAL"
-              ? "Earliest documented American ancestors"
-              : "Origin / immigrant ancestors"}
-          </div>
-          <div className="flex flex-wrap gap-1.5">
-            {visibleAncestors.map((anc) => (
-              <button
-                key={anc.id}
-                type="button"
-                onClick={() => onSelectPerson(anc.id)}
-                className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-1 text-left text-[11px] text-ink transition-colors hover:border-ink/35 hover:bg-parchment-50"
-                title={
-                  anc.birthPlace
-                    ? `${anc.name} · ${anc.birthPlace} (Gen ${anc.generation})`
-                    : `${anc.name} (Gen ${anc.generation})`
-                }
-              >
-                <span
-                  className={`size-1.5 shrink-0 rounded-full ${
-                    anc.verificationTier === "confirmed"
-                      ? "bg-emerald-600"
-                      : anc.verificationTier === "likely"
-                        ? "bg-amber-500"
-                        : "bg-rose-500"
-                  }`}
-                />
-                <span className="font-serif text-xs">{anc.name}</span>
-                <span className="font-mono text-[10px] text-ink-muted tabular-nums">
-                  {formatHeritagePercent(anc.percentage)}
-                </span>
-              </button>
-            ))}
-            {hiddenCount > 0 && (
-              <button
-                type="button"
-                onClick={onToggle}
-                className="rounded-full border border-ink/10 bg-parchment-200/70 px-2.5 py-1 font-medium text-[11px] text-ink-muted hover:text-ink"
-              >
-                +{hiddenCount} more
-              </button>
-            )}
-            {expanded && entry.ancestors.length > 4 && (
-              <button
-                type="button"
-                onClick={onToggle}
-                className="rounded-full border border-ink/10 bg-parchment-200/70 px-2.5 py-1 font-medium text-[11px] text-ink-muted hover:text-ink"
-              >
-                Show fewer
-              </button>
-            )}
-          </div>
-        </div>
-      )}
-
-      {/* Missing parent slots for UNKNOWN bucket */}
-      {entry.missingSlots && entry.missingSlots.length > 0 && (
-        <div className="mt-3">
-          <div className="mb-1.5 font-medium text-[10px] text-ink-subtle uppercase tracking-wider">
-            Open parent slots
-          </div>
-          <div className="flex flex-wrap gap-1.5">
-            {entry.missingSlots.map((slot) => (
-              <button
-                key={`${slot.childId}-${slot.role}-${slot.generation}`}
-                type="button"
-                onClick={() => onSelectPerson(slot.childId)}
-                className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-1 text-[11px] text-ink-muted transition-colors hover:border-ink/30 hover:text-ink"
-              >
-                <span>
-                  {slot.role} of{" "}
-                  <span className="font-serif text-ink">{slot.childName}</span>
-                </span>
-                <span className="font-mono text-[10px] tabular-nums">
-                  {formatHeritagePercent(slot.percentage)}
-                </span>
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
-    </div>
+    <label className="block">
+      <span className="mb-1 flex items-center justify-between font-medium text-[11px] text-ink-muted">
+        <span>{label}</span>
+        {flagged && (
+          <span className="text-[10px] text-amber-800">Needs check</span>
+        )}
+      </span>
+      <input
+        type="text"
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        placeholder={placeholder}
+        className={`w-full rounded-xl border bg-white px-3 py-1.5 text-ink text-xs outline-none transition-colors ${
+          flagged
+            ? "border-amber-300 bg-amber-50/30 focus:border-amber-500"
+            : "border-ink/10 focus:border-ink/40"
+        }`}
+      />
+    </label>
   );
 }
 
@@ -1183,7 +1253,7 @@ function CoverageCard({
                     : ""}
                 </span>
               </div>
-              <div className="mt-1 h-2 overflow-hidden rounded-full bg-parchment-200">
+              <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-parchment-200">
                 <div
                   className="h-full rounded-full bg-ink/75"
                   style={{ width: `${pct}%` }}
