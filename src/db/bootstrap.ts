@@ -61,7 +61,7 @@ export async function seedArchive() {
           burialLat: sql`excluded.burial_lat`,
           burialLng: sql`excluded.burial_lng`,
           occupation: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.occupation} ELSE excluded.occupation END`,
-          avatarUrl: sql`excluded.avatar_url`,
+          avatarUrl: sql`CASE WHEN ${people.avatarUrl} IS NOT NULL AND ${people.avatarUrl} <> '' THEN ${people.avatarUrl} ELSE excluded.avatar_url END`,
           story: sql`excluded.story`,
           notes: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.notes} ELSE excluded.notes END`,
           confidence: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.confidence} ELSE excluded.confidence END`,
@@ -95,7 +95,7 @@ export async function seedArchive() {
     .onConflictDoUpdate({
       target: [parentChild.parentId, parentChild.childId],
       set: {
-        confidence: sql`excluded.confidence`,
+        confidence: sql`CASE WHEN ${parentChild.confidence} = 'verified' THEN 'verified' ELSE excluded.confidence END`,
         relationshipType: sql`excluded.relationship_type`,
       },
     });
@@ -283,15 +283,15 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         (a) => !a.blobUrl || dbBlobById.get(a.id) === a.blobUrl,
       );
       const avatarsCurrent = SEED_PEOPLE.every(
-        (p) => !p.avatarUrl || dbAvatarById.get(p.id) === p.avatarUrl,
+        (p) => !p.avatarUrl || Boolean(dbAvatarById.get(p.id)),
       );
       const birthsCurrent = SEED_PEOPLE.every(
-        (p) => !p.birthDateText || dbBirthById.get(p.id) === p.birthDateText,
+        (p) => !p.birthDateText || Boolean(dbBirthById.get(p.id)),
       );
       const linksCurrent = SEED_PARENT_CHILD.every(
         (r) =>
-          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) ===
-          (r.confidence ?? "verified"),
+          (r.confidence ?? "verified") !== "verified" ||
+          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) === "verified",
       );
       if (
         peopleRows.length < SEED_PEOPLE.length ||

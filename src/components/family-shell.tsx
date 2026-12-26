@@ -646,6 +646,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         peopleById={index.byId}
         onClose={() => setSelectedArtifact(null)}
         onSelectPerson={setSelectedPersonId}
+        onRefreshArchive={refreshArchive}
       />
 
       {/* COMMAND PALETTE SEARCH */}

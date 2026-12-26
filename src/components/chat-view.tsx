@@ -29,18 +29,21 @@ import {
 } from "react";
 
 import {
+  type BlockNode,
+  type InlineNode,
+  parseChatBlocks,
+} from "@/lib/chat-markdown";
+import {
   type ArchiveIndex,
   formatDisplayName,
   formatFullName,
-  getInitials,
-  getVerificationTier,
+  formatLifespan,
   type VerificationTier,
 } from "@/lib/genealogy";
 import type { HeritageBreakdown } from "@/lib/heritage";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 
 import { HeritageTable } from "./heritage-table";
-import { VerificationDot } from "./verification-ui";
 
 interface ChatViewProps {
   archive: FamilyArchive;
@@ -794,6 +797,27 @@ function AssistantTurnView({
   );
 }
 
+function resolvePerson(
+  personId: string,
+  label: string,
+  peopleById: Map<string, Person>,
+  personIdByName: Map<string, string>,
+): Person | undefined {
+  const direct = peopleById.get(personId);
+  if (direct) return direct;
+  const byExactName = personIdByName.get(label.trim().toLowerCase());
+  if (byExactName) return peopleById.get(byExactName);
+  // Strip parenthetical maiden name like "Mathia (Bjørklien) Sather" -> "Mathia Sather"
+  const stripped = label
+    .replace(/\s*\([^)]*\)\s*/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+  const byStripped = personIdByName.get(stripped);
+  if (byStripped) return peopleById.get(byStripped);
+  return undefined;
+}
+
 function InlinePersonPill({
   personId,
   label,
@@ -805,28 +829,24 @@ function InlinePersonPill({
   person?: Person;
   onSelectPerson: (personId: string) => void;
 }) {
-  const tier = person ? getVerificationTier(person) : null;
+  const targetId = person?.id ?? personId;
+  const displayName = person ? formatDisplayName(person) : label;
+  const lifespan = person ? formatLifespan(person) : "";
+
   return (
     <button
       type="button"
-      onClick={() => onSelectPerson(personId)}
-      className="mx-0.5 inline-flex items-center gap-1.5 rounded-full border border-ink/12 bg-white py-0.5 pr-2.5 pl-1 align-baseline font-medium text-[13px] text-ink leading-snug shadow-[0_1px_2px_rgba(27,26,24,0.04)] transition-colors hover:border-ink/35 hover:bg-parchment-50"
+      onClick={() => onSelectPerson(targetId)}
+      className="mx-0.5 inline-flex items-baseline gap-1.5 rounded-full border border-ink/12 bg-parchment-50 px-2.5 py-0.5 align-baseline not-italic leading-snug transition-colors hover:border-ink/35 hover:bg-white"
     >
-      <span className="flex size-4 shrink-0 items-center justify-center overflow-hidden rounded-full bg-parchment-200 font-serif text-[8px] text-ink-muted italic">
-        {person?.avatarUrl ? (
-          <img
-            src={person.avatarUrl}
-            alt={label}
-            className="size-full object-cover"
-          />
-        ) : person ? (
-          getInitials(person)
-        ) : (
-          label.slice(0, 1)
-        )}
+      <span className="font-normal font-serif text-[13.5px] text-ink">
+        {displayName}
       </span>
-      <span className="font-serif text-[13.5px]">{label}</span>
-      {tier && <VerificationDot status={tier} size="xs" />}
+      {lifespan && (
+        <span className="font-sans text-[11px] text-ink-muted tabular-nums">
+          {lifespan}
+        </span>
+      )}
     </button>
   );
 }
@@ -844,7 +864,7 @@ function InlineArtifactPill({
     <button
       type="button"
       onClick={() => onOpenArtifactById(artifactId)}
-      className="mx-0.5 inline-flex items-center gap-1 rounded-full border border-ink/12 bg-parchment-50 px-2 py-0.5 align-baseline font-medium text-[12px] text-ink leading-snug transition-colors hover:border-ink/35 hover:bg-white"
+      className="mx-0.5 inline-flex items-center gap-1 rounded-full border border-ink/12 bg-parchment-50 px-2.5 py-0.5 align-baseline font-medium text-[12px] text-ink not-italic leading-snug transition-colors hover:border-ink/35 hover:bg-white"
     >
       <FileText className="size-3 shrink-0 text-ink-muted" />
       <span>{label}</span>
@@ -925,104 +945,31 @@ function KinshipAccordion({
   );
 }
 
-type ParsedBlock =
-  | { kind: "heading"; level: number; text: string }
-  | { kind: "ul"; items: string[] }
-  | { kind: "ol"; items: string[] }
-  | { kind: "p"; text: string };
-
-function parseMarkdownBlocks(raw: string): ParsedBlock[] {
-  const lines = raw.replace(/\r\n/g, "\n").split("\n");
-  const blocks: ParsedBlock[] = [];
-  let i = 0;
-
-  while (i < lines.length) {
-    const line = lines[i]?.trim() ?? "";
-    if (!line) {
-      i += 1;
-      continue;
-    }
-
-    // Heading (#, ##, ###)
-    const headingMatch = line.match(/^(#{1,4})\s+(.+)$/);
-    if (headingMatch) {
-      blocks.push({
-        kind: "heading",
-        level: headingMatch[1].length,
-        text: headingMatch[2].trim(),
-      });
-      i += 1;
-      continue;
-    }
-
-    // Horizontal rule
-    if (/^[-*_]{3,}$/.test(line)) {
-      i += 1;
-      continue;
-    }
-
-    // Unordered list
-    if (/^[-*•]\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length) {
-        const curr = lines[i]?.trim() ?? "";
-        if (/^[-*•]\s+/.test(curr)) {
-          items.push(curr.replace(/^[-*•]\s+/, ""));
-          i += 1;
-        } else if (
-          curr &&
-          !/^(#{1,4}\s|\d+[.)]\s)/.test(curr) &&
-          items.length > 0
-        ) {
-          items[items.length - 1] = `${items[items.length - 1]} ${curr}`;
-          i += 1;
-        } else {
-          break;
-        }
-      }
-      blocks.push({ kind: "ul", items });
-      continue;
-    }
-
-    // Ordered list (1. ..., 2. ...)
-    if (/^\d+[.)]\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length) {
-        const curr = lines[i]?.trim() ?? "";
-        if (/^\d+[.)]\s+/.test(curr)) {
-          items.push(curr.replace(/^\d+[.)]\s+/, ""));
-          i += 1;
-        } else if (
-          curr &&
-          !/^(#{1,4}\s|[-*•]\s)/.test(curr) &&
-          items.length > 0
-        ) {
-          items[items.length - 1] = `${items[items.length - 1]} ${curr}`;
-          i += 1;
-        } else {
-          break;
-        }
-      }
-      blocks.push({ kind: "ol", items });
-      continue;
-    }
-
-    // Paragraph
-    const para: string[] = [];
-    while (i < lines.length) {
-      const curr = lines[i]?.trim() ?? "";
-      if (!curr || /^(#{1,4}\s|[-*•]\s|\d+[.)]\s|[-*_]{3,}$)/.test(curr)) {
-        break;
-      }
-      para.push(curr);
-      i += 1;
-    }
-    if (para.length > 0) {
-      blocks.push({ kind: "p", text: para.join(" ") });
-    }
+function inlineKey(node: InlineNode, pos: number): string {
+  switch (node.type) {
+    case "text":
+      return `t-${node.text.slice(0, 14)}-${pos}`;
+    case "person":
+      return `p-${node.personId}-${pos}`;
+    case "artifact":
+      return `a-${node.artifactId}-${pos}`;
+    case "link":
+      return `l-${node.href}-${pos}`;
+    case "code":
+      return `c-${node.text.slice(0, 14)}-${pos}`;
+    case "bold":
+      return `b-${node.children.length}-${pos}`;
+    case "italic":
+      return `i-${node.children.length}-${pos}`;
   }
+}
 
-  return blocks;
+function blockKey(block: BlockNode, pos: number): string {
+  if (block.type === "hr") return `hr-${block.type}-${pos}`;
+  if (block.type === "heading")
+    return `h-${block.level}-${block.children.length}-${pos}`;
+  if (block.type === "p") return `p-${block.children.length}-${pos}`;
+  return `${block.type}-${block.items.length}-${pos}`;
 }
 
 function ArchivalMarkdown({
@@ -1038,19 +985,26 @@ function ArchivalMarkdown({
   onSelectPerson: (personId: string) => void;
   onOpenArtifactById: (artifactId: string) => void;
 }) {
-  const blocks = parseMarkdownBlocks(text);
+  const blocks: BlockNode[] = parseChatBlocks(text);
 
   return (
     <div className="space-y-3.5 text-ink/90 text-sm leading-relaxed">
       {blocks.map((block, bIdx) => {
-        if (block.kind === "heading") {
+        const key = blockKey(block, bIdx);
+        if (block.type === "hr") {
+          return (
+            <hr key={key} className="my-4 border-0 border-ink/10 border-t" />
+          );
+        }
+
+        if (block.type === "heading") {
           return (
             <h3
-              key={`h-${bIdx}-${block.text.slice(0, 16)}`}
+              key={key}
               className="pt-2 font-serif text-base text-ink tracking-tight sm:text-lg"
             >
-              <InlineMarkdown
-                text={block.text}
+              <RenderInlineNodes
+                nodes={block.children}
                 peopleById={peopleById}
                 personIdByName={personIdByName}
                 onSelectPerson={onSelectPerson}
@@ -1060,19 +1014,16 @@ function ArchivalMarkdown({
           );
         }
 
-        if (block.kind === "ul") {
+        if (block.type === "ul") {
           return (
-            <ul
-              key={`ul-${bIdx}-${block.items[0]?.slice(0, 16) ?? ""}`}
-              className="space-y-2.5 pl-4"
-            >
-              {block.items.map((item, lIdx) => (
+            <ul key={key} className="space-y-2.5 pl-4">
+              {block.items.map((nodes, lIdx) => (
                 <li
-                  key={`li-${lIdx}-${item.slice(0, 16)}`}
-                  className="list-disc marker:text-ink-subtle"
+                  key={`${key}-li-${nodes.length}-${lIdx}`}
+                  className="list-disc leading-7 marker:text-ink-subtle"
                 >
-                  <InlineMarkdown
-                    text={item}
+                  <RenderInlineNodes
+                    nodes={nodes}
                     peopleById={peopleById}
                     personIdByName={personIdByName}
                     onSelectPerson={onSelectPerson}
@@ -1084,19 +1035,16 @@ function ArchivalMarkdown({
           );
         }
 
-        if (block.kind === "ol") {
+        if (block.type === "ol") {
           return (
-            <ol
-              key={`ol-${bIdx}-${block.items[0]?.slice(0, 16) ?? ""}`}
-              className="space-y-3 border-ink/8 border-l pl-4"
-            >
-              {block.items.map((item, lIdx) => (
+            <ol key={key} className="space-y-3 border-ink/8 border-l pl-4">
+              {block.items.map((nodes, lIdx) => (
                 <li
-                  key={`oli-${lIdx}-${item.slice(0, 16)}`}
-                  className="leading-relaxed"
+                  key={`${key}-oli-${nodes.length}-${lIdx}`}
+                  className="leading-7"
                 >
-                  <InlineMarkdown
-                    text={item}
+                  <RenderInlineNodes
+                    nodes={nodes}
                     peopleById={peopleById}
                     personIdByName={personIdByName}
                     onSelectPerson={onSelectPerson}
@@ -1109,9 +1057,9 @@ function ArchivalMarkdown({
         }
 
         return (
-          <p key={`p-${bIdx}-${block.text.slice(0, 16)}`}>
-            <InlineMarkdown
-              text={block.text}
+          <p key={key} className="leading-7">
+            <RenderInlineNodes
+              nodes={block.children}
               peopleById={peopleById}
               personIdByName={personIdByName}
               onSelectPerson={onSelectPerson}
@@ -1124,124 +1072,120 @@ function ArchivalMarkdown({
   );
 }
 
-function InlineMarkdown({
-  text,
+function RenderInlineNodes({
+  nodes,
   peopleById,
   personIdByName,
   onSelectPerson,
   onOpenArtifactById,
 }: {
-  text: string;
+  nodes: InlineNode[];
   peopleById: Map<string, Person>;
   personIdByName: Map<string, string>;
   onSelectPerson: (personId: string) => void;
   onOpenArtifactById: (artifactId: string) => void;
 }) {
-  // Match bold-wrapped links (**[Label](href)**) BEFORE plain links or bold!
-  const tokenRe =
-    /(\*\*\[[^\]]+\]\([^)]+\)\*\*|\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
-  const parts = text.split(tokenRe);
-
   return (
     <>
-      {parts.map((part, idx) => {
-        if (!part) return null;
+      {nodes.map((node, idx) => {
+        const key = inlineKey(node, idx);
+        if (node.type === "text") {
+          return <Fragment key={key}>{node.text}</Fragment>;
+        }
 
-        // Strip outer ** if the link itself was bolded: **[Label](href)**
-        const unwrapped =
-          part.startsWith("**[") && part.endsWith(")**")
-            ? part.slice(2, -2)
-            : part;
+        if (node.type === "person") {
+          const person = resolvePerson(
+            node.personId,
+            node.label,
+            peopleById,
+            personIdByName,
+          );
+          return (
+            <InlinePersonPill
+              key={key}
+              personId={node.personId}
+              label={node.label}
+              person={person}
+              onSelectPerson={onSelectPerson}
+            />
+          );
+        }
 
-        const linkMatch = unwrapped.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-        if (linkMatch) {
-          const rawLabel = linkMatch[1].replace(/^\*\*|\*\*$/g, "");
-          const href = linkMatch[2].trim();
+        if (node.type === "artifact") {
+          return (
+            <InlineArtifactPill
+              key={key}
+              artifactId={node.artifactId}
+              label={node.label}
+              onOpenArtifactById={onOpenArtifactById}
+            />
+          );
+        }
 
-          if (href.startsWith("#person/") || href.startsWith("person:")) {
-            const personId = href.replace(/^(#person\/|person:)/, "");
-            return (
-              <InlinePersonPill
-                key={`pl-${idx}-${personId}`}
-                personId={personId}
-                label={rawLabel}
-                person={peopleById.get(personId)}
-                onSelectPerson={onSelectPerson}
-              />
-            );
-          }
-
-          if (href.startsWith("#artifact/") || href.startsWith("artifact:")) {
-            const artifactId = href.replace(/^(#artifact\/|artifact:)/, "");
-            return (
-              <InlineArtifactPill
-                key={`al-${idx}-${artifactId}`}
-                artifactId={artifactId}
-                label={rawLabel}
-                onOpenArtifactById={onOpenArtifactById}
-              />
-            );
-          }
-
+        if (node.type === "link") {
           return (
             <a
-              key={`ext-${idx}-${href}`}
-              href={href}
+              key={key}
+              href={node.href}
               target="_blank"
               rel="noreferrer"
               className="underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
             >
-              {rawLabel}
+              {node.label}
             </a>
           );
         }
 
-        // Bold text — if it matches an exact unique person name in the archive, render as an inline Person Pill!
-        if (part.startsWith("**") && part.endsWith("**")) {
-          const inner = part.slice(2, -2);
-          const matchedId = personIdByName.get(inner.trim().toLowerCase());
-          if (matchedId) {
-            return (
-              <InlinePersonPill
-                key={`bp-${idx}-${matchedId}`}
-                personId={matchedId}
-                label={inner}
-                person={peopleById.get(matchedId)}
-                onSelectPerson={onSelectPerson}
-              />
-            );
-          }
-          return (
-            <strong
-              key={`b-${idx}-${inner.slice(0, 12)}`}
-              className="font-semibold text-ink"
-            >
-              {inner}
-            </strong>
-          );
-        }
-
-        if (part.startsWith("*") && part.endsWith("*")) {
-          return (
-            <em key={`i-${idx}-${part.slice(1, 13)}`} className="italic">
-              {part.slice(1, -1)}
-            </em>
-          );
-        }
-
-        if (part.startsWith("`") && part.endsWith("`")) {
+        if (node.type === "code") {
           return (
             <code
-              key={`c-${idx}-${part.slice(1, 13)}`}
+              key={key}
               className="rounded bg-parchment-200 px-1 py-0.5 font-mono text-[12px] text-ink"
             >
-              {part.slice(1, -1)}
+              {node.text}
             </code>
           );
         }
 
+        if (node.type === "bold") {
+          if (node.children.length === 1 && node.children[0]?.type === "text") {
+            const inner = node.children[0].text;
+            const matchedId = personIdByName.get(inner.trim().toLowerCase());
+            if (matchedId) {
+              return (
+                <InlinePersonPill
+                  key={key}
+                  personId={matchedId}
+                  label={inner}
+                  person={peopleById.get(matchedId)}
+                  onSelectPerson={onSelectPerson}
+                />
+              );
+            }
+          }
+          return (
+            <strong key={key} className="font-semibold text-ink">
+              <RenderInlineNodes
+                nodes={node.children}
+                peopleById={peopleById}
+                personIdByName={personIdByName}
+                onSelectPerson={onSelectPerson}
+                onOpenArtifactById={onOpenArtifactById}
+              />
+            </strong>
+          );
+        }
+
         return (
-          <Fragment key={`t-${idx}-${part.slice(0, 12)}`}>{part}</Fragment>
+          <em key={key} className="italic">
+            <RenderInlineNodes
+              nodes={node.children}
+              peopleById={peopleById}
+              personIdByName={personIdByName}
+              onSelectPerson={onSelectPerson}
+              onOpenArtifactById={onOpenArtifactById}
+            />
+          </em>
         );
       })}
     </>

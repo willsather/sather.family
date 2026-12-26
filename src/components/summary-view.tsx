@@ -10,7 +10,6 @@ import {
   FileText,
   Globe,
   Info,
-  MapPin,
   RotateCcw,
   Search,
   SkipForward,
@@ -32,9 +31,13 @@ import {
   computeHeritageBreakdown,
 } from "@/lib/heritage";
 import type { FamilyArchive, Person } from "@/lib/types";
-import { computePersonVerification } from "@/lib/verification";
+import {
+  computePersonVerification,
+  type LinkConfirmAction,
+} from "@/lib/verification";
 
-import { CountryFlag } from "./country-flag";
+import { BranchBadge } from "./branch-badge";
+import { CountryFlag, inferCountryCode } from "./country-flag";
 import { HeritageTable } from "./heritage-table";
 import { VerificationBadge, VerificationBreakdown } from "./verification-ui";
 
@@ -89,6 +92,9 @@ function isFieldFlagged(
     return !person.middleName || /middle\s*name|initial/.test(n);
   }
   if (field === "birthDateText") {
+    if (/(?:dob|birth\s*date|birthday)[^.\n]*confirmed\s+by\s+family/.test(n)) {
+      return false;
+    }
     return !person.birthDateText || /birth\s*date|dob|birthday/.test(n);
   }
   if (field === "birthPlace") {
@@ -511,6 +517,38 @@ export function SummaryView({
     [currentCard, draft, hasInlineEdits, onRefreshArchive, submitting],
   );
 
+  const handleConfirmLink = useCallback(
+    async (action: LinkConfirmAction) => {
+      try {
+        const res = await fetch("/api/relations", {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...action, confidence: "verified" }),
+        });
+        if (!res.ok) {
+          const data = (await res.json().catch(() => ({}))) as {
+            error?: string;
+          };
+          setToast(
+            data.error ?? "Recorded locally (connect Postgres to persist)",
+          );
+          return;
+        }
+        setToast(
+          action.type === "parent_child"
+            ? "Confirmed parent link"
+            : "Confirmed marriage link",
+        );
+        if (onRefreshArchive) {
+          await onRefreshArchive();
+        }
+      } catch {
+        setToast("Network error confirming relationship");
+      }
+    },
+    [onRefreshArchive],
+  );
+
   const handleUndo = useCallback(() => {
     const last = history[history.length - 1];
     if (!last) return;
@@ -740,265 +778,276 @@ export function SummaryView({
           )}
 
           {currentCard ? (
-            <div className="mx-auto mt-6 max-w-xl">
-              <div className="relative pb-2">
-                {nextCard && (
+            <div className="mt-6 grid grid-cols-1 items-start gap-5 lg:grid-cols-[minmax(0,1fr)_350px]">
+              {/* Left: swipeable inline-editable person card + actions */}
+              <div>
+                <div className="relative pb-2">
+                  {nextCard && (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-x-3 top-3 bottom-0 rounded-3xl border border-ink/8 bg-parchment-100/90"
+                    />
+                  )}
+
                   <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-x-3 top-3 bottom-0 rounded-3xl border border-ink/8 bg-parchment-100/90"
-                  />
-                )}
-
-                <div
-                  onPointerDown={(e) => {
-                    if (
-                      (e.target as HTMLElement).closest(
-                        "button, input, textarea, a, label",
-                      )
-                    ) {
-                      return;
-                    }
-                    dragStartXRef.current = e.clientX;
-                    setIsDragging(true);
-                  }}
-                  onPointerMove={(e) => {
-                    if (!isDragging || dragStartXRef.current == null) return;
-                    setDragX(e.clientX - dragStartXRef.current);
-                  }}
-                  onPointerUp={() => {
-                    if (!isDragging) return;
-                    setIsDragging(false);
-                    dragStartXRef.current = null;
-                    if (dragX > 95) {
-                      void handleAction("confirm");
-                    } else if (dragX < -95) {
-                      void handleAction("deny");
-                    } else {
+                    onPointerDown={(e) => {
+                      if (
+                        (e.target as HTMLElement).closest(
+                          "button, input, textarea, a, label",
+                        )
+                      ) {
+                        return;
+                      }
+                      dragStartXRef.current = e.clientX;
+                      setIsDragging(true);
+                    }}
+                    onPointerMove={(e) => {
+                      if (!isDragging || dragStartXRef.current == null) return;
+                      setDragX(e.clientX - dragStartXRef.current);
+                    }}
+                    onPointerUp={() => {
+                      if (!isDragging) return;
+                      setIsDragging(false);
+                      dragStartXRef.current = null;
+                      if (dragX > 95) {
+                        void handleAction("confirm");
+                      } else if (dragX < -95) {
+                        void handleAction("deny");
+                      } else {
+                        setDragX(0);
+                      }
+                    }}
+                    onPointerCancel={() => {
+                      setIsDragging(false);
+                      dragStartXRef.current = null;
                       setDragX(0);
-                    }
-                  }}
-                  onPointerCancel={() => {
-                    setIsDragging(false);
-                    dragStartXRef.current = null;
-                    setDragX(0);
-                  }}
-                  style={{
-                    transform: swipeTransform,
-                    transition: isDragging
-                      ? "none"
-                      : "transform 180ms ease, opacity 180ms ease",
-                    opacity: exitDir ? 0 : 1,
-                  }}
-                  className="relative rounded-3xl border border-ink/12 bg-[#FDFBF6] p-5 shadow-md sm:p-6"
-                >
-                  {dragX > 45 && (
-                    <span className="pointer-events-none absolute top-4 right-4 rounded-xl border-2 border-emerald-600 bg-emerald-50/95 px-3 py-1 font-bold text-emerald-700 text-xs uppercase tracking-wider">
-                      Confirm
-                    </span>
-                  )}
-                  {dragX < -45 && (
-                    <span className="pointer-events-none absolute top-4 left-4 rounded-xl border-2 border-rose-600 bg-rose-50/95 px-3 py-1 font-bold text-rose-700 text-xs uppercase tracking-wider">
-                      Deny
-                    </span>
-                  )}
+                    }}
+                    style={{
+                      transform: swipeTransform,
+                      transition: isDragging
+                        ? "none"
+                        : "transform 180ms ease, opacity 180ms ease",
+                      opacity: exitDir ? 0 : 1,
+                    }}
+                    className="relative rounded-3xl border border-ink/12 bg-[#FDFBF6] p-5 shadow-md sm:p-6"
+                  >
+                    {dragX > 45 && (
+                      <span className="pointer-events-none absolute top-4 right-4 rounded-xl border-2 border-emerald-600 bg-emerald-50/95 px-3 py-1 font-bold text-emerald-700 text-xs uppercase tracking-wider">
+                        Confirm
+                      </span>
+                    )}
+                    {dragX < -45 && (
+                      <span className="pointer-events-none absolute top-4 left-4 rounded-xl border-2 border-rose-600 bg-rose-50/95 px-3 py-1 font-bold text-rose-700 text-xs uppercase tracking-wider">
+                        Deny
+                      </span>
+                    )}
 
-                  {/* card metadata header */}
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="rounded-full bg-ink px-2.5 py-0.5 font-medium text-parchment-100 tabular-nums">
-                        {currentCard.generation <= 12
-                          ? `Gen ${currentCard.generation}`
-                          : "Extended family"}
-                      </span>
-                      <span className="rounded-full border border-ink/10 bg-white px-2.5 py-0.5 font-medium text-ink-muted capitalize">
-                        {currentCard.person.familySide} branch
-                      </span>
-                      {currentVerification && (
-                        <VerificationBadge
-                          status={currentVerification.overall}
-                        />
+                    {/* card metadata header */}
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="rounded-full bg-ink px-2.5 py-0.5 font-medium text-parchment-100 tabular-nums">
+                          {currentCard.generation <= 12
+                            ? `Gen ${currentCard.generation}`
+                            : "Extended family"}
+                        </span>
+                        <BranchBadge side={currentCard.person.familySide} />
+                        {currentVerification && (
+                          <VerificationBadge
+                            status={currentVerification.overall}
+                          />
+                        )}
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => onSelectPerson(currentCard.person.id)}
+                        className="inline-flex items-center gap-1 font-medium text-ink-muted text-xs hover:text-ink"
+                        title="Open full profile & sources"
+                      >
+                        <ExternalLink className="size-3.5" />
+                        <span>Full profile</span>
+                      </button>
+                    </div>
+
+                    {/* portrait + name + family context */}
+                    <div className="mt-4 flex items-center gap-4">
+                      <div className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-parchment-200 font-serif text-ink-muted text-lg italic">
+                        {currentCard.person.avatarUrl ? (
+                          <img
+                            src={currentCard.person.avatarUrl}
+                            alt={formatDisplayName(currentCard.person)}
+                            className="size-full object-cover"
+                          />
+                        ) : (
+                          getInitials(currentCard.person)
+                        )}
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <h3 className="text-balance font-serif text-2xl text-ink leading-tight">
+                          {formatFullName(currentCard.person)}
+                        </h3>
+                        <p className="mt-0.5 text-ink-muted text-xs tabular-nums">
+                          {formatLifespan(currentCard.person)}
+                          {currentCard.person.isLiving ? " · Living" : ""}
+                          {currentCard.parentsLabel
+                            ? ` · Parents: ${currentCard.parentsLabel}`
+                            : ""}
+                          {currentCard.spousesLabel
+                            ? ` · Spouse: ${currentCard.spousesLabel}`
+                            : ""}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* exact note / question */}
+                    {currentCard.person.notes && (
+                      <div className="mt-4 rounded-2xl border border-amber-300/60 bg-amber-50/75 px-3.5 py-2.5 text-ink/90 text-xs leading-relaxed">
+                        <div className="mb-0.5 font-semibold text-[10px] text-amber-900 uppercase tracking-wide">
+                          Item to verify
+                        </div>
+                        {currentCard.person.notes}
+                      </div>
+                    )}
+
+                    {/* inline editable fields */}
+                    <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                      <InlineEditField
+                        label="Middle name"
+                        value={draft.middleName}
+                        placeholder="Add middle name…"
+                        flagged={isFieldFlagged(
+                          currentCard.person,
+                          "middleName",
+                        )}
+                        onChange={(v) =>
+                          setDraft((d) => ({ ...d, middleName: v }))
+                        }
+                      />
+                      <InlineEditField
+                        label="Birth date"
+                        value={draft.birthDateText}
+                        placeholder="e.g. January 10, 2000"
+                        flagged={isFieldFlagged(
+                          currentCard.person,
+                          "birthDateText",
+                        )}
+                        onChange={(v) =>
+                          setDraft((d) => ({ ...d, birthDateText: v }))
+                        }
+                      />
+                      <InlineEditField
+                        label="Birth place"
+                        value={draft.birthPlace}
+                        placeholder="City, County, State"
+                        flagged={isFieldFlagged(
+                          currentCard.person,
+                          "birthPlace",
+                        )}
+                        onChange={(v) =>
+                          setDraft((d) => ({ ...d, birthPlace: v }))
+                        }
+                      />
+                      <InlineEditField
+                        label="Occupation / Role"
+                        value={draft.occupation}
+                        placeholder="Add occupation…"
+                        flagged={isFieldFlagged(
+                          currentCard.person,
+                          "occupation",
+                        )}
+                        onChange={(v) =>
+                          setDraft((d) => ({ ...d, occupation: v }))
+                        }
+                      />
+                      {!currentCard.person.isLiving && (
+                        <>
+                          <InlineEditField
+                            label="Death date"
+                            value={draft.deathDateText}
+                            placeholder="e.g. May 2, 1963"
+                            flagged={isFieldFlagged(
+                              currentCard.person,
+                              "deathDateText",
+                            )}
+                            onChange={(v) =>
+                              setDraft((d) => ({ ...d, deathDateText: v }))
+                            }
+                          />
+                          <InlineEditField
+                            label="Death place"
+                            value={draft.deathPlace}
+                            placeholder="City, County, State"
+                            flagged={isFieldFlagged(
+                              currentCard.person,
+                              "deathPlace",
+                            )}
+                            onChange={(v) =>
+                              setDraft((d) => ({ ...d, deathPlace: v }))
+                            }
+                          />
+                        </>
                       )}
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => onSelectPerson(currentCard.person.id)}
-                      className="inline-flex items-center gap-1 font-medium text-ink-muted text-xs hover:text-ink"
-                      title="Open full profile & sources"
-                    >
-                      <ExternalLink className="size-3.5" />
-                      <span>Full profile</span>
-                    </button>
-                  </div>
 
-                  {/* portrait + name + family context */}
-                  <div className="mt-4 flex items-center gap-4">
-                    <div className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-parchment-200 font-serif text-ink-muted text-lg italic">
-                      {currentCard.person.avatarUrl ? (
-                        <img
-                          src={currentCard.person.avatarUrl}
-                          alt={formatDisplayName(currentCard.person)}
-                          className="size-full object-cover"
-                        />
-                      ) : (
-                        getInitials(currentCard.person)
-                      )}
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <h3 className="text-balance font-serif text-2xl text-ink leading-tight">
-                        {formatFullName(currentCard.person)}
-                      </h3>
-                      <p className="mt-0.5 text-ink-muted text-xs tabular-nums">
-                        {formatLifespan(currentCard.person)}
-                        {currentCard.person.isLiving ? " · Living" : ""}
-                        {currentCard.parentsLabel
-                          ? ` · Parents: ${currentCard.parentsLabel}`
-                          : ""}
-                        {currentCard.spousesLabel
-                          ? ` · Spouse: ${currentCard.spousesLabel}`
-                          : ""}
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* unified fact-by-fact status strip */}
-                  {currentVerification && (
-                    <div className="mt-3.5 rounded-2xl border border-ink/8 bg-white px-3.5 py-2.5">
-                      <VerificationBreakdown
-                        key={currentCard.person.id}
-                        summary={currentVerification}
-                        defaultOpen={false}
-                        onSelectPerson={onSelectPerson}
-                        compact
+                    {/* optional quick note */}
+                    <div className="mt-3">
+                      <input
+                        type="text"
+                        value={draft.noteInput}
+                        onChange={(e) =>
+                          setDraft((d) => ({ ...d, noteInput: e.target.value }))
+                        }
+                        placeholder="Optional note (e.g. wedding date, source, extra context)…"
+                        className="w-full rounded-xl border border-ink/10 bg-white px-3 py-2 text-ink text-xs outline-none focus:border-ink/40"
                       />
                     </div>
-                  )}
-
-                  {/* exact note / question */}
-                  {currentCard.person.notes && (
-                    <div className="mt-4 rounded-2xl border border-amber-300/60 bg-amber-50/75 px-3.5 py-2.5 text-ink/90 text-xs leading-relaxed">
-                      <div className="mb-0.5 font-semibold text-[10px] text-amber-900 uppercase tracking-wide">
-                        Item to verify
-                      </div>
-                      {currentCard.person.notes}
-                    </div>
-                  )}
-
-                  {/* inline editable fields */}
-                  <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                    <InlineEditField
-                      label="Middle name"
-                      value={draft.middleName}
-                      placeholder="Add middle name…"
-                      flagged={isFieldFlagged(currentCard.person, "middleName")}
-                      onChange={(v) =>
-                        setDraft((d) => ({ ...d, middleName: v }))
-                      }
-                    />
-                    <InlineEditField
-                      label="Birth date"
-                      value={draft.birthDateText}
-                      placeholder="e.g. January 10, 2000"
-                      flagged={isFieldFlagged(
-                        currentCard.person,
-                        "birthDateText",
-                      )}
-                      onChange={(v) =>
-                        setDraft((d) => ({ ...d, birthDateText: v }))
-                      }
-                    />
-                    <InlineEditField
-                      label="Birth place"
-                      value={draft.birthPlace}
-                      placeholder="City, County, State"
-                      flagged={isFieldFlagged(currentCard.person, "birthPlace")}
-                      onChange={(v) =>
-                        setDraft((d) => ({ ...d, birthPlace: v }))
-                      }
-                    />
-                    <InlineEditField
-                      label="Occupation / Role"
-                      value={draft.occupation}
-                      placeholder="Add occupation…"
-                      flagged={isFieldFlagged(currentCard.person, "occupation")}
-                      onChange={(v) =>
-                        setDraft((d) => ({ ...d, occupation: v }))
-                      }
-                    />
-                    {!currentCard.person.isLiving && (
-                      <>
-                        <InlineEditField
-                          label="Death date"
-                          value={draft.deathDateText}
-                          placeholder="e.g. May 2, 1963"
-                          flagged={isFieldFlagged(
-                            currentCard.person,
-                            "deathDateText",
-                          )}
-                          onChange={(v) =>
-                            setDraft((d) => ({ ...d, deathDateText: v }))
-                          }
-                        />
-                        <InlineEditField
-                          label="Death place"
-                          value={draft.deathPlace}
-                          placeholder="City, County, State"
-                          flagged={isFieldFlagged(
-                            currentCard.person,
-                            "deathPlace",
-                          )}
-                          onChange={(v) =>
-                            setDraft((d) => ({ ...d, deathPlace: v }))
-                          }
-                        />
-                      </>
-                    )}
                   </div>
+                </div>
 
-                  {/* optional quick note */}
-                  <div className="mt-3">
-                    <input
-                      type="text"
-                      value={draft.noteInput}
-                      onChange={(e) =>
-                        setDraft((d) => ({ ...d, noteInput: e.target.value }))
-                      }
-                      placeholder="Optional note (e.g. wedding date, source, extra context)…"
-                      className="w-full rounded-xl border border-ink/10 bg-white px-3 py-2 text-ink text-xs outline-none focus:border-ink/40"
-                    />
-                  </div>
+                {/* Action buttons */}
+                <div className="mt-5 flex items-center justify-center gap-4">
+                  <button
+                    type="button"
+                    disabled={submitting}
+                    onClick={() => void handleAction("deny")}
+                    className="flex items-center gap-2 rounded-full border border-rose-200 bg-rose-50 px-5 py-2.5 font-medium text-rose-800 text-xs shadow-sm transition-all hover:bg-rose-100 disabled:opacity-50"
+                  >
+                    <X className="size-4" />
+                    Deny
+                  </button>
+                  <button
+                    type="button"
+                    disabled={submitting}
+                    onClick={() => void handleAction("skip")}
+                    className="flex items-center gap-1.5 rounded-full border border-ink/12 bg-parchment-100 px-4 py-2.5 font-medium text-ink-muted text-xs transition-all hover:text-ink disabled:opacity-50"
+                  >
+                    <SkipForward className="size-3.5" />
+                    Skip
+                  </button>
+                  <button
+                    type="button"
+                    disabled={submitting}
+                    onClick={() => void handleAction("confirm")}
+                    className="flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-600 px-5 py-2.5 font-medium text-white text-xs shadow-sm transition-all hover:bg-emerald-700 disabled:opacity-50"
+                  >
+                    <Check className="size-4" />
+                    {hasInlineEdits ? "Save & Confirm" : "Confirm"}
+                  </button>
                 </div>
               </div>
 
-              {/* Action buttons */}
-              <div className="mt-5 flex items-center justify-center gap-4">
-                <button
-                  type="button"
-                  disabled={submitting}
-                  onClick={() => void handleAction("deny")}
-                  className="flex items-center gap-2 rounded-full border border-rose-200 bg-rose-50 px-5 py-2.5 font-medium text-rose-800 text-xs shadow-sm transition-all hover:bg-rose-100 disabled:opacity-50"
-                >
-                  <X className="size-4" />
-                  Deny
-                </button>
-                <button
-                  type="button"
-                  disabled={submitting}
-                  onClick={() => void handleAction("skip")}
-                  className="flex items-center gap-1.5 rounded-full border border-ink/12 bg-parchment-100 px-4 py-2.5 font-medium text-ink-muted text-xs transition-all hover:text-ink disabled:opacity-50"
-                >
-                  <SkipForward className="size-3.5" />
-                  Skip
-                </button>
-                <button
-                  type="button"
-                  disabled={submitting}
-                  onClick={() => void handleAction("confirm")}
-                  className="flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-600 px-5 py-2.5 font-medium text-white text-xs shadow-sm transition-all hover:bg-emerald-700 disabled:opacity-50"
-                >
-                  <Check className="size-4" />
-                  {hasInlineEdits ? "Save & Confirm" : "Confirm"}
-                </button>
-              </div>
+              {/* Right: dedicated sibling Verification details card with 1-click parent/marriage confirm */}
+              {currentVerification && (
+                <div className="rounded-3xl border border-ink/10 bg-parchment-50/80 p-5">
+                  <VerificationBreakdown
+                    key={currentCard.person.id}
+                    summary={currentVerification}
+                    alwaysExpanded
+                    onSelectPerson={onSelectPerson}
+                    onConfirmLink={handleConfirmLink}
+                    compact
+                  />
+                </div>
+              )}
             </div>
           ) : (
             <div className="mt-6 rounded-2xl border border-emerald-200/70 bg-emerald-50/50 p-8 text-center">
@@ -1058,7 +1107,13 @@ export function SummaryView({
                           {p.birthPlace && (
                             <>
                               {" · "}
-                              <MapPin className="size-3" />
+                              <CountryFlag
+                                code={inferCountryCode(
+                                  p.birthPlace,
+                                  p.birthCountry,
+                                )}
+                                size={10}
+                              />
                               <span className="truncate">{p.birthPlace}</span>
                             </>
                           )}

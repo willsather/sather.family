@@ -10,6 +10,7 @@ import {
 } from "@/db/seed-data";
 
 import { getFamilyArchive } from "./archive";
+import { type InlineNode, parseChatBlocks } from "./chat-markdown";
 import {
   buildArchiveIndex,
   buildFanChartWedges,
@@ -431,5 +432,67 @@ describe("unified fact-by-fact verification", () => {
     expect(summary.items.find((i) => i.id === "evidence")?.status).toBe(
       "confirmed",
     );
+  });
+});
+
+describe("chat markdown recursive parser", () => {
+  it("parses headings, hr, nested bold/italic person links, parentheses in names, and trims duplicate lifespans", () => {
+    const sample = `### Sather Branch (via [Allen Sather](#person/allen-sather))
+
+- **[Christian Johannesen Aastad Sather](#person/christian-johannesen-aastad-sather)** (1837–1915) & **[Mathia (Bjørklien) Sather](#person/mathia-bjorklien)** (1845–1933) — **Confirmed**. ([1869 Protocol](#artifact/art-no-1869))
+- *(Note: their daughter [Otillia (Berg) Sather](#person/otillia-sather) is listed as Minnesota-born.)*
+
+---`;
+
+    const blocks = parseChatBlocks(sample);
+    expect(blocks.map((b) => b.type)).toEqual(["heading", "ul", "hr"]);
+
+    const collect = (nodes: InlineNode[]): InlineNode[] =>
+      nodes.flatMap((n) =>
+        n.type === "bold" || n.type === "italic"
+          ? [n, ...collect(n.children)]
+          : [n],
+      );
+
+    const allInline = blocks.flatMap((b) =>
+      b.type === "heading" || b.type === "p"
+        ? collect(b.children)
+        : b.type === "ul" || b.type === "ol"
+          ? b.items.flatMap(collect)
+          : [],
+    );
+
+    const personIds = allInline
+      .filter(
+        (n): n is Extract<InlineNode, { type: "person" }> =>
+          n.type === "person",
+      )
+      .map((n) => n.personId);
+    expect(personIds).toEqual([
+      "allen-sather",
+      "christian-johannesen-aastad-sather",
+      "mathia-bjorklien",
+      "otillia-sather",
+    ]);
+
+    const artifactIds = allInline
+      .filter(
+        (n): n is Extract<InlineNode, { type: "artifact" }> =>
+          n.type === "artifact",
+      )
+      .map((n) => n.artifactId);
+    expect(artifactIds).toEqual(["art-no-1869"]);
+
+    // Zero raw markdown link syntax leaked into any text node
+    const leaked = allInline.filter(
+      (n) => n.type === "text" && /#person\/|#artifact\/|###/.test(n.text),
+    );
+    expect(leaked).toEqual([]);
+
+    // Redundant (1837–1915) after person pill trimmed cleanly
+    const rawYears = allInline.filter(
+      (n) => n.type === "text" && n.text.includes("1837–1915"),
+    );
+    expect(rawYears).toEqual([]);
   });
 });

@@ -1,10 +1,13 @@
 "use client";
 
-import { FileText, MapPin, Search, User, X } from "lucide-react";
+import { FileText, Search, User, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { formatDisplayName, formatLifespan } from "@/lib/genealogy";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
+
+import { BranchBadge } from "./branch-badge";
+import { CountryFlag, inferCountryCode } from "./country-flag";
 
 interface SearchDialogProps {
   open: boolean;
@@ -136,17 +139,23 @@ export function SearchDialog({
                       <div className="flex items-center gap-2 text-ink-muted text-xs tabular-nums">
                         <span>{formatLifespan(p)}</span>
                         {p.birthPlace && (
-                          <span className="inline-flex items-center gap-0.5 truncate">
-                            <MapPin className="size-3" />
-                            {p.birthPlace.split(",")[0]}
+                          <span className="inline-flex items-center gap-1.5 truncate">
+                            <CountryFlag
+                              code={inferCountryCode(
+                                p.birthPlace,
+                                p.birthCountry,
+                              )}
+                              size={10}
+                            />
+                            <span className="truncate">
+                              {p.birthPlace.split(",")[0]}
+                            </span>
                           </span>
                         )}
                       </div>
                     </div>
                   </div>
-                  <span className="shrink-0 rounded-full bg-parchment-200 px-2 py-0.5 text-[10px] text-ink-muted capitalize">
-                    {p.familySide}
-                  </span>
+                  <BranchBadge side={p.familySide} />
                 </button>
               ))}
             </div>

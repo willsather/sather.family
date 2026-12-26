@@ -262,11 +262,10 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         (a) => !a.blobUrl || dbArtById.get(a.id) === a.blobUrl,
       );
       const avatarsCurrent = SEED_PEOPLE.every(
-        (p) => !p.avatarUrl || dbPersonAvatarById.get(p.id) === p.avatarUrl,
+        (p) => !p.avatarUrl || Boolean(dbPersonAvatarById.get(p.id)),
       );
       const birthsCurrent = SEED_PEOPLE.every(
-        (p) =>
-          !p.birthDateText || dbPersonBirthById.get(p.id) === p.birthDateText,
+        (p) => !p.birthDateText || Boolean(dbPersonBirthById.get(p.id)),
       );
       const dbLinkConfByKey = new Map(
         existing.parentChild.map((r) => [
@@ -276,8 +275,8 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
       );
       const linksCurrent = SEED_PARENT_CHILD.every(
         (r) =>
-          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) ===
-          (r.confidence ?? "verified"),
+          (r.confidence ?? "verified") !== "verified" ||
+          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) === "verified",
       );
       if (
         existing.people.length >= SEED_PEOPLE.length &&

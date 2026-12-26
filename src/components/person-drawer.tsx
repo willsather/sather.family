@@ -8,7 +8,6 @@ import {
   ExternalLink,
   GitBranch,
   Info,
-  MapPin,
   Pencil,
   Plus,
   X,
@@ -29,9 +28,13 @@ import {
   formatHeritagePercent,
 } from "@/lib/heritage";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
-import { computePersonVerification, type FactStatus } from "@/lib/verification";
+import {
+  computePersonVerification,
+  type FactStatus,
+  type LinkConfirmAction,
+} from "@/lib/verification";
 
-import { CountryFlag } from "./country-flag";
+import { CountryFlag, inferCountryCode } from "./country-flag";
 import {
   VerificationBadge,
   VerificationBreakdown,
@@ -69,6 +72,7 @@ export function PersonDrawer({
   const [addingEvent, setAddingEvent] = useState(false);
   const [saving, setSaving] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [avatarPickerOpen, setAvatarPickerOpen] = useState(false);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   // inline edit fields
@@ -279,6 +283,53 @@ export function PersonDrawer({
     }
   };
 
+  const handleSetAvatarFromUrl = async (url: string) => {
+    setSaving(true);
+    setErrorMsg(null);
+    try {
+      const res = await fetch(`/api/people/${person.id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ avatarUrl: url }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setErrorMsg(data.error ?? "Unable to update portrait");
+        return;
+      }
+      setAvatarPickerOpen(false);
+      await onRefreshArchive();
+    } catch {
+      setErrorMsg("Network error updating portrait");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const handleConfirmLink = async (action: LinkConfirmAction) => {
+    setErrorMsg(null);
+    try {
+      const res = await fetch("/api/relations", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...action, confidence: "verified" }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setErrorMsg(
+          (data as { error?: string }).error ??
+            "Unable to confirm relationship",
+        );
+        return;
+      }
+      await onRefreshArchive();
+    } catch {
+      setErrorMsg("Network error confirming relationship");
+    }
+  };
+
+  const imageArtifacts = personArtifacts.filter((a) => Boolean(a.blobUrl));
+
   const handleAvatarUpload = async (file: File) => {
     setSaving(true);
     setErrorMsg(null);
@@ -405,9 +456,19 @@ export function PersonDrawer({
               />
               <button
                 type="button"
-                onClick={() => fileInputRef.current?.click()}
-                aria-label="Upload portrait photo"
-                title="Upload photo to Vercel Blob"
+                onClick={() => {
+                  if (imageArtifacts.length > 0) {
+                    setAvatarPickerOpen((v) => !v);
+                  } else {
+                    fileInputRef.current?.click();
+                  }
+                }}
+                aria-label="Change portrait photo"
+                title={
+                  imageArtifacts.length > 0
+                    ? "Pick from existing photos or upload a new portrait"
+                    : "Upload portrait photo"
+                }
                 className="-right-0.5 -bottom-0.5 absolute flex size-7 items-center justify-center rounded-full border border-ink/10 bg-white text-ink-muted shadow-sm transition-colors hover:text-ink"
               >
                 <Camera className="size-3.5" />
@@ -448,6 +509,56 @@ export function PersonDrawer({
               {isEditing ? "Cancel" : "Edit"}
             </button>
           </div>
+
+          {/* quick portrait picker from existing artifacts or upload */}
+          {avatarPickerOpen && (
+            <div className="mt-3 rounded-2xl border border-ink/10 bg-parchment-100/90 p-3">
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-medium text-ink text-xs">
+                  Choose portrait from artifacts
+                </span>
+                <button
+                  type="button"
+                  onClick={() => fileInputRef.current?.click()}
+                  className="font-medium text-[11px] text-ink underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
+                >
+                  Upload new…
+                </button>
+              </div>
+              <div className="no-scrollbar mt-2.5 flex gap-2 overflow-x-auto pb-1">
+                {imageArtifacts.map((art) => {
+                  const active = person.avatarUrl === art.blobUrl;
+                  return (
+                    <button
+                      key={`pick-${art.id}`}
+                      type="button"
+                      disabled={saving}
+                      onClick={() =>
+                        art.blobUrl && void handleSetAvatarFromUrl(art.blobUrl)
+                      }
+                      title={art.title}
+                      className={`relative size-14 shrink-0 overflow-hidden rounded-xl border-2 transition-transform hover:scale-105 ${
+                        active ? "border-[#4D8059]" : "border-ink/10"
+                      }`}
+                    >
+                      {art.blobUrl && (
+                        <img
+                          src={art.blobUrl}
+                          alt={art.title}
+                          className="size-full object-cover"
+                        />
+                      )}
+                      {active && (
+                        <span className="absolute right-0.5 bottom-0.5 flex size-4 items-center justify-center rounded-full bg-[#4D8059] text-white">
+                          <Check className="size-2.5" />
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
 
           {errorMsg && (
             <div className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-amber-900 text-xs">
@@ -679,6 +790,7 @@ export function PersonDrawer({
                       key={person.id}
                       summary={verification}
                       onSelectPerson={onSelectPerson}
+                      onConfirmLink={handleConfirmLink}
                     />
                   )}
 
@@ -773,31 +885,71 @@ export function PersonDrawer({
                         </span>
                       </div>
                       <div className="no-scrollbar flex gap-2.5 overflow-x-auto pb-1">
-                        {personArtifacts.map((art) => (
-                          <button
-                            key={art.id}
-                            type="button"
-                            onClick={() => onSelectArtifact(art)}
-                            className="group relative h-24 w-24 shrink-0 overflow-hidden rounded-xl border border-ink/10 bg-[#F7F2E4] text-left transition-transform hover:scale-[1.02]"
-                          >
-                            {art.blobUrl ? (
-                              <img
-                                src={art.blobUrl}
-                                alt={art.title}
-                                className="size-full object-cover"
-                              />
-                            ) : (
-                              <div className="flex h-full flex-col justify-between p-2">
-                                <span className="text-[9px] text-ink-muted uppercase">
-                                  {art.artifactType.replace("_", " ")}
-                                </span>
-                                <span className="line-clamp-3 font-serif text-[10px] text-ink leading-tight">
-                                  {art.title}
-                                </span>
-                              </div>
-                            )}
-                          </button>
-                        ))}
+                        {personArtifacts.map((art) => {
+                          const isAvatar =
+                            Boolean(art.blobUrl) &&
+                            person.avatarUrl === art.blobUrl;
+                          return (
+                            <div
+                              key={art.id}
+                              className="group relative h-24 w-24 shrink-0 overflow-hidden rounded-xl border border-ink/10 bg-[#F7F2E4]"
+                            >
+                              <button
+                                type="button"
+                                onClick={() => onSelectArtifact(art)}
+                                className="size-full text-left transition-transform hover:scale-[1.02]"
+                              >
+                                {art.blobUrl ? (
+                                  <img
+                                    src={art.blobUrl}
+                                    alt={art.title}
+                                    className="size-full object-cover"
+                                  />
+                                ) : (
+                                  <div className="flex h-full flex-col justify-between p-2">
+                                    <span className="text-[9px] text-ink-muted uppercase">
+                                      {art.artifactType.replace("_", " ")}
+                                    </span>
+                                    <span className="line-clamp-3 font-serif text-[10px] text-ink leading-tight">
+                                      {art.title}
+                                    </span>
+                                  </div>
+                                )}
+                              </button>
+                              {art.blobUrl && (
+                                <button
+                                  type="button"
+                                  disabled={saving}
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    if (art.blobUrl) {
+                                      void handleSetAvatarFromUrl(art.blobUrl);
+                                    }
+                                  }}
+                                  title={
+                                    isAvatar
+                                      ? "Current profile portrait"
+                                      : "Use as profile portrait"
+                                  }
+                                  className={`absolute inset-x-1 bottom-1 flex items-center justify-center gap-1 rounded-lg px-1.5 py-0.5 font-medium text-[9.5px] backdrop-blur-sm transition-opacity ${
+                                    isAvatar
+                                      ? "bg-[#4D8059]/90 text-white opacity-100"
+                                      : "bg-ink/75 text-white opacity-0 focus:opacity-100 group-hover:opacity-100"
+                                  }`}
+                                >
+                                  {isAvatar ? (
+                                    <>
+                                      <Check className="size-2.5" />
+                                      <span>Portrait</span>
+                                    </>
+                                  ) : (
+                                    <span>Use portrait</span>
+                                  )}
+                                </button>
+                              )}
+                            </div>
+                          );
+                        })}
                       </div>
                     </div>
                   )}
@@ -930,8 +1082,14 @@ export function PersonDrawer({
                             <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[11px] text-ink-muted tabular-nums">
                               {ev.dateText && <span>{ev.dateText}</span>}
                               {ev.place && (
-                                <span className="inline-flex items-center gap-0.5">
-                                  <MapPin className="size-3" />
+                                <span className="inline-flex items-center gap-1.5">
+                                  <CountryFlag
+                                    code={inferCountryCode(
+                                      ev.place,
+                                      person.birthCountry,
+                                    )}
+                                    size={10}
+                                  />
                                   {ev.place}
                                 </span>
                               )}

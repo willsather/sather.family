@@ -1,6 +1,6 @@
 "use client";
 
-import { FileText, Languages, MapPin, Search, Users } from "lucide-react";
+import { FileText, Languages, Search, Users } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useMemo, useState } from "react";
@@ -12,6 +12,8 @@ import {
 } from "@/lib/artifact-filters";
 import { formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
+
+import { CountryFlag, inferCountryCode } from "./country-flag";
 
 interface ArtifactsViewProps {
   artifacts: Artifact[];
@@ -204,8 +206,11 @@ export function ArtifactsView({
                           </span>
                         )}
                         {art.place && (
-                          <span className="inline-flex items-center gap-0.5 text-ink-subtle text-xs">
-                            <MapPin className="size-3" />
+                          <span className="inline-flex items-center gap-1.5 text-ink-subtle text-xs">
+                            <CountryFlag
+                              code={inferCountryCode(art.place)}
+                              size={10}
+                            />
                             {art.place}
                           </span>
                         )}

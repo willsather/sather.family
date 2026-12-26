@@ -8,6 +8,10 @@ import type { Artifact, FamilyArchive, Person } from "./types";
 
 export type FactStatus = VerificationTier | "unknown";
 
+export type LinkConfirmAction =
+  | { type: "parent_child"; parentId: string; childId: string }
+  | { type: "union"; unionId: string };
+
 export interface VerificationFactItem {
   id: string;
   category:
@@ -23,6 +27,7 @@ export interface VerificationFactItem {
   status: FactStatus;
   reason: string;
   relatedPersonId?: string;
+  linkAction?: LinkConfirmAction;
 }
 
 export interface PersonVerificationSummary {
@@ -162,8 +167,13 @@ export function computePersonVerification(
   // 2. Birth date & place
   const hasBirthDate = Boolean(person.birthDateText || person.birthYear);
   const hasBirthPlace = Boolean(person.birthPlace);
+  const birthConfirmedInNotes =
+    /(?:dob|birth\s*date|birthday)[^.\n]*confirmed\s+by\s+family/.test(
+      lowerNotes,
+    );
   const birthConflict =
-    /birth\s*(date|year|place)|dob|conflicting.*birth|age\s+\d+\s+vs/.test(
+    !birthConfirmedInNotes &&
+    /(?:conflict|discrep|verify|confirm|unclear|vs\.?)[^.\n]*(?:birth|dob|birthday)|(?:birth\s*(?:date|year|place)|dob)[^.\n]*(?:conflict|discrep|verify|unclear|vs\.?|missing)|age\s+\d+\s+vs/.test(
       lowerNotes,
     );
   const hasBirthEvidence = hasArtifactType(linkedArtifacts, [
@@ -306,6 +316,10 @@ export function computePersonVerification(
             ? "Parent link flagged for review"
             : "Parent link probable — verify with birth/census record",
       relatedPersonId: father.id,
+      linkAction:
+        st !== "confirmed"
+          ? { type: "parent_child", parentId: father.id, childId: person.id }
+          : undefined,
     });
   } else {
     items.push({
@@ -334,6 +348,10 @@ export function computePersonVerification(
             ? "Parent link flagged for review"
             : "Parent link probable — verify with birth/census record",
       relatedPersonId: mother.id,
+      linkAction:
+        st !== "confirmed"
+          ? { type: "parent_child", parentId: mother.id, childId: person.id }
+          : undefined,
     });
   } else {
     items.push({
@@ -386,11 +404,15 @@ export function computePersonVerification(
     items.push({
       id: `union-${union.id}`,
       category: "marriage",
-      label: unions.length > 1 ? "Marriage" : "Marriage",
+      label: "Marriage",
       value: detail,
       status: st,
       reason,
       relatedPersonId: spouse.id,
+      linkAction:
+        unionTier !== "confirmed"
+          ? { type: "union", unionId: union.id }
+          : undefined,
     });
   }
 
@@ -411,6 +433,11 @@ export function computePersonVerification(
             ? "Parent-child link needs check"
             : "Parent-child link probable — verify with census/vital record",
         relatedPersonId: child.id,
+        linkAction: {
+          type: "parent_child",
+          parentId: person.id,
+          childId: child.id,
+        },
       });
     }
   }

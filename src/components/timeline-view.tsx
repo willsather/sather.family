@@ -1,10 +1,12 @@
 "use client";
 
-import { MapPin } from "lucide-react";
 import { useMemo, useState } from "react";
 
 import { formatDisplayName } from "@/lib/genealogy";
 import type { FamilyArchive, Person } from "@/lib/types";
+
+import { BranchBadge } from "./branch-badge";
+import { CountryFlag, inferCountryCode } from "./country-flag";
 
 interface TimelineViewProps {
   archive: FamilyArchive;
@@ -215,13 +217,20 @@ export function TimelineView({
                     <h3 className="mt-1 font-serif text-ink text-lg">
                       {item.title}
                     </h3>
-                    <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-ink-muted text-xs">
+                    <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-ink-muted text-xs">
                       <span className="font-medium text-ink/80">
                         {formatDisplayName(item.person)}
                       </span>
+                      <BranchBadge side={item.person.familySide} />
                       {item.place && (
-                        <span className="inline-flex items-center gap-1">
-                          <MapPin className="size-3" />
+                        <span className="inline-flex items-center gap-1.5">
+                          <CountryFlag
+                            code={inferCountryCode(
+                              item.place,
+                              item.person.birthCountry,
+                            )}
+                            size={10}
+                          />
                           {item.place}
                         </span>
                       )}

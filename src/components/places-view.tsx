@@ -3,7 +3,6 @@
 import "leaflet/dist/leaflet.css";
 
 import type L from "leaflet";
-import { MapPin } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import {
@@ -15,6 +14,7 @@ import {
 } from "@/lib/genealogy";
 import type { FamilyArchive, Person } from "@/lib/types";
 
+import { BranchBadge } from "./branch-badge";
 import { CountryFlag } from "./country-flag";
 
 interface PlacesViewProps {
@@ -721,9 +721,7 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
                           {formatLifespan(person)}
                         </div>
                       </div>
-                      <span className="shrink-0 font-mono text-[10px] text-ink-muted capitalize">
-                        {person.familySide.replace("-", " ")}
-                      </span>
+                      <BranchBadge side={person.familySide} />
                     </button>
                   ))}
                 </div>
@@ -763,9 +761,8 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
                     {pl.people.length}
                   </span>
                 </div>
-                <div className="mt-1 inline-flex items-center gap-1.5 font-mono text-[11px] text-ink-muted">
-                  <MapPin className="size-3" />
-                  <span>{pl.events.length} recorded events</span>
+                <div className="mt-1 font-mono text-[11px] text-ink-muted">
+                  {pl.events.length} recorded events
                 </div>
               </button>
             ))}
