@@ -15,9 +15,26 @@ const patchRelationSchema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("union"),
     unionId: z.string().min(1),
-    confidence: z.enum(["verified", "probable", "needs_confirmation"]),
+    confidence: z
+      .enum(["verified", "probable", "needs_confirmation"])
+      .optional(),
+    startYear: z.number().int().min(1400).max(2035).optional().nullable(),
+    startDateText: z.string().max(120).optional().nullable(),
+    startPlace: z.string().max(240).optional().nullable(),
+    endDateText: z.string().max(120).optional().nullable(),
+    status: z
+      .enum(["married", "divorced", "partnered", "widowed", "unknown"])
+      .optional(),
   }),
 ]);
+
+function extractYearFromDateText(
+  text: string | null | undefined,
+): number | null {
+  if (!text) return null;
+  const m = text.match(/\b(1[4-9]\d{2}|20[0-3]\d)\b/);
+  return m ? Number.parseInt(m[1], 10) : null;
+}
 
 export async function PATCH(request: Request) {
   if (!hasDatabaseConfig()) {
@@ -64,9 +81,31 @@ export async function PATCH(request: Request) {
       return NextResponse.json({ relation: updated });
     }
 
+    const updateSet: Record<string, unknown> = {};
+    if (data.confidence !== undefined) updateSet.confidence = data.confidence;
+    if (data.status !== undefined) updateSet.status = data.status;
+    if (data.startDateText !== undefined) {
+      updateSet.startDateText = data.startDateText;
+      if (data.startYear === undefined) {
+        const parsedYear = extractYearFromDateText(data.startDateText);
+        if (parsedYear !== null) updateSet.startYear = parsedYear;
+      }
+    }
+    if (data.startYear !== undefined) updateSet.startYear = data.startYear;
+    if (data.startPlace !== undefined) updateSet.startPlace = data.startPlace;
+    if (data.endDateText !== undefined)
+      updateSet.endDateText = data.endDateText;
+
+    if (Object.keys(updateSet).length === 0) {
+      return NextResponse.json(
+        { error: "No union fields provided to update" },
+        { status: 400 },
+      );
+    }
+
     const [updated] = await db
       .update(unions)
-      .set({ confidence: data.confidence })
+      .set(updateSet)
       .where(eq(unions.id, data.unionId))
       .returning();
 

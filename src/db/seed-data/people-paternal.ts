@@ -22,7 +22,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthLng: -93.2466,
     avatarUrl: blob("william-sather"),
     story:
-      "Born January 6, 2000 in Anoka County, Minnesota, the eldest son of Michael Gordon Sather and Leigha Ann (Sparks) Sather. Raised in Eden Prairie, Minnesota alongside his brothers Benjamin and Jonathan. Married Allison Koopman and created the sather.family archive to preserve both the Sather–Juve–Sparks and Koopman–Rutar family histories.",
+      "Born January 6, 2000 in Anoka County, Minnesota, the eldest son of Michael Gordon Sather and Leigha Ann (Sparks) Sather. Raised in Eden Prairie, Minnesota alongside his brothers Benjamin and Jonathan. Married Allison Koopman.",
     confidence: "verified",
     familySide: "shared",
   },

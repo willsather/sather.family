@@ -62,10 +62,15 @@ interface InlineDraft {
   deathDateText: string;
   deathPlace: string;
   occupation: string;
+  marriageDateText: string;
+  marriagePlace: string;
   noteInput: string;
 }
 
-function buildInlineDraft(person: Person): InlineDraft {
+function buildInlineDraft(
+  person: Person,
+  marriage?: { startDateText: string | null; startPlace: string | null } | null,
+): InlineDraft {
   return {
     middleName: person.middleName ?? "",
     birthDateText: person.birthDateText ?? "",
@@ -73,6 +78,8 @@ function buildInlineDraft(person: Person): InlineDraft {
     deathDateText: person.deathDateText ?? "",
     deathPlace: person.deathPlace ?? "",
     occupation: person.occupation ?? "",
+    marriageDateText: marriage?.startDateText ?? "",
+    marriagePlace: marriage?.startPlace ?? "",
     noteInput: "",
   };
 }
@@ -390,10 +397,15 @@ export function SummaryView({
     return computePersonVerification(archive, index, currentCard.person);
   }, [archive, currentCard, index]);
 
+  const currentPrimaryUnion = useMemo(() => {
+    if (!currentCard) return null;
+    return index.unionsOf.get(currentCard.person.id)?.[0] ?? null;
+  }, [currentCard, index]);
+
   // Inline editable draft synchronized to currentCard
   const [draft, setDraft] = useState<InlineDraft>(() =>
     currentCard
-      ? buildInlineDraft(currentCard.person)
+      ? buildInlineDraft(currentCard.person, currentPrimaryUnion?.union)
       : {
           middleName: "",
           birthDateText: "",
@@ -401,16 +413,29 @@ export function SummaryView({
           deathDateText: "",
           deathPlace: "",
           occupation: "",
+          marriageDateText: "",
+          marriagePlace: "",
           noteInput: "",
         },
   );
 
-  const _currentCardId = currentCard?.person.id ?? null;
   useEffect(() => {
     if (currentCard) {
-      setDraft(buildInlineDraft(currentCard.person));
+      setDraft(
+        buildInlineDraft(currentCard.person, currentPrimaryUnion?.union),
+      );
     }
-  }, [currentCard]);
+  }, [currentCard, currentPrimaryUnion]);
+
+  const hasMarriageEdits = useMemo(() => {
+    if (!currentPrimaryUnion) return false;
+    return (
+      draft.marriageDateText.trim() !==
+        (currentPrimaryUnion.union.startDateText ?? "") ||
+      draft.marriagePlace.trim() !==
+        (currentPrimaryUnion.union.startPlace ?? "")
+    );
+  }, [currentPrimaryUnion, draft.marriageDateText, draft.marriagePlace]);
 
   const hasInlineEdits = useMemo(() => {
     if (!currentCard) return false;
@@ -421,9 +446,10 @@ export function SummaryView({
       draft.birthPlace.trim() !== (p.birthPlace ?? "") ||
       draft.deathDateText.trim() !== (p.deathDateText ?? "") ||
       draft.deathPlace.trim() !== (p.deathPlace ?? "") ||
-      draft.occupation.trim() !== (p.occupation ?? "")
+      draft.occupation.trim() !== (p.occupation ?? "") ||
+      hasMarriageEdits
     );
-  }, [currentCard, draft]);
+  }, [currentCard, draft, hasMarriageEdits]);
 
   const handleAction = useCallback(
     async (action: "confirm" | "deny" | "skip") => {
@@ -484,6 +510,19 @@ export function SummaryView({
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload),
         });
+        if (currentPrimaryUnion && hasMarriageEdits) {
+          await fetch("/api/relations", {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              type: "union",
+              unionId: currentPrimaryUnion.union.id,
+              startDateText: draft.marriageDateText.trim() || null,
+              startPlace: draft.marriagePlace.trim() || null,
+              confidence: action === "confirm" ? "verified" : undefined,
+            }),
+          });
+        }
         if (!res.ok) {
           const data = (await res.json().catch(() => ({}))) as {
             error?: string;
@@ -514,7 +553,15 @@ export function SummaryView({
         setDragX(0);
       }
     },
-    [currentCard, draft, hasInlineEdits, onRefreshArchive, submitting],
+    [
+      currentCard,
+      currentPrimaryUnion,
+      draft,
+      hasInlineEdits,
+      hasMarriageEdits,
+      onRefreshArchive,
+      submitting,
+    ],
   );
 
   const handleConfirmLink = useCallback(
@@ -958,6 +1005,28 @@ export function SummaryView({
                           setDraft((d) => ({ ...d, occupation: v }))
                         }
                       />
+                      {currentPrimaryUnion && (
+                        <>
+                          <InlineEditField
+                            label={`Wedding date (${currentPrimaryUnion.spouse.firstName})`}
+                            value={draft.marriageDateText}
+                            placeholder="e.g. August 16, 2025"
+                            flagged={!currentPrimaryUnion.union.startDateText}
+                            onChange={(v) =>
+                              setDraft((d) => ({ ...d, marriageDateText: v }))
+                            }
+                          />
+                          <InlineEditField
+                            label="Wedding place"
+                            value={draft.marriagePlace}
+                            placeholder="City, State"
+                            flagged={!currentPrimaryUnion.union.startPlace}
+                            onChange={(v) =>
+                              setDraft((d) => ({ ...d, marriagePlace: v }))
+                            }
+                          />
+                        </>
+                      )}
                       {!currentCard.person.isLiving && (
                         <>
                           <InlineEditField

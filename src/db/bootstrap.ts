@@ -123,15 +123,15 @@ export async function seedArchive() {
       target: unions.id,
       set: {
         status: sql`excluded.status`,
-        startYear: sql`excluded.start_year`,
-        startMonth: sql`excluded.start_month`,
-        startDay: sql`excluded.start_day`,
-        startDateText: sql`excluded.start_date_text`,
-        startPlace: sql`excluded.start_place`,
-        endYear: sql`excluded.end_year`,
-        endDateText: sql`excluded.end_date_text`,
+        startYear: sql`COALESCE(${unions.startYear}, excluded.start_year)`,
+        startMonth: sql`COALESCE(${unions.startMonth}, excluded.start_month)`,
+        startDay: sql`COALESCE(${unions.startDay}, excluded.start_day)`,
+        startDateText: sql`CASE WHEN ${unions.startDateText} IS NOT NULL AND ${unions.startDateText} <> '' THEN ${unions.startDateText} ELSE excluded.start_date_text END`,
+        startPlace: sql`CASE WHEN ${unions.startPlace} IS NOT NULL AND ${unions.startPlace} <> '' THEN ${unions.startPlace} ELSE excluded.start_place END`,
+        endYear: sql`COALESCE(${unions.endYear}, excluded.end_year)`,
+        endDateText: sql`COALESCE(${unions.endDateText}, excluded.end_date_text)`,
         notes: sql`excluded.notes`,
-        confidence: sql`excluded.confidence`,
+        confidence: sql`CASE WHEN ${unions.confidence} = 'verified' THEN 'verified' ELSE excluded.confidence END`,
       },
     });
 
@@ -258,6 +258,7 @@ export function ensureMigratedAndSeeded(): Promise<void> {
             id: people.id,
             avatarUrl: people.avatarUrl,
             birthDateText: people.birthDateText,
+            story: people.story,
           })
           .from(people),
         db
@@ -293,13 +294,19 @@ export function ensureMigratedAndSeeded(): Promise<void> {
           (r.confidence ?? "verified") !== "verified" ||
           dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) === "verified",
       );
+      const dbWillStory =
+        peopleRows.find((p) => p.id === "william-sather")?.story ?? "";
+      const willStoryCurrent = !dbWillStory.includes(
+        "created the sather.family archive",
+      );
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||
         !blobsCurrent ||
         !avatarsCurrent ||
         !birthsCurrent ||
-        !linksCurrent
+        !linksCurrent ||
+        !willStoryCurrent
       ) {
         await seedArchive();
       }

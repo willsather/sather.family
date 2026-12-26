@@ -73,6 +73,9 @@ export function PersonDrawer({
   const [saving, setSaving] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [avatarPickerOpen, setAvatarPickerOpen] = useState(false);
+  const [editingUnionId, setEditingUnionId] = useState<string | null>(null);
+  const [unionDateInput, setUnionDateInput] = useState("");
+  const [unionPlaceInput, setUnionPlaceInput] = useState("");
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   // inline edit fields
@@ -325,6 +328,49 @@ export function PersonDrawer({
       await onRefreshArchive();
     } catch {
       setErrorMsg("Network error confirming relationship");
+    }
+  };
+
+  const startEditingUnion = (
+    unionId: string,
+    currentDate: string | null,
+    currentPlace: string | null,
+  ) => {
+    setEditingUnionId(unionId);
+    setUnionDateInput(currentDate ?? "");
+    setUnionPlaceInput(currentPlace ?? "");
+    setErrorMsg(null);
+  };
+
+  const handleSaveUnion = async (e: React.FormEvent, unionId: string) => {
+    e.preventDefault();
+    setSaving(true);
+    setErrorMsg(null);
+    try {
+      const res = await fetch("/api/relations", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          type: "union",
+          unionId,
+          startDateText: unionDateInput.trim() || null,
+          startPlace: unionPlaceInput.trim() || null,
+          confidence: "verified",
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setErrorMsg(
+          (data as { error?: string }).error ?? "Unable to save marriage",
+        );
+        return;
+      }
+      setEditingUnionId(null);
+      await onRefreshArchive();
+    } catch {
+      setErrorMsg("Network error saving marriage");
+    } finally {
+      setSaving(false);
     }
   };
 
@@ -1065,6 +1111,13 @@ export function PersonDrawer({
                                 : null
                           : null;
 
+                        const unionMatch = ev.id.startsWith("union-")
+                          ? spouses.find((s) => `union-${s.union.id}` === ev.id)
+                          : undefined;
+                        const isEditingThisUnion =
+                          Boolean(unionMatch) &&
+                          editingUnionId === unionMatch?.union.id;
+
                         return (
                           <div key={ev.id} className="relative">
                             {evStatus ? (
@@ -1074,30 +1127,96 @@ export function PersonDrawer({
                             ) : (
                               <span className="-left-[21px] absolute top-1.5 size-2 rounded-full border border-ink/30 bg-white" />
                             )}
-                            <div className="flex items-center gap-2">
+                            <div className="flex items-center justify-between gap-2">
                               <span className="font-medium text-ink text-xs">
                                 {ev.title}
                               </span>
-                            </div>
-                            <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[11px] text-ink-muted tabular-nums">
-                              {ev.dateText && <span>{ev.dateText}</span>}
-                              {ev.place && (
-                                <span className="inline-flex items-center gap-1.5">
-                                  <CountryFlag
-                                    code={inferCountryCode(
-                                      ev.place,
-                                      person.birthCountry,
-                                    )}
-                                    size={10}
-                                  />
-                                  {ev.place}
-                                </span>
+                              {unionMatch && !isEditingThisUnion && (
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    startEditingUnion(
+                                      unionMatch.union.id,
+                                      unionMatch.union.startDateText,
+                                      unionMatch.union.startPlace,
+                                    )
+                                  }
+                                  className="shrink-0 font-medium text-[11px] text-ink-muted underline decoration-ink/25 underline-offset-2 transition-colors hover:text-ink hover:decoration-ink"
+                                >
+                                  {unionMatch.union.startDateText
+                                    ? "Edit"
+                                    : "Add date"}
+                                </button>
                               )}
                             </div>
-                            {ev.description && (
-                              <p className="mt-1 text-pretty text-ink/75 text-xs leading-relaxed">
-                                {ev.description}
-                              </p>
+                            {isEditingThisUnion && unionMatch ? (
+                              <form
+                                onSubmit={(e) =>
+                                  void handleSaveUnion(e, unionMatch.union.id)
+                                }
+                                className="mt-2 space-y-2 rounded-2xl border border-ink/10 bg-parchment-100 p-3"
+                              >
+                                <input
+                                  type="text"
+                                  value={unionDateInput}
+                                  onChange={(e) =>
+                                    setUnionDateInput(e.target.value)
+                                  }
+                                  placeholder="Wedding date (e.g. August 16, 2025)"
+                                  className="w-full rounded-lg border border-ink/12 bg-white px-2.5 py-1.5 text-ink text-xs outline-none focus:border-ink/40"
+                                />
+                                <input
+                                  type="text"
+                                  value={unionPlaceInput}
+                                  onChange={(e) =>
+                                    setUnionPlaceInput(e.target.value)
+                                  }
+                                  placeholder="Wedding place (City, State)"
+                                  className="w-full rounded-lg border border-ink/12 bg-white px-2.5 py-1.5 text-ink text-xs outline-none focus:border-ink/40"
+                                />
+                                <div className="flex items-center justify-end gap-2">
+                                  <button
+                                    type="button"
+                                    onClick={() => setEditingUnionId(null)}
+                                    className="rounded-full px-2.5 py-1 text-ink-muted text-xs hover:text-ink"
+                                  >
+                                    Cancel
+                                  </button>
+                                  <button
+                                    type="submit"
+                                    disabled={saving}
+                                    className="inline-flex items-center gap-1 rounded-full bg-[#4D8059] px-3 py-1 font-medium text-white text-xs hover:bg-[#3f6b49] disabled:opacity-50"
+                                  >
+                                    <Check className="size-3" />
+                                    <span>
+                                      {saving ? "Saving…" : "Save & Verify"}
+                                    </span>
+                                  </button>
+                                </div>
+                              </form>
+                            ) : (
+                              <>
+                                <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[11px] text-ink-muted tabular-nums">
+                                  {ev.dateText && <span>{ev.dateText}</span>}
+                                  {ev.place && (
+                                    <span className="inline-flex items-center gap-1.5">
+                                      <CountryFlag
+                                        code={inferCountryCode(
+                                          ev.place,
+                                          person.birthCountry,
+                                        )}
+                                        size={10}
+                                      />
+                                      {ev.place}
+                                    </span>
+                                  )}
+                                </div>
+                                {ev.description && (
+                                  <p className="mt-1 text-pretty text-ink/75 text-xs leading-relaxed">
+                                    {ev.description}
+                                  </p>
+                                )}
+                              </>
                             )}
                           </div>
                         );

@@ -278,13 +278,19 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
           (r.confidence ?? "verified") !== "verified" ||
           dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) === "verified",
       );
+      const dbWillStory =
+        existing.people.find((p) => p.id === "william-sather")?.story ?? "";
+      const willStoryCurrent = !dbWillStory.includes(
+        "created the sather.family archive",
+      );
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
         blobsCurrent &&
         avatarsCurrent &&
         birthsCurrent &&
-        linksCurrent
+        linksCurrent &&
+        willStoryCurrent
       ) {
         return existing;
       }
