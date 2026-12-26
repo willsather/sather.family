@@ -22,6 +22,7 @@ import {
   computeHeritageBreakdown,
   formatHeritagePercent,
 } from "./heritage";
+import { computePersonVerification } from "./verification";
 
 describe("canonical seed dataset integrity", () => {
   const personIds = new Set(SEED_PEOPLE.map((p) => p.id));
@@ -384,5 +385,51 @@ describe("pedigree heritage breakdown engine", () => {
     expect(formatHeritagePercent(12.5)).toBe("12.5%");
     expect(formatHeritagePercent(6.25)).toBe("6.25%");
     expect(formatHeritagePercent(43.9453125)).toBe("43.9%");
+  });
+});
+
+describe("unified fact-by-fact verification", () => {
+  it("breaks down Goldie Pearl Gill into explicit confirmed, likely, and unknown items", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+    const goldie = index.byId.get("fs-goldie-pearl-gill-kz91-n2m");
+    expect(goldie).toBeDefined();
+    if (!goldie) return;
+
+    const summary = computePersonVerification(archive, index, goldie);
+    expect(summary.overall).toBe("likely");
+    expect(summary.items.find((i) => i.id === "evidence")?.status).toBe(
+      "confirmed",
+    );
+    expect(summary.items.find((i) => i.id === "birth")?.status).toBe("likely");
+    expect(
+      summary.items.some(
+        (i) =>
+          i.category === "marriage" &&
+          i.status === "likely" &&
+          i.reason.toLowerCase().includes("missing"),
+      ),
+    ).toBe(true);
+    expect(summary.needsAttention.length).toBeGreaterThan(0);
+  });
+
+  it("marks thoroughly documented Christian Sather's core facts as confirmed", async () => {
+    const archive = await getFamilyArchive();
+    const index = buildArchiveIndex(archive);
+    const christian = index.byId.get("christian-johannesen-aastad-sather");
+    expect(christian).toBeDefined();
+    if (!christian) return;
+
+    const summary = computePersonVerification(archive, index, christian);
+    expect(summary.overall).toBe("confirmed");
+    expect(summary.items.find((i) => i.id === "birth")?.status).toBe(
+      "confirmed",
+    );
+    expect(summary.items.find((i) => i.id === "death")?.status).toBe(
+      "confirmed",
+    );
+    expect(summary.items.find((i) => i.id === "evidence")?.status).toBe(
+      "confirmed",
+    );
   });
 });

@@ -5,17 +5,22 @@ import { activeTurn } from "eve/events";
 import { type EveMessagePart, useEveAgent } from "eve/react";
 import {
   ArrowRight,
+  BarChart3,
   ChevronRight,
   FileText,
   GitBranch,
   Loader2,
+  PieChart,
   RotateCcw,
+  Search,
   Send,
   Square,
+  User,
 } from "lucide-react";
 import {
   type FormEvent,
   Fragment,
+  type ReactNode,
   useCallback,
   useEffect,
   useMemo,
@@ -27,12 +32,15 @@ import {
   type ArchiveIndex,
   formatDisplayName,
   formatFullName,
+  getInitials,
+  getVerificationTier,
   type VerificationTier,
 } from "@/lib/genealogy";
 import type { HeritageBreakdown } from "@/lib/heritage";
-import type { Artifact, FamilyArchive } from "@/lib/types";
+import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 
 import { HeritageTable } from "./heritage-table";
+import { VerificationDot } from "./verification-ui";
 
 interface ChatViewProps {
   archive: FamilyArchive;
@@ -141,6 +149,7 @@ function loadSavedChat(): SavedChat {
 
 export function ChatView({
   archive,
+  index,
   onSelectPerson,
   onSelectArtifact,
 }: ChatViewProps) {
@@ -154,7 +163,7 @@ export function ChatView({
     [archive.artifacts],
   );
 
-  // Build exact-name lookup for graceful inline auto-linking of bold person names
+  // Build exact-name lookup for inline auto-linking of bold person names
   const personIdByName = useMemo(() => {
     const map = new Map<string, string>();
     const collisions = new Set<string>();
@@ -255,18 +264,11 @@ export function ChatView({
       {/* Scrollable conversation stream */}
       <div className="flex-1 overflow-y-auto overscroll-contain px-4 pt-16 pb-6 sm:px-6 sm:pt-20">
         <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
-          {/* Clean header */}
+          {/* Clean header (no clutter subtitle) */}
           <div className="flex items-end justify-between gap-3 border-ink/8 border-b pb-4">
-            <div>
-              <h1 className="font-serif text-2xl text-ink sm:text-3xl">
-                Ask the Family Archive
-              </h1>
-              <p className="mt-1 text-ink-muted text-xs sm:text-sm">
-                Search {archive.people.length} people,{" "}
-                {archive.artifacts.length} documents, and{" "}
-                {archive.sources.length} primary sources.
-              </p>
-            </div>
+            <h1 className="font-serif text-2xl text-ink sm:text-3xl">
+              Ask the Family Archive
+            </h1>
             {agent.messages.length > 0 && (
               <button
                 type="button"
@@ -323,6 +325,7 @@ export function ChatView({
                   key={message.id}
                   parts={message.parts}
                   isStreaming={isBusy && isLastMessage}
+                  peopleById={index.byId}
                   personIdByName={personIdByName}
                   onSelectPerson={onSelectPerson}
                   onOpenArtifactById={handleOpenArtifactById}
@@ -330,7 +333,6 @@ export function ChatView({
               );
             })}
 
-            {/* Streaming indicator before first assistant message appears */}
             {isBusy &&
               agent.messages[agent.messages.length - 1]?.role === "user" && (
                 <div className="inline-flex items-center gap-2 text-ink-muted text-xs">
@@ -339,7 +341,6 @@ export function ChatView({
                 </div>
               )}
 
-            {/* Error banner */}
             {agent.error && (
               <div
                 role="alert"
@@ -400,15 +401,135 @@ export function ChatView({
 
 type ToolPart = Extract<EveMessagePart, { type: "tool" }>;
 
+function describeToolCall(
+  part: ToolPart,
+  peopleById: Map<string, Person>,
+): { icon: ReactNode; label: string; detail: string | null } {
+  const input =
+    part.input && typeof part.input === "object"
+      ? (part.input as Record<string, unknown>)
+      : {};
+  const output =
+    part.output && typeof part.output === "object"
+      ? (part.output as Record<string, unknown>)
+      : null;
+
+  switch (part.name) {
+    case "getPersonDetails": {
+      const outPerson = output?.person as { name?: string } | undefined;
+      const inId =
+        typeof input.personId === "string"
+          ? input.personId
+          : typeof input.id === "string"
+            ? input.id
+            : null;
+      const resolved = inId ? peopleById.get(inId) : null;
+      const target =
+        outPerson?.name ??
+        (resolved ? formatDisplayName(resolved) : null) ??
+        (typeof input.query === "string" ? input.query : null) ??
+        (typeof input.name === "string" ? input.name : null) ??
+        inId;
+      return {
+        icon: <User className="size-3 shrink-0 text-ink-muted" />,
+        label: target ? `Profile · ${target}` : "Checked profile",
+        detail: null,
+      };
+    }
+    case "searchPeople": {
+      const filters: string[] = [];
+      if (typeof input.query === "string" && input.query)
+        filters.push(`"${input.query}"`);
+      if (typeof input.familySide === "string" && input.familySide)
+        filters.push(input.familySide);
+      if (typeof input.country === "string" && input.country)
+        filters.push(input.country);
+      if (typeof input.place === "string" && input.place)
+        filters.push(input.place);
+      const total =
+        typeof output?.totalMatches === "number"
+          ? `${output.totalMatches} ${output.totalMatches === 1 ? "match" : "matches"}`
+          : null;
+      return {
+        icon: <Search className="size-3 shrink-0 text-ink-muted" />,
+        label:
+          filters.length > 0
+            ? `People search · ${filters.join(", ")}`
+            : "Searched people",
+        detail: total,
+      };
+    }
+    case "searchArtifacts": {
+      const filters: string[] = [];
+      if (typeof input.query === "string" && input.query)
+        filters.push(`"${input.query}"`);
+      if (typeof input.artifactType === "string" && input.artifactType)
+        filters.push(input.artifactType.replace(/_/g, " "));
+      const total =
+        typeof output?.totalMatches === "number"
+          ? `${output.totalMatches} found`
+          : null;
+      return {
+        icon: <FileText className="size-3 shrink-0 text-ink-muted" />,
+        label:
+          filters.length > 0
+            ? `Documents · ${filters.join(", ")}`
+            : "Searched documents",
+        detail: total,
+      };
+    }
+    case "getHeritage": {
+      const bd = output?.breakdown as { subjectLabel?: string } | undefined;
+      const target =
+        bd?.subjectLabel ??
+        (typeof input.person === "string" ? input.person : null) ??
+        (typeof input.personId === "string" ? input.personId : null);
+      return {
+        icon: <PieChart className="size-3 shrink-0 text-ink-muted" />,
+        label: target ? `Heritage · ${target}` : "Calculated heritage",
+        detail: null,
+      };
+    }
+    case "findRelationship": {
+      const from = (output?.from as { name?: string } | undefined)?.name;
+      const target = (output?.target as { name?: string } | undefined)?.name;
+      const primary =
+        typeof output?.primaryLabel === "string" ? output.primaryLabel : null;
+      return {
+        icon: <GitBranch className="size-3 shrink-0 text-ink-muted" />,
+        label:
+          from && target
+            ? `Relationship · ${from} → ${target}`
+            : "Traced relationship",
+        detail: primary,
+      };
+    }
+    case "getArchiveSummary":
+      return {
+        icon: <BarChart3 className="size-3 shrink-0 text-ink-muted" />,
+        label: "Archive summary",
+        detail: null,
+      };
+    default:
+      return {
+        icon: <Search className="size-3 shrink-0 text-ink-muted" />,
+        label: part.label || part.name || "Archive lookup",
+        detail: null,
+      };
+  }
+}
+
 function AssistantTurnView({
   parts,
   isStreaming,
+  peopleById,
   personIdByName,
   onSelectPerson,
   onOpenArtifactById,
 }: {
   parts: readonly EveMessagePart[];
   isStreaming: boolean;
+  peopleById: Map<string, Person>;
   personIdByName: Map<string, string>;
   onSelectPerson: (personId: string) => void;
   onOpenArtifactById: (artifactId: string) => void;
@@ -416,7 +537,6 @@ function AssistantTurnView({
   const [traceOpen, setTraceOpen] = useState(false);
   const [docsOpen, setDocsOpen] = useState(false);
 
-  // Find index of the last tool call so intermediate narration before tool calls stays hidden in trace
   let lastToolIdx = -1;
   for (let i = 0; i < parts.length; i++) {
     const part = parts[i];
@@ -462,7 +582,6 @@ function AssistantTurnView({
     }
   }
 
-  // Final answer text = text parts after the last tool call (or all text parts if no tools ran yet)
   const finalTextParts = parts
     .filter(
       (p, i) =>
@@ -473,23 +592,21 @@ function AssistantTurnView({
 
   const docsList = Array.from(referencedArtifacts.values());
   const failedTools = toolCalls.filter((t) => t.state === "failed");
+  const activeTool = runningTools[runningTools.length - 1];
+  const activeToolDesc = activeTool
+    ? describeToolCall(activeTool, peopleById)
+    : null;
 
   return (
     <div className="space-y-4">
-      {/* Compact hidden-by-default tool activity row */}
+      {/* Compact descriptive tool activity row with dedicated icons */}
       {(toolCalls.length > 0 || isStreaming) && (
         <div>
-          {runningTools.length > 0 || (isStreaming && !finalText) ? (
+          {activeToolDesc || (isStreaming && !finalText) ? (
             <div className="inline-flex items-center gap-2 text-ink-muted text-xs">
               <Loader2 className="size-3 animate-spin" />
-              <span>
-                {runningTools[runningTools.length - 1]?.label ||
-                  formatToolName(
-                    runningTools[runningTools.length - 1]?.name ?? "",
-                  ) ||
-                  "Searching archive"}
-                …
-              </span>
+              {activeToolDesc?.icon}
+              <span>{activeToolDesc?.label ?? "Searching archive"}…</span>
             </div>
           ) : (
             toolCalls.length > 0 && (
@@ -497,7 +614,7 @@ function AssistantTurnView({
                 <button
                   type="button"
                   onClick={() => setTraceOpen((v) => !v)}
-                  className="inline-flex items-center gap-1 text-ink-subtle text-xs transition-colors hover:text-ink"
+                  className="inline-flex items-center gap-1.5 text-ink-subtle text-xs transition-colors hover:text-ink"
                 >
                   <ChevronRight
                     className={`size-3 transition-transform ${traceOpen ? "rotate-90" : ""}`}
@@ -508,17 +625,24 @@ function AssistantTurnView({
                   </span>
                 </button>
                 {traceOpen && (
-                  <ul className="mt-1.5 space-y-1 border-ink/10 border-l pl-3 text-[11px] text-ink-muted">
-                    {toolCalls.map((t) => (
-                      <li key={t.callId} className="flex items-center gap-2">
-                        <span className="font-mono text-ink/75">
-                          {formatToolName(t.name)}
-                        </span>
-                        <span className="text-ink-subtle">
-                          {t.state === "completed" ? "done" : t.state}
-                        </span>
-                      </li>
-                    ))}
+                  <ul className="mt-2 space-y-1.5 border-ink/10 border-l pl-3 text-xs">
+                    {toolCalls.map((t) => {
+                      const desc = describeToolCall(t, peopleById);
+                      return (
+                        <li
+                          key={t.callId}
+                          className="flex items-center gap-2 text-ink/80"
+                        >
+                          {desc.icon}
+                          <span className="truncate">{desc.label}</span>
+                          {desc.detail && (
+                            <span className="shrink-0 font-mono text-[10px] text-ink-subtle">
+                              {desc.detail}
+                            </span>
+                          )}
+                        </li>
+                      );
+                    })}
                   </ul>
                 )}
               </div>
@@ -528,15 +652,17 @@ function AssistantTurnView({
       )}
 
       {/* Failed tools warning */}
-      {failedTools.map((t) => (
-        <div
-          key={t.callId}
-          className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-rose-800 text-xs"
-        >
-          Unable to run {formatToolName(t.name)}:{" "}
-          {t.error?.message ?? "archive error"}
-        </div>
-      ))}
+      {failedTools.map((t) => {
+        const desc = describeToolCall(t, peopleById);
+        return (
+          <div
+            key={t.callId}
+            className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-rose-800 text-xs"
+          >
+            Unable to run {desc.label}: {t.error?.message ?? "archive error"}
+          </div>
+        );
+      })}
 
       {/* Full-width bespoke expandable Heritage Table */}
       {heritageResults.map((h) => (
@@ -565,6 +691,7 @@ function AssistantTurnView({
         <KinshipAccordion
           key={`kinship-${k.from.id}-${k.target.id}`}
           data={k}
+          peopleById={peopleById}
           onSelectPerson={onSelectPerson}
         />
       ))}
@@ -602,17 +729,18 @@ function AssistantTurnView({
         </div>
       ))}
 
-      {/* Main clean prose response with clickable inline person & document links */}
+      {/* Rich formatted answer with inline clickable Person Pills & Document Pills */}
       {finalText && (
         <ArchivalMarkdown
           text={finalText}
+          peopleById={peopleById}
           personIdByName={personIdByName}
           onSelectPerson={onSelectPerson}
           onOpenArtifactById={onOpenArtifactById}
         />
       )}
 
-      {/* Full-width expandable documents accordion (only when searchArtifacts returned docs) */}
+      {/* Full-width expandable documents accordion */}
       {docsList.length > 0 && finalText && (
         <div className="w-full border-ink/8 border-t pt-2.5">
           <button
@@ -666,11 +794,71 @@ function AssistantTurnView({
   );
 }
 
+function InlinePersonPill({
+  personId,
+  label,
+  person,
+  onSelectPerson,
+}: {
+  personId: string;
+  label: string;
+  person?: Person;
+  onSelectPerson: (personId: string) => void;
+}) {
+  const tier = person ? getVerificationTier(person) : null;
+  return (
+    <button
+      type="button"
+      onClick={() => onSelectPerson(personId)}
+      className="mx-0.5 inline-flex items-center gap-1.5 rounded-full border border-ink/12 bg-white py-0.5 pr-2.5 pl-1 align-baseline font-medium text-[13px] text-ink leading-snug shadow-[0_1px_2px_rgba(27,26,24,0.04)] transition-colors hover:border-ink/35 hover:bg-parchment-50"
+    >
+      <span className="flex size-4 shrink-0 items-center justify-center overflow-hidden rounded-full bg-parchment-200 font-serif text-[8px] text-ink-muted italic">
+        {person?.avatarUrl ? (
+          <img
+            src={person.avatarUrl}
+            alt={label}
+            className="size-full object-cover"
+          />
+        ) : person ? (
+          getInitials(person)
+        ) : (
+          label.slice(0, 1)
+        )}
+      </span>
+      <span className="font-serif text-[13.5px]">{label}</span>
+      {tier && <VerificationDot status={tier} size="xs" />}
+    </button>
+  );
+}
+
+function InlineArtifactPill({
+  artifactId,
+  label,
+  onOpenArtifactById,
+}: {
+  artifactId: string;
+  label: string;
+  onOpenArtifactById: (artifactId: string) => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={() => onOpenArtifactById(artifactId)}
+      className="mx-0.5 inline-flex items-center gap-1 rounded-full border border-ink/12 bg-parchment-50 px-2 py-0.5 align-baseline font-medium text-[12px] text-ink leading-snug transition-colors hover:border-ink/35 hover:bg-white"
+    >
+      <FileText className="size-3 shrink-0 text-ink-muted" />
+      <span>{label}</span>
+    </button>
+  );
+}
+
 function KinshipAccordion({
   data,
+  peopleById,
   onSelectPerson,
 }: {
   data: KinshipOutput;
+  peopleById: Map<string, Person>;
   onSelectPerson: (personId: string) => void;
 }) {
   const [showAllPaths, setShowAllPaths] = useState(false);
@@ -710,7 +898,7 @@ function KinshipAccordion({
         {visiblePaths.map((p, idx) => (
           <div
             key={`${p.label}-${idx}`}
-            className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs"
+            className="flex flex-wrap items-center gap-x-1 gap-y-1.5 text-xs"
           >
             {data.paths.length > 1 && (
               <span className="mr-1 font-mono text-[10px] text-ink-subtle">
@@ -719,13 +907,12 @@ function KinshipAccordion({
             )}
             {p.nodes.map((node, nodeIdx) => (
               <Fragment key={`${idx}-${node.id}-${nodeIdx}`}>
-                <button
-                  type="button"
-                  onClick={() => onSelectPerson(node.id)}
-                  className="font-serif text-[13px] text-ink underline decoration-ink/25 underline-offset-2 transition-colors hover:decoration-ink"
-                >
-                  {node.name}
-                </button>
+                <InlinePersonPill
+                  personId={node.id}
+                  label={node.name}
+                  person={peopleById.get(node.id)}
+                  onSelectPerson={onSelectPerson}
+                />
                 {nodeIdx < p.nodes.length - 1 && (
                   <span className="text-ink-subtle">→</span>
                 )}
@@ -738,57 +925,155 @@ function KinshipAccordion({
   );
 }
 
-function formatToolName(name: string): string {
-  switch (name) {
-    case "searchPeople":
-      return "Searching people";
-    case "getPersonDetails":
-      return "Checking profile";
-    case "findRelationship":
-      return "Tracing relationship";
-    case "getHeritage":
-      return "Calculating heritage";
-    case "searchArtifacts":
-      return "Searching documents";
-    case "getArchiveSummary":
-      return "Checking archive summary";
-    default:
-      return name || "Searching archive";
+type ParsedBlock =
+  | { kind: "heading"; level: number; text: string }
+  | { kind: "ul"; items: string[] }
+  | { kind: "ol"; items: string[] }
+  | { kind: "p"; text: string };
+
+function parseMarkdownBlocks(raw: string): ParsedBlock[] {
+  const lines = raw.replace(/\r\n/g, "\n").split("\n");
+  const blocks: ParsedBlock[] = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i]?.trim() ?? "";
+    if (!line) {
+      i += 1;
+      continue;
+    }
+
+    // Heading (#, ##, ###)
+    const headingMatch = line.match(/^(#{1,4})\s+(.+)$/);
+    if (headingMatch) {
+      blocks.push({
+        kind: "heading",
+        level: headingMatch[1].length,
+        text: headingMatch[2].trim(),
+      });
+      i += 1;
+      continue;
+    }
+
+    // Horizontal rule
+    if (/^[-*_]{3,}$/.test(line)) {
+      i += 1;
+      continue;
+    }
+
+    // Unordered list
+    if (/^[-*•]\s+/.test(line)) {
+      const items: string[] = [];
+      while (i < lines.length) {
+        const curr = lines[i]?.trim() ?? "";
+        if (/^[-*•]\s+/.test(curr)) {
+          items.push(curr.replace(/^[-*•]\s+/, ""));
+          i += 1;
+        } else if (
+          curr &&
+          !/^(#{1,4}\s|\d+[.)]\s)/.test(curr) &&
+          items.length > 0
+        ) {
+          items[items.length - 1] = `${items[items.length - 1]} ${curr}`;
+          i += 1;
+        } else {
+          break;
+        }
+      }
+      blocks.push({ kind: "ul", items });
+      continue;
+    }
+
+    // Ordered list (1. ..., 2. ...)
+    if (/^\d+[.)]\s+/.test(line)) {
+      const items: string[] = [];
+      while (i < lines.length) {
+        const curr = lines[i]?.trim() ?? "";
+        if (/^\d+[.)]\s+/.test(curr)) {
+          items.push(curr.replace(/^\d+[.)]\s+/, ""));
+          i += 1;
+        } else if (
+          curr &&
+          !/^(#{1,4}\s|[-*•]\s)/.test(curr) &&
+          items.length > 0
+        ) {
+          items[items.length - 1] = `${items[items.length - 1]} ${curr}`;
+          i += 1;
+        } else {
+          break;
+        }
+      }
+      blocks.push({ kind: "ol", items });
+      continue;
+    }
+
+    // Paragraph
+    const para: string[] = [];
+    while (i < lines.length) {
+      const curr = lines[i]?.trim() ?? "";
+      if (!curr || /^(#{1,4}\s|[-*•]\s|\d+[.)]\s|[-*_]{3,}$)/.test(curr)) {
+        break;
+      }
+      para.push(curr);
+      i += 1;
+    }
+    if (para.length > 0) {
+      blocks.push({ kind: "p", text: para.join(" ") });
+    }
   }
+
+  return blocks;
 }
 
 function ArchivalMarkdown({
   text,
+  peopleById,
   personIdByName,
   onSelectPerson,
   onOpenArtifactById,
 }: {
   text: string;
+  peopleById: Map<string, Person>;
   personIdByName: Map<string, string>;
   onSelectPerson: (personId: string) => void;
   onOpenArtifactById: (artifactId: string) => void;
 }) {
-  const blocks = text.trim().split(/\n{2,}/);
-  return (
-    <div className="space-y-3 text-ink/90 text-sm leading-relaxed">
-      {blocks.map((block, bIdx) => {
-        const lines = block
-          .split("\n")
-          .map((l) => l.trimEnd())
-          .filter((l) => l.trim().length > 0);
-        const isBulletList =
-          lines.length > 0 && lines.every((l) => /^[-*•]\s+/.test(l.trim()));
+  const blocks = parseMarkdownBlocks(text);
 
-        if (isBulletList) {
+  return (
+    <div className="space-y-3.5 text-ink/90 text-sm leading-relaxed">
+      {blocks.map((block, bIdx) => {
+        if (block.kind === "heading") {
+          return (
+            <h3
+              key={`h-${bIdx}-${block.text.slice(0, 16)}`}
+              className="pt-2 font-serif text-base text-ink tracking-tight sm:text-lg"
+            >
+              <InlineMarkdown
+                text={block.text}
+                peopleById={peopleById}
+                personIdByName={personIdByName}
+                onSelectPerson={onSelectPerson}
+                onOpenArtifactById={onOpenArtifactById}
+              />
+            </h3>
+          );
+        }
+
+        if (block.kind === "ul") {
           return (
             <ul
-              key={`ul-${bIdx}-${lines[0]?.slice(0, 16) ?? ""}`}
-              className="list-disc space-y-2 pl-5"
+              key={`ul-${bIdx}-${block.items[0]?.slice(0, 16) ?? ""}`}
+              className="space-y-2.5 pl-4"
             >
-              {lines.map((line, lIdx) => (
-                <li key={`li-${lIdx}-${line.slice(0, 16)}`}>
+              {block.items.map((item, lIdx) => (
+                <li
+                  key={`li-${lIdx}-${item.slice(0, 16)}`}
+                  className="list-disc marker:text-ink-subtle"
+                >
                   <InlineMarkdown
-                    text={line.trim().replace(/^[-*•]\s+/, "")}
+                    text={item}
+                    peopleById={peopleById}
                     personIdByName={personIdByName}
                     onSelectPerson={onSelectPerson}
                     onOpenArtifactById={onOpenArtifactById}
@@ -799,10 +1084,35 @@ function ArchivalMarkdown({
           );
         }
 
+        if (block.kind === "ol") {
+          return (
+            <ol
+              key={`ol-${bIdx}-${block.items[0]?.slice(0, 16) ?? ""}`}
+              className="space-y-3 border-ink/8 border-l pl-4"
+            >
+              {block.items.map((item, lIdx) => (
+                <li
+                  key={`oli-${lIdx}-${item.slice(0, 16)}`}
+                  className="leading-relaxed"
+                >
+                  <InlineMarkdown
+                    text={item}
+                    peopleById={peopleById}
+                    personIdByName={personIdByName}
+                    onSelectPerson={onSelectPerson}
+                    onOpenArtifactById={onOpenArtifactById}
+                  />
+                </li>
+              ))}
+            </ol>
+          );
+        }
+
         return (
-          <p key={`p-${bIdx}-${block.slice(0, 16)}`}>
+          <p key={`p-${bIdx}-${block.text.slice(0, 16)}`}>
             <InlineMarkdown
-              text={lines.join(" ")}
+              text={block.text}
+              peopleById={peopleById}
               personIdByName={personIdByName}
               onSelectPerson={onSelectPerson}
               onOpenArtifactById={onOpenArtifactById}
@@ -816,17 +1126,20 @@ function ArchivalMarkdown({
 
 function InlineMarkdown({
   text,
+  peopleById,
   personIdByName,
   onSelectPerson,
   onOpenArtifactById,
 }: {
   text: string;
+  peopleById: Map<string, Person>;
   personIdByName: Map<string, string>;
   onSelectPerson: (personId: string) => void;
   onOpenArtifactById: (artifactId: string) => void;
 }) {
-  // Matches [label](url), **bold**, *italic*, or `code`
-  const tokenRe = /(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+  // Match bold-wrapped links (**[Label](href)**) BEFORE plain links or bold!
+  const tokenRe =
+    /(\*\*\[[^\]]+\]\([^)]+\)\*\*|\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
   const parts = text.split(tokenRe);
 
   return (
@@ -834,36 +1147,42 @@ function InlineMarkdown({
       {parts.map((part, idx) => {
         if (!part) return null;
 
-        // Markdown link: [Label](#person/id) or [Label](#artifact/id) or external URL
-        const linkMatch = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        // Strip outer ** if the link itself was bolded: **[Label](href)**
+        const unwrapped =
+          part.startsWith("**[") && part.endsWith(")**")
+            ? part.slice(2, -2)
+            : part;
+
+        const linkMatch = unwrapped.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
         if (linkMatch) {
-          const [, label, href] = linkMatch;
+          const rawLabel = linkMatch[1].replace(/^\*\*|\*\*$/g, "");
+          const href = linkMatch[2].trim();
+
           if (href.startsWith("#person/") || href.startsWith("person:")) {
             const personId = href.replace(/^(#person\/|person:)/, "");
             return (
-              <button
+              <InlinePersonPill
                 key={`pl-${idx}-${personId}`}
-                type="button"
-                onClick={() => onSelectPerson(personId)}
-                className="inline font-medium text-ink underline decoration-ink/35 underline-offset-2 transition-colors hover:decoration-ink"
-              >
-                {label}
-              </button>
+                personId={personId}
+                label={rawLabel}
+                person={peopleById.get(personId)}
+                onSelectPerson={onSelectPerson}
+              />
             );
           }
+
           if (href.startsWith("#artifact/") || href.startsWith("artifact:")) {
             const artifactId = href.replace(/^(#artifact\/|artifact:)/, "");
             return (
-              <button
+              <InlineArtifactPill
                 key={`al-${idx}-${artifactId}`}
-                type="button"
-                onClick={() => onOpenArtifactById(artifactId)}
-                className="inline font-medium text-ink underline decoration-ink/35 decoration-dotted underline-offset-2 transition-colors hover:decoration-ink"
-              >
-                {label}
-              </button>
+                artifactId={artifactId}
+                label={rawLabel}
+                onOpenArtifactById={onOpenArtifactById}
+              />
             );
           }
+
           return (
             <a
               key={`ext-${idx}-${href}`}
@@ -872,25 +1191,24 @@ function InlineMarkdown({
               rel="noreferrer"
               className="underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
             >
-              {label}
+              {rawLabel}
             </a>
           );
         }
 
-        // Bold text — if it matches an exact unique person name in the archive, make it a clickable inline link!
+        // Bold text — if it matches an exact unique person name in the archive, render as an inline Person Pill!
         if (part.startsWith("**") && part.endsWith("**")) {
           const inner = part.slice(2, -2);
           const matchedId = personIdByName.get(inner.trim().toLowerCase());
           if (matchedId) {
             return (
-              <button
+              <InlinePersonPill
                 key={`bp-${idx}-${matchedId}`}
-                type="button"
-                onClick={() => onSelectPerson(matchedId)}
-                className="inline font-semibold text-ink underline decoration-ink/35 underline-offset-2 transition-colors hover:decoration-ink"
-              >
-                {inner}
-              </button>
+                personId={matchedId}
+                label={inner}
+                person={peopleById.get(matchedId)}
+                onSelectPerson={onSelectPerson}
+              />
             );
           }
           return (

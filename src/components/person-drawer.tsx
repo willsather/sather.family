@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  AlertCircle,
   BookOpen,
   Camera,
   Check,
@@ -23,14 +22,21 @@ import {
   formatFullName,
   formatLifespan,
   getInitials,
+  getVerificationTier,
 } from "@/lib/genealogy";
 import {
   computeHeritageBreakdown,
   formatHeritagePercent,
 } from "@/lib/heritage";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
+import { computePersonVerification, type FactStatus } from "@/lib/verification";
 
 import { CountryFlag } from "./country-flag";
+import {
+  VerificationBadge,
+  VerificationBreakdown,
+  VerificationDot,
+} from "./verification-ui";
 
 interface PersonDrawerProps {
   archive: FamilyArchive;
@@ -197,6 +203,10 @@ export function PersonDrawer({
     if (!person || parents.length === 0) return null;
     return computeHeritageBreakdown(index, person.id);
   }, [index, person, parents.length]);
+  const verification = useMemo(() => {
+    if (!person) return null;
+    return computePersonVerification(archive, index, person);
+  }, [archive, index, person]);
   const siblings = useMemo(() => {
     if (!person) return [];
     const seen = new Map<string, Person>();
@@ -350,13 +360,12 @@ export function PersonDrawer({
         {/* mobile drag indicator */}
         <div className="mx-auto mt-2.5 h-1 w-10 shrink-0 rounded-full bg-ink/15 sm:hidden" />
 
-        {/* top right close button */}
+        {/* top header: unified verification badge + close button */}
         <div className="flex shrink-0 items-center justify-end gap-2 px-5 pt-3 sm:pt-4">
-          {person.confidence !== "verified" && (
-            <span className="mr-auto inline-flex items-center gap-1 rounded-full border border-amber-200/80 bg-amber-50 px-2.5 py-1 font-medium text-[11px] text-amber-800">
-              <AlertCircle className="size-3" />
-              Probable — confirm with family
-            </span>
+          {verification && (
+            <div className="mr-auto">
+              <VerificationBadge status={verification.overall} />
+            </div>
           )}
           <button
             type="button"
@@ -664,6 +673,15 @@ export function PersonDrawer({
                     </div>
                   )}
 
+                  {/* unified fact-by-fact verification breakdown */}
+                  {verification && (
+                    <VerificationBreakdown
+                      key={person.id}
+                      summary={verification}
+                      onSelectPerson={onSelectPerson}
+                    />
+                  )}
+
                   {/* clean borderless heritage strip for anyone with parents in the tree */}
                   {heritage && heritage.entries.length > 0 && (
                     <div className="border-ink/8 border-b pb-4">
@@ -879,28 +897,53 @@ export function PersonDrawer({
                     )}
 
                     <div className="space-y-3 border-ink/10 border-l pl-4">
-                      {personEvents.map((ev) => (
-                        <div key={ev.id} className="relative">
-                          <span className="-left-[21px] absolute top-1.5 size-2 rounded-full border border-ink/30 bg-white" />
-                          <div className="font-medium text-ink text-xs">
-                            {ev.title}
-                          </div>
-                          <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[11px] text-ink-muted tabular-nums">
-                            {ev.dateText && <span>{ev.dateText}</span>}
-                            {ev.place && (
-                              <span className="inline-flex items-center gap-0.5">
-                                <MapPin className="size-3" />
-                                {ev.place}
+                      {personEvents.map((ev) => {
+                        const evStatus: FactStatus | null = verification
+                          ? ev.id === "synthetic-birth"
+                            ? (verification.items.find((i) => i.id === "birth")
+                                ?.status ?? null)
+                            : ev.id === "synthetic-death"
+                              ? (verification.items.find(
+                                  (i) => i.id === "death",
+                                )?.status ?? null)
+                              : ev.id.startsWith("union-")
+                                ? (verification.items.find(
+                                    (i) => i.id === ev.id,
+                                  )?.status ?? null)
+                                : null
+                          : null;
+
+                        return (
+                          <div key={ev.id} className="relative">
+                            {evStatus ? (
+                              <span className="-left-[21px] absolute top-1.5 flex items-center justify-center bg-white">
+                                <VerificationDot status={evStatus} size="xs" />
                               </span>
+                            ) : (
+                              <span className="-left-[21px] absolute top-1.5 size-2 rounded-full border border-ink/30 bg-white" />
+                            )}
+                            <div className="flex items-center gap-2">
+                              <span className="font-medium text-ink text-xs">
+                                {ev.title}
+                              </span>
+                            </div>
+                            <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[11px] text-ink-muted tabular-nums">
+                              {ev.dateText && <span>{ev.dateText}</span>}
+                              {ev.place && (
+                                <span className="inline-flex items-center gap-0.5">
+                                  <MapPin className="size-3" />
+                                  {ev.place}
+                                </span>
+                              )}
+                            </div>
+                            {ev.description && (
+                              <p className="mt-1 text-pretty text-ink/75 text-xs leading-relaxed">
+                                {ev.description}
+                              </p>
                             )}
                           </div>
-                          {ev.description && (
-                            <p className="mt-1 text-pretty text-ink/75 text-xs leading-relaxed">
-                              {ev.description}
-                            </p>
-                          )}
-                        </div>
-                      ))}
+                        );
+                      })}
                     </div>
                   </div>
                 </div>
@@ -914,6 +957,12 @@ export function PersonDrawer({
                     people={parents}
                     emptyText="No parents recorded yet."
                     onSelect={onSelectPerson}
+                    statusFor={(p) =>
+                      getVerificationTier(
+                        p,
+                        index.parentChildConfidence.get(`${p.id}:${person.id}`),
+                      )
+                    }
                   />
                   {spouses.length > 0 && (
                     <div>
@@ -921,31 +970,45 @@ export function PersonDrawer({
                         Spouses &amp; Unions
                       </h4>
                       <div className="space-y-2">
-                        {spouses.map(({ union, spouse }) => (
-                          <button
-                            key={union.id}
-                            type="button"
-                            onClick={() => onSelectPerson(spouse.id)}
-                            className="flex w-full items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-3 text-left transition-colors hover:bg-parchment-200"
-                          >
-                            <div>
-                              <div className="font-serif text-base text-ink">
-                                {formatDisplayName(spouse)}
+                        {spouses.map(({ union, spouse }) => {
+                          const unionFact = verification?.items.find(
+                            (i) => i.id === `union-${union.id}`,
+                          );
+                          return (
+                            <button
+                              key={union.id}
+                              type="button"
+                              onClick={() => onSelectPerson(spouse.id)}
+                              className="flex w-full items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-3 text-left transition-colors hover:bg-parchment-200"
+                            >
+                              <div className="min-w-0">
+                                <div className="flex items-center gap-2 font-serif text-base text-ink">
+                                  <span className="truncate">
+                                    {formatDisplayName(spouse)}
+                                  </span>
+                                  {unionFact && (
+                                    <VerificationDot
+                                      status={unionFact.status}
+                                      size="xs"
+                                      title={unionFact.reason}
+                                    />
+                                  )}
+                                </div>
+                                <div className="text-ink-muted text-xs tabular-nums">
+                                  {union.status === "divorced"
+                                    ? `Married ${union.startDateText ?? ""} · Divorced ${union.endDateText ?? ""}`
+                                    : union.startDateText
+                                      ? `Married ${union.startDateText}`
+                                      : "Married (date missing)"}
+                                  {union.startPlace
+                                    ? ` · ${union.startPlace}`
+                                    : ""}
+                                </div>
                               </div>
-                              <div className="text-ink-muted text-xs tabular-nums">
-                                {union.status === "divorced"
-                                  ? `Married ${union.startDateText ?? ""} · Divorced ${union.endDateText ?? ""}`
-                                  : union.startDateText
-                                    ? `Married ${union.startDateText}`
-                                    : "Married"}
-                                {union.startPlace
-                                  ? ` · ${union.startPlace}`
-                                  : ""}
-                              </div>
-                            </div>
-                            <ChevronRight className="size-4 text-ink-muted" />
-                          </button>
-                        ))}
+                              <ChevronRight className="size-4 shrink-0 text-ink-muted" />
+                            </button>
+                          );
+                        })}
                       </div>
                     </div>
                   )}
@@ -954,12 +1017,19 @@ export function PersonDrawer({
                     people={siblings}
                     emptyText="No siblings recorded."
                     onSelect={onSelectPerson}
+                    statusFor={(p) => getVerificationTier(p)}
                   />
                   <FamilySection
                     title="Children"
                     people={children}
                     emptyText="No children recorded."
                     onSelect={onSelectPerson}
+                    statusFor={(p) =>
+                      getVerificationTier(
+                        p,
+                        index.parentChildConfidence.get(`${person.id}:${p.id}`),
+                      )
+                    }
                   />
                 </div>
               )}
@@ -1014,13 +1084,13 @@ export function PersonDrawer({
               {/* NOTES TAB */}
               {tab === "notes" && (
                 <div className="mt-5 space-y-4">
-                  <div className="rounded-2xl border border-ink/8 bg-parchment-100 p-4">
+                  <div className="flex items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-4">
                     <div className="font-medium text-ink-muted text-xs">
                       Verification status
                     </div>
-                    <div className="mt-1 font-medium text-ink text-sm capitalize">
-                      {person.confidence.replace("_", " ")}
-                    </div>
+                    {verification && (
+                      <VerificationBadge status={verification.overall} />
+                    )}
                   </div>
                   {person.notes ? (
                     <div className="text-pretty rounded-2xl border border-ink/8 bg-parchment-100 p-4 text-ink/90 text-sm leading-relaxed">
@@ -1047,11 +1117,13 @@ function FamilySection({
   people,
   emptyText,
   onSelect,
+  statusFor,
 }: {
   title: string;
   people: Person[];
   emptyText: string;
   onSelect: (id: string) => void;
+  statusFor?: (person: Person) => FactStatus;
 }) {
   return (
     <div>
@@ -1062,37 +1134,43 @@ function FamilySection({
         <p className="text-ink-subtle text-xs">{emptyText}</p>
       ) : (
         <div className="space-y-1.5">
-          {people.map((p) => (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => onSelect(p.id)}
-              className="flex w-full items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-2.5 text-left transition-colors hover:bg-parchment-200"
-            >
-              <div className="flex min-w-0 items-center gap-2.5">
-                <div className="flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white font-serif text-ink-muted text-xs italic">
-                  {p.avatarUrl ? (
-                    <img
-                      src={p.avatarUrl}
-                      alt={formatDisplayName(p)}
-                      className="size-full object-cover"
-                    />
-                  ) : (
-                    getInitials(p)
-                  )}
-                </div>
-                <div className="min-w-0">
-                  <div className="truncate font-serif text-ink text-sm">
-                    {formatDisplayName(p)}
+          {people.map((p) => {
+            const st = statusFor ? statusFor(p) : null;
+            return (
+              <button
+                key={p.id}
+                type="button"
+                onClick={() => onSelect(p.id)}
+                className="flex w-full items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-2.5 text-left transition-colors hover:bg-parchment-200"
+              >
+                <div className="flex min-w-0 items-center gap-2.5">
+                  <div className="flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white font-serif text-ink-muted text-xs italic">
+                    {p.avatarUrl ? (
+                      <img
+                        src={p.avatarUrl}
+                        alt={formatDisplayName(p)}
+                        className="size-full object-cover"
+                      />
+                    ) : (
+                      getInitials(p)
+                    )}
                   </div>
-                  <div className="text-[11px] text-ink-muted tabular-nums">
-                    {formatLifespan(p)}
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="truncate font-serif text-ink text-sm">
+                        {formatDisplayName(p)}
+                      </span>
+                      {st && <VerificationDot status={st} size="xs" />}
+                    </div>
+                    <div className="text-[11px] text-ink-muted tabular-nums">
+                      {formatLifespan(p)}
+                    </div>
                   </div>
                 </div>
-              </div>
-              <ChevronRight className="size-4 shrink-0 text-ink-muted" />
-            </button>
-          ))}
+                <ChevronRight className="size-4 shrink-0 text-ink-muted" />
+              </button>
+            );
+          })}
         </div>
       )}
     </div>

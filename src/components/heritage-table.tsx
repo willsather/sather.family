@@ -5,11 +5,13 @@ import { Fragment, useState } from "react";
 
 import {
   formatHeritagePercent,
+  type HeritageAncestor,
   type HeritageBreakdown,
   type HeritageCountryEntry,
 } from "@/lib/heritage";
 
 import { CountryFlag } from "./country-flag";
+import { VerificationDot } from "./verification-ui";
 
 interface HeritageTableProps {
   breakdown: HeritageBreakdown;
@@ -126,7 +128,7 @@ export function HeritageTable({
 
                   {isOpen && (
                     <tr className="bg-parchment-50/75">
-                      <td colSpan={3} className="px-3 py-3 sm:px-4">
+                      <td colSpan={3} className="px-3 py-3 sm:px-5 sm:py-3.5">
                         <ExpandedCountryDetails
                           entry={entry}
                           onSelectPerson={onSelectPerson}
@@ -151,67 +153,142 @@ function ExpandedCountryDetails({
   entry: HeritageCountryEntry;
   onSelectPerson: (personId: string) => void;
 }) {
-  return (
-    <div className="space-y-2.5 pl-6 text-xs">
-      {entry.regions.length > 0 && (
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-ink-muted">
-          <span className="font-medium text-[11px] text-ink-subtle uppercase tracking-wider">
-            Regions
-          </span>
-          {entry.regions.map((reg) => (
-            <span key={reg.region} className="tabular-nums">
-              <span className="text-ink/85">{reg.region}</span>{" "}
-              <span className="text-ink-subtle">
-                ({formatHeritagePercent(reg.percentage)})
-              </span>
-            </span>
-          ))}
-        </div>
-      )}
+  const [showAllRegions, setShowAllRegions] = useState(false);
 
-      {entry.ancestors.length > 0 && (
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1.5">
-          <span className="font-medium text-[11px] text-ink-subtle uppercase tracking-wider">
-            Ancestors
-          </span>
+  const ancestorById = new Map<string, HeritageAncestor>(
+    entry.ancestors.map((a) => [a.id, a]),
+  );
+
+  // Open parent slots (UNKNOWN bucket)
+  if (entry.missingSlots && entry.missingSlots.length > 0) {
+    return (
+      <div className="divide-y divide-ink/8 pl-2 sm:pl-6">
+        {entry.missingSlots.map((slot) => (
+          <div
+            key={`${slot.childId}-${slot.role}-${slot.generation}`}
+            className="flex items-center justify-between gap-3 py-2 text-xs"
+          >
+            <button
+              type="button"
+              onClick={() => onSelectPerson(slot.childId)}
+              className="inline-flex items-center gap-2 text-left text-ink transition-colors hover:underline"
+            >
+              <VerificationDot status="unknown" size="xs" />
+              <span>
+                {slot.role} of{" "}
+                <span className="font-serif text-[13px]">{slot.childName}</span>
+              </span>
+              <span className="text-[11px] text-ink-subtle">
+                Gen {slot.generation}
+              </span>
+            </button>
+            <span className="font-mono text-[11px] text-ink-muted tabular-nums">
+              {formatHeritagePercent(slot.percentage)}
+            </span>
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  // Group ancestors cleanly under their historical region
+  const visibleRegions = showAllRegions
+    ? entry.regions
+    : entry.regions.slice(0, 6);
+  const hiddenRegionCount = entry.regions.length - visibleRegions.length;
+
+  return (
+    <div className="pl-1 sm:pl-6">
+      {visibleRegions.length > 0 ? (
+        <div className="divide-y divide-ink/8">
+          {visibleRegions.map((reg) => {
+            const regAncestors = reg.ancestorIds
+              .map((id) => ancestorById.get(id))
+              .filter((a): a is HeritageAncestor => Boolean(a))
+              .sort((a, b) => b.percentage - a.percentage);
+
+            const cleanRegion = reg.region.replace(
+              /, (Norway|Netherlands|Italy|Germany|England|Slovenia)$/,
+              "",
+            );
+
+            return (
+              <div
+                key={reg.region}
+                className="grid grid-cols-1 gap-1.5 py-2.5 sm:grid-cols-[170px_1fr] sm:items-baseline sm:gap-4"
+              >
+                <div className="flex items-baseline justify-between gap-2 sm:justify-start">
+                  <span className="font-medium text-ink text-xs">
+                    {cleanRegion}
+                  </span>
+                  <span className="font-mono text-[11px] text-ink-muted tabular-nums">
+                    {formatHeritagePercent(reg.percentage)}
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {regAncestors.map((anc) => (
+                    <button
+                      key={anc.id}
+                      type="button"
+                      onClick={() => onSelectPerson(anc.id)}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-0.5 text-ink text-xs transition-colors hover:border-ink/30 hover:bg-parchment-50"
+                    >
+                      <VerificationDot
+                        status={anc.verificationTier}
+                        size="xs"
+                      />
+                      <span className="font-serif text-[12.5px]">
+                        {anc.name}
+                      </span>
+                      <span className="font-mono text-[10px] text-ink-subtle tabular-nums">
+                        {formatHeritagePercent(anc.percentage)}
+                        {anc.occurrences > 1 ? ` ×${anc.occurrences}` : ""}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        <div className="flex flex-wrap gap-1.5 py-1">
           {entry.ancestors.map((anc) => (
             <button
               key={anc.id}
               type="button"
               onClick={() => onSelectPerson(anc.id)}
-              className="inline-flex items-baseline gap-1 text-ink underline decoration-ink/25 underline-offset-2 transition-colors hover:decoration-ink"
+              className="inline-flex items-center gap-1.5 rounded-full border border-ink/10 bg-white px-2.5 py-0.5 text-ink text-xs transition-colors hover:border-ink/30"
             >
-              <span className="font-serif text-[13px]">{anc.name}</span>
-              <span className="font-mono text-[10px] text-ink-muted tabular-nums">
+              <VerificationDot status={anc.verificationTier} size="xs" />
+              <span className="font-serif text-[12.5px]">{anc.name}</span>
+              <span className="font-mono text-[10px] text-ink-subtle tabular-nums">
                 {formatHeritagePercent(anc.percentage)}
-                {anc.occurrences > 1 ? ` ×${anc.occurrences}` : ""}
               </span>
             </button>
           ))}
         </div>
       )}
 
-      {entry.missingSlots && entry.missingSlots.length > 0 && (
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1.5">
-          <span className="font-medium text-[11px] text-ink-subtle uppercase tracking-wider">
-            Open gaps
-          </span>
-          {entry.missingSlots.map((slot) => (
-            <button
-              key={`${slot.childId}-${slot.role}-${slot.generation}`}
-              type="button"
-              onClick={() => onSelectPerson(slot.childId)}
-              className="inline-flex items-baseline gap-1 text-ink underline decoration-ink/25 underline-offset-2 transition-colors hover:decoration-ink"
-            >
-              <span>
-                {slot.role} of {slot.childName}
-              </span>
-              <span className="font-mono text-[10px] text-ink-muted tabular-nums">
-                {formatHeritagePercent(slot.percentage)}
-              </span>
-            </button>
-          ))}
-        </div>
+      {hiddenRegionCount > 0 && (
+        <button
+          type="button"
+          onClick={() => setShowAllRegions(true)}
+          className="mt-2 font-medium text-ink-muted text-xs underline decoration-ink/25 underline-offset-2 hover:text-ink"
+        >
+          Show {hiddenRegionCount} more{" "}
+          {hiddenRegionCount === 1 ? "region" : "regions"}
+        </button>
+      )}
+      {showAllRegions && entry.regions.length > 6 && (
+        <button
+          type="button"
+          onClick={() => setShowAllRegions(false)}
+          className="mt-2 font-medium text-ink-muted text-xs underline decoration-ink/25 underline-offset-2 hover:text-ink"
+        >
+          Show fewer regions
+        </button>
       )}
     </div>
   );

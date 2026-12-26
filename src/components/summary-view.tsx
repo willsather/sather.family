@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  AlertCircle,
   BookOpen,
   Check,
   CheckCircle2,
@@ -33,9 +32,11 @@ import {
   computeHeritageBreakdown,
 } from "@/lib/heritage";
 import type { FamilyArchive, Person } from "@/lib/types";
+import { computePersonVerification } from "@/lib/verification";
 
 import { CountryFlag } from "./country-flag";
 import { HeritageTable } from "./heritage-table";
+import { VerificationBadge, VerificationBreakdown } from "./verification-ui";
 
 interface SummaryViewProps {
   archive: FamilyArchive;
@@ -378,6 +379,10 @@ export function SummaryView({
   const currentCard = deckQueue[0] ?? null;
   const nextCard = deckQueue[1] ?? null;
   const reviewedCount = Object.keys(decidedIds).length;
+  const currentVerification = useMemo(() => {
+    if (!currentCard) return null;
+    return computePersonVerification(archive, index, currentCard.person);
+  }, [archive, currentCard, index]);
 
   // Inline editable draft synchronized to currentCard
   const [draft, setDraft] = useState<InlineDraft>(() =>
@@ -808,16 +813,10 @@ export function SummaryView({
                       <span className="rounded-full border border-ink/10 bg-white px-2.5 py-0.5 font-medium text-ink-muted capitalize">
                         {currentCard.person.familySide} branch
                       </span>
-                      {currentCard.person.confidence !== "verified" ? (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 font-medium text-amber-900">
-                          <AlertCircle className="size-3" />
-                          Needs confirmation
-                        </span>
-                      ) : (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 font-medium text-emerald-800">
-                          <CheckCircle2 className="size-3" />
-                          Open note
-                        </span>
+                      {currentVerification && (
+                        <VerificationBadge
+                          status={currentVerification.overall}
+                        />
                       )}
                     </div>
                     <button
@@ -860,6 +859,19 @@ export function SummaryView({
                       </p>
                     </div>
                   </div>
+
+                  {/* unified fact-by-fact status strip */}
+                  {currentVerification && (
+                    <div className="mt-3.5 rounded-2xl border border-ink/8 bg-white px-3.5 py-2.5">
+                      <VerificationBreakdown
+                        key={currentCard.person.id}
+                        summary={currentVerification}
+                        defaultOpen={false}
+                        onSelectPerson={onSelectPerson}
+                        compact
+                      />
+                    </div>
+                  )}
 
                   {/* exact note / question */}
                   {currentCard.person.notes && (
