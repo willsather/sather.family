@@ -112,26 +112,40 @@ export function VerificationBreakdown({
       }))
       .filter((x) => x.count > 0);
 
+  const allConfirmed = summary.needsAttention.length === 0;
+  const totalConfirmed = summary.counts.confirmed;
+
+  const summaryHeader = allConfirmed ? (
+    <span className="inline-flex items-center gap-2 font-medium text-ink text-xs tabular-nums">
+      <VerificationDot status="confirmed" size="xs" />
+      <span>
+        {totalConfirmed} {totalConfirmed === 1 ? "fact" : "facts"} confirmed
+      </span>
+    </span>
+  ) : (
+    <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs tabular-nums">
+      {countParts.map((part, idx) => (
+        <span
+          key={part.status}
+          className={`inline-flex items-center gap-1.5 ${
+            idx === 0 ? "font-medium text-ink" : "text-ink-muted"
+          }`}
+        >
+          <VerificationDot status={part.status} size="xs" />
+          <span>{part.text}</span>
+        </span>
+      ))}
+    </span>
+  );
+
   return (
     <div className={compact ? "w-full" : "border-ink/8 border-b pb-4"}>
       {alwaysExpanded ? (
         <div className="space-y-1">
-          <div className="font-medium text-ink text-xs">
-            {summary.needsAttention.length === 0
-              ? "All facts confirmed"
-              : "Fact verification"}
+          <div className="font-medium text-[11px] text-ink-muted uppercase tracking-wider">
+            Facts
           </div>
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-ink-muted tabular-nums">
-            {countParts.map((part) => (
-              <span
-                key={part.status}
-                className="inline-flex items-center gap-1"
-              >
-                <VerificationDot status={part.status} size="xs" />
-                <span>{part.text}</span>
-              </span>
-            ))}
-          </div>
+          {summaryHeader}
         </div>
       ) : (
         <button
@@ -139,24 +153,7 @@ export function VerificationBreakdown({
           onClick={() => setOpen((v) => !v)}
           className="flex w-full items-center justify-between gap-2 text-left"
         >
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-            <span className="font-medium text-ink text-xs">
-              {summary.needsAttention.length === 0
-                ? "All facts confirmed"
-                : "Fact verification"}
-            </span>
-            <span className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-ink-muted tabular-nums">
-              {countParts.map((part) => (
-                <span
-                  key={part.status}
-                  className="inline-flex items-center gap-1"
-                >
-                  <VerificationDot status={part.status} size="xs" />
-                  <span>{part.text}</span>
-                </span>
-              ))}
-            </span>
-          </div>
+          {summaryHeader}
           <ChevronRight
             className={`size-3.5 shrink-0 text-ink-subtle transition-transform duration-150 ${
               effectiveOpen ? "rotate-90 text-ink" : ""

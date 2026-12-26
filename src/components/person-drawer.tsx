@@ -439,13 +439,8 @@ export function PersonDrawer({
         {/* mobile drag indicator */}
         <div className="mx-auto mt-2.5 h-1 w-10 shrink-0 rounded-full bg-ink/15 sm:hidden" />
 
-        {/* top header: honest fact-level progress badge + close button */}
+        {/* top right close button */}
         <div className="flex shrink-0 items-center justify-end gap-2 px-5 pt-3 sm:pt-4">
-          {verification && (
-            <div className="mr-auto">
-              <FactProgressBadge summary={verification} />
-            </div>
-          )}
           <button
             type="button"
             onClick={onClose}
