@@ -199,7 +199,15 @@ export function PersonDrawer({
       });
     }
 
-    return list.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
+    const eventRank = (id: string) =>
+      id === "synthetic-birth" ? 0 : id === "synthetic-death" ? 2 : 1;
+
+    return list.sort((a, b) => {
+      const ra = eventRank(a.id);
+      const rb = eventRank(b.id);
+      if (ra !== rb) return ra - rb;
+      return (a.year ?? 9999) - (b.year ?? 9999);
+    });
   }, [person, index]);
 
   const parents = person ? (index.parentsOf.get(person.id) ?? []) : [];
