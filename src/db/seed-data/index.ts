@@ -26,6 +26,14 @@ import {
   FS_UNIONS,
 } from "./familysearch-expansion";
 import {
+  KATHRYN_BOOK_ARTIFACTS,
+  KATHRYN_BOOK_LIFE_EVENTS,
+  KATHRYN_BOOK_PARENT_CHILD,
+  KATHRYN_BOOK_PEOPLE,
+  KATHRYN_BOOK_SOURCES,
+  KATHRYN_BOOK_UNIONS,
+} from "./kathryn-book";
+import {
   LINDA_ARTIFACTS,
   LINDA_PARENT_CHILD,
   LINDA_PEOPLE,
@@ -148,6 +156,14 @@ const reviewedIdentities = new Set([
   "fs-tjamke-jacobs-hempenius-gmtm-1z9",
   "fs-jacobus-jans-jasper-ghwh-y2r",
   "fs-riemke-jacobs-elsma-llml-njb",
+  // Kathryn (Pendley) Edwards Family Memory Book — verified via original certificates, discharges & sworn 1932 affidavit
+  "fs-ernest-neophus-pendley-knzg-dvx",
+  "fs-lena-greenfield-kzpb-cyv",
+  "fs-dr-james-thomas-sanford-greenfield-klj2-f2g",
+  "fs-luticia-lutitia-lavendar-k2qq-y8b",
+  "fs-john-calvert-lavender-lrmx-7mk",
+  "fs-mary-frances-potts-lhdy-g5f",
+  "fs-martha-patsey-humphrey-2w3y-b57",
 ]);
 const asProvisional = <T extends { confidence?: string }>(row: T): T => ({
   ...row,
@@ -175,9 +191,24 @@ const asTreeLead = <
 
 const BLOBS = blobManifest as Record<string, { url: string; pathname: string }>;
 
+const PORTRAIT_KEY_OVERRIDES: Record<string, string> = {
+  "fs-dora-eugene-edwards-gx29-h73": "portrait-dora-eugene-edwards",
+  "fs-kathryn-ann-pendley-gx29-42n": "portrait-kathryn-ann-pendley",
+  "fs-lena-greenfield-kzpb-cyv": "portrait-lena-greenfield",
+  "fs-luticia-lutitia-lavendar-k2qq-y8b": "portrait-luticia-lavender",
+  "fs-dr-james-thomas-sanford-greenfield-klj2-f2g": "portrait-jts-greenfield",
+  "kb-thomas-gurod-greenfield": "portrait-thomas-gurod-greenfield",
+  "kb-earl-moore-greenfield": "portrait-earl-moore-greenfield",
+  "kb-eugene-bud-pendley": "portrait-eugene-bud-pendley",
+  "kb-grover-c-lavender": "portrait-grover-lavender",
+};
+
 function withPortraitAvatar(person: NewPersonRow): NewPersonRow {
   if (person.avatarUrl) return person;
-  const hit = BLOBS[`portrait:${person.id}`];
+  const overrideKey = PORTRAIT_KEY_OVERRIDES[person.id];
+  const hit =
+    (overrideKey ? BLOBS[overrideKey] : undefined) ??
+    BLOBS[`portrait:${person.id}`];
   if (!hit) return person;
   return { ...person, avatarUrl: hit.url };
 }
@@ -200,6 +231,7 @@ export const SEED_PEOPLE = [
   ...PIEDMONT_PEOPLE,
   ...SLOVENIA_RUTAR_PEOPLE,
   ...WAVE3_PEOPLE,
+  ...KATHRYN_BOOK_PEOPLE,
 ].map(withPortraitAvatar);
 
 export const SEED_PARENT_CHILD = [
@@ -227,11 +259,12 @@ export const SEED_PARENT_CHILD = [
       : asProvisional(p),
   ),
   ...LINDA_PARENT_CHILD.map((p) =>
-    p.childId === "linda-ann-sparks" &&
-    [
-      "fs-dora-eugene-edwards-gx29-h73",
-      "fs-kathryn-ann-pendley-gx29-42n",
-    ].includes(p.parentId)
+    (p.childId === "linda-ann-sparks" &&
+      [
+        "fs-dora-eugene-edwards-gx29-h73",
+        "fs-kathryn-ann-pendley-gx29-42n",
+      ].includes(p.parentId)) ||
+    (reviewedIdentities.has(p.parentId) && reviewedIdentities.has(p.childId))
       ? { ...p, confidence: "verified" as const }
       : asProvisional(p),
   ),
@@ -243,6 +276,7 @@ export const SEED_PARENT_CHILD = [
   ...PIEDMONT_PARENT_CHILD,
   ...SLOVENIA_RUTAR_PARENT_CHILD,
   ...WAVE3_PARENT_CHILD,
+  ...KATHRYN_BOOK_PARENT_CHILD,
 ];
 export const SEED_UNIONS = [
   ...UNIONS,
@@ -257,7 +291,11 @@ export const SEED_UNIONS = [
       ? { ...u, confidence: "verified" as const }
       : asProvisional(u),
   ),
-  ...LINDA_UNIONS.map(asProvisional),
+  ...LINDA_UNIONS.map((u) =>
+    reviewedIdentities.has(u.person1Id) && reviewedIdentities.has(u.person2Id)
+      ? { ...u, confidence: "verified" as const }
+      : asProvisional(u),
+  ),
   ...REVIEW_UNIONS,
   ...DUTCH_DEPTH_UNIONS,
   ...NORTHERN_EUROPE_UNIONS,
@@ -265,10 +303,13 @@ export const SEED_UNIONS = [
   ...PIEDMONT_UNIONS,
   ...SLOVENIA_RUTAR_UNIONS,
   ...WAVE3_UNIONS,
+  ...KATHRYN_BOOK_UNIONS,
 ];
 function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   if (artifact.blobUrl) return artifact;
-  const hit = BLOBS[artifact.id];
+  const hit =
+    (artifact.blobKey ? BLOBS[artifact.blobKey] : undefined) ??
+    BLOBS[artifact.id];
   if (!hit) return artifact;
   return {
     ...artifact,
@@ -278,7 +319,7 @@ function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   };
 }
 
-export const SEED_LIFE_EVENTS = LIFE_EVENTS;
+export const SEED_LIFE_EVENTS = [...LIFE_EVENTS, ...KATHRYN_BOOK_LIFE_EVENTS];
 export const SEED_ARTIFACTS = [
   ...ARTIFACTS,
   ...EXTENDED_ARTIFACTS,
@@ -297,6 +338,7 @@ export const SEED_ARTIFACTS = [
   ...SLOVENIA_RUTAR_ARTIFACTS,
   ...REVWAR_SPARKS_ARTIFACTS,
   ...WAVE3_ARTIFACTS,
+  ...KATHRYN_BOOK_ARTIFACTS,
 ].map(withBlobMedia);
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -316,4 +358,5 @@ export const SEED_SOURCES = [
   ...SLOVENIA_RUTAR_SOURCES,
   ...REVWAR_SPARKS_SOURCES,
   ...WAVE3_SOURCES,
+  ...KATHRYN_BOOK_SOURCES,
 ];

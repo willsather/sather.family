@@ -140,7 +140,7 @@ export async function seedArchive() {
         startMonth: sql`COALESCE(${unions.startMonth}, excluded.start_month)`,
         startDay: sql`COALESCE(${unions.startDay}, excluded.start_day)`,
         startDateText: sql`CASE WHEN ${unions.startDateText} IS NOT NULL AND ${unions.startDateText} <> '' THEN ${unions.startDateText} ELSE excluded.start_date_text END`,
-        startPlace: sql`CASE WHEN ${unions.startPlace} IS NOT NULL AND ${unions.startPlace} <> '' THEN ${unions.startPlace} ELSE excluded.start_place END`,
+        startPlace: sql`CASE WHEN ${unions.id} = 'union-fs-dora-kathryn-edwards' AND ${unions.startPlace} = 'Dallas, Texas' THEN excluded.start_place WHEN ${unions.startPlace} IS NOT NULL AND ${unions.startPlace} <> '' THEN ${unions.startPlace} ELSE excluded.start_place END`,
         endYear: sql`COALESCE(${unions.endYear}, excluded.end_year)`,
         endDateText: sql`COALESCE(${unions.endDateText}, excluded.end_date_text)`,
         notes: sql`excluded.notes`,

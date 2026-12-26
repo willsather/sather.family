@@ -1286,5 +1286,281 @@
   "fullpage:art-no-1853-jens-anne-nannestad-marr": {
     "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/wave3/fullpage-art-no-1853-jens-anne-nannestad-marr.jpg",
     "pathname": "archive/wave3/fullpage-art-no-1853-jens-anne-nannestad-marr.jpg"
+  },
+  "portrait-dora-eugene-edwards": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-dora-eugene-edwards.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-dora-eugene-edwards.jpg",
+    "size": 103864,
+    "contentType": "image/jpeg"
+  },
+  "portrait-earl-moore-greenfield": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-earl-moore-greenfield.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-earl-moore-greenfield.jpg",
+    "size": 98298,
+    "contentType": "image/jpeg"
+  },
+  "portrait-eugene-bud-pendley": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-eugene-bud-pendley.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-eugene-bud-pendley.jpg",
+    "size": 89239,
+    "contentType": "image/jpeg"
+  },
+  "portrait-grover-lavender": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-grover-lavender.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-grover-lavender.jpg",
+    "size": 107118,
+    "contentType": "image/jpeg"
+  },
+  "portrait-jts-greenfield": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-jts-greenfield.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-jts-greenfield.jpg",
+    "size": 88491,
+    "contentType": "image/jpeg"
+  },
+  "portrait-kathryn-ann-pendley": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-kathryn-ann-pendley.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-kathryn-ann-pendley.jpg",
+    "size": 127811,
+    "contentType": "image/jpeg"
+  },
+  "portrait-lena-greenfield": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-lena-greenfield.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-lena-greenfield.jpg",
+    "size": 75045,
+    "contentType": "image/jpeg"
+  },
+  "portrait-luticia-lavender": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-luticia-lavender.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-luticia-lavender.jpg",
+    "size": 113381,
+    "contentType": "image/jpeg"
+  },
+  "portrait-thomas-gurod-greenfield": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-thomas-gurod-greenfield.jpg",
+    "pathname": "archive/kathryn-book/portraits/portrait-thomas-gurod-greenfield.jpg",
+    "size": 95699,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-1946-preflight-roster": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-1946-preflight-roster.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-1946-preflight-roster.jpg",
+    "size": 729339,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-1946-program-cover": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-1946-program-cover.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-1946-program-cover.jpg",
+    "size": 990500,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-1946-program-spread": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-1946-program-spread.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-1946-program-spread.jpg",
+    "size": 933919,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-carter-memorial-1978": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-carter-memorial-1978.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-carter-memorial-1978.jpg",
+    "size": 440455,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-gi-bill-1948": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-gi-bill-1948.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-gi-bill-1948.jpg",
+    "size": 984740,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-marriage-ceremony": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-marriage-ceremony.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-marriage-ceremony.jpg",
+    "size": 886218,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-marriage-certificate-1947": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-marriage-certificate-1947.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-marriage-certificate-1947.jpg",
+    "size": 886468,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-navy-discharge-1948": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-navy-discharge-1948.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-navy-discharge-1948.jpg",
+    "size": 629079,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-navy-reserve-discharge-1953": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-navy-reserve-discharge-1953.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-navy-reserve-discharge-1953.jpg",
+    "size": 478850,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-navy-separation-1948": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-navy-separation-1948.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-navy-separation-1948.jpg",
+    "size": 794389,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-truman-certificate": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-truman-certificate.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-truman-certificate.jpg",
+    "size": 411527,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-tx-commercial-license": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-tx-commercial-license.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-tx-commercial-license.jpg",
+    "size": 430540,
+    "contentType": "image/jpeg"
+  },
+  "kb-edwards-wedding-ring-receipt-1947": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-edwards-wedding-ring-receipt-1947.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-edwards-wedding-ring-receipt-1947.jpg",
+    "size": 435681,
+    "contentType": "image/jpeg"
+  },
+  "kb-greenfield-lavender-marriage-1890": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-greenfield-lavender-marriage-1890.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-greenfield-lavender-marriage-1890.jpg",
+    "size": 1035554,
+    "contentType": "image/jpeg"
+  },
+  "kb-greenfield-wwi-discharge": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-greenfield-wwi-discharge.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-greenfield-wwi-discharge.jpg",
+    "size": 976042,
+    "contentType": "image/jpeg"
+  },
+  "kb-kathryn-memoir-story": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-kathryn-memoir-story.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-kathryn-memoir-story.jpg",
+    "size": 397262,
+    "contentType": "image/jpeg"
+  },
+  "kb-lavender-civil-war-discharge": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-lavender-civil-war-discharge.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-lavender-civil-war-discharge.jpg",
+    "size": 870051,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-dora-baby-and-16": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-dora-baby-and-16.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-dora-baby-and-16.jpg",
+    "size": 601254,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-dora-football-action": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-dora-football-action.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-dora-football-action.jpg",
+    "size": 393107,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-dora-navy-1945": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-dora-navy-1945.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-dora-navy-1945.jpg",
+    "size": 794566,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-engagement-1947": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-engagement-1947.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-engagement-1947.jpg",
+    "size": 594130,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-gene-kathryn-1970s": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-gene-kathryn-1970s.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-gene-kathryn-1970s.jpg",
+    "size": 527060,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-granny-lu-dena-mary": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-granny-lu-dena-mary.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-granny-lu-dena-mary.jpg",
+    "size": 639787,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-granny-lu-uncle-bud": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-granny-lu-uncle-bud.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-granny-lu-uncle-bud.jpg",
+    "size": 359286,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-greenfield-reunion-duke-earl": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-greenfield-reunion-duke-earl.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-greenfield-reunion-duke-earl.jpg",
+    "size": 549269,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-greenfield-siblings-sisters": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-greenfield-siblings-sisters.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-greenfield-siblings-sisters.jpg",
+    "size": 510766,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-jts-greenfield": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-jts-greenfield.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-jts-greenfield.jpg",
+    "size": 287572,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-kathryn-age5-siblings": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-kathryn-age5-siblings.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-kathryn-age5-siblings.jpg",
+    "size": 485346,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-lavender-relatives-martha-potts": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-lavender-relatives-martha-potts.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-lavender-relatives-martha-potts.jpg",
+    "size": 556195,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-lena-engaged-1919": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-lena-engaged-1919.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-lena-engaged-1919.jpg",
+    "size": 270198,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-ottumwa-cooks-liberty-cards": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-ottumwa-cooks-liberty-cards.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-ottumwa-cooks-liberty-cards.jpg",
+    "size": 722493,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-ottumwa-football-team": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-ottumwa-football-team.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-ottumwa-football-team.jpg",
+    "size": 942410,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-ovilla-school-grover-triplet": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-ovilla-school-grover-triplet.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-ovilla-school-grover-triplet.jpg",
+    "size": 834510,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-uncle-earl-wwi-navy": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-uncle-earl-wwi-navy.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-uncle-earl-wwi-navy.jpg",
+    "size": 608889,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-uncle-tom-wwi": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-uncle-tom-wwi.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-uncle-tom-wwi.jpg",
+    "size": 540445,
+    "contentType": "image/jpeg"
+  },
+  "kb-photo-wedding-cake-1947": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-wedding-cake-1947.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-photo-wedding-cake-1947.jpg",
+    "size": 1079510,
+    "contentType": "image/jpeg"
+  },
+  "kb-potts-lavender-affidavit-1932": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-potts-lavender-affidavit-1932.jpg",
+    "pathname": "archive/kathryn-book/artifacts/kb-potts-lavender-affidavit-1932.jpg",
+    "size": 857645,
+    "contentType": "image/jpeg"
   }
 }

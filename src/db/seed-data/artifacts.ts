@@ -7,6 +7,7 @@ export interface SeedArtifact {
   title: string;
   description: string;
   artifactType: string;
+  blobKey?: string;
   blobUrl?: string | null;
   blobPathname?: string | null;
   mimeType: string;

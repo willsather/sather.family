@@ -520,6 +520,41 @@ const ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
       },
     ],
   },
+  "art-kb-edwards-1946-preflight-roster": {
+    highlights: [
+      {
+        x: 6,
+        y: 41.2,
+        w: 82,
+        h: 2.3,
+        label:
+          "Line 16: #43 Edwards, D. · Age 19 · 6' · 160 lbs · Pos: End · Rate: S1/c · Marietta, Ohio",
+      },
+    ],
+  },
+  "art-kb-photo-ottumwa-football-team": {
+    highlights: [
+      {
+        x: 62.5,
+        y: 34,
+        w: 4.5,
+        h: 11,
+        label: "Back row: #43 Dora Eugene ('Gene') Edwards (End, age 19)",
+      },
+    ],
+  },
+  "art-kb-potts-lavender-affidavit-1932": {
+    highlights: [
+      {
+        x: 20,
+        y: 44,
+        w: 68,
+        h: 14,
+        label:
+          "All 8 living Lavender siblings (1932): Wence, Luticia ('Granny Lu'), P. L., Viola (Cox), J. B., and triplets Grover, Witt & Dena (Petty)",
+      },
+    ],
+  },
 };
 
 export function getArtifactEnhancement(
