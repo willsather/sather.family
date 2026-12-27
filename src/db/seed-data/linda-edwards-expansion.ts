@@ -422,9 +422,9 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Physician ('J. T. S. Greenfield, M.D.') of Greenfield Bend, Maury County, Tennessee, son of Dr. Gerrard Truman Greenfield and Kerenhappuch Turner Sandford. Married Luticia ('Granny Lu') Lavender on June 19, 1890 in Maury County (Book W-7, Page 18, License 82); father of Mary, Thomas Gurod ('Sweetie'), Earl Moore, Lena, and Dewey Lee ('Duke') Greenfield.",
+      "University of Pennsylvania-educated physician ('J. T. S. Greenfield, M.D.', class of 1851) and one of Maury County's wealthiest landowners at Greenfield Bend ($94,500 real estate and $82,506 personal estate in 1860), son of Dr. Gerrard Truman Greenfield and Kerenhappuch Turner Sandford. Between 1867 and 1883 he fathered eight children with unmarried housekeeper Frances Ophelia Potts (1847–1888) before formally marrying her on August 26, 1884. After Frances died, the 58-year-old widower married her 19-year-old niece, Luticia ('Granny Lu') Lavender, on June 19, 1890 before the same Justice of the Peace (R. C. Puckett); they had five children—Mary, Thomas Gurod ('Sweetie'), Earl Moore, Lena, and Dewey Lee ('Duke')—before his death September 24, 1899.",
     notes:
-      "FamilySearch Tree PID: KLJ2-F2G; verified by June 19, 1890 Maury Co. marriage certificate and studio portrait in Kathryn's memory book. Minor 1-year birth discrepancy: portrait caption & FS state 1830, whereas Greenfield Cemetery gravestone in Maury Co., TN reads September 17, 1831.",
+      "FamilySearch Tree PID: KLJ2-F2G; verified by 1860 & 1880 Maury Co. censuses, Aug 26, 1884 & June 19, 1890 Maury Co. marriage records, Greenfield Bend Cemetery gravestone (17 Sep 1831 – 24 Sep 1899, beside Frances Ophelia Potts 1847–1888), and studio portrait in Kathryn's memory book.",
   },
   {
     id: "fs-luticia-lutitia-lavendar-k2qq-y8b",
@@ -460,9 +460,9 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Beloved 'Granny Lu' — lived 103 years (September 11, 1870 – October 17, 1973). Born in Williamsport, Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts, one of eight Lavender children alongside Winston ('Wence'), Pete ('P. L.'), Viola (Cox), J. B., and triplets Grover, Whit, and Dena (Petty). Married Dr. James Thomas Sanford Greenfield on June 19, 1890 in Maury County, Tennessee; after his 1899 death she moved with her five children (Mary, Thomas 'Sweetie', Earl, Lena, and Dewey 'Duke') to Midlothian/Ovilla and Dallas, Texas. Photographed across five living generations with Lena, Kathryn, Linda, and 3-month-old Leigha in Summer 1971.",
+      "Beloved 'Granny Lu' — lived 103 years (September 11, 1870 – October 17, 1973). Born in Williamsport, Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts nearly four years after their January 8, 1867 marriage, one of eight Lavender children alongside Winston ('Wence'), Pete ('P. L.'), Viola (Cox), John Bolten ('J. B.'), and triplets Grover, Whit, and Dena (Petty). At age 19 (June 19, 1890), she married her late aunt Frances Ophelia Potts's 58-year-old widower, physician Dr. James Thomas Sanford Greenfield, helping care for Frances's youngest children alongside her own five children (Mary, Thomas 'Sweetie', Earl, Lena 'Granny Lena', and Dewey 'Duke'). Widowed at age 29 in September 1899, she remained a widow for 74 years and never remarried—relocating to Midlothian/Ovilla, Ellis County, Texas alongside her parents, Lavender siblings, her five children, and stepchildren/first cousins James ('Jim') and Zilphia Elizabeth Greenfield. Photographed across five living generations with Lena, Kathryn, Linda, and 3-month-old Leigha in Summer 1971.",
     notes:
-      "FamilySearch Tree PID: K2QQ-Y8B (earlier spelled 'Lavendar'; 1890 marriage certificate & 1932 sworn affidavit establish 'Lavender'). Dates Sep 11, 1870 – Oct 17, 1973 confirmed by both family date card and Shiloh Cemetery ledger (noting 1971 5-gen card wrote 9-12-1871 and NUMIDENT wrote Oct 15, 1973).",
+      "FamilySearch Tree PID: K2QQ-Y8B (earlier spelled 'Lavendar'; 1890 marriage certificate & 1932 sworn affidavit establish 'Lavender'). Dates Sep 11, 1870 – Oct 17, 1973 confirmed by family date card and Shiloh Cemetery ledger (noting 1971 card wrote 9-12-1871 and NUMIDENT wrote Oct 15, 1973). Direct maternal-line mtDNA confirmed as European haplogroup J2a1a (consistent with 1850–1969 primary records).",
   },
   {
     id: "fs-edward-carner-edwards-974q-dc9",
@@ -881,7 +881,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born March 1833 in Tennessee, farmer of Williamsport, Maury County, Tennessee. Served in the Civil War as a Private in Captain Carter Berkley's Company K, 2nd Regiment U.S. Volunteer Infantry (enrolled October 13, 1864; honorably discharged November 7, 1865 at Fort Leavenworth, Kansas; 6'0½\", dark complexion, gray eyes, black hair). Married Mary Frances ('Babe') Potts on January 8, 1867 in Maury County; father of eight children (Winston 'Wence', Luticia 'Granny Lu', Pete 'P. L.', Viola, J. B., and triplets Grover, Whit, and Dena). Later moved to Ellis County, Texas and buried in Shiloh Cemetery, Ovilla.",
+      "Born March 1833 in Tennessee to Anderson Lavender and Catherine Fortune; farmer of Williamsport, Maury County, Tennessee. Captured as a Confederate soldier during the Civil War and imprisoned at Rock Island Barracks, Illinois, he took the Union oath on October 13, 1864 to serve as a 'Galvanized Yankee' Private in Captain Carter Berkley's Company K, 2nd Regiment U.S. Volunteer Infantry guarding the Santa Fe Trail and Kansas frontier—honorably discharged November 7, 1865 at Fort Leavenworth, Kansas (6'0½\", dark complexion, gray eyes, black hair; federal bounty rejected Dec 1875, later drew Union pension Ctf 691,058). On January 8, 1867—nearly four years before Granny Lou's birth—he married Mary Frances ('Babe') Potts (his late elder brother Nicholas's stepdaughter), fathering eight children (Winston 'Wence', Luticia 'Granny Lu', Pete 'P. L.', Viola, John Bolten 'J. B.', and 1887 triplets Grover, Whit, and Dena) before moving to Ellis County, Texas and resting at Shiloh Cemetery, Ovilla.",
     notes:
       "Verified by original Nov 7, 1865 Fort Leavenworth Civil War Honorable Discharge & Sep 23, 1868 Oath of Identity (Pension Ctf 691,058 / Claim 295,881), April 30, 1932 sworn Potts–Lavender affidavit, and Shiloh Cemetery ledger ('J.C. Lavender, Mar 1833 / Aug 1921'; FS earlier listed Oct 1833).",
   },
@@ -917,7 +917,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Known as Mary ('Babe') Potts; married Civil War veteran John Calvert Lavender on January 8, 1867 in Maury County, Tennessee. Mother of eight children—Winston ('Wence'), Luticia ('Granny Lu'), Pete ('P. L.'), Viola, J. B., and triplets Grover, Whit, and Dena—and buried at Shiloh Cemetery, Ovilla, Ellis County, Texas.",
+      "Known as Mary ('Babe') Potts; born c. March 1847 in Maury County, Tennessee and older-sister/household peer of Frances Ophelia Potts (1850/1860 Maury censuses and Aunt Martha Potts Byers's 1932 affidavit identify her as born to unmarried weaver Mary 'Polly' Potts, who married Nicholas Lavender in 1852). On January 8, 1867 she legally married Nicholas's younger brother, Civil War veteran John Calvert Lavender—nearly four years before their daughter Luticia ('Granny Lu') was born. Mother of eight children (Winston 'Wence', Luticia 'Granny Lu', Pete 'P. L.', Viola, John Bolten 'J. B.', and 1887 triplets Grover, Whit, and Dena), she moved with the Lavender and Greenfield families to Ellis County, Texas and died June 1911, buried at Shiloh Cemetery, Ovilla.",
     notes:
       "Shiloh Cemetery ledger records 'Mary Lavender, Mar 1847 / Jun 1911, wf of J.C.' (updated from FS Mar 1844). Generational conflict to check: the April 30, 1932 sworn affidavit of 91-year-old Mrs. Martha Potts Byers states Mary ('Babe') Potts was her niece, daughter of her sister Polly Potts (granddaughter of John Potts & Patsy Humphrey Potts), whereas FamilySearch PID LHDY-G5F links Mary directly as daughter of John Calvin Potts & Martha 'Patsey' Humphrey.",
   },

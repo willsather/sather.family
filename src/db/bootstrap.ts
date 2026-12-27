@@ -336,7 +336,12 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         ).includes("Ripley") &&
         Boolean(
           peopleRows.find((p) => p.id === "luigi-maracchini-montelago")?.story,
-        );
+        ) &&
+        (
+          peopleRows.find(
+            (p) => p.id === "fs-luticia-lutitia-lavendar-k2qq-y8b",
+          )?.story ?? ""
+        ).includes("74 years");
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||

@@ -302,7 +302,12 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         Boolean(
           existing.people.find((p) => p.id === "luigi-maracchini-montelago")
             ?.story,
-        );
+        ) &&
+        (
+          existing.people.find(
+            (p) => p.id === "fs-luticia-lutitia-lavendar-k2qq-y8b",
+          )?.story ?? ""
+        ).includes("74 years");
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
