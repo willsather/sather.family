@@ -227,7 +227,9 @@ export function TimelineView({
                           <CountryFlag
                             code={inferCountryCode(
                               item.place,
-                              item.person.birthCountry,
+                              item.eventType === "birth"
+                                ? item.person.birthCountry
+                                : undefined,
                             )}
                             size={10}
                           />

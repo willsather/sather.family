@@ -36,7 +36,9 @@ import {
   submitFactConfirmation,
 } from "@/lib/verification";
 
+import { InlinePersonPill } from "./chat/chat-markdown";
 import { CountryFlag, inferCountryCode } from "./country-flag";
+import { StoryText } from "./story-text";
 import {
   FactProgressBadge,
   VerificationBreakdown,
@@ -131,7 +133,10 @@ export function PersonDrawer({
       year: number | null;
       dateText: string;
       title: string;
+      titlePrefix?: string;
+      linkedPerson?: Person;
       place: string | null;
+      countryFallback?: string | null;
       description: string | null;
     }> = [];
 
@@ -144,6 +149,7 @@ export function PersonDrawer({
           (person.birthYear ? String(person.birthYear) : ""),
         title: "Born",
         place: person.birthPlace,
+        countryFallback: person.birthCountry,
         description: null,
       });
     }
@@ -156,6 +162,7 @@ export function PersonDrawer({
         dateText: ev.dateText ?? (ev.year ? String(ev.year) : ""),
         title: ev.title,
         place: ev.place,
+        countryFallback: null,
         description: ev.description,
       });
     }
@@ -176,13 +183,40 @@ export function PersonDrawer({
             union.startDateText ??
             (union.startYear ? String(union.startYear) : ""),
           title: `Married ${formatDisplayName(spouse)}`,
+          titlePrefix: "Married",
+          linkedPerson: spouse,
           place: union.startPlace,
+          countryFallback: null,
           description:
             union.status === "divorced" && union.endDateText
               ? `Divorced ${union.endDateText}`
               : union.notes,
         });
       }
+    }
+
+    for (const child of index.childrenOf.get(person.id) ?? []) {
+      const childName = formatDisplayName(child);
+      const alreadyLogged = list.some(
+        (e) =>
+          e.year === child.birthYear &&
+          e.title.toLowerCase().includes(child.firstName.toLowerCase()) &&
+          /birth|born/i.test(e.title),
+      );
+      if (alreadyLogged) continue;
+      list.push({
+        id: `child-birth-${child.id}`,
+        year: child.birthYear,
+        dateText:
+          child.birthDateText ??
+          (child.birthYear ? String(child.birthYear) : ""),
+        title: `Birth of ${childName}`,
+        titlePrefix: "Birth of",
+        linkedPerson: child,
+        place: child.birthPlace,
+        countryFallback: child.birthCountry,
+        description: null,
+      });
     }
 
     if (person.deathDateText || person.deathYear || person.deathPlace) {
@@ -194,6 +228,7 @@ export function PersonDrawer({
           (person.deathYear ? String(person.deathYear) : ""),
         title: "Died",
         place: person.deathPlace,
+        countryFallback: person.deathCountry,
         description: person.burialPlace
           ? `Buried: ${person.burialPlace}`
           : null,
@@ -882,9 +917,12 @@ export function PersonDrawer({
                   )}
 
                   {person.story ? (
-                    <p className="text-pretty text-ink/90 text-sm leading-relaxed">
-                      {person.story}
-                    </p>
+                    <StoryText
+                      story={person.story}
+                      currentPerson={person}
+                      index={index}
+                      onSelectPerson={onSelectPerson}
+                    />
                   ) : (
                     <p className="text-ink-muted text-sm italic">
                       No narrative biography recorded yet. Click Edit to add
@@ -1104,9 +1142,21 @@ export function PersonDrawer({
                               <span className="-left-[21px] absolute top-1.5 size-2 rounded-full border border-ink/30 bg-white" />
                             )}
                             <div className="flex items-center justify-between gap-2">
-                              <span className="font-medium text-ink text-xs">
-                                {ev.title}
-                              </span>
+                              {ev.linkedPerson && ev.titlePrefix ? (
+                                <span className="flex flex-wrap items-center gap-1 font-medium text-ink text-xs">
+                                  <span>{ev.titlePrefix}</span>
+                                  <InlinePersonPill
+                                    personId={ev.linkedPerson.id}
+                                    label={formatDisplayName(ev.linkedPerson)}
+                                    person={ev.linkedPerson}
+                                    onSelectPerson={onSelectPerson}
+                                  />
+                                </span>
+                              ) : (
+                                <span className="font-medium text-ink text-xs">
+                                  {ev.title}
+                                </span>
+                              )}
                               {unionMatch && !isEditingThisUnion && (
                                 <button
                                   type="button"
@@ -1179,7 +1229,7 @@ export function PersonDrawer({
                                       <CountryFlag
                                         code={inferCountryCode(
                                           ev.place,
-                                          person.birthCountry,
+                                          ev.countryFallback,
                                         )}
                                         size={10}
                                       />

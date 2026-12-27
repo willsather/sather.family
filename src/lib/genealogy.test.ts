@@ -602,4 +602,24 @@ describe("chat markdown recursive parser", () => {
     const sherman = reparsed.people.find((p) => p.id === "sherman-paul-sparks");
     expect(sherman?.factVerifications?.birth).toBe("confirmed");
   });
+
+  it("infers US flag for Minnesota/American places even when an immigrant's fallback birthCountry is European", async () => {
+    const { inferCountryCode } = await import("./countries");
+    expect(
+      inferCountryCode(
+        "Hibbing, St. Louis County, Minnesota, United States",
+        "IT",
+      ),
+    ).toBe("US");
+    expect(inferCountryCode("Hibbing, MN", "IT")).toBe("US");
+    expect(
+      inferCountryCode("Virginia, St. Louis County, Minnesota", "SI"),
+    ).toBe("US");
+    expect(
+      inferCountryCode("Cagli, Pesaro e Urbino, Marche, Italy", "US"),
+    ).toBe("IT");
+    expect(inferCountryCode("Ostfriesland, Lower Saxony, Germany")).toBe("DE");
+    expect(inferCountryCode("Zwischenbergen, Aurich, Hannover")).toBe("DE");
+    expect(inferCountryCode(null, "IT")).toBe("IT");
+  });
 });
