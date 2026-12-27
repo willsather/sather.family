@@ -7,6 +7,22 @@ export const RETIRED_ARTIFACT_IDS = [
   "art-edwards-1950-ludlow-census",
   "art-edwards-ec-gravestone",
   "art-edwards-preshia-gravestone",
+  "art-ps-lena-pendley-portraits",
+  "art-ps-granny-lu-ovilla-photos",
+  "art-ps-ernest-zelma-pendley-photos",
+  "art-ps-greenfield-bend-reunion-1981",
+  "art-ps-shiloh-headstones-collage",
+  "art-kb-photo-kathryn-age5-siblings",
+  "art-kb-photo-greenfield-siblings-sisters",
+  "art-kb-photo-lavender-relatives-martha-potts",
+  "art-kb-photo-uncle-earl-wwi-navy",
+  "art-kb-photo-ovilla-school-grover-triplet",
+  "art-kb-photo-uncle-tom-wwi",
+  "art-kb-photo-greenfield-reunion-duke-earl",
+  "art-kb-photo-granny-lu-dena-mary",
+  "art-kb-photo-dora-baby-and-16",
+  "art-kb-photo-dora-navy-1945",
+  "art-kb-photo-ottumwa-cooks-liberty-cards",
 ] as const;
 
 export const RETIRED_SOURCE_IDS = [

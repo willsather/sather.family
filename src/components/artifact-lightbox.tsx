@@ -2,8 +2,6 @@
 
 import {
   BookOpen,
-  Camera,
-  Check,
   ExternalLink,
   FileText,
   Highlighter,
@@ -27,7 +25,6 @@ interface ArtifactLightboxProps {
   peopleById: Map<string, Person>;
   onClose: () => void;
   onSelectPerson: (personId: string) => void;
-  onRefreshArchive?: () => Promise<void>;
 }
 
 export function ArtifactLightbox({
@@ -35,7 +32,6 @@ export function ArtifactLightbox({
   peopleById,
   onClose,
   onSelectPerson,
-  onRefreshArchive,
 }: ArtifactLightboxProps) {
   const [textTab, setTextTab] = useState<
     "analysis" | "transcription" | "translation"
@@ -43,8 +39,6 @@ export function ArtifactLightbox({
   const [viewMode, setViewMode] = useState<"clip" | "fullpage">("clip");
   const [showHighlights, setShowHighlights] = useState(true);
   const [zoomed, setZoomed] = useState(false);
-  const [settingAvatarFor, setSettingAvatarFor] = useState<string | null>(null);
-  const [avatarSavedFor, setAvatarSavedFor] = useState<string | null>(null);
   const [loadedUrl, setLoadedUrl] = useState<string | null>(null);
 
   useEffect(() => {
@@ -405,89 +399,21 @@ export function ArtifactLightbox({
                   Related people ({linkedPeople.length})
                 </div>
                 <div className="flex flex-wrap gap-1.5">
-                  {linkedPeople.map((p) => {
-                    const isCurrentAvatar =
-                      Boolean(artifact.blobUrl) &&
-                      p.avatarUrl === artifact.blobUrl;
-                    const justSaved = avatarSavedFor === p.id;
-                    return (
-                      <div
-                        key={p.id}
-                        className="inline-flex items-center overflow-hidden rounded-full border border-ink/10 bg-parchment-100"
-                      >
-                        <button
-                          type="button"
-                          onClick={() => onSelectPerson(p.id)}
-                          className="px-3 py-1 text-ink text-xs transition-colors hover:bg-parchment-200"
-                        >
-                          <span className="font-serif text-[13px]">
-                            {formatDisplayName(p)}
-                          </span>
-                          <span className="ml-1.5 text-[11px] text-ink-muted tabular-nums">
-                            {formatLifespan(p)}
-                          </span>
-                        </button>
-                        {artifact.blobUrl && (
-                          <button
-                            type="button"
-                            disabled={settingAvatarFor === p.id}
-                            title={
-                              isCurrentAvatar || justSaved
-                                ? `Click to remove ${formatDisplayName(p)}'s profile photo`
-                                : `Use this image as ${formatDisplayName(p)}'s profile photo`
-                            }
-                            onClick={async () => {
-                              if (!artifact.blobUrl) return;
-                              const removing = isCurrentAvatar || justSaved;
-                              setSettingAvatarFor(p.id);
-                              try {
-                                const res = await fetch(`/api/people/${p.id}`, {
-                                  method: "PATCH",
-                                  headers: {
-                                    "Content-Type": "application/json",
-                                  },
-                                  body: JSON.stringify({
-                                    avatarUrl: removing
-                                      ? null
-                                      : artifact.blobUrl,
-                                  }),
-                                });
-                                if (res.ok) {
-                                  setAvatarSavedFor(removing ? null : p.id);
-                                  if (onRefreshArchive) {
-                                    await onRefreshArchive();
-                                  }
-                                }
-                              } finally {
-                                setSettingAvatarFor(null);
-                              }
-                            }}
-                            className={`inline-flex items-center gap-1 border-ink/10 border-l px-2.5 py-1 font-medium text-[10.5px] transition-colors ${
-                              isCurrentAvatar || justSaved
-                                ? "bg-[#EDF4EE] text-[#2F5538] hover:bg-rose-50 hover:text-rose-800"
-                                : "text-ink-muted hover:bg-white hover:text-ink"
-                            }`}
-                          >
-                            {isCurrentAvatar || justSaved ? (
-                              <>
-                                <Check className="size-3" />
-                                <span>Portrait</span>
-                              </>
-                            ) : (
-                              <>
-                                <Camera className="size-3" />
-                                <span>
-                                  {settingAvatarFor === p.id
-                                    ? "Saving…"
-                                    : "Set portrait"}
-                                </span>
-                              </>
-                            )}
-                          </button>
-                        )}
-                      </div>
-                    );
-                  })}
+                  {linkedPeople.map((p) => (
+                    <button
+                      key={p.id}
+                      type="button"
+                      onClick={() => onSelectPerson(p.id)}
+                      className="inline-flex items-center rounded-full border border-ink/10 bg-parchment-100 px-3 py-1 text-ink text-xs transition-colors hover:bg-parchment-200"
+                    >
+                      <span className="font-serif text-[13px]">
+                        {formatDisplayName(p)}
+                      </span>
+                      <span className="ml-1.5 text-[11px] text-ink-muted tabular-nums">
+                        {formatLifespan(p)}
+                      </span>
+                    </button>
+                  ))}
                 </div>
               </div>
             )}

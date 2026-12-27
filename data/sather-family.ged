@@ -3028,10 +3028,10 @@
 2 _PRIM Y
 1 OBJE @M14@
 1 OBJE @M26@
-1 OBJE @M319@
-1 OBJE @M320@
-1 OBJE @M323@
-1 OBJE @M339@
+1 OBJE @M308@
+1 OBJE @M309@
+1 OBJE @M312@
+1 OBJE @M328@
 1 _STORY Born August 4, 1971 in Missouri (MO DHSS Birth Index MOBI-1970-1979-131827) while her father Dr. Randal Paul Sparks attended Kirksville College of Osteopathic Medicine, before growing up in the multi-generation Sparks family of Rockwall, Texas. Married Michael Gordon Sather on April 29, 1995 in Rockwall County, Texas (Texas State File #054317). Raised three sons — William, Benjamin, and Jonathan — in Eden Prairie, Minnesota, while working in transformation project management at C.H. Robinson and serving actively at Grace Church.
 1 NOTE DOB August 4, 1971 & Missouri birth established via MO DHSS Birth Index (MOBI-1970-1979-131827; sister Nancy Marie MOBI-1970-1979-212763). Texas Vital Marriage Index (#054317) establishes April 29, 1995 in Rockwall County, TX.
 0 @I99@ INDI
@@ -3055,7 +3055,7 @@
 3 PHRASE December 2, 1975
 2 _COUNTRY US
 1 OCCU Clinical Neurologist (M.D.), Penn Medicine
-1 OBJE @M320@
+1 OBJE @M309@
 1 _STORY Born December 2, 1975 to Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks. Board-certified neurologist at Penn Medicine Lancaster General Health Neuroscience Institute specializing in memory disorders and dementia. Earned her M.D. in Alabama (Class of 2003), married Eric Hussar on March 29, 2003, and mother of Alex (b. July 8, 2006), Wesley (b. September 18, 2007), and twins Cora Lee and Anna Kathryn (b. January 31, 2009).
 1 NOTE Birth date (Dec 2, 1975), marriage to Eric Hussar (Mar 29, 2003), and children confirmed by Kathryn (Pendley) Edwards's family date questionnaire and Texas Birth Index.
 0 @I100@ INDI
@@ -3076,8 +3076,8 @@
 3 PHRASE January 25, 1977
 2 _COUNTRY US
 1 OCCU Energy & Appellate Attorney (J.D.)
-1 OBJE @M320@
-1 OBJE @M325@
+1 OBJE @M309@
+1 OBJE @M314@
 1 _STORY Born January 25, 1977 to Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks. Attorney admitted to the Texas Bar (2004), Colorado Bar (2008), and U.S. Supreme Court, practicing energy and appellate litigation in The Woodlands / Spring, Texas. Married Jackie on March 8, 2008; father of Andersen (b. May 8, 2010).
 1 NOTE Birth date (Jan 25, 1977), marriage to Jackie (Mar 8, 2008), and child Andersen (May 8, 2010) confirmed by Kathryn (Pendley) Edwards's family date questionnaire and Texas Birth Index.
 0 @I101@ INDI
@@ -3109,13 +3109,13 @@
 1 OBJE @M27@
 1 OBJE @M56@
 1 OBJE @M90@
-1 OBJE @M320@
+1 OBJE @M309@
+1 OBJE @M311@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M314@
+1 OBJE @M321@
 1 OBJE @M322@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M325@
-1 OBJE @M332@
-1 OBJE @M333@
 1 _STORY Born August 31, 1947 to Dr. Sherman Paul Sparks and Billie June Wester in Rockwall, Texas (recorded as age 2 on the April 3, 1950 U.S. Census). Graduated Rockwall High School (1967) and Kirksville College of Osteopathic Medicine (1973), completing his internship at Scott Air Force Base Hospital. Joined his father and brother Dr. Bob Sparks at Sparks Clinic in Rockwall in 1976, later practicing family medicine in Decatur, Alabama and Olivia, Minnesota (while living in Carver, MN near Eden Prairie) before retiring with Linda to Santa Rosa Beach, Florida. Returned to Rockwall in July 2026 to celebrate Sparks Clinic's 80th anniversary. As a Rockwall high school student in 1963, Randy earned local legend for owning the first Chevrolet Corvette in Rockwall, sparking a lifelong passion for sports cars featured in the March/April 1985 issue of Hubbard magazine ('Cars & Drivers' by Steve Harrell), which pictured the practicing physician beside his 1957 Corvette and 1981 Ferrari 308.
 1 NOTE Identity, parents, DOB, and career verified via 1950 Census, CMS NPI #1831201144, Congressional Record, Blue Ribbon News, and MO DHSS Birth Index for daughters Leigha & Nancy Marie.
 1 EVEN Joined Sparks Clinic alongside his Father & Brother
@@ -3165,14 +3165,14 @@
 2 _COUNTRY US
 1 OBJE @M101@
 1 OBJE @M284@
-1 OBJE @M317@
-1 OBJE @M318@
-1 OBJE @M319@
-1 OBJE @M320@
-1 OBJE @M323@
-1 OBJE @M326@
-1 OBJE @M332@
-1 OBJE @M339@
+1 OBJE @M306@
+1 OBJE @M307@
+1 OBJE @M308@
+1 OBJE @M309@
+1 OBJE @M312@
+1 OBJE @M315@
+1 OBJE @M321@
+1 OBJE @M328@
 1 _STORY Born October 29, 1949 in Dallas, Texas to Dora Eugene Edwards (1927–1978, originally from New Matamoras, Ohio) and Kathryn Ann Pendley (1927–2014, Midlothian, Texas; verified via Texas Birth Index ARK V8CS-9Z7 and April 11, 1950 Dallas Census); sister of Danny, Bill, Patti, and Mike Edwards. Married Dr. Randal Paul Sparks on January 22, 1971; mother of Leigha Ann, Nancy Marie (1972–1975), Terra Lee, and William Ernest Sparks. Lived in Kirksville (MO), Rockwall (TX), Decatur (AL), Carver (MN), and retired with Randy to Santa Rosa Beach, Florida.
 0 @I103@ INDI
 1 EXID robert-dale-sparks
@@ -3199,7 +3199,7 @@
 1 OCCU Family Physician (D.O.) & Rockwall City Councilman
 1 OBJE @M27@
 1 OBJE @M56@
-1 OBJE @M322@
+1 OBJE @M311@
 1 _STORY Delivered at home in Rockwall by his father Dr. Sherman Paul Sparks on August 26, 1948 (age 1 on the 1950 Census). Earned his D.O. from Texas College of Osteopathic Medicine (1977), practiced at Sparks Clinic for 46 years, served on the Rockwall City Council, and preserved extensive Sparks family history.
 0 @I104@ INDI
 1 EXID sherman-paul-sparks
@@ -3253,11 +3253,11 @@
 1 OBJE @M90@
 1 OBJE @M91@
 1 OBJE @M250@
-1 OBJE @M322@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M325@
-1 OBJE @M328@
+1 OBJE @M311@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M314@
+1 OBJE @M317@
 1 _STORY Born January 23, 1909 in Cumberland County, Illinois to Ernest Melvin Sparks and Nancy Jane Keller (named for General Sherman, under whom grandfather Bateman Sparks was remembered in family lore). Taught chemistry for ten years before entering osteopathic medical school in Kirksville, Missouri—where he also became a Master Mason—and married Billie June Wester in Dallas in February 1946. Settling in Rockwall, Texas that year, he practiced family medicine for 50 years, founding Rockwall Osteopathic Clinic-Hospital (the Sparks Clinic, Texas Treasure Business Award) and delivering 3,000+ babies across an 84-hour workweek. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, served 30 years as team physician for Rockwall Yellowjackets football, chaired the 1954 Rockwall Centennial Association, led Rockwall Rotary's Goodwill Club Christmas gift room, pioneered Rockwall Municipal Airport as an avid pilot, founded the Rockwall County Republican Party, and served in the Sons of the American Revolution on ancestor Walter Sparks. Memorialized on the U.S. House floor (April 18, 2002) and remembered by Rockwall Success publisher Jane Bounds as 'a Renaissance man' who played music and boasted 'I can even sew a dress!'; entombed beside Billie June at Sparkman Hillcrest Memorial Park, Dallas.
 1 NOTE Burial confirmed at Sparkman Hillcrest Memorial Park, Dallas (Find a Grave #204469508). Enriched with Jane Bounds's May 2001 Rockwall Success tribute ('Farewell to Dr. Sherman') and Sparks ancestral charts.
 1 EVEN Granted U.S. Patent #2,157,438 (Photoelectric Turbidimeter)
@@ -3400,10 +3400,10 @@
 1 OBJE @M91@
 1 OBJE @M249@
 1 OBJE @M250@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Born June 15, 1926 in Cooper, Delta County, Texas to Robert Corbert ('Daddy Bob') Wester and school teacher Ethel Carrie Siddle (Texas Death Certificate #28881), sister of Robert Doyle, Betty Ruth (Groff), and infant Donald Lewis Wester. Married Dr. Sherman Paul Sparks in Dallas in February 1946 and settled at 710 W. Rusk St. in Rockwall, raising sons Dr. Randal Paul Sparks and Dr. Robert Dale Sparks. Photographed alongside Sherman setting the cornerstone of the rebuilt Sparks Clinic in 1952. Passed away suddenly of an acute myocardial infarction on April 13, 1959 at age 32; entombed at Hillcrest Mausoleum in Dallas.
 0 @I106@ INDI
 1 EXID ernest-melvin-sparks
@@ -3442,10 +3442,10 @@
 1 OBJE @M57@
 1 OBJE @M60@
 1 OBJE @M89@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M325@
-1 OBJE @M328@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M314@
+1 OBJE @M317@
 1 _STORY Born September 3, 1872 in Terre Haute, Vigo County, Indiana to Civil War veteran Bateman R. Sparks and Catherine E. Habermeir (Sparks Family Association ID 32.4.8.8.4), youngest of four full brothers alongside John E. and twins George Augustus ('Augustus', a pharmacist) and Isaac W. Married Nancy Jane Keller on December 31, 1898 in Toledo, Illinois; father of Dr. Sherman Paul Sparks and young brothers Walter and Melvin Earl. Lived west of Toledo, in Chicago and Marshall, and at 205 E. Illinois St., Urbana as a real estate broker—passing down the battlefield story of Bateman's service under General Sherman that inspired his son's name. Died June 12, 1948.
 1 NOTE Birth date Sept 3, 1872 comes from father Bateman's July 5, 1898 Bureau of Pensions questionnaire (TSQ #140 p. 3153); Leigha's & Randy's family charts record Sept 6, 1872, Terre Haute, IN and Dec 31, 1898 Toledo wedding.
 1 EVEN Married Nancy Jane Keller in Toledo, Illinois
@@ -3491,8 +3491,8 @@
 2 _PRIM Y
 1 OBJE @M57@
 1 OBJE @M89@
-1 OBJE @M323@
-1 OBJE @M324@
+1 OBJE @M312@
+1 OBJE @M313@
 1 _STORY Born December 14, 1875 in Toledo, Cumberland County, Illinois to Jacob Riley Keller (1848–1899) and Martha Jane Bean (1851–1936). Married Ernest Melvin Sparks on December 31, 1898 in Toledo; mother of Dr. Sherman Paul Sparks and sons Walter and Melvin Earl (who died at age three). Resided for decades at 205 E. Illinois St. in Urbana, Illinois—still working independently at age 74 on the 1950 U.S. Census—and lived to age 98, passing away September 7, 1974 (buried west of Toledo).
 0 @I108@ INDI
 1 EXID martha-j-peters
@@ -3525,7 +3525,7 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/martha-j-peters.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born March 3, 1851 in Morgan County, Indiana to Jesse Monroe Bean (1826–1911) and Rosalinda Elder (1829–1868; FamilySearch PID L17K-217). Married Jacob Riley Keller (1848–1899), later remarried Peters, and lived in her later years in the Urbana household of her daughter Nancy Jane (Keller) Sparks and son-in-law Ernest M. Sparks.
 0 @I109@ INDI
 1 EXID henry-donham-sparks
@@ -3554,7 +3554,7 @@
 4 LONG W88.7901
 2 _COUNTRY US
 1 OCCU Founder of Sparks Business College & Illinois State Senator
-1 OBJE @M328@
+1 OBJE @M317@
 1 _STORY Half-brother of Ernest Melvin Sparks (son of Bateman R. Sparks and 2nd wife Mary Jane Shup, born August 4, 1879 per Bateman's pension file). Graduated Toledo High School (1894), founded Sparks Business College in Shelbyville, Illinois in 1908 (which operated for 101 years until 2009), and served across multiple terms in the Illinois House of Representatives and Illinois State Senate (40th District).
 1 EVEN Founded Sparks Business College & Elected to Illinois General Assembly
 2 _ID ev-henry-sparks-college-1908
@@ -3608,11 +3608,11 @@
 1 OBJE @M79@
 1 OBJE @M218@
 1 OBJE @M221@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M325@
-1 OBJE @M328@
-1 OBJE @M329@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M314@
+1 OBJE @M317@
+1 OBJE @M318@
 1 _STORY Born April 10, 1841 in Lost Creek Township, Vigo County, Indiana to Ezra Sparks and Catherine Griffey. Enlisted June 1, 1862 in Company A, 54th Illinois Infantry (5'7½", light complexion, brown hair, blue eyes; NARA Pension #418,573), serving alongside younger brother Isaac H. Sparks until discharged near Little Rock, Arkansas on May 30, 1865. Suffered sunstroke on an August 1862 march, rejoined in 1864, and—in an April 1975 letter by grandson Dr. Sherman Sparks—was remembered for firing his musket at a charging Rebel horseman, getting struck with the flat of a sword and tied up, and being freed hours later when Union Regulars recaptured the ground. Married (1) Catherine E. Habermeir on July 1, 1866 (four sons: John E., twins Isaac W. & George A., and Ernest M.; divorced Nov. 1876) and (2) Mary J. Shup on Feb 22, 1876 (children Henry Donham & Mary C. 'Molly'); died April 29, 1918 at Kankakee State Hospital.
 1 EVEN Enlisted in 54th Regiment Illinois Volunteer Infantry (Civil War)
 2 _ID ev-bateman-sparks-1862
@@ -3668,8 +3668,8 @@
 1 OBJE @M59@
 1 OBJE @M60@
 1 OBJE @M79@
-1 OBJE @M324@
-1 OBJE @M328@
+1 OBJE @M313@
+1 OBJE @M317@
 1 _STORY Enumerated at age 4 on p. 162b of the 1850 U.S. Census in Lost Creek Township, Vigo County, Indiana as daughter of German immigrants John and Adaline Habermeyer—literally one page from her future husband Bateman Sparks. Married Bateman R. Sparks on July 1, 1866; mother of John E., twins Isaac W. & George A., and Ernest Melvin Sparks. According to grandson Dr. Sherman Sparks, her father disliked Bateman and took her away; after divorcing in 1876 she married a Mr. Hartley east of Terre Haute and had a daughter, Anna Hartley.
 0 @I112@ INDI
 1 EXID john-habermeyer
@@ -3788,7 +3788,7 @@
 2 _PRIM Y
 1 OBJE @M62@
 1 OBJE @M221@
-1 OBJE @M329@
+1 OBJE @M318@
 1 _STORY Born June 14, 1844 in Vigo County, Indiana to Ezra Sparks and Catherine Griffey, he grew up as the younger brother of Bateman R. Sparks and moved with the family to Cumberland County, Illinois in the 1850s. Enlisting from Dement on March 4, 1865, he served alongside Bateman in Company A, 54th Illinois Volunteer Infantry in the Department of Arkansas until mustering out October 15, 1865 (NARA Pension Cert. #802,909; 1901 Illinois Adjutant General Roster, p. 660). He married (1) Nancy Jane Scott (1869, six children including Cora), (2) Barbara Grisamore, and (3) Elizabeth Dressler, and died October 7, 1917.
 0 @I116@ INDI
 1 EXID ezra-sparks
@@ -3824,12 +3824,12 @@
 1 OBJE @M63@
 1 OBJE @M79@
 1 OBJE @M218@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M325@
-1 OBJE @M329@
-1 OBJE @M330@
-1 OBJE @M331@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M314@
+1 OBJE @M318@
+1 OBJE @M319@
+1 OBJE @M320@
 1 _STORY Born around 1795–1797 in Jefferson County, Kentucky to Revolutionary War patriot Walter Sparks and Phoebe Sparks. Married his first cousin once removed, Catherine Griffey, on April 18, 1819, purchased land on Broad Run of Floyds Fork from his parents, moved to Lost Creek Township, Vigo County, Indiana in 1835 (patenting land signed by President Andrew Jackson), and relocated to Cumberland County, Illinois by August 1853—serving as Secretary and charter member of Mt. Zion Baptist Church near Neoga and fathering Civil War veterans George W. G., Bateman R., and Isaac H. Sparks.
 1 EVEN Married Catherine Griffey
 2 _ID ev-ezra-sparks-1819
@@ -3885,9 +3885,9 @@
 1 OBJE @M61@
 1 OBJE @M63@
 1 OBJE @M79@
-1 OBJE @M329@
-1 OBJE @M330@
-1 OBJE @M331@
+1 OBJE @M318@
+1 OBJE @M319@
+1 OBJE @M320@
 1 _STORY Daughter of Samuel Griffey and Hannah (Ketchum) Griffey, and granddaughter of Elizabeth 'Betsey' Sparks — making her and Ezra Sparks first cousins once removed, both descending from Richard Sparks Sr. Married Ezra on April 18, 1819 in Jefferson County, Kentucky, helped charter Mt. Zion Baptist Church in Illinois in August 1853, and raised children including Civil War veterans George William Griffey, Bateman R., and Isaac H. Sparks. According to daughter-in-law Sarah Sparks's 1890 pension deposition, Catherine died from cancer.
 0 @I118@ INDI
 1 EXID samuel-griffey
@@ -3910,7 +3910,7 @@
 2 PLAC Jefferson County, Kentucky
 2 _COUNTRY US
 1 OBJE @M63@
-1 OBJE @M331@
+1 OBJE @M320@
 1 _STORY Married Hannah Ketchum in Jefferson County, Kentucky (bond January 20, 1792, guaranteed by Hannah's stepfather Moses Kuykendall; solemnized January 24, 1792). Appeared in person before the Jefferson County Court in March 1819 to give consent for his underage daughter Catherine's marriage to Ezra Sparks, and was still living in Jefferson County on July 22, 1846 when he appeared in person to consent to the marriage of his orphaned granddaughter Louisa Antle (Book 4, p. 111).
 1 NOTE Note: 'Samuel Grissey' appears two lines below Richard Sparks Sr. on the 1773 Bedford Co., PA tax list (PA Archives 3rd Ser. Vol. 22 p. 38) — strong lead for western PA origins.
 0 @I119@ INDI
@@ -4022,11 +4022,11 @@
 1 OBJE @M256@
 1 OBJE @M257@
 1 OBJE @M260@
-1 OBJE @M323@
-1 OBJE @M324@
-1 OBJE @M325@
-1 OBJE @M330@
-1 OBJE @M331@
+1 OBJE @M312@
+1 OBJE @M313@
+1 OBJE @M314@
+1 OBJE @M319@
+1 OBJE @M320@
 1 _STORY Born around 1760 in Middlesex County, New Jersey to Richard Sparks Sr. (SFA #32.4). Swore the Revolutionary War Oath of Allegiance and Fidelity in Yohogania County, Virginia (now Allegheny County, PA) on May 25, 1778 alongside Lt. Elijah Hart, and was drafted on August 6, 1782 into the 1st Class of Capt. Joseph Beckett's Company, 5th Battalion, Westmoreland County Militia (ordered to rendezvous Aug 8, 1782; PA Archives 6th Ser., Vol. II, p. 344)—further corroborated by fellow ranger Edward Brant's 1832 pension oath that he served as substitute for Walter Sparks. Approved NSSAR Patriot Ancestor through whom great-great-grandson Dr. Sherman Paul Sparks joined the Sons of the American Revolution. Migrated to Broad Run / Floyds Fork in Jefferson County, Kentucky around 1785–1786, raising ten children with Phoebe (including Ezra and War of 1812 veterans Elijah and James).
 1 NOTE Primary RevWar proof: Yohogania Co. VA Minute Book May 25, 1778 (Crumrine Vol. II pp. 220–221) & PA Archives 6th Ser. Vol. II p. 344 (Capt. Joseph Beckett's Co., 5th Bn., Westmoreland Co. Militia — correcting earlier Capt. John Wall attribution). NSSAR Patriot (TSQ #103/108 p. 2172; #181 p. 4969).
 1 EVEN Took Revolutionary War Oath of Allegiance
@@ -4177,8 +4177,8 @@
 1 OBJE @M258@
 1 OBJE @M260@
 1 OBJE @M261@
-1 OBJE @M323@
-1 OBJE @M324@
+1 OBJE @M312@
+1 OBJE @M313@
 1 _STORY Earliest documented Sparks ancestor in the archive (Sparks Family Association ID #32). Lived near Cranbury, Middlesex County, New Jersey—witnessing wills (1750–51), serving as co-executor of Benjamin Applegate's estate (1752/53), and subscribing £3 to build the Cranbury Presbyterian Church parsonage (Feb 6, 1758)—before settling the 'Jersey Settlement' on Applegate Run in the Forks of the Youghiogheny (Rostraver Twp., PA) by March 1770 (1786 PA warrant for 308 acres). Rendered Revolutionary War civil service to Yohogania County Court in 1778–1779 (appraising son-in-law Samuel Ketchum's estate and viewing frontier roads), while all five of his sons—James, Benjamin, Col. Richard Jr., Walter, and Daniel—served as Revolutionary War Patriots. Connects to Will along TWO distinct lines through both son Walter Sparks and daughter Elizabeth 'Betsey' Sparks!
 1 NOTE 1st wife traditionally remembered as Johannah Applegate (provisional); 2nd wife Sarah survived him (1800 Elizabeth Twp. census). Note: 'Richard Sparks' in Capt. Thomas Moore's 1778–1783 Rangers (PA Archives 3rd Ser. Vol. 23 pp. 224, 322; 6th Ser. Vol. 2 p. 341) is conflicted and more likely reflects son Richard Jr. (age ~25 in 1782) than Richard Sr. (age ~57–62).
 1 EVEN Subscribed to Cranbury Presbyterian Church parsonage
@@ -5838,8 +5838,8 @@
 1 OBJE @M204@
 1 OBJE @M248@
 1 OBJE @M249@
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Born April 25, 1897 (April 23 on his WWI draft card) in Delta County, Texas to Mississippi-born William S. Wester and Louisiana native Lula Elizabeth Armstrong; affectionately known in the family as 'Daddy Bob.' Registered for the WWI draft from Rural Route 1 in Cooper ('Bob C. Wester', tall, medium build, gray eyes), farmed in Delta County, and married school teacher Ethel Carrie Siddle on June 3, 1922, raising Robert Doyle, Billie June (Sparks), Betty Ruth (Groff), and infant Donald Lewis Wester. Attended for fifty days at Rockwall Osteopathic Clinic & Hospital by his son-in-law Dr. Sherman Sparks—who signed his Texas death certificate (#70632)—he died August 18, 1957 at age sixty and rests at Oak Lawn Cemetery in Cooper.
 1 NOTE FamilySearch Tree PID: G97V-CJ6 (19 primary sources); nickname 'Daddy Bob' & June 3, 1922 marriage confirmed by Sparks family papers.
 0 @I171@ INDI
@@ -5880,9 +5880,9 @@
 2 _PRIM Y
 1 OBJE @M90@
 1 OBJE @M132@
-1 OBJE @M326@
-1 OBJE @M327@
-1 OBJE @M334@
+1 OBJE @M315@
+1 OBJE @M316@
+1 OBJE @M323@
 1 _STORY Born June 8, 1900 in Delta County, Texas to Henry Joshua Siddle (1879–1909) and Bessie Goodwin (1883–1971), losing her father at age eight before her mother's May 10, 1910 remarriage to William Macklin Toon. A Baptist and school teacher, she married Delta County farmer Robert Corbert ('Daddy Bob') Wester on June 3, 1922—becoming mother of Robert Doyle, Billie June (Wester) Sparks, Betty Ruth (Groff), and infant Donald Lewis Wester—and later married Loy Thomas (children Geneva Loy, infant Jackie Lynn, and Mary Margaret). Passed away in December 1972 in Pilot Point, Denton County at age seventy-two and rests in Masonic / Community Cemetery in Pilot Point. A preserved Cooper, Texas studio portrait (stamped 'W. P. Ma..., Photographer, Cooper') captures Carrie in childhood with sister Lorene, brother Elmer, sister Bea, and William ('Bud') and Myrtel Siddle.
 1 NOTE FamilySearch Tree PID: K41K-VYR (19 primary sources). Aunt Betty Ruth Groff's handwritten record gives death Dec 21, 1972 (burial Dec 23, Masonic Cemetery, Pilot Point) vs. FS Dec 19, 1972; confirms June 3, 1922 wedding and school teacher occupation.
 1 EVEN Married Robert Corbett Wester
@@ -5926,7 +5926,7 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-jacob-riley-keller-9c4p-tn5.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Leap-day son born February 29, 1848 in Grassy Fork Township, Jackson County, Indiana to Black Hawk War veteran Riley Keller and Harriet M. Miller, one of twelve children. Moved west with his parents in 1851 to Neoga in Cumberland County, Illinois, where he married Martha Jane Bean—daughter of Mule Creek sorghum-mill farmer Jesse Monroe Bean and Rosalinda Elder. Father of Nancy Jane (Keller) Sparks (1875–1974), grandmother of Dr. Sherman Paul Sparks, he died November 15, 1899 at age fifty-one in Jewett, Cumberland County.
 1 NOTE FamilySearch Tree PID: 9C4P-TN5. Lead: this tree entry requires claim-by-claim verification.
 0 @I173@ INDI
@@ -6744,7 +6744,7 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-riley-keller-l5kl-6r6.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born December 19, 1811 in North Carolina, he moved west to southern Indiana as a young man and volunteered at Charlestown as a Mounted Ranger during the Black Hawk War of 1832. On April 29, 1835 he married Indiana native Harriet M. Miller in Clark County, raising twelve children—including leap-day son Jacob Riley Keller (born 1848 in Jackson County)—before relocating to Neoga, Cumberland County, Illinois in 1851. He died July 25, 1885 at age seventy-three and rests in Drummond Cemetery near Mt. Zion Baptist Church.
 1 NOTE FamilySearch Tree PID: L5KL-6R6. Lead: this tree entry requires claim-by-claim verification. Both 1880 Neoga Twp., Cumberland Co., IL census (DW 100) and loose Sparks pedigree chart (IMG_0857) state father b. Germany, mother b. NC; 1832–1833 Black Hawk War service corroborated via 1893/1895 War Dept. pension records.
 0 @I201@ INDI
@@ -6779,7 +6779,7 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-harriet-m-miller-l5kl-2mq.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born July 6, 1814 in Jeffersonville Township, Clark County, Indiana to Pennsylvania-born pioneers Martin Miller and Susan Catherine Mitchell, she married Black Hawk War veteran Riley Keller on April 29, 1835 in Clark County. Together they raised twelve children across Jackson County, Indiana and—after moving west in 1851—Neoga, Cumberland County, Illinois, including Jacob Riley Keller (1848–1899). Outliving Riley by twenty-one years, she died June 26, 1906—just ten days before her ninety-second birthday—and rests beside him at Drummond Cemetery.
 1 NOTE FamilySearch Tree PID: L5KL-2MQ. Lead: this tree entry requires claim-by-claim verification.
 0 @I202@ INDI
@@ -6879,7 +6879,7 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-william-macklin-toon-kg3w-c4s.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M327@
+1 OBJE @M316@
 1 _STORY Born March 27, 1879 in Scottsboro, Jackson County, Alabama as the second of sixteen children of James William Toon and Mary Tabitha ('Doll') McCutchen, he moved to Texas with his parents at age eight in 1887 and grew up in the Liberty Grove community of Delta County. On May 10, 1910 he married widow Bessie (Goodwin) Siddle in Cooper, becoming stepfather to her four Siddle children (including Carrie Ethel) and father of Irene, Weldon, Myrtle, Gladys, and Hazel. Living to age eighty-five, he died May 13, 1964 in Dallas and rests at Grove Hill Memorial Park.
 1 NOTE FamilySearch Tree PID: KG3W-C4S (16 primary sources; Scottsboro AL birth Mar 27, 1879 & May 10, 1910 wedding confirmed by Aunt Betty's Goodwin/Toon packet).
 0 @I205@ INDI
@@ -6917,8 +6917,8 @@
 2 _PRIM Y
 1 OBJE @M132@
 1 OBJE @M181@
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Born March 24, 1883 in Bowie, Montague County, Texas to Andrew Jackson Goodwin and Laura Maranda Clifford. She married first Henry Joshua Siddle in 1899 (enumerated in Lamar County on the 1900 census), bearing Carrie Ethel (Wester/Thomas), Richard Elmer, Lorene, and Beatrice before Henry's untimely death in 1909. On May 10, 1910 she married William Macklin Toon in Cooper, Delta County, welcoming five more children—Irene, Weldon, Myrtle, Gladys, and Hazel—and lived to age eighty-seven in Dallas, dying March 9, 1971 and resting beside William at Grove Hill Memorial Park.
 1 NOTE FamilySearch Tree PID: KHWF-H7N. Lead: this tree entry requires claim-by-claim verification.
 0 @I206@ INDI
@@ -6954,7 +6954,7 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-jesse-monroe-bean-klbq-2sr.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born July 24, 1826 in North Carolina to Joel and Barbara Bean—who sold out in September 1830 to move overland to Morgan County, Indiana—he married Rosalinda ('Rosa') Elder on July 6, 1848 in Morgan County. In 1850–51 he and Rosa moved to Neoga Township five miles west of Toledo, Cumberland County, Illinois, building a log cabin near Mule Creek where he farmed, operated a sorghum mill, and raised seven children including Martha/Malinda Jane (Bean) Keller. Widowed in 1868, he later married widow Elizabeth (Miles) Henderson, raising her two sons plus two more children; he died January 17, 1911 at age eighty-four and rests beside Rosa at Salem Cemetery.
 1 NOTE FamilySearch Tree PID: KLBQ-2SR. Lead: this tree entry requires claim-by-claim verification.
 0 @I207@ INDI
@@ -6986,7 +6986,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Salem Cemetery, Cumberland County, Illinois, United States
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born November 23, 1829 in Indiana to James Elder and Virginia-born Barbara Peevler, she married Jesse Monroe Bean on July 6, 1848 in Morgan County, Indiana, where eldest daughter Martha/Malinda Jane (Keller) was born. Around 1850–51 she and Jesse moved to Cumberland County, Illinois, raising six more children in a pioneer log cabin near Mule Creek west of Toledo while Jesse farmed and ran a sorghum mill. Known as 'Rosa,' she died at age thirty-eight on January 4, 1868 and rests at Salem Cemetery in Sumpter Township beside her mother and husband.
 1 NOTE FamilySearch Tree PID: 2CTY-GG5. Lead: this tree entry requires claim-by-claim verification.
 0 @I208@ INDI
@@ -7956,7 +7956,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Drummond Cemetery, Neoga Township, Cumberland, Illinois, United States
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born August 28, 1791 in Northumberland County, Pennsylvania to pioneer John L. Miller (who later settled at Chilo on the Ohio River), he moved west to Ohio and married Lancaster County, Pennsylvania native Susan Catherine Mitchell on April 22, 1813 in Clermont County. Settling briefly in Jeffersonville, Clark County, Indiana—where daughter Harriet M. (Keller) was born in 1814—he later farmed in Neoga Township, Cumberland County, Illinois, dying October 11, 1870 at age seventy-nine and resting in Drummond Cemetery.
 1 NOTE FamilySearch Tree PID: 2DXR-8CF. Lead: this tree entry requires claim-by-claim verification.
 0 @I245@ INDI
@@ -7989,7 +7989,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Drummond Cemetery, Neoga, Cumberland County, Illinois, USA
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born January 6, 1791 in Lancaster County, Pennsylvania to John Mitchell and Juda Holligern, she migrated west to the Ohio River valley and married Northumberland County native Martin Miller on April 22, 1813 in Clermont County, Ohio. After bearing daughter Harriet M. (Miller) Keller in Jeffersonville, Indiana in 1814, she moved west with the family to Cumberland County, Illinois; outliving Martin by six years, she died February 6, 1877 at age eighty-six and rests beside him at Drummond Cemetery near Neoga.
 1 NOTE FamilySearch Tree PID: L6Y6-LBX. Lead: this tree entry requires claim-by-claim verification.
 0 @I246@ INDI
@@ -8132,8 +8132,8 @@
 4 LATI N31.25
 4 LONG W99.25
 2 _COUNTRY US
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Born April 20, 1850 in Mississippi, he moved west across the Mississippi River into southwestern Arkansas where he married North Carolina-born Laura Maranda Clifford on September 28, 1873 in Lafayette County. Relocating into Northeast Texas—living in Bowie, Montague County and Cooper, Delta County—he and Laura raised five children: William Franklin ('Willie'), Richard Edward, Bessie (Siddle/Toon), Hautie (Watkins), and Mamie. Widowed in 1898, he died in Texas on January 20, 1920 at age sixty-nine.
 1 NOTE FamilySearch Tree PID: LKPW-9YS (11 primary sources). Birth date updated to April 20, 1850 per Aunt Betty Ruth Groff's family record (FS listed April 12, 1850); both confirm Jan 20, 1920 death.
 0 @I251@ INDI
@@ -8165,8 +8165,8 @@
 4 LATI N32.11667
 4 LONG W94.78333
 2 _COUNTRY US
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Born August 26, 1854 in North Carolina, she migrated west to southwestern Arkansas and married Mississippi-born Andrew Jackson Goodwin on September 28, 1873 in Lafayette County. Moving with Andrew to Northeast Texas—where they lived in Bowie and Cooper, Delta County—she raised five children (William Franklin, Richard Edward, Bessie, Hautie, and Mamie) before her early death at age forty-four on October 15, 1898 in Rusk, Texas.
 1 NOTE FamilySearch Tree PID: LKPW-SSS (10 primary sources). Birth date updated to August 26, 1854 per Aunt Betty Ruth Groff's family record (FS listed August 24, 1854); both confirm Oct 15, 1898 death.
 0 @I252@ INDI
@@ -8195,7 +8195,7 @@
 4 LATI N39.4519
 4 LONG W86.4944
 2 _COUNTRY US
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born around 1801 in Randolph/Burke County, North Carolina to Jesse and Mary Bean, he married North Carolina native Barbara around 1822 and fathered Jesse Monroe Bean (1826–1911). On September 15, 1830 he and his father sold out in North Carolina and migrated overland to frontier Jefferson Township, Morgan County, Indiana, where he cleared a farm and lived through the 1850 federal census.
 1 NOTE FamilySearch Tree PID: LH25-ZFL. Lead: this tree entry requires claim-by-claim verification.
 0 @I253@ INDI
@@ -8257,7 +8257,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Toledo, Cumberland, Illinois, United States of America
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born July 29, 1791 in Abingdon, Washington County, Virginia, she married James Elder and migrated west through Indiana—raising seven children including Joseph, William, James, Robert, Eliza Ann, Rosalinda ('Rosa') Bean (1829–1868), and Gabriel—before settling in Cumberland County, Illinois. Known as 'Barbary,' she died March 14, 1864 at age seventy-two years, seven months, and fourteen days and rests in Salem Cemetery near Toledo alongside daughter Rosa.
 1 NOTE FamilySearch Tree PID: KZBV-JWH. Lead: this tree entry requires claim-by-claim verification.
 0 @I255@ INDI
@@ -9072,18 +9072,22 @@
 1 OBJE @M295@
 1 OBJE @M296@
 1 OBJE @M297@
+1 OBJE @M301@
+1 OBJE @M302@
+1 OBJE @M303@
+1 OBJE @M304@
+1 OBJE @M305@
+1 OBJE @M306@
+1 OBJE @M307@
 1 OBJE @M309@
-1 OBJE @M310@
-1 OBJE @M311@
 1 OBJE @M312@
-1 OBJE @M313@
-1 OBJE @M314@
-1 OBJE @M315@
-1 OBJE @M316@
-1 OBJE @M317@
-1 OBJE @M318@
-1 OBJE @M320@
-1 OBJE @M323@
+1 OBJE @M368@
+1 OBJE @M369@
+1 OBJE @M370@
+1 OBJE @M371@
+1 OBJE @M372@
+1 OBJE @M373@
+1 OBJE @M374@
 1 _STORY Born June 26, 1927 in New Matamoras, Washington County, Ohio to unmarried parents Forrest ('Edward Forrest') Edwards and Golda Pearl Gill; lived with Golda's parents (Isaac & Julia Gill) until age four (per Leigha's family ancestral chart) before growing up at the Washington County Children's Home in Marietta (cited on his May 18, 1945 delayed birth registration and reflected in the 1940 Muskingum Twp. ED 84-34 census index). Left high school as a senior and enlisted in the U.S. Navy on June 23, 1945 at Marietta, Ohio (Serial #570 85 85), serving at NTC Great Lakes, NAS Dallas (Grand Prairie), USNPFS/NAS Ottumwa, Iowa—where he cooked in the Commissary and played End (#43, 6'0", 160 lbs) for the 1946 Ottumwa Naval Pre-Flight Seahawks football team—and NTC San Diego. Met Kathryn Ann Pendley at the Fair Park skating rink in Dallas, became engaged on Valentine's Day 1947, and married her on June 18, 1947 at NAS Ottumwa during the 1947 Iowa flood. Honorably discharged from active duty April 27, 1948 (WWII Victory Medal) and U.S. Naval Reserve April 27, 1953 (7 yrs 10 mos 5 days total service). Father of Danny, Linda Ann (Edwards) Sparks, Bill, and twins Patti and Mike Edwards; lived at 308 Fuller Dr., Euless, Texas.
 1 NOTE Verified by original 1945 Ohio delayed birth registration, 1945–1953 U.S. Navy service & discharge packet (NAVPERS-553/660, #570 85 85), 1946 Ottumwa Pre-Flight roster (#43), June 18, 1947 Wapello Co. IA marriage certificate, 1950 Dallas Census, TX commercial license, and 1978 TX death certificate.
 1 EVEN Enlisted in the U.S. Navy (WWII)
@@ -9174,15 +9178,16 @@
 1 OBJE @M289@
 1 OBJE @M290@
 1 OBJE @M292@
-1 OBJE @M301@
-1 OBJE @M314@
-1 OBJE @M315@
-1 OBJE @M316@
-1 OBJE @M317@
-1 OBJE @M319@
-1 OBJE @M320@
-1 OBJE @M339@
-1 OBJE @M340@
+1 OBJE @M303@
+1 OBJE @M304@
+1 OBJE @M305@
+1 OBJE @M306@
+1 OBJE @M308@
+1 OBJE @M309@
+1 OBJE @M328@
+1 OBJE @M342@
+1 OBJE @M384@
+1 OBJE @M385@
 1 _STORY Born November 25, 1927 in Midlothian, Ellis County, Texas to Ernest Neophus Pendley and Lena Greenfield; grew up alongside siblings Naomi, Eugene ('Bud'), Louine, and Delaine and grandmother Granny Lu (Luticia Lavender Greenfield). While living at 1500 Apple Street in Dallas, she met U.S. Navy sailor Dora Eugene ('Gene') Edwards at the Fair Park skating rink, became engaged on Valentine's Day 1947, and braved a flooded train trip through Kansas City to marry him on June 18, 1947 at Naval Air Station Ottumwa, Iowa. Mother of Danny and Linda Ann (Edwards) Sparks; preserved a 47-page family memory book of handwritten memoirs, photographs, and original Civil War, WWI, and WWII records for Linda.
 1 NOTE FamilySearch Tree PID: GX29-42N; verified by 1927 Ellis Co. TX birth certificate, June 18, 1947 NAS Ottumwa IA marriage certificate, and her own family memory book. Open check: Texas Death Notices & FS report February 2, 2014 (age 86), whereas Sparkman Hillcrest Find a Grave #67497212 lists October 14, 2015.
 1 EVEN Engaged to Dora Eugene ('Gene') Edwards
@@ -9227,7 +9232,7 @@
 1 OBJE @M102@
 1 OBJE @M103@
 1 OBJE @M105@
-1 OBJE @M318@
+1 OBJE @M307@
 1 _STORY Born October 9, 1904 in Ludlow Township, Washington County, Ohio to John Edwards and Nancy Jane Hendershot. Named Edward after his paternal grandfather Edward Carner Edwards (1826–1902) and great-grandfather Edward Edwards (1790–1827), he went by his middle name Forrest (spelled 'Forest' or 'Forrest') in daily life. Both Dora Eugene Edwards's May 18, 1945 Washington County delayed birth registration (listing 'Forest Edwards', farmer, and 'Golda Pearl Gill') and Dora's 1978 Texas death certificate record him as Forrest Edwards, while his Social Security Death Master File record (Ohio-issued SSN, born Oct 9, 1904, died May 1976, last residence Wheeling, WV 26003) and Find a Grave family listing record his legal first name Edward.
 1 NOTE FamilySearch Tree PID: LRJK-YNJ (17 primary sources). Legal first name Edward (SSDI 'Edward Edwards', Oct 9, 1904 – May 1976, Zip 26003; named for grandfather Edward Carner Edwards, 1826–1902), went by middle name Forrest/Forest (confirmed on Dora Eugene Edwards's 1945 Ohio delayed birth registration & 1978 TX death certificate).
 0 @I285@ INDI
@@ -9263,7 +9268,7 @@
 2 PLAC Newport, Washington, Ohio, United States of America
 1 OBJE @M102@
 1 OBJE @M103@
-1 OBJE @M318@
+1 OBJE @M307@
 1 _STORY Born December 2, 1908 in Washington County, Ohio to Isaac M. Gill and Julia Ann Ronshausen. Unmarried co-parent with Forrest Edwards of Dora Eugene Edwards (b. June 26, 1927). Married (1) Charles Edward Dearth in 1929 in Pleasants County, WV (children Charles R., Mary Louise, Jean, Carolyn, and later David Neal Dearth) and (2) WWII veteran Fred Reynolds Francis in 1954; lived in Newport, Ohio until her death October 29, 1987.
 1 NOTE FamilySearch Tree PID: KZ91-N2M; verified via 1945 Ohio delayed birth registration, WV marriage records (1929, 1954), Pleasants County Leader (Oct 2, 1980 Fred Francis obituary), and SSA Death Master File.
 0 @I286@ INDI
@@ -9304,12 +9309,13 @@
 2 _PRIM Y
 1 OBJE @M104@
 1 OBJE @M300@
-1 OBJE @M321@
-1 OBJE @M336@
-1 OBJE @M345@
-1 OBJE @M353@
-1 OBJE @M354@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M325@
+1 OBJE @M338@
+1 OBJE @M339@
+1 OBJE @M340@
+1 OBJE @M348@
+1 OBJE @M349@
 1 OBJE @M356@
 1 _STORY Born August 24, 1900 in Ellis County, Texas to Milburn Pendley and Florence Earl Tune, Ernest ('Jack') Neophus Pendley grew up in Precinct 7 near Ovilla with younger sisters Elsie and Leona and registered for the WWI draft from Red Oak. On December 20, 1920 he married neighbor Lena Greenfield; together they farmed in Ellis County through 1930 and raised four children—Ernestine ('Louine'), Eugene Milburn ('Buddy'), Kathryn Ann, and Dolaine. After the Great Depression struck Ellis County cotton farming, the family relocated to Dallas (3821 Munger Ave. in 1931, 314 Grant in 1932, Alabama St. in Oak Cliff in 1933, and owning their home at 2334 Douglas St. by 1935–1940, where the 1940 census records him as a civil engineer with two years of state college). He and Lena divorced around 1942–1945, and he later married Zelma E. Allison (1913–1984), living with her for over thirty years on Mountain Lake Road in Dallas until he died of a heart attack on May 6, 1976. He is buried at Shiloh Cemetery in Ovilla.
 1 NOTE Confirmed across WWI draft, 1910–1940 censuses, Shiloh stone ('EARNEST N. PENDLEY / AUG. 24, 1900 / MAY 6, 1976', IMG_0937), and Finding Our Roots (2020), pp. 3–4, 45–47.
@@ -9351,23 +9357,27 @@
 1 OBJE @M281@
 1 OBJE @M284@
 1 OBJE @M300@
-1 OBJE @M301@
-1 OBJE @M302@
-1 OBJE @M303@
-1 OBJE @M305@
-1 OBJE @M317@
-1 OBJE @M319@
-1 OBJE @M321@
-1 OBJE @M323@
-1 OBJE @M337@
+1 OBJE @M306@
+1 OBJE @M308@
+1 OBJE @M310@
+1 OBJE @M312@
+1 OBJE @M326@
+1 OBJE @M328@
+1 OBJE @M335@
+1 OBJE @M338@
 1 OBJE @M339@
 1 OBJE @M340@
-1 OBJE @M346@
-1 OBJE @M350@
+1 OBJE @M341@
+1 OBJE @M342@
+1 OBJE @M343@
+1 OBJE @M352@
 1 OBJE @M353@
-1 OBJE @M354@
 1 OBJE @M355@
 1 OBJE @M356@
+1 OBJE @M382@
+1 OBJE @M385@
+1 OBJE @M387@
+1 OBJE @M392@
 1 _STORY Born May 18, 1896 at the 2,200-acre Green Plains plantation in Greenfield Bend, Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, Lena sat at age two on her father's lap in the c. 1898 family portrait. After Dr. Greenfield died in September 1899 and Green Plains burned in early 1900, her widowed mother moved the five children 670 miles to Ovilla, Ellis County, Texas. On December 20, 1920 Lena married Ernest ('Jack') Neophus Pendley, raising Louine, Buddy, Kathryn, and Dolaine across Ellis County and Depression-era Dallas (Munger Ave., Grant, Oak Cliff, and 2334 Douglas St.). Following their mid-1940s divorce, Lena took her daughters by bus to Los Angeles for a year before returning to Dallas; later she lived with daughter Dolaine and Lindy Wood in Pleasant Grove after granddaughter Twylla was born in 1954, then resided at George Loving Place, Cedar Springs in Oak Lawn, Murdoch Terrace Apartments (with devoted companion Elbert), and John West Towers—cherished for her ceramics workshop, El Fenix Mexican dinners, and church devotion. In May 1981 she returned to Maury County as an honored guest at the first Greenfield Bend reunion (Columbia Daily Herald). Diagnosed with leukemia in 1984, she told her family 'I'm okay — I've had a good life,' spent her final weeks with Kathryn, died peacefully November 24, 1984, and rests at Shiloh Cemetery.
 1 NOTE Confirmed via Shiloh stone (IMG_0937), May 10, 1981 Columbia Daily Herald, and Finding Our Roots (2020), pp. 2–5, 43, 77.
 1 EVEN Honored Guest at First Greenfield Bend Family Reunion
@@ -9526,10 +9536,10 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis, Texas, United States
 1 OCCU Spanish-American War Veteran (Pvt., 4th Texas Infantry)
-1 OBJE @M321@
-1 OBJE @M348@
-1 OBJE @M354@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M333@
+1 OBJE @M339@
+1 OBJE @M357@
 1 _STORY Born August 11, 1874 in Butler County, Kentucky to Nelson Byron Pendley and Nancy J. Bunch, Milburn Pendley was the first of his line to settle in Ellis County, Texas, moving south in the mid-1890s with brother Vyron. In the Spanish-American War he served as Private in Company D, 4th Regiment Texas Volunteer Infantry (June 30, 1898 – March 9, 1899; Pension C-2 326 883). Around 1899 he married Florence Earl Tune ('Big Mama'), farming near Ocala Road in Precinct 7 and raising Ernest, Elsie, and Leona in a white farmhouse remembered for its wicker porch and creek. Called 'Yaa Yaa' by his grandchildren, he was also a skilled pecan grafter along the Trinity River bottomland in Arlington. He died of metastasized prostate cancer October 19, 1948 and rests beneath a flat marble military marker at Shiloh Cemetery.
 1 NOTE Primary NARA OQMG Form 623 (Nov 8, 1948, signed by Florence Pendley, IMG_0910) & Shiloh military stone (IMG_0939) confirm Aug 11, 1874 – Oct 19, 1948 (correcting typo '1949' on Finding Our Roots p. 50).
 1 EVEN Spanish-American War Service (4th Regt. Texas Volunteer Infantry)
@@ -9578,11 +9588,11 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-florence-earl-tune-lz5q-s53.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M321@
-1 OBJE @M342@
-1 OBJE @M348@
-1 OBJE @M354@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M329@
+1 OBJE @M333@
+1 OBJE @M339@
+1 OBJE @M358@
 1 _STORY Born December 7, 1882 in Ovilla, Ellis County, Texas as the eldest of twelve children of Abe Looney Tune and Annie B. Shull, Florence Earl Tune stands in the back row of the c. 1913 Tune family portrait. Around 1899 she married Spanish-American War veteran Milburn Pendley ('Yaa Yaa'), welcoming Ernest, Elsie, and Leona to their white farmhouse in Ellis County. Known to grandchildren as 'Big Mama,' she signed Milburn's 1948 military headstone application, sold her Ovilla property c. 1952 to cousin LeaMond Tune, died of heart disease December 19, 1958 in Dallas, and rests at Shiloh Cemetery.
 1 NOTE Shiloh stone (IMG_0921, IMG_0940) confirms 'DEC. 7, 1882 / DEC. 19, 1958' (Find a Grave text writes Dec 8).
 0 @I294@ INDI
@@ -9623,10 +9633,10 @@
 1 OBJE @M281@
 1 OBJE @M283@
 1 OBJE @M298@
-1 OBJE @M337@
-1 OBJE @M338@
-1 OBJE @M347@
-1 OBJE @M350@
+1 OBJE @M326@
+1 OBJE @M327@
+1 OBJE @M332@
+1 OBJE @M335@
 1 _STORY University of Pennsylvania-educated physician ('J. T. S. Greenfield, M.D.', class of 1851) and one of Maury County's wealthiest landowners at Greenfield Bend ($94,500 real estate and $82,506 personal estate in 1860), son of Dr. Gerrard Truman Greenfield and Kerenhappuch Turner Sandford. Between 1867 and 1883 he fathered eight children with unmarried housekeeper Frances Ophelia Potts (1847–1888) before formally marrying her on August 26, 1884. After Frances died, the 58-year-old widower married her 19-year-old niece, Luticia ('Granny Lu') Lavender, on June 19, 1890 before the same Justice of the Peace (R. C. Puckett); they had five children—Mary, Thomas Gurod ('Sweetie'), Earl Moore, Lena, and Dewey Lee ('Duke')—before his death September 24, 1899.
 1 NOTE FamilySearch Tree PID: KLJ2-F2G; verified by 1860 & 1880 Maury Co. censuses, Aug 26, 1884 & June 19, 1890 Maury Co. marriage records, Greenfield Bend Cemetery gravestone (17 Sep 1831 – 24 Sep 1899, beside Frances Ophelia Potts 1847–1888), and studio portrait in Kathryn's memory book. Original Maury Co. Marriage Ledger p. 18 (No. 15710, IMG_0889) confirms License Issued June 18, 1890 / Solemnized June 19, 1890 by R. C. Puckett, J.P. ('Not to be published'); Apr 8, 1898 Columbia Herald ('POISON IN RICE'); c. 1898 family portrait (IMG_0892).
 1 EVEN Family Survives 'Poison in Rice' Incident (Columbia Daily Herald)
@@ -9680,19 +9690,29 @@
 1 OBJE @M283@
 1 OBJE @M298@
 1 OBJE @M299@
-1 OBJE @M301@
-1 OBJE @M302@
-1 OBJE @M303@
-1 OBJE @M304@
-1 OBJE @M307@
 1 OBJE @M308@
-1 OBJE @M319@
-1 OBJE @M321@
-1 OBJE @M337@
+1 OBJE @M310@
+1 OBJE @M326@
+1 OBJE @M328@
+1 OBJE @M332@
 1 OBJE @M339@
-1 OBJE @M341@
+1 OBJE @M344@
+1 OBJE @M345@
+1 OBJE @M346@
 1 OBJE @M347@
-1 OBJE @M354@
+1 OBJE @M375@
+1 OBJE @M376@
+1 OBJE @M378@
+1 OBJE @M379@
+1 OBJE @M382@
+1 OBJE @M383@
+1 OBJE @M384@
+1 OBJE @M386@
+1 OBJE @M387@
+1 OBJE @M388@
+1 OBJE @M389@
+1 OBJE @M393@
+1 OBJE @M394@
 1 _STORY Beloved 'Granny Lu' — lived 103 years (September 11, 1870 – October 17, 1973). Born in Williamsport, Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts nearly four years after their January 8, 1867 marriage, one of eight Lavender children alongside Winston ('Wence'), Pete ('P. L.'), Viola (Cox), John Bolten ('J. B.'), and triplets Grover, Whit, and Dena (Petty). At age 19 (June 19, 1890), she married her late aunt Frances Ophelia Potts's 58-year-old widower, physician Dr. James Thomas Sanford Greenfield, helping care for Frances's youngest children alongside her own five children (Mary, Thomas 'Sweetie', Earl, Lena 'Granny Lena', and Dewey 'Duke'). Widowed at age 29 in September 1899, she remained a widow for 74 years and never remarried—relocating to Midlothian/Ovilla, Ellis County, Texas alongside her parents, Lavender siblings, her five children, and stepchildren/first cousins James ('Jim') and Zilphia Elizabeth Greenfield. Photographed across five living generations with Lena, Kathryn, Linda, and 3-month-old Leigha in Summer 1971.
 1 NOTE FamilySearch Tree PID: K2QQ-Y8B (earlier spelled 'Lavendar'; 1890 marriage certificate & 1932 sworn affidavit establish 'Lavender'). Dates Sep 11, 1870 – Oct 17, 1973 confirmed by family date card and Shiloh Cemetery ledger (noting 1971 card wrote 9-12-1871 and NUMIDENT wrote Oct 15, 1973). Direct maternal-line mtDNA confirmed as European haplogroup J2a1a (consistent with 1850–1969 primary records). Confirmed in 1890 Maury Ledger #15710 (IMG_0889), c. 1898 family portrait (IMG_0892), Sep 10, 1971 Dallas Morning News interview, 1971 5-generation portrait (IMG_0867), & Shiloh stone (IMG_0940). Lived at 2510 Brandon St., Dallas until ~age 100.
 1 EVEN Five-Generation Lavender–Greenfield Women Portrait
@@ -9968,7 +9988,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Morgantown, Butler, Kentucky, United States
-1 OBJE @M349@
+1 OBJE @M334@
 1 _STORY Born December 29, 1848 in Butler County, Kentucky to North Carolina-born pioneer Larkin Sylvester Pendley and Virginia native Nancy Childress, growing up along the Green River watershed of western Kentucky. On December 11, 1871 he married Butler County neighbor Nancy J. Bunch across the state line in Robertson County, Tennessee, settling in the Rochester district of Butler County (1880 Census) where they raised sons including Spanish-American War veteran Milburn Pendley and Vyron. He died April 10, 1914 in Rockfield, Warren County, Kentucky and was brought home for burial at Morgantown.
 1 NOTE FamilySearch Tree PID: KLYD-5FT. Lead: this tree entry requires claim-by-claim verification. Original Dec 11, 1871 Robertson Co., TN Marriage License (IMG_0912) proves 'N. B. Pendley' to 'Nancy J. Bunch', M. W. Thompson, J.P.
 0 @I305@ INDI
@@ -10000,7 +10020,7 @@
 4 LATI N37.5
 4 LONG W85.25
 2 _COUNTRY US
-1 OBJE @M349@
+1 OBJE @M334@
 1 _STORY Born in 1854 in Butler County, Kentucky to lifelong Rochester/Morgantown farmer William Calloway Bunch and Virginia-born Evaline W. Turner, enumerated in her father's Butler County household on the 1860 and 1870 federal censuses. On December 11, 1871 she married Nelson Byron Pendley in Robertson County, Tennessee, returning to farm in Rochester, Butler County (1880 Census) and raising children including Spanish-American War soldier Milburn Pendley and Vyron. She died in Kentucky around 1889 in her mid-thirties.
 1 NOTE FamilySearch Tree PID: KVKB-CTC (earlier OCR'd as 'Benesh'; directly inspected Dec 11, 1871 Robertson Co., TN marriage license ARK 1:1:QK41-Y3B4 and 1860 Butler Co., KY census confirm maiden surname 'Bunch').
 0 @I306@ INDI
@@ -10037,9 +10057,9 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-abe-looney-tune-9wl4-b71.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M342@
-1 OBJE @M351@
-1 OBJE @M355@
+1 OBJE @M329@
+1 OBJE @M336@
+1 OBJE @M366@
 1 _STORY Born January 11, 1857 in southern Middle Tennessee (Lawrence/Lewis County) to William Pickard Tune and Elizabeth Ann Beckum, Abe Looney Tune lost his father at age twelve in the 1869 Mt. Pleasant affray and grew up alongside Uncle Alexander Beckum's household. On January 2, 1881 he married Annie B. Shull in Maury County and moved to Ovilla, Ellis County, Texas, owning land on Wachlin Road and raising twelve children—all captured together in the c. 1913 Abe Looney Tune family portrait. Retiring to 1015 West Main St. in Waxahachie, Abe died of lobar pneumonia March 13, 1940 at age 83 (TX Death Cert. #13748) and is buried at Waxahachie City Cemetery.
 1 NOTE TX Death Cert #13748 & Waxahachie stone (IMG_0920) confirm Mar 13, 1940 (Finding Our Roots p. 60 writes Mar 12).
 0 @I307@ INDI
@@ -10077,8 +10097,8 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-annie-b-shull-9wl4-bwh.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M342@
-1 OBJE @M355@
+1 OBJE @M329@
+1 OBJE @M366@
 1 _STORY Born February 15, 1864 in Middle Tennessee during the final year of the Civil War to Samuel Adley Shull and Mary Ellen Jones of Maury and Lewis Counties. On January 1, 1881 she married Abe Looney Tune in Maury County, soon moving west with the Tune and Shull families to Ovilla and Waxahachie in Ellis County, Texas—where daughter Florence Earl (Pendley) was born in December 1882 and son Clifford in 1892. Outliving Abe by nearly eight years, she died January 22, 1948 in Waxahachie at age eighty-three and rests beside him in Waxahachie City Cemetery.
 1 NOTE FamilySearch Tree PID: 9WL4-BWH. Lead: this tree entry requires claim-by-claim verification. Waxahachie stone (IMG_0920): 'FEB. 15, 1864 / JAN. 22, 1948'.
 0 @I308@ INDI
@@ -10111,8 +10131,8 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Greenfield Cemetary, Greenfield Bend, Maury, Tennessee, United States
-1 OBJE @M346@
-1 OBJE @M350@
+1 OBJE @M335@
+1 OBJE @M354@
 1 _STORY Born in 1783 in Berkeley County, Virginia to Revolutionary War officer Capt. Thomas Truman Greenfield and Priscilla Beckett, he graduated in medicine from Transylvania University and emigrated from Maryland to Maury County, Tennessee around 1812. Acquiring roughly 4,200 acres inside a fertile oxbow of the Duck River near Williamsport, he established the plantation community that still bears his name—Greenfield Bend. He married first Kerenhappuch Turner Sandford in 1822 (fathering physician Dr. James Thomas Sanford Greenfield) and second Jane Hawkins Young; dying February 25, 1847 in his sixty-fourth year, he rests beneath a tall spire memorial in Greenfield Cemetery.
 1 NOTE FamilySearch Tree PID: KNHB-984. Lead: this tree entry requires claim-by-claim verification. Tombstone (IMG_0887): 'Dr. GERRARD TRUEMAN GREENFIELD / departed this life Feb. 25, 1847 in the 64th year'. Finding Our Roots p. 34 dates marriage to Keren Sandford to Nov 22, 1826 (age 43 to her 17), resolving the 1822 age-13 discrepancy.
 0 @I309@ INDI
@@ -10175,10 +10195,11 @@
 1 OCCU Farmer · Civil War Soldier (2nd U.S. Volunteer Infantry)
 1 OBJE @M280@
 1 OBJE @M282@
-1 OBJE @M321@
-1 OBJE @M341@
-1 OBJE @M354@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M339@
+1 OBJE @M346@
+1 OBJE @M347@
+1 OBJE @M361@
 1 _STORY Born March 1833 in Tennessee to Anderson Lavender and Catherine Fortune; farmer of Williamsport, Maury County, Tennessee. Captured as a Confederate soldier during the Civil War and imprisoned at Rock Island Barracks, Illinois, he took the Union oath on October 13, 1864 to serve as a 'Galvanized Yankee' Private in Captain Carter Berkley's Company K, 2nd Regiment U.S. Volunteer Infantry guarding the Santa Fe Trail and Kansas frontier—honorably discharged November 7, 1865 at Fort Leavenworth, Kansas (6'0½", dark complexion, gray eyes, black hair; federal bounty rejected Dec 1875, later drew Union pension Ctf 691,058). On January 8, 1867—nearly four years before Granny Lou's birth—he married Mary Frances ('Babe') Potts (his late elder brother Nicholas's stepdaughter), fathering eight children (Winston 'Wence', Luticia 'Granny Lu', Pete 'P. L.', Viola, John Bolten 'J. B.', and 1887 triplets Grover, Whit, and Dena) before moving to Ellis County, Texas and resting at Shiloh Cemetery, Ovilla.
 1 NOTE Verified by original Nov 7, 1865 Fort Leavenworth Civil War Honorable Discharge & Sep 23, 1868 Oath of Identity (Pension Ctf 691,058 / Claim 295,881), April 30, 1932 sworn Potts–Lavender affidavit, and Shiloh Cemetery ledger ('J.C. Lavender, Mar 1833 / Aug 1921'; FS earlier listed Oct 1833). Shiloh stone (IMG_0942): 'J. C. LAVENDER / BORN MARCH 1833 / DIED AUGUST 1921' (Aug 1, 1921 per Finding Our Roots p. 9).
 1 EVEN Enlisted in Co. K, 2nd U.S. Volunteer Infantry (Civil War)
@@ -10232,10 +10253,11 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis, Texas, United States
 1 OBJE @M282@
-1 OBJE @M321@
-1 OBJE @M341@
-1 OBJE @M354@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M339@
+1 OBJE @M346@
+1 OBJE @M347@
+1 OBJE @M361@
 1 _STORY Known as Mary ('Babe') Potts; born c. March 1847 in Maury County, Tennessee and older-sister/household peer of Frances Ophelia Potts (1850/1860 Maury censuses and Aunt Martha Potts Byers's 1932 affidavit identify her as born to unmarried weaver Mary 'Polly' Potts, who married Nicholas Lavender in 1852). On January 8, 1867 she legally married Nicholas's younger brother, Civil War veteran John Calvert Lavender—nearly four years before their daughter Luticia ('Granny Lu') was born. Mother of eight children (Winston 'Wence', Luticia 'Granny Lu', Pete 'P. L.', Viola, John Bolten 'J. B.', and 1887 triplets Grover, Whit, and Dena), she moved with the Lavender and Greenfield families to Ellis County, Texas and died June 1911, buried at Shiloh Cemetery, Ovilla.
 1 NOTE Shiloh Cemetery ledger records 'Mary Lavender, Mar 1847 / Jun 1911, wf of J.C.' (updated from FS Mar 1844). Generational conflict to check: the April 30, 1932 sworn affidavit of 91-year-old Mrs. Martha Potts Byers states Mary ('Babe') Potts was her niece, daughter of her sister Polly Potts (granddaughter of John Potts & Patsy Humphrey Potts), whereas FamilySearch PID LHDY-G5F links Mary directly as daughter of John Calvin Potts & Martha 'Patsey' Humphrey. Shiloh stone (IMG_0942): 'WIFE / MARY LAVENDER / BORN MARCH 1847 / DIED JUNE 1911' (June 1, 1911 per Finding Our Roots p. 9).
 0 @I312@ INDI
@@ -10786,7 +10808,7 @@
 4 LATI N35.53417
 4 LONG W87.20694
 2 _COUNTRY US
-1 OBJE @M351@
+1 OBJE @M336@
 1 _STORY Born around 1834–1835 near Mount Pleasant, Maury County, Tennessee to Joshua Tune and Rhoda Pickard, William Pickard Tune married Elizabeth Ann Beckum c. 1856 and raised six children beginning with Abe Looney Tune. Fighting in Company D, 3rd (Clack's) Tennessee Infantry ('Bigby Greys', CSA), he was shot through and through at Chickamauga. In October 1869 an altercation in Mount Pleasant with Town Constable Jimmy Henderson and Capt. Fletcher Barnes shattered his left arm with buckshot; following late amputation and gangrene, he died in November 1869 at age 33—having summoned Capt. Barnes to his bedside to absolve him of blame ('Held Him Guiltless', Columbia Daily Herald, Nov 26, 1869).
 1 NOTE Oct 8 & Nov 26, 1869 Columbia Daily Herald articles in Finding Our Roots (2020), pp. 63–67.
 1 EVEN Mount Pleasant Affray & Deathbed Forgiveness (Columbia Daily Herald)
@@ -10834,8 +10856,8 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-elizabeth-beckum-tune-portrait.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M343@
-1 OBJE @M351@
+1 OBJE @M330@
+1 OBJE @M336@
 1 _STORY Born November 3, 1839 in Tennessee to Alexander Beckum and Phoebe Bailey, Elizabeth Ann Beckum married William Pickard Tune c. 1856 and was widowed with six young children after his 1869 death in Mount Pleasant. Surviving typhoid fever in 1880, she moved to Waxahachie, Ellis County, Texas by 1881, briefly married widowed brother-in-law James Elihu Tune on August 17, 1882 (having daughter Mamie Tune Hopper before divorcing prior to 1900), and died March 11, 1922 at age 82 while visiting daughter Elizabeth Tune Ogan in Cushing, Nacogdoches County, Texas. She rests at Waxahachie City Cemetery.
 1 NOTE Waxahachie stone & 1922 obituary (IMG_0927–0928) confirm Nov 3, 1839 – Mar 11, 1922.
 0 @I332@ INDI
@@ -10866,7 +10888,7 @@
 4 LATI N32.5264
 4 LONG W96.8861
 2 _COUNTRY US
-1 OBJE @M355@
+1 OBJE @M367@
 1 _STORY Born in November 1842 in Middle Tennessee to Samuel G. Shull and Margaret Millie Craig of Maury and Lewis Counties (confirmed by his 1920 Texas death certificate #31707). Around 1862–1863 he married Maury County native Mary Ellen Jones, and together they raised daughter Annie B. (Shull) Tune before joining the post-Civil War wave of Middle Tennessee families who settled the fertile blackland prairies around Ovilla and Waxahachie in Ellis County, Texas. Outliving Mary Ellen by three years, he died October 22, 1920 at age seventy-seven and rests in Ovilla Cemetery.
 1 NOTE FamilySearch Tree PID: L5P7-YLQ (13 primary sources attached). Ovilla/Shiloh stone (IMG_0934): 'S. A. SHULL / NOV. 1, 1843 / OCT. 22, 1920'; CSA Co. F, 6th TN Inf.
 0 @I333@ INDI
@@ -10900,7 +10922,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Ellis, Texas, United States
-1 OBJE @M355@
+1 OBJE @M367@
 1 _STORY Born February 10, 1844 in Maury County, Tennessee to North Carolina-born David C. Jones and Nancy Sarah Pickard (confirmed by her 1917 Texas death certificate #2035), she grew up in the close-knit farming districts straddling Maury and Lewis Counties. Around 1862–1863 she married Samuel Adley Shull, bearing daughter Annie B. (Shull) Tune in 1864 before moving west with the Shull and Tune families to Ellis County, Texas. She died July 15, 1917 in Waxahachie at age seventy-three and is buried in Ellis County.
 1 NOTE FamilySearch Tree PID: 9CCM-Q6L (12 primary sources attached). Ovilla/Shiloh stone (IMG_0934): 'MARY E. HIS WIFE / APR. 15, 1917'.
 0 @I334@ INDI
@@ -10934,8 +10956,8 @@
 1 BURI
 2 PLAC Greenfield Family Cemetery, Maury, Tennessee, United States of America
 1 OCCU Captain, Calvert County Maryland Militia (Revolutionary War)
-1 OBJE @M346@
-1 OBJE @M350@
+1 OBJE @M335@
+1 OBJE @M355@
 1 _STORY Born 1744 in Prince George's County, Maryland to Gerrard Truman Greenfield (1722–1797) and Ann Parker. Served as Captain in the Calvert County Maryland Militia during the Revolutionary War; married Priscilla Beckett on April 7, 1782 at St. James Parish, Anne Arundel County, Maryland. Died November 15, 1825 at the residence of his son Dr. Gerrard Truman Greenfield in Maury County, Tennessee 'in the 81st year of his age'.
 1 NOTE FamilySearch Tree PID: LVZP-H17 (corrected birth year 1747 -> 1744 per Greenfield Bend box tomb and corrected parentage to Gerrard Truman Greenfield & Ann Parker per PG Co. wills 1797–1824).
 0 @I335@ INDI
@@ -11108,7 +11130,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Potts Cemetery, Santa Fe, Maury, Tennessee, United States
-1 OBJE @M352@
+1 OBJE @M337@
 1 _STORY Born in 1803 in Burke County, North Carolina as the son of Revolutionary War militia veteran James Potts Sr., he moved west with his father to Middle Tennessee in 1812 and built his livelihood as a blacksmith and farmer near Santa Fe in Maury County. On May 16, 1826 he married Fluvanna County, Virginia native Martha ('Patsey') Humphrey in Maury County, and together they raised fifteen children—including Martha Jane (Potts) Byers, who swore the 1932 heirship affidavit at age ninety-one, and Mary Frances ('Babe') Lavender. He died in Maury County in 1861 on the eve of the Civil War and is buried at Potts Cemetery near Santa Fe.
 1 NOTE FamilySearch Tree PID: LR4V-PHN (13 primary sources attached).
 0 @I341@ INDI
@@ -11166,7 +11188,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Dallas, Dallas County, Texas
-1 OBJE @M320@
+1 OBJE @M309@
 1 _STORY Beloved young daughter of Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks, and younger sister of Leigha, born August 21, 1972 in Missouri while her father was completing medical school at Kirksville College of Osteopathic Medicine. Her brief life ended far too soon on July 24, 1975 in Waco, McLennan County, Texas at nearly age three; buried in Dallas, she remained deeply cherished across generations, remembered on grandmother Kathryn Edwards's handwritten family chart and in her uncle Dr. Bob Sparks's 2022 obituary.
 1 NOTE Texas Death Record ARK 1:1:K38D-RLH & Find a Grave ARK 1:1:6944-3Z2M.
 0 @I343@ INDI
@@ -11414,8 +11436,8 @@
 2 _PRIM Y
 1 OBJE @M132@
 1 OBJE @M181@
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Born November 8, 1879 in Texas to Joshua Hudson Siddall Jr. and Melissa Braddock (brother of Virgil Siddle); enumerated as infant 'Joshua' in 1880 and newlywed farmer 'H. J. Siddle' with wife Bessie Goodwin in Lamar County in 1900. Father of Ethel Carrie, Richard Elmer, Edye Lorene, and Lily Beatrice Siddle; died young on February 18, 1909 at age twenty-nine.
 1 NOTE Middle name Joshua established by 1880 census & Carrie's 1972 TX death cert. Exact dates Nov 8, 1879 – Feb 18, 1909 independently confirmed by Aunt Betty Ruth (Wester) Groff's handwritten Siddle family record (matching cemetery memorials).
 0 @I356@ INDI
@@ -13345,8 +13367,8 @@
 3 PHRASE March 1989
 2 _COUNTRY US
 1 OBJE @M284@
-1 OBJE @M317@
-1 OBJE @M320@
+1 OBJE @M306@
+1 OBJE @M309@
 1 _STORY Eldest child of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, and older brother of Linda Ann (Edwards) Sparks. Born November 6, 1948 (walked at 10 months); enumerated at age 1 in the April 11, 1950 Dallas Census. Married Sandra in 1970 (father of Elizabeth, b. October 24, 1974) and Carol in 1982; died in March 1989.
 1 NOTE Dates Nov 6, 1948 – March 1989, marriages to Sandra (1970) & Carol (1982), and daughter Elizabeth (Oct 24, 1974) confirmed by Kathryn's handwritten family date questionnaire.
 0 @I466@ INDI
@@ -13369,9 +13391,9 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
-1 OBJE @M317@
-1 OBJE @M320@
-1 OBJE @M346@
+1 OBJE @M306@
+1 OBJE @M309@
+1 OBJE @M353@
 1 _STORY Middle son of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born April 27, 1955 while the family lived on Grafton Street in Dallas—a milestone fondly recalled in older sister Linda's childhood notes. Younger brother of Dan and Linda and older brother of twins Patti and Mike, he married Lindsay (b. June 26, 1951) on October 10, 2009.
 1 NOTE DOB April 27, 1955 and marriage to Lindsay (b. June 26, 1951) on Oct 10, 2009 confirmed by Kathryn's handwritten family date questionnaire and Linda's childhood notes.
 0 @I467@ INDI
@@ -13393,7 +13415,7 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
-1 OBJE @M320@
+1 OBJE @M309@
 1 _STORY Twin daughter of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born January 3, 1962 in Dallas, Texas alongside her twin brother Mike. She grew up as the youngest daughter in the lively Edwards household in Dallas and Euless with older siblings Dan, Linda, and Bill.
 1 NOTE DOB January 3, 1962 (twin with Mike Edwards) confirmed by Kathryn's handwritten family date questionnaire.
 0 @I468@ INDI
@@ -13415,7 +13437,7 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
-1 OBJE @M320@
+1 OBJE @M309@
 1 _STORY Twin son of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards (twin brother of Patti Edwards), born January 3, 1962. Married Lynda (b. October 12, 1960) on May 7, 1994; father of Miranda Kathryn (b. July 20, 1995) and Maggie / Margaret Courtney (b. June 21, 1997).
 1 NOTE DOB January 3, 1962, marriage to Lynda (May 7, 1994), and daughters Miranda Kathryn & Margaret Courtney ('Maggie') confirmed by Kathryn's handwritten family date questionnaire.
 0 @I469@ INDI
@@ -13449,12 +13471,12 @@
 3 FORM image/jpeg
 2 _PRIM Y
 1 OBJE @M299@
-1 OBJE @M301@
-1 OBJE @M305@
-1 OBJE @M307@
-1 OBJE @M320@
-1 OBJE @M340@
-1 OBJE @M355@
+1 OBJE @M309@
+1 OBJE @M342@
+1 OBJE @M359@
+1 OBJE @M380@
+1 OBJE @M385@
+1 OBJE @M392@
 1 _STORY Born September 9, 1925 in Midlothian/Ovilla, Ellis County, Texas to Ernest Neophus Pendley and Lena Greenfield, and known throughout the family as 'Uncle Bud' or 'Buddy.' Photographed alongside Granny Lu right before enlisting in the U.S. Navy during World War II in 1942, he later worked as a masonry craftsman for Baylor Hospital in Dallas until retiring in 1988. Married to Fairy Lee Plant (1922–2001) and father of daughters Belinda, Susanne, and Tammy, he lived at Cedar Creek Lake from 1974 until his death on September 7, 2004, and was buried at Shiloh Cemetery in Ovilla.
 1 NOTE Verified via SSA NUMIDENT, Kathryn's memory book, and Kathryn's sibling date sheet (born 9-9-1925, died 9-7-2004). Shiloh double stone (IMG_0939): 'EUGENE M. / SEPT. 9, 1925 / SEPT. 7, 2004', 'MARRIED JUNE 25, 1949'.
 1 EVEN Enlisted in the U.S. Navy (WWII)
@@ -13491,8 +13513,8 @@
 3 PHRASE August 11, 2001
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M320@
-1 OBJE @M355@
+1 OBJE @M309@
+1 OBJE @M359@
 1 _STORY Born November 9, 1922 in Giddings, Lee County, Texas to Charlie Plant and Laomi Clampet, she married World War II Navy veteran Eugene M. ('Uncle Bud') Pendley. Together they raised three daughters—Belinda, Susanne, and Tammy—in the Dallas area before settling in 1974 near Cedar Creek Lake in eastern Texas. She died on August 11, 2001, remembered fondly in Kathryn Ann Edwards's family records.
 1 NOTE Dates Nov 9, 1922 – Aug 2001 on Kathryn's sibling sheet; exact Aug 11, 2001 death and maiden name Fairy Lee Plant corroborated by SSA NUMIDENT. Shiloh double stone (IMG_0939): 'FAIRY L. / NOV. 9, 1922 / AUG. 11, 2001'; mother Laomi Rose Clampet (d. 2002) also at Shiloh.
 0 @I471@ INDI
@@ -13513,10 +13535,9 @@
 4 LATI N32.4824
 4 LONG W96.9945
 2 _COUNTRY US
-1 OBJE @M301@
-1 OBJE @M304@
-1 OBJE @M305@
-1 OBJE @M307@
+1 OBJE @M380@
+1 OBJE @M384@
+1 OBJE @M392@
 1 _STORY Born in Ellis County, Texas to Ernest Neophus Pendley and Lena Greenfield, she grew up as the elder sister of Kathryn Ann (Pendley) Edwards alongside siblings Eugene ('Bud'), Louine, and Delaine. Her childhood years in rural North Texas are vividly preserved across four captioned photographs in Kathryn's memory book, pictured with Granny Lu, Aunt Mary, Uncle Earl, and five-year-old Kathryn.
 1 NOTE Documented across 4 captioned photographs in Kathryn's memory book. Confirm exact birth/death dates and married surname.
 0 @I472@ INDI
@@ -13545,12 +13566,12 @@
 3 PHRASE May 30, 2007
 2 _COUNTRY US
 1 OBJE @M284@
-1 OBJE @M301@
-1 OBJE @M305@
-1 OBJE @M308@
-1 OBJE @M317@
-1 OBJE @M320@
-1 OBJE @M340@
+1 OBJE @M306@
+1 OBJE @M309@
+1 OBJE @M342@
+1 OBJE @M377@
+1 OBJE @M385@
+1 OBJE @M392@
 1 _STORY Born April 18, 1923 in Ellis County, Texas as the eldest child of Ernest ('Jack') Neophus Pendley and Lena Greenfield, Ernestine ('Louine') appears beside her mother, Kathryn, and Buddy in the c. 1929 studio portrait. Remaining in Los Angeles after the family's post-divorce year there before returning to Texas, she and husband Arnol stayed devotedly close to her mother Lena in Dallas until her death in 2007.
 1 NOTE Exact birth date April 18, 1923 confirmed in Finding Our Roots (2020), pp. 3–5.
 0 @I473@ INDI
@@ -13583,11 +13604,11 @@
 4 LONG W96.797
 2 _COUNTRY US
 1 OBJE @M284@
-1 OBJE @M301@
-1 OBJE @M308@
-1 OBJE @M317@
-1 OBJE @M353@
-1 OBJE @M355@
+1 OBJE @M306@
+1 OBJE @M338@
+1 OBJE @M360@
+1 OBJE @M377@
+1 OBJE @M385@
 1 _STORY Born December 22, 1932 (1933 in family notes, 1932 on her Shiloh Cemetery stone) in Dallas, Texas, Dolaine was the youngest of Ernest ('Jack') Neophus Pendley and Lena Greenfield's four children. After her parents' mid-1940s divorce she accompanied her mother and sisters by bus to Los Angeles and back to Dallas, living in ten different homes by high school graduation. In April 1951 she married Lindy Wood (stationed in Germany until 1956), raising Twylla (author of the 2020 family history 'Finding Our Roots'), Fred, and Phillip Wood in Pleasant Grove and Arlington, Texas. Dolaine passed away February 26, 2012 and rests at Shiloh Cemetery.
 1 NOTE Shiloh stone (IMG_0942): 'Dolaine Pendley Wood / Dec. 22, 1932 – Feb. 26, 2012'; Finding Our Roots p. 3 writes Dec 22, 1933.
 0 @I474@ INDI
@@ -13617,15 +13638,17 @@
 3 PHRASE 1990
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M301@
-1 OBJE @M302@
-1 OBJE @M303@
-1 OBJE @M305@
-1 OBJE @M307@
-1 OBJE @M308@
-1 OBJE @M337@
-1 OBJE @M346@
-1 OBJE @M350@
+1 OBJE @M326@
+1 OBJE @M335@
+1 OBJE @M352@
+1 OBJE @M353@
+1 OBJE @M355@
+1 OBJE @M375@
+1 OBJE @M380@
+1 OBJE @M382@
+1 OBJE @M385@
+1 OBJE @M387@
+1 OBJE @M390@
 1 _STORY Born in 1891 in Williamsport, Maury County, Tennessee as the eldest child of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and elder sister of Lena (Greenfield) Pendley. After her father's death in 1899, she moved west with her widowed mother to Ellis County, Texas, where she was photographed in the c. 1900 Ovilla one-room schoolhouse class portrait. Beloved as 'Aunt Mary' across six family photos in Kathryn's memory book alongside Granny Lu, Lena, Earl, Duke, and Tom, she lived nearly a full century until 1990.
 1 NOTE Aunt Mary in Kathryn's memory book (6 photos); birth/death years 1891–1990 corroborated by Greenfield family records.
 0 @I475@ INDI
@@ -13663,14 +13686,16 @@
 2 _PRIM Y
 1 OBJE @M283@
 1 OBJE @M284@
-1 OBJE @M302@
-1 OBJE @M304@
-1 OBJE @M306@
-1 OBJE @M307@
-1 OBJE @M321@
-1 OBJE @M337@
-1 OBJE @M341@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M326@
+1 OBJE @M344@
+1 OBJE @M362@
+1 OBJE @M379@
+1 OBJE @M381@
+1 OBJE @M382@
+1 OBJE @M396@
+1 OBJE @M397@
+1 OBJE @M398@
 1 _STORY Son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and Kathryn Ann Pendley's favorite uncle ('Sweetie'), who bought her bus ticket to San Diego in 1947 to join Gene Edwards. Born September 24, 1892 in Williamsport, Tennessee; inducted into the U.S. Army on August 26, 1918 at Waxahachie, Texas (Serial #3978499, Private, 28th Co., 7th Bn., 165th Depot Brigade; 5'10½", blue eyes, light hair, farmer) and honorably discharged February 4, 1919 at Camp Travis, Texas. Died September 30, 1968.
 1 NOTE Full name Thomas Gurod Greenfield, exact dates Sep 24, 1892 – Sep 30, 1968, and WWI service confirmed by original Feb 4, 1919 Honorable Discharge and Shiloh Cemetery ledger. Shiloh stone (IMG_0940): 'THOMAS G. GREENFIELD / SEPT. 24, 1892 / SEPT. 30, 1968'.
 1 EVEN WWI U.S. Army Service (165th Depot Brigade)
@@ -13713,13 +13738,14 @@
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/portraits/portrait-earl-moore-greenfield.jpg
 3 FORM image/jpeg
 2 _PRIM Y
-1 OBJE @M302@
-1 OBJE @M303@
-1 OBJE @M304@
-1 OBJE @M307@
-1 OBJE @M337@
-1 OBJE @M346@
-1 OBJE @M350@
+1 OBJE @M326@
+1 OBJE @M335@
+1 OBJE @M352@
+1 OBJE @M355@
+1 OBJE @M381@
+1 OBJE @M382@
+1 OBJE @M387@
+1 OBJE @M395@
 1 _STORY Born in 1894 in Williamsport, Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, he moved as a young boy to Ellis County, Texas after his father's death in 1899. Known fondly as 'Uncle Earl,' he served in the U.S. Navy during World War I—captured in a crisp sailor dress uniform portrait in Kathryn's memory book—and later married Aunt Kathryn. He lived to age ninety, dying in Texas in 1984.
 1 NOTE Uncle Earl in Kathryn's memory book (WWI Navy portrait & family reunion photos with wife Aunt Kathryn); years 1894–1984 corroborated by Greenfield family records.
 0 @I477@ INDI
@@ -13736,7 +13762,7 @@
 1 _VERIF {"name":"confirmed"}
 1 BIRT
 2 _COUNTRY US
-1 OBJE @M307@
+1 OBJE @M381@
 1 _STORY Married World War I U.S. Navy veteran Earl Moore ('Uncle Earl') Greenfield, becoming a cherished aunt in the extended Greenfield and Pendley family of North Texas. She appears in Kathryn Ann Edwards's family memory book at a Greenfield–Lavender reunion, photographed outdoors alongside Uncle Earl, Uncle Tom, cousin Witt Lavender, and her own brother Jack.
 1 NOTE Identified in Kathryn's memory book caption: 'Aunt Kathryn (Earl's wife), Uncle Tom, Uncle Earl, Witt & Jack (Aunt Kathryn's brother)'.
 0 @I478@ INDI
@@ -13767,11 +13793,11 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
-1 OBJE @M302@
-1 OBJE @M307@
-1 OBJE @M321@
-1 OBJE @M337@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M326@
+1 OBJE @M363@
+1 OBJE @M379@
+1 OBJE @M382@
 1 _STORY Born March 8, 1898 in Williamsport, Maury County, Tennessee as the youngest child of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, just months before his father's death in 1899. Raised in the close-knit Lavender–Greenfield settlement around Ovilla, Ellis County, Texas and known across the family as 'Uncle Duke,' he became the father of sons Bobby and Harold Greenfield. He died September 11, 1969 in Texas and was laid to rest alongside his parents and siblings at Shiloh Cemetery in Ovilla.
 1 NOTE Exact dates March 8, 1898 – September 11, 1969 confirmed by Shiloh Cemetery ledger and Kathryn's memory book. Shiloh stone (IMG_0939): 'DEWEY LEE GREENFIELD / MAR. 8, 1898 / SEPT. 11, 1969'.
 0 @I479@ INDI
@@ -13799,7 +13825,7 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
 1 OBJE @M282@
-1 OBJE @M321@
+1 OBJE @M310@
 1 _STORY Eldest son of John Calvert Lavender and Mary Frances ('Babe') Potts, and elder brother of Luticia ('Granny Lu') Lavender Greenfield (1867–1937; married Hattie, 1877–1938). Listed first among the eight living Lavender children in the April 30, 1932 sworn heirship affidavit ('Wence C. Lavender, Carnegie, Oklahoma').
 1 NOTE Confirmed by April 30, 1932 sworn affidavit ('Wence C. Lavender') and Shiloh Cemetery ledger ('Winston C. Lavender, 1867/1937 - Father; Hattie 1877/1938 - Mother').
 0 @I480@ INDI
@@ -13827,7 +13853,7 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
 1 OBJE @M282@
-1 OBJE @M321@
+1 OBJE @M310@
 1 _STORY Born January 8, 1873 in Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts, he joined the family's westward move to northern Ellis County, Texas. Known as 'Pete' or 'P. L.' Lavender, he married Carrie (September 12, 1882 – December 21, 1962) and lived on Route #2 near Midlothian, where he was listed among the eight living Lavender siblings in the April 30, 1932 sworn heirship affidavit. He lived to age ninety, dying September 21, 1963, and is buried at Shiloh Cemetery in Ovilla.
 1 NOTE Confirmed by April 30, 1932 sworn affidavit ('P. L. Lavender, Midlothian, Texas, R#2') and Shiloh Cemetery ledger ('Pete Lavender, 8 Jan 1873 / 21 Sep 1963').
 0 @I481@ INDI
@@ -13862,10 +13888,10 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
 1 OBJE @M282@
-1 OBJE @M302@
-1 OBJE @M303@
-1 OBJE @M304@
-1 OBJE @M321@
+1 OBJE @M310@
+1 OBJE @M383@
+1 OBJE @M386@
+1 OBJE @M393@
 1 _STORY Daughter of John Calvert Lavender and Mary Frances ('Babe') Potts, and sister of Luticia ('Granny Lu') Lavender Greenfield. Married James Frank Cox (Oct 5, 1880 – Feb 27, 1925); widowed by 1932 on Route #2, Midlothian, Texas; mother of daughters Mary Elizabeth and Selma, photographed with Granny Lu and Aunt Dena ('3 Sisters') in Kathryn's memory book.
 1 NOTE Shiloh Cemetery ledger records 'Viola Frances Cox, 1 May 1881 / 11 Jul 1968' (SSA NUMIDENT records May 1, 1882 – July 15, 1968); also confirmed by April 30, 1932 sworn affidavit & memory book photos.
 0 @I482@ INDI
@@ -13890,7 +13916,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
-1 OBJE @M321@
+1 OBJE @M310@
 1 _STORY Born October 5, 1880, he married Viola Frances ('Aunt Viola') Lavender—daughter of John Calvert Lavender and Mary Frances ('Babe') Potts—and settled in the Ovilla–Midlothian farming community of Ellis County, Texas. Father of daughters Mary Elizabeth and Selma, he died young at age forty-four on February 27, 1925 and was buried at Shiloh Cemetery in Ovilla, where Viola was later laid beside him.
 1 NOTE Dates confirmed by Shiloh Cemetery ledger in Kathryn's family papers.
 0 @I483@ INDI
@@ -13955,9 +13981,9 @@
 3 FORM image/jpeg
 2 _PRIM Y
 1 OBJE @M282@
-1 OBJE @M305@
-1 OBJE @M321@
-1 OBJE @M355@
+1 OBJE @M310@
+1 OBJE @M364@
+1 OBJE @M391@
 1 _STORY One of the Lavender triplets (Grover, Whit, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger brother of Granny Lu. Resided on Route #2, Midlothian, Texas; married Gena Sollman (Aug 20, 1898 – Feb 23, 1960); father of WWII Marine PFC J. C. Lavender (Feb 5, 1926 – Apr 27, 1993).
 1 NOTE Confirmed by April 30, 1932 sworn affidavit, Kathryn's memory book, Shiloh Cemetery ledger (23 Aug 1887 – 29 Sep 1951), and SSA NUMIDENT. Shiloh double stone (IMG_0942): 'GROVER C. / AUG 24, 1887 / 1951' beside 'GENA / AUG 20, 1891 / FEB 23, 1960'.
 0 @I485@ INDI
@@ -13988,9 +14014,8 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
 1 OBJE @M282@
-1 OBJE @M305@
-1 OBJE @M307@
-1 OBJE @M321@
+1 OBJE @M310@
+1 OBJE @M381@
 1 _STORY One of the Lavender triplets (Grover, Whit, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger brother of Granny Lu (died December 6, 1959). Resided on Route #2, Midlothian, Texas and photographed outdoors with Uncle Tom and Uncle Earl Greenfield.
 1 NOTE Exact dates August 23, 1887 – December 6, 1959 confirmed by Shiloh Cemetery ledger ('Whit T. Lavender'), April 30, 1932 sworn affidavit ('W. T. Lavender'), and Kathryn's memory book.
 0 @I486@ INDI
@@ -14024,10 +14049,9 @@
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
 1 OBJE @M282@
-1 OBJE @M302@
-1 OBJE @M305@
-1 OBJE @M308@
-1 OBJE @M321@
+1 OBJE @M310@
+1 OBJE @M378@
+1 OBJE @M383@
 1 _STORY One of the Lavender triplets (Grover, Whit, and Dena) born August 23, 1887 in Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, and younger sister of Luticia ('Granny Lu') Lavender Greenfield (died December 6, 1982). Married General Archibald Petty (Dec 2, 1885 – Nov 19, 1978); resided on Route #3, Lewisville, Texas in 1932 and photographed with Granny Lu and Aunt Viola ('3 Sisters') as well as in a later color portrait with Granny Lu.
 1 NOTE Full name Dena Frances Petty and exact dates August 23, 1887 – December 6, 1982 confirmed by Shiloh Cemetery ledger, April 30, 1932 sworn affidavit, and Kathryn's memory book. Note: Shiloh directory (Finding Our Roots p. 76) lists 'Deana Lavender Petty — Died 1988' (husband General Archibald Petty d. 1978); verify 1982 vs 1988.
 0 @I487@ INDI
@@ -14052,7 +14076,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
-1 OBJE @M321@
+1 OBJE @M310@
 1 _STORY Born December 2, 1885 in Tennessee to Horatio M. Petty and Edna Ann Chapman, he moved to Texas as a youth and married triplet Dena Frances ('Aunt Dena') Lavender on March 30, 1910 in Ellis County. Together they raised their daughter Erline (1912–1972) and later resided near Lewisville in North Texas, staying closely tied to the Ovilla Lavender–Greenfield clan. He died November 19, 1978 at age ninety-two and rests beside Dena at Shiloh Cemetery in Ovilla.
 1 NOTE Dates confirmed by Shiloh Cemetery ledger in Kathryn's family papers.
 0 @I488@ INDI
@@ -14104,7 +14128,7 @@
 2 PLAC Teague, Freestone County, Texas, United States
 2 _COUNTRY US
 1 OBJE @M282@
-1 OBJE @M303@
+1 OBJE @M388@
 1 _STORY Daughter of John Potts and Patsy (Humphrey) Potts. At age 91 on April 30, 1932, while living in Teague, Freestone County, Texas with her daughter Mrs. Maggie Looney, she swore by her mark ('X') the heirloom heirship affidavit detailing the Potts–Humphrey–Lavender lineage and all eight children of John C. Lavender and Mary ('Babe') Potts. Photographed sitting on the porch beside Granny Lu in Kathryn's memory book.
 1 NOTE Age 91 on April 30, 1932 (b. c. 1841); witnessed by daughter Mrs. Maggie Looney. Photographed with Granny Lu ('Martha Potts — relative of Granny Lu's, she is the one signed her X on legal paper').
 0 @I490@ INDI
@@ -14342,7 +14366,7 @@
 2 PLAC Peytonsville, Williamson County, Tennessee, United States
 2 _COUNTRY US
 1 OCCU Revolutionary War Soldier (NC Militia, Pension S. 3707)
-1 OBJE @M352@
+1 OBJE @M337@
 1 _STORY Revolutionary War patriot (DAR A091842, Pension Claim S. 3707). Born March 7, 1757 in Salisbury District, Rowan County, North Carolina; served in the Burke and Rowan County NC Militia under Col. Francis Locke. Lived in Burke County until 1812 before settling in Williamson County, Tennessee, where he died March 11, 1844; father of John Calvin Potts.
 1 NOTE Established via Rev. War Pension S. 3707 (Apr 2, 1833), 1840 Census of Pensioners, Williamson Co. 1844–1846 probate, and March 27, 1845 Williamson Co. Chancery Court Bill of Complaint explicitly naming son John Potts.
 1 EVEN Revolutionary War Pension Declaration S.3707
@@ -14870,7 +14894,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Sandy Creek Cemetery, Leetown, Butler County, Kentucky
-1 OBJE @M355@
+1 OBJE @M365@
 1 _STORY Born May 10, 1765, he farmed in Burke and Wilkes Counties in western North Carolina—where he married Amelia Moness ('Millie') Smith—before leading his large family across the Appalachians via Grayson County to Butler County, Kentucky by 1820. There he worked and later purchased Thomas Wilson's farm in September 1821 before dividing it equally between sons Larkin Sylvester and Solomon on October 6, 1830. After Millie's death in 1831 he lived with son Austin until dying September 21, 1846; buried at Sandy Creek Cemetery in Leetown, with nine heirs named in the 1852 Big Muddy Creek deed.
 1 NOTE Established via Oct 6, 1830 Butler Co. farm division deed, Sept 6, 1852 Butler Co. Deed Book G p. 175 (heirs of James Pendley), and 1790–1840 censuses.
 0 @I520@ INDI
@@ -14902,6 +14926,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Sandy Creek Cemetery, Leetown, Butler County, Kentucky
+1 OBJE @M365@
 1 _STORY Born August 30, 1778 in Burke County, North Carolina as the daughter of early land-grant holder Solomon Smith, she married James H. Pendley and helped raise eleven children—including Larkin Sylvester Pendley—across the mountain migration to Butler County, Kentucky. A September 21, 1821 Butler County deed confirms her maiden parentage as she and James conveyed her share of Solomon Smith's Burke County estate while purchasing their Kentucky homestead. After falling ill with a breathing ailment, she spent her final year in son Solomon's home, died December 6, 1831, and rests at Sandy Creek Cemetery in Leetown.
 1 NOTE Established via Sept 21, 1821 Butler County, KY Deed Book B ('James Pendley and wife Amelia, formerly Amelia Smith daughter of the late Solomon Smith, deceased, of the County of Burke, State of North Carolina').
 0 @I521@ INDI
@@ -14954,7 +14979,7 @@
 3 PHRASE 1878
 2 PLAC Tennessee, United States
 2 _COUNTRY US
-1 OBJE @M344@
+1 OBJE @M331@
 1 _STORY Born around 1811 in Virginia, he migrated west to Middle Tennessee as a young man and married Rhoda Pickard on October 31, 1833 in Maury County (license issued October 29). Settling as a farmer in District 4 of neighboring Lewis County—carved partly from Maury County in 1843—he and Rhoda raised children including William Pickard Tune (1834–1869) and Joshua Craig Tune. Enumerated in Lewis County on the 1850 and 1860 federal censuses, he lived in Tennessee until his death in 1878.
 1 NOTE Established via Oct 31, 1833 Maury Co. marriage (p. 734 #9332) and 1850/1860 Lewis Co., TN federal censuses.
 0 @I523@ INDI
@@ -15176,7 +15201,7 @@
 1 BIRT
 2 PLAC Cumberland County, Illinois, United States
 2 _COUNTRY US
-1 OBJE @M324@
+1 OBJE @M313@
 1 _STORY Brother of Dr. Sherman Paul Sparks and son of Ernest Melvin Sparks and Nancy Jane Keller of Toledo, Cumberland County, Illinois. Recorded on the family's handwritten Sparks Ancestral Chart as having died young.
 1 NOTE Named on Randal Paul Sparks's handwritten Husband's Ancestral Chart ('Walter Sparks - died, Sherman's Brothers').
 0 @I532@ INDI
@@ -15194,7 +15219,7 @@
 1 BIRT
 2 PLAC Cumberland County, Illinois, United States
 2 _COUNTRY US
-1 OBJE @M324@
+1 OBJE @M313@
 1 _STORY Young brother of Dr. Sherman Paul Sparks and son of Ernest Melvin Sparks and Nancy Jane Keller of Cumberland County, Illinois. Passed away at age three, as recorded on the family's handwritten Sparks Ancestral Chart.
 1 NOTE Named on Randal Paul Sparks's handwritten Husband's Ancestral Chart ('Melvin Earl - 3 yr, died, Sherman's Brothers').
 0 @I533@ INDI
@@ -15214,7 +15239,7 @@
 3 PHRASE May 19, 1867
 2 PLAC Vigo County, Indiana, United States
 2 _COUNTRY US
-1 OBJE @M328@
+1 OBJE @M317@
 1 _STORY Eldest son of Civil War veteran Bateman R. Sparks and Catherine E. Habermeir, born May 19, 1867 in Indiana. Pictured seated at center in the classic studio portrait alongside his younger brothers Ernest Melvin Sparks and George Augustus Sparks preserved by Dr. Sherman P. Sparks.
 1 NOTE Birth date May 19, 1867 established by Bateman R. Sparks's July 5, 1898 Bureau of Pensions questionnaire (The Sparks Quarterly #140, p. 3153; photo caption prints 'John R.' while pension text gives 'John E.').
 0 @I534@ INDI
@@ -15236,8 +15261,8 @@
 2 PLAC Vigo County, Indiana, United States
 2 _COUNTRY US
 1 OCCU Pharmacist
-1 OBJE @M324@
-1 OBJE @M328@
+1 OBJE @M313@
+1 OBJE @M317@
 1 _STORY Twin son of Bateman R. Sparks and Catherine E. Habermeir, born March 17, 1870 (his twin brother Isaac W. Sparks died at four months old). Pictured standing at right in the studio portrait with brothers John and Ernest Melvin Sparks, and remembered on the family ancestral chart as a pharmacist.
 1 NOTE Established by Bateman's 1898 Bureau of Pensions questionnaire (TSQ #140, p. 3153) and Sparks Ancestral Chart ('Augustus - Pharmacist').
 0 @I535@ INDI
@@ -15262,7 +15287,7 @@
 3 PHRASE July 26, 1870
 2 PLAC Indiana / Illinois, United States
 2 _COUNTRY US
-1 OBJE @M328@
+1 OBJE @M317@
 1 _STORY Infant twin son of Bateman R. Sparks and Catherine E. Habermeir, born March 17, 1870 alongside twin brother George Augustus Sparks and named after Bateman's younger Civil War comrade brother Isaac H. Sparks. Died July 26, 1870 at four months of age.
 1 NOTE Established by Bateman R. Sparks's July 5, 1898 Bureau of Pensions questionnaire (TSQ #140, p. 3153).
 0 @I536@ INDI
@@ -15281,7 +15306,7 @@
 1 BIRT
 2 PLAC Illinois, United States
 2 _COUNTRY US
-1 OBJE @M328@
+1 OBJE @M317@
 1 _STORY Second wife of Civil War veteran Bateman R. Sparks, whom she married on February 22, 1876 in Cumberland County, Illinois. Mother of Henry Donham Sparks (born August 4, 1879) and Mary C. ('Molly') Sparks (born December 14, 1882).
 1 NOTE Documented in The Sparks Quarterly Whole No. 140 (Dec. 1987), p. 3154.
 0 @I537@ INDI
@@ -15302,7 +15327,7 @@
 3 PHRASE December 14, 1882
 2 PLAC Cumberland County, Illinois, United States
 2 _COUNTRY US
-1 OBJE @M328@
+1 OBJE @M317@
 1 _STORY Daughter of Bateman R. Sparks and his second wife Mary J. Shup, born December 14, 1882 in Cumberland County, Illinois. Remembered on the family ancestral chart as 'Molly', half-sister of Ernest Melvin Sparks.
 1 NOTE Established by TSQ #140, p. 3154 (Dec 14, 1882) and Randal Sparks Ancestral Chart ('1/2 Brother Henry Sparks, Molly').
 0 @I538@ INDI
@@ -15328,7 +15353,7 @@
 2 PLAC Vigo County, Indiana, United States
 2 _COUNTRY US
 1 OCCU Farmer · Union Civil War Soldier (11th IN Veteran Infantry)
-1 OBJE @M330@
+1 OBJE @M319@
 1 _STORY Eldest son of Ezra Sparks and Catherine Griffey, born c. 1820 in Jefferson County, Kentucky and carrying his mother's maiden name. Married Sarah Hodges on April 7, 1842 in Vigo County, Indiana (father of ten children, including Civil War cavalry drummer John Ezra Sparks) and served in Company C, 11th Regiment Indiana Veteran Infantry (March–July 1865); died April 25, 1880 from a cavalry-horse injury sustained at Parkersburg, WV. His widow's 1890 pension deposition preserves the key family detail that Ezra's wife Catherine died of cancer.
 1 NOTE Established by NARA Civil War Widow's Pension Cert. No. 281,000 abstracted in The Sparks Quarterly #140, pp. 3165–3166.
 0 @I539@ INDI
@@ -15353,7 +15378,7 @@
 3 PHRASE March 13, 1979
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M327@
+1 OBJE @M316@
 1 _STORY Eldest child of Robert Corbett Wester and Ethel Carrie Siddle, born August 5, 1923 in Delta County, Texas, and older brother of Billie June (Wester) Sparks. Married Agnes McDonald on May 30, 1964 and passed away March 13, 1979.
 1 NOTE Documented in Aunt Betty Ruth (Wester) Groff's handwritten family record to Linda Sparks.
 0 @I540@ INDI
@@ -15377,8 +15402,8 @@
 3 PHRASE October 18, 1929
 2 PLAC Delta County, Texas, United States
 2 _COUNTRY US
-1 OBJE @M326@
-1 OBJE @M327@
+1 OBJE @M315@
+1 OBJE @M316@
 1 _STORY Younger sister of Billie June (Wester) Sparks, born October 18, 1929 to Robert Corbett Wester and Ethel Carrie Siddle. Married Marion Allen Groff Jr. (mother of Marion Allen Groff III, b. 1949, and Janet Ruth, b. 1953) and preserved the entire Goodwin, Siddle, Wester, Thomas, and Toon family tree in a detailed handwritten packet sent to Linda Sparks.
 1 NOTE Author of the handwritten Goodwin–Siddle–Wester family packet signed 'My love, Betty' in the Sparks family papers.
 0 @I541@ INDI
@@ -15403,7 +15428,7 @@
 3 PHRASE May 2, 1932
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M327@
+1 OBJE @M316@
 1 _STORY Infant son of Robert Corbett Wester and Ethel Carrie Siddle, born August 4, 1931 and died May 2, 1932 at nearly nine months old; younger brother of Billie June (Wester) Sparks.
 1 NOTE Recorded in Aunt Betty Ruth (Wester) Groff's handwritten family record.
 0 @I542@ INDI
@@ -15419,7 +15444,7 @@
 1 _VERIF {"name":"confirmed"}
 1 BIRT
 2 _COUNTRY US
-1 OBJE @M327@
+1 OBJE @M316@
 1 _STORY Second husband of Ethel Carrie (Siddle) Wester and father of Geneva Loy, Jackie Lynn, and Mary Margaret Thomas—half-siblings of Billie June (Wester) Sparks.
 1 NOTE Documented in Aunt Betty Ruth Groff's family record and Carrie's 1973 Cooper Review obituary.
 0 @I543@ INDI
@@ -15512,8 +15537,8 @@
 3 PHRASE January 9, 1961
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M327@
-1 OBJE @M334@
+1 OBJE @M316@
+1 OBJE @M323@
 1 _STORY Son of Henry Joshua Siddle and Bessie Goodwin, born December 1, 1901, and younger brother of Ethel Carrie Siddle. Married August 12, 1922 (father of Lillian Juanelle, born June 11, 1923) and died January 9, 1961.
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
 0 @I547@ INDI
@@ -15536,7 +15561,7 @@
 3 PHRASE August 25, 1904
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M334@
+1 OBJE @M323@
 1 _STORY Daughter of Henry Joshua Siddle and Bessie Goodwin, born August 25, 1904, and younger sister of Ethel Carrie Siddle. Married Oscar Eddy on December 27, 1918 in Texas.
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
 0 @I548@ INDI
@@ -15559,7 +15584,7 @@
 3 PHRASE May 4, 1907
 2 PLAC Texas, United States
 2 _COUNTRY US
-1 OBJE @M334@
+1 OBJE @M323@
 1 _STORY Youngest child of Henry Joshua Siddle and Bessie Goodwin, born May 4, 1907 (less than two years before her father's death), and sister of Ethel Carrie Siddle. Married Horace McBride on June 30, 1935 (mother of Martha Jane, b. March 12, 1941).
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
 0 @I549@ INDI
@@ -15585,7 +15610,7 @@
 3 PHRASE April 10, 1937
 2 PLAC Texas / Arkansas, United States
 2 _COUNTRY US
-1 OBJE @M327@
+1 OBJE @M316@
 1 _STORY Eldest child of Andrew Jackson Goodwin and Laura Maranda Clifford, born April 19, 1878 in Texarkana, Arkansas, and older brother of Bessie (Goodwin) Siddle Toon. Married Jessie Morrill (three daughters: Mary Blanche, Thelma, and Thaddis Fae) and died April 10, 1937 (buried April 13, 1937).
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Goodwin family record.
 0 @I550@ INDI
@@ -15786,8 +15811,11 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
-1 OBJE @M345@
-1 OBJE @M355@
+1 OBJE @M348@
+1 OBJE @M349@
+1 OBJE @M350@
+1 OBJE @M351@
+1 OBJE @M356@
 1 _STORY Born January 30, 1913 in Arkansas to William Allison and Thena Arizona Hale, Zelma E. Allison became the second wife of Ernest ('Jack') Neophus Pendley in the mid-1940s. They remained married for more than three decades, living on Mountain Lake Road in Dallas until Ernest's death in 1976. Zelma passed away on June 2, 1984 and is buried beside Ernest at Shiloh Cemetery in Ovilla, Texas.
 1 NOTE Documented in Twylla Jaynes, Finding Our Roots (2020), pp. 46–48, 75, and Shiloh Cemetery headstone ('ZELMA E. PENDLEY / JAN. 30, 1913').
 0 @I558@ INDI
@@ -15902,7 +15930,7 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
-1 OBJE @M353@
+1 OBJE @M338@
 1 _STORY Born in 1954 to Lindy Wood and Dolaine (Pendley) Wood, Twylla spent her early childhood in Pleasant Grove, Dallas with grandmother Lena Greenfield Pendley living in the household. In 2020 she authored the 83-page family history book 'Finding Our Roots: Tracing the Ancestors of Lena Greenfield and Ernest Pendley,' preserving portraits, primary records, Shiloh Cemetery inscriptions, and oral history for the family.
 1 NOTE Author of Finding Our Roots (2020); first cousin of Linda Ann (Edwards) Sparks.
 0 @I563@ INDI
@@ -15950,7 +15978,7 @@
 4 LATI N32.3865
 4 LONG W96.8483
 2 _COUNTRY US
-1 OBJE @M342@
+1 OBJE @M329@
 1 _STORY Born June 23, 1883 in Ovilla, Ellis County, Texas to Abe Looney Tune and Annie B. Shull, Rex was the eldest brother of Florence Earl (Tune) Pendley and appears seated in the front row of the circa-1913 Abe Looney Tune family portrait. Married Nettie K. Tune (d. Oct 8, 1967), died June 13, 1960, and buried at Shiloh Cemetery.
 1 NOTE Exact dates confirmed on Shiloh double headstone (IMG_0941) & Finding Our Roots pp. 59–62, 76.
 0 @I565@ INDI
@@ -16006,7 +16034,7 @@
 2 _COUNTRY US
 1 DEAT
 2 DATE 1974
-1 OBJE @M337@
+1 OBJE @M326@
 1 _STORY Born in 1885 in Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Frances Ophelia Potts, Jane was raised by stepmother and cousin Luticia ('Granny Lu') Lavender after Frances died in 1888. Pictured at top-left (age 12) in the c. 1898 Green Plains family portrait alongside sister Fannie and Luticia's five young children; lived until 1974.
 1 NOTE c. 1898 Greenfield family portrait (Finding Our Roots pp. 27, 33).
 0 @I567@ INDI
@@ -16032,7 +16060,7 @@
 2 _COUNTRY US
 1 DEAT
 2 DATE 1946
-1 OBJE @M337@
+1 OBJE @M326@
 1 _STORY Born in 1887 in Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Frances Ophelia Potts—just a year before her mother died—'Fannie' was cared for by stepmother and cousin Luticia ('Granny Lu') Lavender from age three. Pictured at age 11 in the top row of the c. 1898 Green Plains portrait; lived until 1946.
 1 NOTE c. 1898 Greenfield family portrait (Finding Our Roots pp. 27, 33).
 0 @I568@ INDI
@@ -16059,7 +16087,7 @@
 4 LATI N39.4278
 4 LONG W86.4283
 2 _COUNTRY US
-1 OBJE @M335@
+1 OBJE @M324@
 1 _STORY Born around 1785–1789 in Virginia (probable son of Joseph Elder and Elizabeth Stoark/Stark of Washington County, Virginia and Rush County, Indiana), James Elder married Barbara ('Barbary') Peevler (c. 1806 in Sullivan County, Tennessee) and settled in Morgan County, Indiana. Together they raised at least seven children—including Rosalinda ('Rosa') Elder (b. Nov 23, 1829, wife of Jesse Monroe Bean) and Gabriel E. Elder (1833–1909). James died in Morgan County in the mid-1840s (Jan 6, 1847 per Find a Grave #37687999; July 1844 on the loose family pedigree chart), after which Barbara relocated to Cumberland County, Illinois.
 1 NOTE Corroborated across loose Sparks pedigree charts (IMG_0855, IMG_0858) and Find a Grave #37687999 / #51781107. G7 lead: Joseph Elder & Elizabeth Stoark (m. Aug 6, 1785, Washington Co., VA).
 0 @I569@ INDI
@@ -27220,208 +27248,6 @@
 1 _PERSON @I287@
 1 _PERSON @I286@
 0 @M301@ OBJE
-1 EXID art-kb-photo-kathryn-age5-siblings
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-kathryn-age5-siblings.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Kathryn Ann Pendley (Age 5), Sister Naomi & Granny Lu + Pendley Siblings Group Photo (c. 1932)
-2 _PATH archive/kathryn-book/artifacts/kb-photo-kathryn-age5-siblings.jpg
-1 _TYPE photo
-1 _YEAR 1932
-1 _DATE_TEXT c. 1932–1936
-1 _PLAC Midlothian / Dallas, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Two childhood photographs: top shows five-year-old Kathryn Ann Pendley with older sister Naomi and Granny Lu; bottom shows Buddy, Aunt Mary, Mother (Lena), Delaine, Kathryn, and Louine.
-1 _TRANS Top: 'Me (about 5), Naomi & Granny Lu'. Bottom: 'Buddy, Aunt Mary, Mother, Delaine, me, Louine'.
-1 _PERSON @I283@
-1 _PERSON @I295@
-1 _PERSON @I287@
-1 _PERSON @I471@
-1 _PERSON @I469@
-1 _PERSON @I474@
-1 _PERSON @I473@
-1 _PERSON @I472@
-0 @M302@ OBJE
-1 EXID art-kb-photo-greenfield-siblings-sisters
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-greenfield-siblings-sisters.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Granny Lu with All 5 Greenfield Children & The Three Lavender Sisters (Granny Lu, Aunt Viola, Aunt Dena)
-2 _PATH archive/kathryn-book/artifacts/kb-photo-greenfield-siblings-sisters.jpg
-1 _TYPE photo
-1 _YEAR 1945
-1 _DATE_TEXT c. 1940s–1950s
-1 _PLAC Midlothian / Dallas, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Top photo shows all five Greenfield children together with their mother: Uncle Duke, Granny Lu, Aunt Mary, Mother (Lena), Uncle Earl, and Uncle Tom. Bottom photo shows the three Lavender sisters: Granny Lu, Aunt Viola (Cox), and Aunt Dena (Petty).
-1 _TRANS Top: 'Uncle Duke, Granny Lu, Aunt Mary, Mother, Uncle Earl & Uncle Tom'. Bottom: '3 Sisters — Granny Lu, Aunt Viola, Aunt Dena'.
-1 _PERSON @I295@
-1 _PERSON @I287@
-1 _PERSON @I478@
-1 _PERSON @I474@
-1 _PERSON @I476@
-1 _PERSON @I475@
-1 _PERSON @I481@
-1 _PERSON @I486@
-0 @M303@ OBJE
-1 EXID art-kb-photo-lavender-relatives-martha-potts
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-lavender-relatives-martha-potts.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Aunt Viola & Daughters, Greenfield Family, and 91-Year-Old Martha Potts Byers with Granny Lu
-2 _PATH archive/kathryn-book/artifacts/kb-photo-lavender-relatives-martha-potts.jpg
-1 _TYPE photo
-1 _YEAR 1932
-1 _DATE_TEXT c. 1920s–1932
-1 _PLAC Ellis / Freestone County, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Four family snapshots including Aunt Viola (Lavender) Cox with daughters Mary Elizabeth & Selma and Granny Lu; Aunt Mary, Lena, Uncle Earl & Granny Lu; and Granny Lu sitting on a porch beside 91-year-old Martha (Potts) Byers ('she is the one signed her X on legal paper').
-1 _TRANS Top: 'Aunt Viola & daughters Mary Elizabeth & Selma & Granny Lu' · Middle: 'Aunt Mary & Granny Lena, Uncle Earl & Granny Lu' · Bottom left: 'Martha Potts - relative of Granny Lu's, she is the one signed her X on legal paper, Granny Lu sitting with her' · Bottom right: 'Granny Lu & Babies in bonnets?'.
-1 _PERSON @I295@
-1 _PERSON @I481@
-1 _PERSON @I474@
-1 _PERSON @I287@
-1 _PERSON @I476@
-1 _PERSON @I489@
-0 @M304@ OBJE
-1 EXID art-kb-photo-uncle-earl-wwi-navy
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-uncle-earl-wwi-navy.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Uncle Earl (Earl Moore Greenfield) in WWI U.S. Navy Uniform + Granny Lu, Uncle Sweetie & Aunt Viola
-2 _PATH archive/kathryn-book/artifacts/kb-photo-uncle-earl-wwi-navy.jpg
-1 _TYPE photo
-1 _YEAR 1918
-1 _DATE_TEXT c. 1918–1930s
-1 _PLAC Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Album page featuring Earl Moore Greenfield's World War I U.S. Navy studio photograph alongside snapshots of Granny Lu with Uncle Tom ('Sweetie') holding a baby (possibly Naomi) and Granny Lu with sister Aunt Viola.
-1 _TRANS Top left: 'Granny Lu & Sweetie can't ID baby maybe Naomi?' · Top right: 'Aunt Viola & relative & Granny Lu' · Bottom right: 'Uncle Earl in Navy World War I'.
-1 _PERSON @I476@
-1 _PERSON @I295@
-1 _PERSON @I475@
-1 _PERSON @I481@
-1 _PERSON @I471@
-0 @M305@ OBJE
-1 EXID art-kb-photo-ovilla-school-grover-triplet
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-ovilla-school-grover-triplet.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Ovilla One-Room Schoolhouse (c. 1900), Triplet Grover C. Lavender & Lena Pendley with Children
-2 _PATH archive/kathryn-book/artifacts/kb-photo-ovilla-school-grover-triplet.jpg
-1 _TYPE photo
-1 _YEAR 1905
-1 _DATE_TEXT c. 1900–1927
-1 _PLAC Ovilla / Midlothian, Ellis County, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Early-1900s Ovilla, Ellis County, Texas one-room schoolhouse class photograph (believed to include young Aunt Mary Greenfield seated far left), studio portrait of triplet Grover C. Lavender ('one of triplets: Grover, Witt, & Dena'), and Lena Pendley outdoors with Buddy, Louine, and Naomi.
-1 _TRANS Top: 'Ovilla - 1 room school house early 1900 & think its Aunt Mary left first little girl' · Bottom left: 'Grover on left — one of triplets, they were Grover, Witt, & Dena' · Bottom right: 'Mother holding Buddy & Louine in front - Naomi on left at front'.
-1 _PERSON @I474@
-1 _PERSON @I484@
-1 _PERSON @I485@
-1 _PERSON @I486@
-1 _PERSON @I287@
-1 _PERSON @I469@
-1 _PERSON @I472@
-1 _PERSON @I471@
-0 @M306@ OBJE
-1 EXID art-kb-photo-uncle-tom-wwi
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-uncle-tom-wwi.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Uncle Tom ('Sweetie' — Thomas Gurod Greenfield) — WWI U.S. Army Photographs (1918–1919)
-2 _PATH archive/kathryn-book/artifacts/kb-photo-uncle-tom-wwi.jpg
-1 _TYPE photo
-1 _YEAR 1918
-1 _DATE_TEXT 1918–1919
-1 _PLAC Camp Travis / Waxahachie, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Three World War I photographs of Thomas Gurod Greenfield: formal Army uniform portrait, 'Enlisted 1918' group photo, and 'Discharged' group photo.
-1 _TRANS Captions: 'Uncle Tom (Sweetie) World War I' · 'Enlisted 1918' · 'Discharged'.
-1 _PERSON @I475@
-0 @M307@ OBJE
-1 EXID art-kb-photo-greenfield-reunion-duke-earl
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-greenfield-reunion-duke-earl.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Greenfield & Lavender Reunion — Uncle Duke (with Sons Bobby & Harold), Granny Lu, Uncle Tom, Uncle Earl & Aunt Kathryn
-2 _PATH archive/kathryn-book/artifacts/kb-photo-greenfield-reunion-duke-earl.jpg
-1 _TYPE photo
-1 _YEAR 1940
-1 _DATE_TEXT c. 1930s–1950s
-1 _PLAC Midlothian / Dallas, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Three family photographs showing Uncle Duke Greenfield with sons Bobby & Harold alongside Granny Lu & Uncle Tom; Naomi, Buddy & Aunt Mary; and Aunt Kathryn (Earl's wife), Uncle Tom, Uncle Earl, triplet Witt Lavender, and Aunt Kathryn's brother Jack.
-1 _TRANS Top: 'Uncle Duke - sons Bobby & Harold, Granny Lu & Uncle Tom - 2 kids Uncle Earl's grandchildren' · Right: 'Naomi, Buddy, Aunt Mary' · Bottom: 'Aunt Kathryn (Earl's wife), Uncle Tom, Uncle Earl, Witt & Jack (Aunt Kathryn's brother)'.
-1 _PERSON @I478@
-1 _PERSON @I295@
-1 _PERSON @I475@
-1 _PERSON @I476@
-1 _PERSON @I477@
-1 _PERSON @I485@
-1 _PERSON @I471@
-1 _PERSON @I469@
-1 _PERSON @I474@
-0 @M308@ OBJE
-1 EXID art-kb-photo-granny-lu-dena-mary
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-granny-lu-dena-mary.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Granny Lu with Sister Aunt Dena, Aunt Mary, and Connie + Sisters Delaine & Louine
-2 _PATH archive/kathryn-book/artifacts/kb-photo-granny-lu-dena-mary.jpg
-1 _TYPE photo
-1 _YEAR 1965
-1 _DATE_TEXT c. 1950s–1970
-1 _PLAC Dallas / Midlothian, Texas
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Four family photographs including a later color portrait of sisters Luticia ('Granny Lu') Greenfield and Dena (Lavender) Petty, Granny Lu with daughter Aunt Mary, Granny Lu with Connie, and Delaine, Jerry & Louine.
-1 _TRANS Captions: 'Granny Lu & Connie' · 'Sisters — Granny Lu & Dena' · 'Granny Lu & Aunt Mary' · 'Delaine, Jerry, Louine'.
-1 _PERSON @I295@
-1 _PERSON @I486@
-1 _PERSON @I474@
-1 _PERSON @I473@
-1 _PERSON @I472@
-0 @M309@ OBJE
-1 EXID art-kb-photo-dora-baby-and-16
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-dora-baby-and-16.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Dora Eugene ('Gene') Edwards — Only Baby Photo (1927) & High School Portrait at Age 16 (1943)
-2 _PATH archive/kathryn-book/artifacts/kb-photo-dora-baby-and-16.jpg
-1 _TYPE photo
-1 _YEAR 1927
-1 _DATE_TEXT 1927 & 1943
-1 _PLAC Washington County, Ohio
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE Two treasured childhood photographs of Dora Eugene Edwards: his only known baby photograph ('Baby Dad — only picture '27', born June 26, 1927) and a 1943 snapshot at age 16 with high school friends noting he 'loved sports, played football & basketball'.
-1 _TRANS Top: 'Baby Dad — only picture '27 (6/26/27)'. Bottom: '"Sixteen" — Loved sports, played football & basketball. High school girl friends — 1943'.
-1 _PERSON @I282@
-0 @M310@ OBJE
-1 EXID art-kb-photo-dora-navy-1945
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-dora-navy-1945.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Dora Eugene Edwards — First U.S. Navy Studio Portrait (Grand Prairie, 1945) & Ottumwa Liberty Card
-2 _PATH archive/kathryn-book/artifacts/kb-photo-dora-navy-1945.jpg
-1 _TYPE photo
-1 _YEAR 1945
-1 _DATE_TEXT 1945
-1 _PLAC Grand Prairie (NAS Dallas), Texas / Ottumwa, Iowa
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE 1945 Frontier Studios portrait of 18-year-old Seaman Dora Eugene Edwards at NAS Dallas (Grand Prairie, TX), a sailor buddy snapshot, and his original U.S.N.P.F.S. Ottumwa, Iowa Liberty Card (#1088, stamped 'MINOR', Serial #570 85 85, Commissary).
-1 _TRANS Caption: 'First Navy pictures — Grand Prairie 1945'. Liberty Card #1088: U.S.N.P.F.S. Ottumwa, Iowa — MINOR — EDWARDS, Dora E. — Serial No. 570 85 85 — Rate S1 — Dept: Commissary — W. E. Withrow LCDR.
-1 _PERSON @I282@
-0 @M311@ OBJE
 1 EXID art-kb-photo-dora-football-action
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-dora-football-action.jpg
@@ -27437,7 +27263,7 @@
 1 NOTE Full-page posed action photograph of 19-year-old Dora Eugene ('Gene') Edwards in leather Wilson football helmet and Navy Pre-Flight uniform over the football on the practice field at Ottumwa Naval Pre-Flight School, Iowa.
 1 _ANAL Signed in lower right corner; documents Gene's season playing End (#43) for the 1946 Ottumwa Naval Pre-Flight Seahawks.
 1 _PERSON @I282@
-0 @M312@ OBJE
+0 @M302@ OBJE
 1 EXID art-kb-photo-ottumwa-football-team
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-ottumwa-football-team.jpg
@@ -27453,23 +27279,7 @@
 1 NOTE Official team photograph of the 1946 Ottumwa Naval Pre-Flight School Seahawks football team — Dora Eugene Edwards (#43) stands in the back row between #66 and #82.
 1 _TRANS OTTUMWA NAVAL PRE-FLIGHT SCHOOL FOOTBALL TEAM (Back row, 4th numbered player from right: #43 Dora E. Edwards).
 1 _PERSON @I282@
-0 @M313@ OBJE
-1 EXID art-kb-photo-ottumwa-cooks-liberty-cards
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-ottumwa-cooks-liberty-cards.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL 'The Cooks of Ottumwa '46' & U.S. Navy Liberty Cards (Ottumwa, IA & San Diego, CA)
-2 _PATH archive/kathryn-book/artifacts/kb-photo-ottumwa-cooks-liberty-cards.jpg
-1 _TYPE photo
-1 _YEAR 1946
-1 _DATE_TEXT 1946–1947
-1 _PLAC Ottumwa, Iowa / San Diego, California
-1 _REPO Kathryn (Pendley) Edwards Family Memory Book (Linda Sparks)
-1 NOTE 1946 mess-hall photograph captioned 'The Cooks of Ottumwa '46' (Dora Eugene Edwards standing far left behind the serving line) with his U.S.N.P.F.S. Ottumwa Commissary Liberty Card and U.S. Naval Training Center San Diego Public Works Liberty Card.
-1 _TRANS Caption: 'The Cooks of Ottumwa '46'. San Diego card: U.S. Naval Training Center, San Diego, California, Public Works Department — EDWARDS, Dora E., Rate S1 — H. L. Chapman, LCDR, USN.
-1 _PERSON @I282@
-0 @M314@ OBJE
+0 @M303@ OBJE
 1 EXID art-kb-photo-engagement-1947
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-engagement-1947.jpg
@@ -27486,7 +27296,7 @@
 1 _TRANS Caption: 'Engagement dinner at Pappa's Show Land — February 14, 1947 with the Mays'. Signed on photo: 'I love you! Kat'.
 1 _PERSON @I282@
 1 _PERSON @I283@
-0 @M315@ OBJE
+0 @M304@ OBJE
 1 EXID art-kb-photo-wedding-cake-1947
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-wedding-cake-1947.jpg
@@ -27503,7 +27313,7 @@
 1 _TRANS Caption: 'June 18, 1947'.
 1 _PERSON @I282@
 1 _PERSON @I283@
-0 @M316@ OBJE
+0 @M305@ OBJE
 1 EXID art-kb-photo-gene-kathryn-1970s
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/artifacts/kb-photo-gene-kathryn-1970s.jpg
@@ -27519,7 +27329,7 @@
 1 NOTE Warm color studio portrait of Gene and Kathryn Edwards in the 1970s, kept as the closing portrait of Kathryn's memory book for Linda Sparks.
 1 _PERSON @I282@
 1 _PERSON @I283@
-0 @M317@ OBJE
+0 @M306@ OBJE
 1 EXID art-kb-notes-linda-childhood
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-linda-childhood.jpg
@@ -27543,7 +27353,7 @@
 1 _PERSON @I287@
 1 _PERSON @I473@
 1 _PERSON @I472@
-0 @M318@ OBJE
+0 @M307@ OBJE
 1 EXID art-kb-notes-forrest-edwards-ohio-wv
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-forrest-edwards-ohio-wv.jpg
@@ -27562,7 +27372,7 @@
 1 _PERSON @I285@
 1 _PERSON @I282@
 1 _PERSON @I102@
-0 @M319@ OBJE
+0 @M308@ OBJE
 1 EXID art-kb-notes-five-gen-dates
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-five-gen-dates.jpg
@@ -27583,7 +27393,7 @@
 1 _PERSON @I283@
 1 _PERSON @I102@
 1 _PERSON @I98@
-0 @M320@ OBJE
+0 @M309@ OBJE
 1 EXID art-kb-notes-family-dates-questionnaire
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-family-dates-questionnaire.jpg
@@ -27615,7 +27425,7 @@
 1 _PERSON @I472@
 1 _PERSON @I469@
 1 _PERSON @I470@
-0 @M321@ OBJE
+0 @M310@ OBJE
 1 EXID art-kb-notes-shiloh-cemetery-table
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/kathryn-book/notes/kb-notes-shiloh-cemetery-table.jpg
@@ -27651,7 +27461,7 @@
 1 _PERSON @I487@
 1 _PERSON @I481@
 1 _PERSON @I482@
-0 @M322@ OBJE
+0 @M311@ OBJE
 1 EXID art-sp-dr-sherman-farewell-2001
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-dr-sherman-farewell-2001.jpg
@@ -27670,7 +27480,7 @@
 1 _PERSON @I104@
 1 _PERSON @I101@
 1 _PERSON @I103@
-0 @M323@ OBJE
+0 @M312@ OBJE
 1 EXID art-sp-leigha-ancestral-chart
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-leigha-ancestral-chart.jpg
@@ -27697,7 +27507,7 @@
 1 _PERSON @I125@
 1 _PERSON @I282@
 1 _PERSON @I287@
-0 @M324@ OBJE
+0 @M313@ OBJE
 1 EXID art-sp-randy-ancestral-chart
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-randy-ancestral-chart.jpg
@@ -27724,7 +27534,7 @@
 1 _PERSON @I531@
 1 _PERSON @I532@
 1 _PERSON @I534@
-0 @M325@ OBJE
+0 @M314@ OBJE
 1 EXID art-sp-jackie-sparks-lineage-note
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-jackie-sparks-lineage-note.jpg
@@ -27744,7 +27554,7 @@
 1 _PERSON @I104@
 1 _PERSON @I101@
 1 _PERSON @I100@
-0 @M326@ OBJE
+0 @M315@ OBJE
 1 EXID art-sp-betty-wester-goodwin-chart
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-betty-wester-goodwin-chart.jpg
@@ -27766,7 +27576,7 @@
 1 _PERSON @I171@
 1 _PERSON @I170@
 1 _PERSON @I105@
-0 @M327@ OBJE
+0 @M316@ OBJE
 1 EXID art-sp-betty-goodwin-siddle-notes
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-betty-goodwin-siddle-notes.jpg
@@ -27794,7 +27604,7 @@
 1 _PERSON @I542@
 1 _PERSON @I546@
 1 _PERSON @I549@
-0 @M328@ OBJE
+0 @M317@ OBJE
 1 EXID art-sp-tsq140-bateman-sparks
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-bateman-sparks.jpg
@@ -27819,7 +27629,7 @@
 1 _PERSON @I536@
 1 _PERSON @I109@
 1 _PERSON @I537@
-0 @M329@ OBJE
+0 @M318@ OBJE
 1 EXID art-sp-tsq140-isaac-sparks-pension
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-isaac-sparks-pension.jpg
@@ -27838,7 +27648,7 @@
 1 _PERSON @I110@
 1 _PERSON @I116@
 1 _PERSON @I117@
-0 @M330@ OBJE
+0 @M319@ OBJE
 1 EXID art-sp-tsq140-george-john-sparks-pensions
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-george-john-sparks-pensions.jpg
@@ -27857,7 +27667,7 @@
 1 _PERSON @I116@
 1 _PERSON @I117@
 1 _PERSON @I122@
-0 @M331@ OBJE
+0 @M320@ OBJE
 1 EXID art-sp-tsq140-walter-jr-griffey-proof
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-walter-jr-griffey-proof.jpg
@@ -27877,7 +27687,7 @@
 1 _PERSON @I117@
 1 _PERSON @I122@
 1 _PERSON @I116@
-0 @M332@ OBJE
+0 @M321@ OBJE
 1 EXID art-ps-randy-sparks-cars-1985
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-randy-sparks-cars-1985.jpg
@@ -27895,7 +27705,7 @@
 1 _ANAL Combined two-page magazine spread from Hubbard (March/April 1985) profiling Dr. Randal Paul Sparks in Rockwall, Texas.
 1 _PERSON @I101@
 1 _PERSON @I102@
-0 @M333@ OBJE
+0 @M322@ OBJE
 1 EXID art-ps-randy-sparks-corvette-portrait
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-randy-sparks-corvette-portrait.jpg
@@ -27912,7 +27722,7 @@
 1 _TRANS Randall Sparks - 1957 Corvette and 1981 Ferrari 308.
 1 _ANAL Portrait extracted from Hubbard (March/April 1985) showing Randal Paul Sparks leaning against his red 1957 Chevrolet Corvette next to his 1981 Ferrari 308.
 1 _PERSON @I101@
-0 @M334@ OBJE
+0 @M323@ OBJE
 1 EXID art-ps-siddle-family-cooper-tx
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-siddle-family-cooper-tx.jpg
@@ -27932,7 +27742,7 @@
 1 _PERSON @I546@
 1 _PERSON @I547@
 1 _PERSON @I548@
-0 @M335@ OBJE
+0 @M324@ OBJE
 1 EXID art-ps-bean-elder-keller-pedigrees
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-bean-elder-keller-pedigrees.jpg
@@ -27959,7 +27769,7 @@
 1 _PERSON @I201@
 1 _PERSON @I244@
 1 _PERSON @I245@
-0 @M336@ OBJE
+0 @M325@ OBJE
 1 EXID art-ps-ernest-jack-pendley-portrait
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-ernest-jack-pendley-portrait.jpg
@@ -27976,7 +27786,7 @@
 1 _TRANS Caption: 'Ernest "Jack" Pendley - Lena's husband'.
 1 _ANAL Verified seated portrait of Ernest ('Jack') Neophus Pendley (1900–1976) in suit and tie holding a smoking pipe.
 1 _PERSON @I286@
-0 @M337@ OBJE
+0 @M326@ OBJE
 1 EXID art-ps-dr-greenfield-family-1898
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-dr-greenfield-family-1898.jpg
@@ -28001,7 +27811,7 @@
 1 _PERSON @I478@
 1 _PERSON @I566@
 1 _PERSON @I567@
-0 @M338@ OBJE
+0 @M327@ OBJE
 1 EXID art-ps-dr-greenfield-portrait
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-dr-greenfield-portrait.jpg
@@ -28018,7 +27828,7 @@
 1 _TRANS Dr. James Turner Sanford Greenfield — Lena Pendley's father.
 1 _ANAL Clear studio portrait of Dr. James Thomas Sanford Greenfield (1830–1899) in dark brimmed hat with long white beard.
 1 _PERSON @I294@
-0 @M339@ OBJE
+0 @M328@ OBJE
 1 EXID art-ps-greenfield-five-generations-1971
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-greenfield-five-generations-1971.jpg
@@ -28039,47 +27849,7 @@
 1 _PERSON @I283@
 1 _PERSON @I102@
 1 _PERSON @I98@
-0 @M340@ OBJE
-1 EXID art-ps-lena-pendley-portraits
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-lena-pendley-portraits.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Lena Greenfield Pendley Portrait Trio (c. 1921, c. 1929 with Children & Elder)
-2 _PATH artifacts/pendley-scrapbook/art-ps-lena-pendley-portraits.jpg
-1 _TYPE photo
-1 _WIDTH 2400
-1 _HEIGHT 1151
-1 _YEAR 1929
-1 _PLAC Dallas & Ellis County, Texas, United States
-1 _REPO Finding Our Roots (Twylla Jaynes, 2020), pp. 2–4
-1 _TRANS Left: Young Lena Greenfield Pendley (c. 1921). Center: Lena with Kathryn, Buddy (Eugene), and Louine (c. 1929). Right: Elder Lena holding cake.
-1 _ANAL Three-stage portrait study documenting Lena Greenfield Pendley (1896–1984) across her life in Texas.
-1 _PERSON @I287@
-1 _PERSON @I283@
-1 _PERSON @I469@
-1 _PERSON @I472@
-0 @M341@ OBJE
-1 EXID art-ps-granny-lu-ovilla-photos
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-granny-lu-ovilla-photos.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Granny Lu (Luticia Greenfield) & Ovilla Farm Snapshots
-2 _PATH artifacts/pendley-scrapbook/art-ps-granny-lu-ovilla-photos.jpg
-1 _TYPE photo
-1 _WIDTH 1679
-1 _HEIGHT 2400
-1 _YEAR 1925
-1 _PLAC Ovilla, Ellis County, Texas, United States
-1 _REPO Finding Our Roots (Twylla Jaynes, 2020), pp. 6–7, 9
-1 _TRANS Granny Lu holding baby with son Tom Greenfield; elder Granny Lu standing; woman feeding chickens at Ovilla farm; horse at wooden trough by Ovilla farmhouse porch.
-1 _ANAL Four vernacular snapshots preserving Luticia ('Granny Lu') Greenfield and the Lavender/Greenfield farmstead in Ovilla, Ellis County, Texas.
-1 _PERSON @I295@
-1 _PERSON @I475@
-1 _PERSON @I310@
-1 _PERSON @I311@
-0 @M342@ OBJE
+0 @M329@ OBJE
 1 EXID art-ps-abe-looney-tune-family-1913
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-abe-looney-tune-family-1913.jpg
@@ -28099,7 +27869,7 @@
 1 _PERSON @I307@
 1 _PERSON @I293@
 1 _PERSON @I564@
-0 @M343@ OBJE
+0 @M330@ OBJE
 1 EXID art-ps-elizabeth-beckum-tune-portrait
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-elizabeth-beckum-tune-portrait.jpg
@@ -28116,7 +27886,7 @@
 1 _TRANS Elizabeth Beckum — Ernest's maternal great-grandmother.
 1 _ANAL Vintage outdoor portrait of Elizabeth Ann (Beckum) Tune (1839–1922) standing in a shaded Texas yard.
 1 _PERSON @I331@
-0 @M344@ OBJE
+0 @M331@ OBJE
 1 EXID art-ps-david-tune-civil-war-portrait
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-david-tune-civil-war-portrait.jpg
@@ -28133,47 +27903,7 @@
 1 _TRANS Inscribed 'David T. Tune'. Joshua Tune's brother.
 1 _ANAL Colorized Civil War uniform portrait of David T. Tune, younger brother of Joshua Tune (1811–1878).
 1 _PERSON @I522@
-0 @M345@ OBJE
-1 EXID art-ps-ernest-zelma-pendley-photos
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-ernest-zelma-pendley-photos.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Ernest ('Jack') & Zelma Allison Pendley and Zelma's Family Snapshots
-2 _PATH artifacts/pendley-scrapbook/art-ps-ernest-zelma-pendley-photos.jpg
-1 _TYPE photo
-1 _WIDTH 2121
-1 _HEIGHT 1448
-1 _YEAR 1950
-1 _PLAC Texas, United States
-1 _REPO Finding Our Roots (Twylla Jaynes, 2020), pp. 47–48
-1 _TRANS Ernest and Zelma outdoors holding poultry + Zelma, Jack, Zona & Mayola at picnic table, Aunt Mayola portrait, and Coy, Jr., Susie & Maggie (Allison) Locke at Christmas dinner.
-1 _ANAL Combined two-page spread documenting Ernest Neophus Pendley's 30+ year second marriage to Zelma E. Allison.
-1 _PERSON @I286@
-1 _PERSON @I557@
-0 @M346@ OBJE
-1 EXID art-ps-greenfield-bend-reunion-1981
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-greenfield-bend-reunion-1981.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL May 1981 Greenfield Bend Family Reunion & Dr. Gerrard Greenfield's 1847 Tombstone
-2 _PATH artifacts/pendley-scrapbook/art-ps-greenfield-bend-reunion-1981.jpg
-1 _TYPE photo
-1 _WIDTH 1972
-1 _HEIGHT 2026
-1 _YEAR 1981
-1 _PLAC Greenfield Bend, Maury County, Tennessee, United States
-1 _REPO Finding Our Roots (Twylla Jaynes, 2020), pp. 27–28, 37
-1 _TRANS Greenfield Cemetery reunion photos of Lena, Mary, Earl, Patti & Bill Edwards, Dr. Gerrard Trueman Greenfield's Feb 25, 1847 tombstone, and Capt. Thomas T. Greenfield's 1825 box tomb.
-1 _ANAL Four color photos from the historic May 1981 Greenfield Bend reunion in Maury County, Tennessee.
-1 _PERSON @I287@
-1 _PERSON @I474@
-1 _PERSON @I476@
-1 _PERSON @I466@
-1 _PERSON @I308@
-1 _PERSON @I334@
-0 @M347@ OBJE
+0 @M332@ OBJE
 1 EXID art-ps-greenfield-lavender-marriage-1890
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-greenfield-lavender-marriage-1890.jpg
@@ -28191,7 +27921,7 @@
 1 _ANAL Original Maury County marriage ledger proving the exact June 18/19, 1890 marriage date and its 'Not to be published' marginal note.
 1 _PERSON @I294@
 1 _PERSON @I295@
-0 @M348@ OBJE
+0 @M333@ OBJE
 1 EXID art-ps-milburn-pendley-headstone-app-1948
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-milburn-pendley-headstone-app-1948.jpg
@@ -28209,7 +27939,7 @@
 1 _ANAL Primary federal headstone application signed by widow Florence Pendley proving Milburn's exact October 19, 1948 death date and Spanish-American War unit.
 1 _PERSON @I292@
 1 _PERSON @I293@
-0 @M349@ OBJE
+0 @M334@ OBJE
 1 EXID art-ps-nelson-pendley-nancy-bunch-1871
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-nelson-pendley-nancy-bunch-1871.jpg
@@ -28227,7 +27957,7 @@
 1 _ANAL Original Robertson County marriage license proving Nelson Byron Pendley's middle initial 'B.' and confirming Nancy J. Bunch's surname.
 1 _PERSON @I304@
 1 _PERSON @I305@
-0 @M350@ OBJE
+0 @M335@ OBJE
 1 EXID art-ps-greenfield-bend-1981-herald
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-greenfield-bend-1981-herald.jpg
@@ -28249,7 +27979,7 @@
 1 _PERSON @I474@
 1 _PERSON @I476@
 1 _PERSON @I334@
-0 @M351@ OBJE
+0 @M336@ OBJE
 1 EXID art-ps-william-tune-1869-herald
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-william-tune-1869-herald.jpg
@@ -28268,7 +27998,7 @@
 1 _PERSON @I330@
 1 _PERSON @I331@
 1 _PERSON @I306@
-0 @M352@ OBJE
+0 @M337@ OBJE
 1 EXID art-ps-james-potts-revwar-pension-1833
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-james-potts-revwar-pension-1833.jpg
@@ -28286,7 +28016,7 @@
 1 _ANAL First-person Revolutionary War statement of James Potts Sr. (1757–1844) paired with the Williamson County commemorative marker.
 1 _PERSON @I499@
 1 _PERSON @I340@
-0 @M353@ OBJE
+0 @M338@ OBJE
 1 EXID art-ps-finding-our-roots-book-overview
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-finding-our-roots-book-overview.jpg
@@ -28306,7 +28036,7 @@
 1 _PERSON @I287@
 1 _PERSON @I286@
 1 _PERSON @I473@
-0 @M354@ OBJE
+0 @M339@ OBJE
 1 EXID art-ps-shiloh-cemetery-directory-stones
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-shiloh-cemetery-directory-stones.jpg
@@ -28329,41 +28059,7 @@
 1 _PERSON @I293@
 1 _PERSON @I310@
 1 _PERSON @I311@
-0 @M355@ OBJE
-1 EXID art-ps-shiloh-headstones-collage
-2 TYPE https://sather.family/artifact
-1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-shiloh-headstones-collage.jpg
-2 FORM image/jpeg
-3 MEDI photo
-2 TITL Pendley, Greenfield, Lavender, Tune & Shull Family Headstones Gallery
-2 _PATH artifacts/pendley-scrapbook/art-ps-shiloh-headstones-collage.jpg
-1 _TYPE photo
-1 _WIDTH 1918
-1 _HEIGHT 2400
-1 _YEAR 2014
-1 _PLAC Ovilla & Waxahachie, Ellis County, Texas, United States
-1 _REPO Finding Our Roots (Twylla Jaynes, 2020), pp. 57, 61, 74, 77–82
-1 _TRANS Twelve family headstones: Lena/Ernest/Zelma Pendley; Milburn Pendley (1874–1948); Florence Pendley (1882–1958); Eugene & Fairy Pendley (m. June 25, 1949); Dolaine Pendley Wood (1932–2012); J. C. & Mary Lavender; Thomas G. & Dewey Lee Greenfield; Grover & Gena Lavender; James & Amelia Pendley (Butler Co., KY); A. L. & Annie Tune; S. A. & Mary E. Shull.
-1 _ANAL Monumental-inscription gallery verifying exact dates across twelve family gravestones.
-1 _PERSON @I287@
-1 _PERSON @I286@
-1 _PERSON @I557@
-1 _PERSON @I292@
-1 _PERSON @I293@
-1 _PERSON @I469@
-1 _PERSON @I470@
-1 _PERSON @I473@
-1 _PERSON @I310@
-1 _PERSON @I311@
-1 _PERSON @I475@
-1 _PERSON @I478@
-1 _PERSON @I484@
-1 _PERSON @I519@
-1 _PERSON @I306@
-1 _PERSON @I307@
-1 _PERSON @I332@
-1 _PERSON @I333@
-0 @M356@ OBJE
+0 @M340@ OBJE
 1 EXID art-ps-five-lines-migration-map
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-five-lines-migration-map.jpg
@@ -28381,6 +28077,1049 @@
 1 _ANAL Visual migration synthesis concluding Twylla Jaynes's 2020 family book.
 1 _PERSON @I287@
 1 _PERSON @I286@
+0 @M341@ OBJE
+1 EXID art-ps-lena-portrait-1921
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-lena-portrait-1921.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Young Lena Greenfield Pendley Studio Portrait (c. 1921)
+2 _PATH artifacts/split-photos/art-ps-lena-portrait-1921.jpg
+1 _TYPE photo
+1 _WIDTH 1225
+1 _HEIGHT 1800
+1 _YEAR 1921
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 3
+1 _TRANS Vintage B&W portrait of young Lena Greenfield Pendley (negative margin dated 1921).
+1 _ANAL Studio portrait of Lena Greenfield Pendley around the time of her December 1920 marriage to Ernest ('Jack') Neophus Pendley.
+1 _PERSON @I287@
+0 @M342@ OBJE
+1 EXID art-ps-lena-with-children-1929
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-lena-with-children-1929.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Lena Pendley with Children Kathryn, Buddy & Louine (c. 1929)
+2 _PATH artifacts/split-photos/art-ps-lena-with-children-1929.jpg
+1 _TYPE photo
+1 _WIDTH 1319
+1 _HEIGHT 1800
+1 _YEAR 1929
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 4
+1 _TRANS Caption: 'Lena and three of her children — Left to Right: Kathryn, Buddy and Louine'.
+1 _ANAL Sepia studio portrait of Lena Greenfield Pendley with her three eldest children prior to Dolaine's birth.
+1 _PERSON @I287@
+1 _PERSON @I283@
+1 _PERSON @I469@
+1 _PERSON @I472@
+0 @M343@ OBJE
+1 EXID art-ps-lena-elder-portrait
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-lena-elder-portrait.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Lena Greenfield Pendley Later-Life Candid Portrait
+2 _PATH artifacts/split-photos/art-ps-lena-elder-portrait.jpg
+1 _TYPE photo
+1 _WIDTH 1231
+1 _HEIGHT 1800
+1 _YEAR 1980
+1 _PLAC Dallas, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 2
+1 _TRANS Color candid photograph of Lena Greenfield Pendley seated indoors with a slice of cake.
+1 _ANAL Warm later-life family snapshot of Granny Lena in Dallas.
+1 _PERSON @I287@
+0 @M344@ OBJE
+1 EXID art-ps-granny-lu-and-tom
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-granny-lu-and-tom.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Granny Lu (Luticia Greenfield) Holding Baby with Son Tom ('Sweetie') Greenfield
+2 _PATH artifacts/split-photos/art-ps-granny-lu-and-tom.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1157
+1 _YEAR 1925
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 6 / Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Finding Our Roots caption: 'Granny Lu, baby unknown and son Tom Greenfield'. Kathryn's book caption: 'Granny Lu & Sweetie can't ID baby maybe Naomi?'.
+1 _ANAL Porch snapshot of Luticia ('Granny Lu') Greenfield cradling an infant next to her son Thomas Gurod ('Tom' / 'Sweetie') Greenfield.
+1 _PERSON @I295@
+1 _PERSON @I475@
+0 @M345@ OBJE
+1 EXID art-ps-granny-lu-standing-portrait
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-granny-lu-standing-portrait.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Luticia ('Granny Lu') Lavender Greenfield Standing Portrait
+2 _PATH artifacts/split-photos/art-ps-granny-lu-standing-portrait.jpg
+1 _TYPE photo
+1 _WIDTH 1320
+1 _HEIGHT 1800
+1 _YEAR 1955
+1 _PLAC Dallas, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 7
+1 _TRANS Standing B&W portrait of elder Luticia ('Granny Lu') Greenfield wearing frameless glasses and a plaid house dress.
+1 _ANAL Clear full-length portrait of Granny Lu reflecting her signature 1940s-style dress and quiet upright posture remembered by her descendants.
+1 _PERSON @I295@
+0 @M346@ OBJE
+1 EXID art-ps-ovilla-farm-chickens
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-ovilla-farm-chickens.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Ovilla Farm Snapshot — Woman Feeding Chickens (Possibly Granny Lu)
+2 _PATH artifacts/split-photos/art-ps-ovilla-farm-chickens.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1319
+1 _YEAR 1915
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 9
+1 _TRANS Caption: 'Taken at the farm in Ovilla. Woman feeding the chickens unknown. (Could be Granny Lu)'.
+1 _ANAL Vernacular farmyard photograph from the Lavender/Greenfield homestead in Ovilla, Ellis County, Texas.
+1 _PERSON @I295@
+1 _PERSON @I310@
+1 _PERSON @I311@
+0 @M347@ OBJE
+1 EXID art-ps-ovilla-farm-horse-porch
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-ovilla-farm-horse-porch.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Ovilla Farmhouse Porch & Horse at Wooden Trough
+2 _PATH artifacts/split-photos/art-ps-ovilla-farm-horse-porch.jpg
+1 _TYPE photo
+1 _WIDTH 1200
+1 _HEIGHT 1800
+1 _YEAR 1915
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 9
+1 _TRANS Horse drinking from a wooden trough beside the porch of the Ovilla, Texas farmhouse.
+1 _ANAL Rare view of the family's turn-of-the-century wooden farmhouse in Ovilla, Ellis County, Texas.
+1 _PERSON @I310@
+1 _PERSON @I311@
+1 _PERSON @I295@
+0 @M348@ OBJE
+1 EXID art-ps-ernest-zelma-outdoors
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-ernest-zelma-outdoors.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Ernest ('Jack') & Zelma Allison Pendley Outdoors
+2 _PATH artifacts/split-photos/art-ps-ernest-zelma-outdoors.jpg
+1 _TYPE photo
+1 _WIDTH 1429
+1 _HEIGHT 1800
+1 _YEAR 1955
+1 _PLAC Dallas, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 47
+1 _TRANS Caption: 'Ernest and Zelma (Ernest's second wife) — Location unknown'.
+1 _ANAL Outdoor snapshot of Ernest ('Jack') Neophus Pendley and his second wife Zelma E. (Allison) Pendley.
+1 _PERSON @I286@
+1 _PERSON @I557@
+0 @M349@ OBJE
+1 EXID art-ps-zelma-jack-picnic
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-zelma-jack-picnic.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Zelma, Jack (Ernest Pendley), Zona & Mayola at Picnic Table
+2 _PATH artifacts/split-photos/art-ps-zelma-jack-picnic.jpg
+1 _TYPE photo
+1 _WIDTH 1607
+1 _HEIGHT 1046
+1 _YEAR 1960
+1 _PLAC Dallas, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 48
+1 _TRANS Caption: 'Zelma, Jack, Zona, Mayola'.
+1 _ANAL Outdoor picnic snapshot of Ernest ('Jack') Pendley and wife Zelma Allison Pendley with Zelma's relatives Zona and Mayola.
+1 _PERSON @I286@
+1 _PERSON @I557@
+0 @M350@ OBJE
+1 EXID art-ps-aunt-mayola-portrait
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-aunt-mayola-portrait.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Aunt Mayola (Zelma Allison Pendley's Family) Portrait
+2 _PATH artifacts/split-photos/art-ps-aunt-mayola-portrait.jpg
+1 _TYPE photo
+1 _WIDTH 1157
+1 _HEIGHT 1771
+1 _YEAR 1945
+1 _PLAC Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 48
+1 _TRANS Caption: 'Aunt Mayola' (from section 'Some of Zelma's family').
+1 _ANAL Vintage seated portrait of Aunt Mayola from Zelma Allison Pendley's family album.
+1 _PERSON @I557@
+0 @M351@ OBJE
+1 EXID art-ps-allison-locke-christmas
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-allison-locke-christmas.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Coy, Jr., Susie & Maggie (Allison) Locke at Christmas Dinner
+2 _PATH artifacts/split-photos/art-ps-allison-locke-christmas.jpg
+1 _TYPE photo
+1 _WIDTH 1568
+1 _HEIGHT 1245
+1 _YEAR 1955
+1 _PLAC Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 48
+1 _TRANS Caption: 'Coy, Jr, Susie & Maggie (allison) Locke'.
+1 _ANAL Christmas dinner snapshot of Zelma E. (Allison) Pendley's relatives Coy, Jr., Susie, and Maggie (Allison) Locke.
+1 _PERSON @I557@
+0 @M352@ OBJE
+1 EXID art-ps-greenfield-cemetery-siblings-1981
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-greenfield-cemetery-siblings-1981.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Greenfield Cemetery Reunion — Earl, Lena, Mary & Family (May 1981)
+2 _PATH artifacts/split-photos/art-ps-greenfield-cemetery-siblings-1981.jpg
+1 _TYPE photo
+1 _WIDTH 1473
+1 _HEIGHT 1508
+1 _YEAR 1981
+1 _PLAC Greenfield Bend, Maury County, Tennessee, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 27
+1 _TRANS Caption: 'A visit to the Greenfield Cemetery in Maury County Tennessee. Some of his children — Earl, Lena, Mary and her husband' (May 1981 reunion; note caption mislabeled one man Dewey, who died in 1969).
+1 _ANAL Color photograph of surviving Texas siblings Earl Moore Greenfield, Lena Greenfield Pendley, and Mary Turner Greenfield Morris visiting the family cemetery in Greenfield Bend.
+1 _PERSON @I287@
+1 _PERSON @I474@
+1 _PERSON @I476@
+0 @M353@ OBJE
+1 EXID art-ps-lena-mary-patti-bill-1981
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-lena-mary-patti-bill-1981.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Lena Pendley, Mary Morris, Patti Edwards & Bill Edwards at Greenfield Bend (May 1981)
+2 _PATH artifacts/split-photos/art-ps-lena-mary-patti-bill-1981.jpg
+1 _TYPE photo
+1 _WIDTH 1474
+1 _HEIGHT 1508
+1 _YEAR 1981
+1 _PLAC Greenfield Bend, Maury County, Tennessee, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 28
+1 _TRANS Caption: 'Left to right — Lena, Mary, Patti Edwards and Bill Edwards'.
+1 _ANAL May 1981 reunion snapshot in Maury County, Tennessee showing sisters Lena Pendley and Mary Morris alongside grandson Bill Edwards and Patti Edwards.
+1 _PERSON @I287@
+1 _PERSON @I474@
+1 _PERSON @I466@
+0 @M354@ OBJE
+1 EXID art-ps-dr-gerrard-greenfield-tombstone
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-dr-gerrard-greenfield-tombstone.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Tombstone of Dr. Gerrard Trueman Greenfield (1783–1847)
+2 _PATH artifacts/split-photos/art-ps-dr-gerrard-greenfield-tombstone.jpg
+1 _TYPE photo
+1 _WIDTH 1474
+1 _HEIGHT 1508
+1 _YEAR 1981
+1 _PLAC Greenfield Bend, Maury County, Tennessee, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 28
+1 _TRANS 'Sacred to the memory of Dr. GERRARD TRUEMAN GREENFIELD Who departed this life Feb. 25, 1847 in the 64th year of his age'.
+1 _ANAL Primary monumental inscription photographed at Greenfield Family Cemetery in Maury County, Tennessee confirming Dr. Thomas Gerrard Truman Greenfield's exact death date.
+1 _PERSON @I308@
+0 @M355@ OBJE
+1 EXID art-ps-capt-thomas-greenfield-tomb-1981
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-capt-thomas-greenfield-tomb-1981.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Lena, Mary & Earl at Capt. Thomas T. Greenfield's 1825 Box Tomb (May 1981)
+2 _PATH artifacts/split-photos/art-ps-capt-thomas-greenfield-tomb-1981.jpg
+1 _TYPE photo
+1 _WIDTH 1577
+1 _HEIGHT 1565
+1 _YEAR 1981
+1 _PLAC Greenfield Bend, Maury County, Tennessee, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 37
+1 _TRANS Lena Pendley seated on Capt. Thomas Truman Greenfield's 1825 box tomb with sister Mary Morris and brother Earl Greenfield inspecting the monument behind her.
+1 _ANAL Reunion photograph at Greenfield Family Cemetery showing three great-great-grandchildren beside the Revolutionary War patriot's 1825 box tomb.
+1 _PERSON @I334@
+1 _PERSON @I287@
+1 _PERSON @I474@
+1 _PERSON @I476@
+0 @M356@ OBJE
+1 EXID art-ps-stone-lena-ernest-zelma-pendley
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-lena-ernest-zelma-pendley.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstones of Lena Greenfield Pendley, Ernest N. Pendley & Zelma E. Pendley (Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-lena-ernest-zelma-pendley.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 926
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 77
+1 _TRANS 'PENDLEY / LENA GREENFIELD / MAY 18, 1896 / NOV. 24, 1984' · 'EARNEST N. PENDLEY / AUG. 24, 1900 / MAY 6, 1976' · 'ZELMA E. PENDLEY / JAN. 30, 1913'.
+1 _ANAL Primary Shiloh Cemetery gravestone inscriptions verifying exact dates for Lena, Ernest ('Jack'), and Zelma E. Pendley.
+1 _PERSON @I287@
+1 _PERSON @I286@
+1 _PERSON @I557@
+0 @M357@ OBJE
+1 EXID art-ps-stone-milburn-pendley
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-milburn-pendley.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Military Headstone of Milburn Pendley (1874–1948, Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-milburn-pendley.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1227
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 79
+1 _TRANS 'MILBURN PENDLEY / PVT 4 TEXAS INF / SP AM WAR / AUG 11 1874 — OCT 19 1948'.
+1 _ANAL Flat marble U.S. Spanish-American War military marker at Shiloh Cemetery confirming Milburn Pendley's exact October 19, 1948 death date.
+1 _PERSON @I292@
+0 @M358@ OBJE
+1 EXID art-ps-stone-florence-pendley
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-florence-pendley.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstone of Florence Earl (Tune) Pendley (1882–1958, Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-florence-pendley.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1162
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 80
+1 _TRANS 'FLORENCE PENDLEY / DEC. 7, 1882 / DEC. 19, 1958'.
+1 _ANAL Primary Shiloh Cemetery headstone confirming Florence Earl ('Big Mama') Tune Pendley's exact December 7, 1882 birth date and December 19, 1958 death date.
+1 _PERSON @I293@
+0 @M359@ OBJE
+1 EXID art-ps-stone-eugene-fairy-pendley
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-eugene-fairy-pendley.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Double Headstone of Eugene ('Bud') & Fairy Lee Pendley (Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-eugene-fairy-pendley.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 889
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 79
+1 _TRANS 'PENDLEY — MOTHER FAIRY L., NOV. 9, 1922 – AUG. 11, 2001 · MARRIED JUNE 25, 1949 · DADDY EUGENE M., SEPT. 9, 1925 – SEPT. 7, 2004'.
+1 _ANAL Primary double monument at Shiloh Cemetery confirming exact birth, marriage, and death dates for Eugene M. ('Bud') and Fairy Lee (Plant) Pendley.
+1 _PERSON @I469@
+1 _PERSON @I470@
+0 @M360@ OBJE
+1 EXID art-ps-stone-dolaine-pendley-wood
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-dolaine-pendley-wood.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstone of Dolaine (Pendley) Wood (1932–2012, Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-dolaine-pendley-wood.jpg
+1 _TYPE photo
+1 _WIDTH 1388
+1 _HEIGHT 1085
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 82
+1 _TRANS 'Dolaine Pendley Wood / Dec. 22, 1932 – Feb. 26, 2012'.
+1 _ANAL Shiloh Cemetery headstone confirming Dolaine (Pendley) Wood's exact death date and carved 1932 birth year.
+1 _PERSON @I473@
+0 @M361@ OBJE
+1 EXID art-ps-stone-jc-mary-lavender
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-jc-mary-lavender.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstone of John C. & Mary ('Babe') Potts Lavender (Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-jc-mary-lavender.jpg
+1 _TYPE photo
+1 _WIDTH 1516
+1 _HEIGHT 1622
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 82
+1 _TRANS 'LAVENDER / J. C. LAVENDER / BORN MARCH 1833 / DIED AUGUST 1921 / WIFE MARY LAVENDER / BORN MARCH 1847 / DIED JUNE 1911'.
+1 _ANAL Primary Shiloh Cemetery monument for Granny Lu's parents John Calvert Lavender and Mary Frances ('Babe') Potts.
+1 _PERSON @I310@
+1 _PERSON @I311@
+0 @M362@ OBJE
+1 EXID art-ps-stone-thomas-greenfield
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-thomas-greenfield.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstone of Thomas Gurod ('Tom' / 'Sweetie') Greenfield (1892–1968, Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-thomas-greenfield.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1125
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 80
+1 _TRANS 'THOMAS G. GREENFIELD / SEPT. 24, 1892 / SEPT. 30, 1968 / Precious Memories'.
+1 _ANAL Primary Shiloh Cemetery headstone confirming exact dates for Thomas Gurod Greenfield.
+1 _PERSON @I475@
+0 @M363@ OBJE
+1 EXID art-ps-stone-dewey-greenfield
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-dewey-greenfield.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstone of Dewey Lee ('Duke') Greenfield (1898–1969, Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-dewey-greenfield.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1085
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 79
+1 _TRANS 'DEWEY LEE GREENFIELD / MAR. 8, 1898 / SEPT. 11, 1969 / In Loving Memory'.
+1 _ANAL Primary Shiloh Cemetery headstone confirming exact dates for Dewey Lee ('Duke') Greenfield.
+1 _PERSON @I478@
+0 @M364@ OBJE
+1 EXID art-ps-stone-grover-gena-lavender
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-grover-gena-lavender.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Double Headstone of Triplet Grover C. & Gena Lavender (Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-grover-gena-lavender.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1216
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 82
+1 _TRANS 'LAVENDER — GENA, AUG 20, 1891 – FEB 23, 1960 · GROVER C., AUG 24, 1887 – 1951'.
+1 _ANAL Shiloh Cemetery double marker for Granny Lu's triplet brother Grover C. Lavender and wife Gena.
+1 _PERSON @I484@
+0 @M365@ OBJE
+1 EXID art-ps-stone-james-amelia-pendley
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-james-amelia-pendley.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Grave Marker of James & Amelia Moness (Smith) Pendley (Sandy Creek Cemetery, Butler Co., KY)
+2 _PATH artifacts/split-photos/art-ps-stone-james-amelia-pendley.jpg
+1 _TYPE photo
+1 _WIDTH 1800
+1 _HEIGHT 1180
+1 _YEAR 2014
+1 _PLAC Butler County, Kentucky, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 57
+1 _TRANS 'JAMES PENDLEY, MAY 16, 1765 – SEPT. 21, 1846 | AMELIA MONESS SMITH, AUG. 30, 1778 – DEC. 6, 1831 | BORN AND MARRIED BURKE CO. NC, APR. 12, 1796'.
+1 _ANAL Commemorative granite marker placed at Sandy Creek Cemetery in Butler County, Kentucky for Ernest Pendley's 2x great-grandparents.
+1 _PERSON @I519@
+1 _PERSON @I520@
+0 @M366@ OBJE
+1 EXID art-ps-stone-abe-annie-tune
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-abe-annie-tune.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Double Headstone of Abe Looney & Annie B. (Shull) Tune (Waxahachie City Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-abe-annie-tune.jpg
+1 _TYPE photo
+1 _WIDTH 1200
+1 _HEIGHT 857
+1 _YEAR 2014
+1 _PLAC Waxahachie, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 61
+1 _TRANS 'TUNE — A. L., JAN. 11, 1857 – MAR. 13, 1940 | ANNIE, FEB. 15, 1864 – JAN. 22, 1948'.
+1 _ANAL Primary Waxahachie City Cemetery monument verifying exact dates for Abe Looney Tune and Annie B. Shull.
+1 _PERSON @I306@
+1 _PERSON @I307@
+0 @M367@ OBJE
+1 EXID art-ps-stone-samuel-mary-shull
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-ps-stone-samuel-mary-shull.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Headstone of Samuel Adley & Mary Ellen (Jones) Shull (Ovilla / Shiloh Cemetery)
+2 _PATH artifacts/split-photos/art-ps-stone-samuel-mary-shull.jpg
+1 _TYPE photo
+1 _WIDTH 1367
+1 _HEIGHT 1800
+1 _YEAR 2014
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Finding Our Roots (Twylla Jaynes, 2020), p. 74
+1 _TRANS 'SHULL — S. A. SHULL, NOV. 1, 1843 – OCT. 22, 1920 | MARY E. HIS WIFE, APR. 15, 1917'.
+1 _ANAL Primary family monument confirming exact dates for Civil War veteran Samuel Adley Shull and wife Mary Ellen Jones.
+1 _PERSON @I332@
+1 _PERSON @I333@
+0 @M368@ OBJE
+1 EXID art-kb-dora-baby-1927
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-dora-baby-1927.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Dora Eugene ('Gene') Edwards — Only Baby Photograph (1927)
+2 _PATH artifacts/split-photos/art-kb-dora-baby-1927.jpg
+1 _TYPE photo
+1 _WIDTH 927
+1 _HEIGHT 680
+1 _YEAR 1927
+1 _PLAC Washington County, Ohio, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Kathryn's caption: 'Baby Dad — only picture '27 (6/26/27)'.
+1 _ANAL The only surviving baby photograph of Dora Eugene ('Gene') Edwards, taken on a wooden porch in 1927.
+1 _PERSON @I282@
+0 @M369@ OBJE
+1 EXID art-kb-dora-age16-1943
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-dora-age16-1943.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Dora Eugene ('Gene') Edwards at Age 16 with High School Friends (1943)
+2 _PATH artifacts/split-photos/art-kb-dora-age16-1943.jpg
+1 _TYPE photo
+1 _WIDTH 550
+1 _HEIGHT 720
+1 _YEAR 1943
+1 _PLAC Marietta, Washington County, Ohio, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Kathryn's caption: '"Sixteen" — Loved sports, played football & basketball. High school girl friends — 1943'.
+1 _ANAL High school snapshot of 16-year-old Dora Eugene Edwards in Marietta, Ohio before his 1944 U.S. Navy enlistment.
+1 _PERSON @I282@
+0 @M370@ OBJE
+1 EXID art-kb-dora-navy-portrait-1945
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-dora-navy-portrait-1945.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Dora Eugene Edwards — First U.S. Navy Studio Portrait (Grand Prairie, 1945)
+2 _PATH artifacts/split-photos/art-kb-dora-navy-portrait-1945.jpg
+1 _TYPE photo
+1 _WIDTH 747
+1 _HEIGHT 1120
+1 _YEAR 1945
+1 _PLAC Grand Prairie, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'First Navy pictures — Grand Prairie 1945' (Frontier Studios).
+1 _ANAL Formal U.S. Navy studio portrait of Seaman 1st Class Dora Eugene Edwards at age 17–18 in Grand Prairie, Texas.
+1 _PERSON @I282@
+0 @M371@ OBJE
+1 EXID art-kb-dora-navy-shipmate-1945
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-dora-navy-shipmate-1945.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Dora Eugene Edwards in U.S. Navy Uniform with Shipmate (Grand Prairie, 1945)
+2 _PATH artifacts/split-photos/art-kb-dora-navy-shipmate-1945.jpg
+1 _TYPE photo
+1 _WIDTH 556
+1 _HEIGHT 740
+1 _YEAR 1945
+1 _PLAC Grand Prairie, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'First Navy pictures — Grand Prairie 1945'.
+1 _ANAL Seated buddy portrait of Dora Eugene Edwards (right) and a fellow U.S. Navy sailor in dress blues.
+1 _PERSON @I282@
+0 @M372@ OBJE
+1 EXID art-kb-dora-ottumwa-liberty-card
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-dora-ottumwa-liberty-card.jpg
+2 FORM image/jpeg
+3 MEDI military
+2 TITL U.S. Navy Liberty Card #1088 — Dora E. Edwards (U.S.N.P.F.S. Ottumwa, IA)
+2 _PATH artifacts/split-photos/art-kb-dora-ottumwa-liberty-card.jpg
+1 _TYPE military
+1 _WIDTH 1112
+1 _HEIGHT 640
+1 _YEAR 1946
+1 _PLAC Ottumwa, Wapello County, Iowa, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS LIBERTY CARD #1088 — U.S.N.P.F.S. Ottumwa, Iowa — MINOR — EDWARDS, Dora E. — Serial No. 570 85 85 — Rate S1 — Dept: Commissary — W. E. Withrow, LCDR.
+1 _ANAL Original U.S. Naval Pre-Flight School Ottumwa minor's liberty card proving Dora's exact Navy service number (570 85 85) and Commissary assignment.
+1 _PERSON @I282@
+0 @M373@ OBJE
+1 EXID art-kb-ottumwa-cooks-1946
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-ottumwa-cooks-1946.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL 'The Cooks of Ottumwa '46' — U.S. Navy Galley Crew Photograph
+2 _PATH artifacts/split-photos/art-kb-ottumwa-cooks-1946.jpg
+1 _TYPE photo
+1 _WIDTH 1554
+1 _HEIGHT 858
+1 _YEAR 1946
+1 _PLAC Ottumwa, Wapello County, Iowa, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'The Cooks of Ottumwa '46'.
+1 _ANAL Group photograph of Dora Eugene Edwards and the U.S. Naval Pre-Flight School Commissary crew in Ottumwa, Iowa.
+1 _PERSON @I282@
+0 @M374@ OBJE
+1 EXID art-kb-dora-san-diego-liberty-cards
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-dora-san-diego-liberty-cards.jpg
+2 FORM image/jpeg
+3 MEDI military
+2 TITL U.S. Naval Training Center San Diego Liberty Card — Dora E. Edwards (1945–1946)
+2 _PATH artifacts/split-photos/art-kb-dora-san-diego-liberty-cards.jpg
+1 _TYPE military
+1 _WIDTH 938
+1 _HEIGHT 594
+1 _YEAR 1945
+1 _PLAC San Diego, California, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS U.S. Naval Training Center, San Diego, California — Public Works Department — EDWARDS, Dora E., Rate S1 — Signed H. L. Chapman, LCDR, USN.
+1 _ANAL Original San Diego Naval Training Center liberty card documenting Dora Eugene Edwards's West Coast Navy station.
+1 _PERSON @I282@
+0 @M375@ OBJE
+1 EXID art-kb-granny-lu-and-aunt-mary
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-granny-lu-and-aunt-mary.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Granny Lu (Luticia Greenfield) & Eldest Daughter Aunt Mary (Mary Turner Morris)
+2 _PATH artifacts/split-photos/art-kb-granny-lu-and-aunt-mary.jpg
+1 _TYPE photo
+1 _WIDTH 620
+1 _HEIGHT 860
+1 _YEAR 1955
+1 _PLAC Dallas, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Granny Lu & Aunt Mary'.
+1 _ANAL Outdoor snapshot of Luticia ('Granny Lu') Lavender Greenfield standing arm-in-arm with her eldest daughter Mary Turner (Greenfield) Morris.
+1 _PERSON @I295@
+1 _PERSON @I474@
+0 @M376@ OBJE
+1 EXID art-kb-granny-lu-and-connie
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-granny-lu-and-connie.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Granny Lu (Luticia Greenfield) & Connie on Porch
+2 _PATH artifacts/split-photos/art-kb-granny-lu-and-connie.jpg
+1 _TYPE photo
+1 _WIDTH 603
+1 _HEIGHT 860
+1 _YEAR 1968
+1 _PLAC Dallas, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Granny Lu & Connie'.
+1 _ANAL Color porch snapshot of elderly Luticia ('Granny Lu') Greenfield with family member Connie.
+1 _PERSON @I295@
+0 @M377@ OBJE
+1 EXID art-kb-delaine-jerry-louine
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-delaine-jerry-louine.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Sisters Dolaine & Louine Pendley with Jerry in Pine Woods
+2 _PATH artifacts/split-photos/art-kb-delaine-jerry-louine.jpg
+1 _TYPE photo
+1 _WIDTH 620
+1 _HEIGHT 800
+1 _YEAR 1948
+1 _PLAC Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Delaine, Jerry, Louine'.
+1 _ANAL Outdoor snapshot of Kathryn's sisters Dolaine ('Delaine') and Ernestine ('Louine') Pendley standing among tall pines with Jerry.
+1 _PERSON @I473@
+1 _PERSON @I472@
+0 @M378@ OBJE
+1 EXID art-kb-granny-lu-and-dena
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-granny-lu-and-dena.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Sisters Luticia ('Granny Lu') Greenfield & Triplet Aunt Dena (Lavender) Petty
+2 _PATH artifacts/split-photos/art-kb-granny-lu-and-dena.jpg
+1 _TYPE photo
+1 _WIDTH 603
+1 _HEIGHT 564
+1 _YEAR 1968
+1 _PLAC Dallas, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Sisters — Granny Lu & Dena'.
+1 _ANAL Affectionate color portrait of elderly sisters Luticia ('Granny Lu') Lavender Greenfield (b. 1870) and her younger triplet sister Dena Frances (Lavender) Petty (b. 1887).
+1 _PERSON @I295@
+1 _PERSON @I486@
+0 @M379@ OBJE
+1 EXID art-kb-duke-bobby-harold-granny-lu-tom
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-duke-bobby-harold-granny-lu-tom.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Uncle Duke (with Sons Bobby & Harold), Granny Lu & Uncle Tom Porch Portrait
+2 _PATH artifacts/split-photos/art-kb-duke-bobby-harold-granny-lu-tom.jpg
+1 _TYPE photo
+1 _WIDTH 865
+1 _HEIGHT 576
+1 _YEAR 1955
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Uncle Duke — sons Bobby & Harold, Granny Lu & Uncle Tom — 2 kids Uncle Earl's grandchildren'.
+1 _ANAL Color porch group portrait of Dewey Lee ('Duke') Greenfield, sons Bobby & Harold, mother Luticia ('Granny Lu') Greenfield, and brother Thomas Gurod ('Tom') Greenfield.
+1 _PERSON @I478@
+1 _PERSON @I295@
+1 _PERSON @I475@
+0 @M380@ OBJE
+1 EXID art-kb-naomi-buddy-aunt-mary
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-naomi-buddy-aunt-mary.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Naomi, Buddy (Eugene Pendley) & Aunt Mary (Mary Turner Greenfield)
+2 _PATH artifacts/split-photos/art-kb-naomi-buddy-aunt-mary.jpg
+1 _TYPE photo
+1 _WIDTH 576
+1 _HEIGHT 780
+1 _YEAR 1927
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Naomi, Buddy, Aunt Mary'.
+1 _ANAL Vintage outdoor snapshot of Naomi Pendley, toddler Eugene ('Buddy') Pendley, and Aunt Mary Turner Greenfield.
+1 _PERSON @I471@
+1 _PERSON @I469@
+1 _PERSON @I474@
+0 @M381@ OBJE
+1 EXID art-kb-earl-tom-witt-kathryn-reunion
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-earl-tom-witt-kathryn-reunion.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Aunt Kathryn, Uncle Tom, Uncle Earl, Triplet Uncle Witt & Jack
+2 _PATH artifacts/split-photos/art-kb-earl-tom-witt-kathryn-reunion.jpg
+1 _TYPE photo
+1 _WIDTH 769
+1 _HEIGHT 460
+1 _YEAR 1938
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Aunt Kathryn (Earl's wife), Uncle Tom, Uncle Earl, Witt & Jack (Aunt Kathryn's brother)'.
+1 _ANAL Rural Ellis County reunion snapshot of Earl Moore Greenfield, wife Kathryn, brother Thomas Gurod ('Tom') Greenfield, and Granny Lu's triplet brother Whit T. ('Witt') Lavender.
+1 _PERSON @I477@
+1 _PERSON @I475@
+1 _PERSON @I476@
+1 _PERSON @I485@
+0 @M382@ OBJE
+1 EXID art-kb-granny-lu-five-children
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-granny-lu-five-children.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Granny Lu with All Five Greenfield Children (Duke, Mary, Lena, Earl & Tom)
+2 _PATH artifacts/split-photos/art-kb-granny-lu-five-children.jpg
+1 _TYPE photo
+1 _WIDTH 1260
+1 _HEIGHT 920
+1 _YEAR 1950
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Uncle Duke, Granny Lu, Aunt Mary, Mother, Uncle Earl & Uncle Tom'.
+1 _ANAL Rare group photograph uniting Luticia ('Granny Lu') Greenfield with all five of her children—Dewey ('Duke'), Mary, Lena, Earl, and Thomas ('Tom').
+1 _PERSON @I295@
+1 _PERSON @I478@
+1 _PERSON @I474@
+1 _PERSON @I287@
+1 _PERSON @I476@
+1 _PERSON @I475@
+0 @M383@ OBJE
+1 EXID art-kb-three-lavender-sisters
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-three-lavender-sisters.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL The Three Lavender Sisters — Granny Lu, Aunt Viola & Aunt Dena
+2 _PATH artifacts/split-photos/art-kb-three-lavender-sisters.jpg
+1 _TYPE photo
+1 _WIDTH 623
+1 _HEIGHT 660
+1 _YEAR 1945
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: '3 Sisters — Granny Lu, Aunt Viola, Aunt Dena'.
+1 _ANAL Outdoor snapshot capturing the three daughters of John C. Lavender and Mary ('Babe') Potts together in Texas: Luticia ('Granny Lu'), Viola (Cox), and triplet Dena (Petty).
+1 _PERSON @I295@
+1 _PERSON @I481@
+1 _PERSON @I486@
+0 @M384@ OBJE
+1 EXID art-kb-kathryn-age5-naomi-granny-lu
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-kathryn-age5-naomi-granny-lu.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Kathryn Ann Pendley (Age 5), Naomi Pendley & Granny Lu (c. 1932)
+2 _PATH artifacts/split-photos/art-kb-kathryn-age5-naomi-granny-lu.jpg
+1 _TYPE photo
+1 _WIDTH 859
+1 _HEIGHT 1120
+1 _YEAR 1932
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Kathryn's caption: 'Me (about 5), Naomi & Granny Lu'.
+1 _ANAL Warm childhood photograph of five-year-old Kathryn Ann Pendley with Naomi Pendley and grandmother Luticia ('Granny Lu') Greenfield.
+1 _PERSON @I283@
+1 _PERSON @I471@
+1 _PERSON @I295@
+0 @M385@ OBJE
+1 EXID art-kb-pendley-siblings-and-mary
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-pendley-siblings-and-mary.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Buddy, Aunt Mary, Lena Pendley, Dolaine, Kathryn & Louine (c. 1937)
+2 _PATH artifacts/split-photos/art-kb-pendley-siblings-and-mary.jpg
+1 _TYPE photo
+1 _WIDTH 518
+1 _HEIGHT 440
+1 _YEAR 1937
+1 _PLAC Dallas, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Kathryn's caption: 'Buddy, Aunt Mary, Mother, Delaine, me, Louine'.
+1 _ANAL Family snapshot bringing together Lena Greenfield Pendley, sister Mary Turner Greenfield, and all four of Lena's children: Buddy, Louine, Kathryn, and young Dolaine.
+1 _PERSON @I469@
+1 _PERSON @I474@
+1 _PERSON @I287@
+1 _PERSON @I473@
+1 _PERSON @I283@
+1 _PERSON @I472@
+0 @M386@ OBJE
+1 EXID art-kb-aunt-viola-daughters-granny-lu
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-aunt-viola-daughters-granny-lu.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Aunt Viola (Lavender) Cox, Daughters Mary Elizabeth & Selma, and Granny Lu
+2 _PATH artifacts/split-photos/art-kb-aunt-viola-daughters-granny-lu.jpg
+1 _TYPE photo
+1 _WIDTH 729
+1 _HEIGHT 500
+1 _YEAR 1935
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Aunt Viola & daughters Mary Elizabeth & Selma & Granny Lu'.
+1 _ANAL Outdoor snapshot of Luticia ('Granny Lu') Greenfield with sister Viola Frances (Lavender) Cox and Viola's daughters Mary Elizabeth and Selma.
+1 _PERSON @I481@
+1 _PERSON @I295@
+0 @M387@ OBJE
+1 EXID art-kb-mary-lena-earl-granny-lu
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-mary-lena-earl-granny-lu.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Aunt Mary, Granny Lena, Uncle Earl & Granny Lu Portrait
+2 _PATH artifacts/split-photos/art-kb-mary-lena-earl-granny-lu.jpg
+1 _TYPE photo
+1 _WIDTH 790
+1 _HEIGHT 480
+1 _YEAR 1922
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Aunt Mary & Granny Lena, Uncle Earl & Granny Lu'.
+1 _ANAL Sepia family portrait of Luticia ('Granny Lu') Greenfield with three of her children: Mary, Lena, and Earl Moore Greenfield.
+1 _PERSON @I474@
+1 _PERSON @I287@
+1 _PERSON @I476@
+1 _PERSON @I295@
+0 @M388@ OBJE
+1 EXID art-kb-martha-potts-byers-granny-lu
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-martha-potts-byers-granny-lu.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL 91-Year-Old Aunt Martha (Potts) Byers Sitting with Granny Lu (c. 1932)
+2 _PATH artifacts/split-photos/art-kb-martha-potts-byers-granny-lu.jpg
+1 _TYPE photo
+1 _WIDTH 805
+1 _HEIGHT 546
+1 _YEAR 1932
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Kathryn's caption: 'Martha Potts - relative of Granny Lu's, she is the one signed her X on legal paper, Granny Lu sitting with her'.
+1 _ANAL Rare porch photograph of 91-year-old Martha (Potts) Byers (b. 1841, who signed the April 30, 1932 sworn affidavit by her mark 'X') seated beside her niece Luticia ('Granny Lu') Greenfield.
+1 _PERSON @I489@
+1 _PERSON @I295@
+0 @M389@ OBJE
+1 EXID art-kb-granny-lu-babies-bonnets
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-granny-lu-babies-bonnets.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Granny Lu Seated Outdoors with Two Infants in Bonnets
+2 _PATH artifacts/split-photos/art-kb-granny-lu-babies-bonnets.jpg
+1 _TYPE photo
+1 _WIDTH 487
+1 _HEIGHT 740
+1 _YEAR 1924
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Granny Lu & Babies in bonnets?'.
+1 _ANAL Early sepia snapshot of Luticia ('Granny Lu') Greenfield seated on the ground with two young grandchildren wearing sunbonnets.
+1 _PERSON @I295@
+0 @M390@ OBJE
+1 EXID art-kb-ovilla-one-room-school-1900
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-ovilla-one-room-school-1900.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Ovilla One-Room Schoolhouse Class Photograph (c. 1900)
+2 _PATH artifacts/split-photos/art-kb-ovilla-one-room-school-1900.jpg
+1 _TYPE photo
+1 _WIDTH 1589
+1 _HEIGHT 1012
+1 _YEAR 1900
+1 _PLAC Ovilla, Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Ovilla - 1 room school house early 1900 & think its Aunt Mary left first little girl'.
+1 _ANAL Historic turn-of-the-century class photograph outside the one-room schoolhouse in Ovilla, Ellis County, Texas, with Mary Turner Greenfield noted at front left.
+1 _PERSON @I474@
+0 @M391@ OBJE
+1 EXID art-kb-grover-lavender-triplet
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-grover-lavender-triplet.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Triplet Grover C. Lavender (Left) Studio Portrait
+2 _PATH artifacts/split-photos/art-kb-grover-lavender-triplet.jpg
+1 _TYPE photo
+1 _WIDTH 698
+1 _HEIGHT 924
+1 _YEAR 1910
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Grover on left — one of triplets, they were Grover, Witt, & Dena'.
+1 _ANAL Young-adult studio portrait of Granny Lu's triplet brother Grover C. Lavender (1887–1951, left) shaking hands with a friend.
+1 _PERSON @I484@
+0 @M392@ OBJE
+1 EXID art-kb-lena-holding-buddy-louine-naomi
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-lena-holding-buddy-louine-naomi.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Lena Pendley Holding Baby Buddy with Louine & Naomi Outdoors (c. 1926)
+2 _PATH artifacts/split-photos/art-kb-lena-holding-buddy-louine-naomi.jpg
+1 _TYPE photo
+1 _WIDTH 803
+1 _HEIGHT 550
+1 _YEAR 1926
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Mother holding Buddy & Louine in front - Naomi on left at front'.
+1 _ANAL Outdoor group snapshot showing Lena Greenfield Pendley holding infant Eugene ('Buddy') Pendley with young Louine and Naomi seated in front.
+1 _PERSON @I287@
+1 _PERSON @I469@
+1 _PERSON @I472@
+1 _PERSON @I471@
+0 @M393@ OBJE
+1 EXID art-kb-aunt-viola-relative-granny-lu
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-aunt-viola-relative-granny-lu.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Aunt Viola (Lavender) Cox, Relative & Granny Lu Outdoors
+2 _PATH artifacts/split-photos/art-kb-aunt-viola-relative-granny-lu.jpg
+1 _TYPE photo
+1 _WIDTH 504
+1 _HEIGHT 800
+1 _YEAR 1938
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Aunt Viola & relative & Granny Lu'.
+1 _ANAL Standing outdoor snapshot of sisters Viola Frances (Lavender) Cox and Luticia ('Granny Lu') Greenfield with a female relative.
+1 _PERSON @I481@
+1 _PERSON @I295@
+0 @M394@ OBJE
+1 EXID art-kb-lavender-vintage-car-relative
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-lavender-vintage-car-relative.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Unidentified Lavender–Greenfield Relative Beside Vintage 1920s Automobile
+2 _PATH artifacts/split-photos/art-kb-lavender-vintage-car-relative.jpg
+1 _TYPE photo
+1 _WIDTH 630
+1 _HEIGHT 860
+1 _YEAR 1928
+1 _PLAC Ellis County, Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Wish we knew who — just a relative, real old, kept does [sic] it shows old car'.
+1 _ANAL Vintage Ellis County snapshot preserved in Kathryn's memory book beside an early 1920s touring automobile.
+1 _PERSON @I295@
+0 @M395@ OBJE
+1 EXID art-kb-uncle-earl-wwi-navy-portrait
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-uncle-earl-wwi-navy-portrait.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Uncle Earl (Earl Moore Greenfield) in WWI U.S. Navy Uniform (c. 1918)
+2 _PATH artifacts/split-photos/art-kb-uncle-earl-wwi-navy-portrait.jpg
+1 _TYPE photo
+1 _WIDTH 646
+1 _HEIGHT 540
+1 _YEAR 1918
+1 _PLAC California, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Uncle Earl in Navy World War I'.
+1 _ANAL Full-length studio portrait of Earl Moore Greenfield (1894–1984) in World War I U.S. Navy dress uniform against a painted coastal backdrop.
+1 _PERSON @I476@
+0 @M396@ OBJE
+1 EXID art-kb-uncle-tom-wwi-portrait
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-uncle-tom-wwi-portrait.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Uncle Tom ('Sweetie' — Thomas Gurod Greenfield) WWI U.S. Army Portrait (1918)
+2 _PATH artifacts/split-photos/art-kb-uncle-tom-wwi-portrait.jpg
+1 _TYPE photo
+1 _WIDTH 822
+1 _HEIGHT 980
+1 _YEAR 1918
+1 _PLAC Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Uncle Tom (Sweetie) World War I'.
+1 _ANAL Formal World War I U.S. Army uniform studio portrait of Thomas Gurod ('Tom' / 'Sweetie') Greenfield (1892–1968).
+1 _PERSON @I475@
+0 @M397@ OBJE
+1 EXID art-kb-uncle-tom-enlisted-1918
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-uncle-tom-enlisted-1918.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Uncle Tom (Thomas Gurod Greenfield) — 'Enlisted 1918' Snapshot
+2 _PATH artifacts/split-photos/art-kb-uncle-tom-enlisted-1918.jpg
+1 _TYPE photo
+1 _WIDTH 620
+1 _HEIGHT 840
+1 _YEAR 1918
+1 _PLAC Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Enlisted 1918'.
+1 _ANAL Group snapshot marking Thomas Gurod ('Tom') Greenfield's 1918 World War I enlistment.
+1 _PERSON @I475@
+0 @M398@ OBJE
+1 EXID art-kb-uncle-tom-discharged-1919
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/split-photos/art-kb-uncle-tom-discharged-1919.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Uncle Tom (Thomas Gurod Greenfield) — 'Discharged' Post-WWI Portrait (1919)
+2 _PATH artifacts/split-photos/art-kb-uncle-tom-discharged-1919.jpg
+1 _TYPE photo
+1 _WIDTH 589
+1 _HEIGHT 872
+1 _YEAR 1919
+1 _PLAC Texas, United States
+1 _REPO Kathryn Ann (Pendley) Edwards Family Memory Book
+1 _TRANS Caption: 'Discharged'.
+1 _ANAL Studio group photograph of Thomas Gurod ('Tom') Greenfield and fellow veterans in civilian suits upon discharge from World War I service.
+1 _PERSON @I475@
 0 @S1@ SOUR
 1 EXID src-ringsaker-1811
 2 TYPE https://sather.family/source
