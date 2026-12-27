@@ -676,8 +676,13 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "sherman-paul-sparks",
     person2Id: "billie-june-wester-sparks",
     status: "married",
-    startPlace: "Texas",
+    startYear: 1946,
+    startMonth: 2,
+    startDateText: "February 1946",
+    startPlace: "Dallas, Dallas County, Texas",
     confidence: "verified",
+    notes:
+      "Confirmed as 'Feb, 1946, Dallas, TX' on both Leigha Ann's and Randal Paul Sparks's handwritten ancestral charts.",
   },
   {
     id: "union-bateman-catherine-sparks",
@@ -790,8 +795,14 @@ export const UNIONS: SeedUnion[] = [
     person1Id: "ernest-melvin-sparks",
     person2Id: "nancy-j-sparks",
     status: "widowed",
-    startPlace: "Illinois",
+    startYear: 1898,
+    startMonth: 12,
+    startDay: 31,
+    startDateText: "December 31, 1898",
+    startPlace: "Toledo, Cumberland County, Illinois",
     confidence: "verified",
+    notes:
+      "Marriage date December 31, 1898 in Toledo, IL confirmed by both Leigha Ann's and Randal Paul Sparks's handwritten ancestral charts.",
   },
   {
     id: "union-john-adaline-habermeyer",

@@ -94,6 +94,14 @@ import {
   SLOVENIA_RUTAR_UNIONS,
 } from "./slovenia-rutar-depth";
 import {
+  SPARKS_PAPERS_ARTIFACTS,
+  SPARKS_PAPERS_LIFE_EVENTS,
+  SPARKS_PAPERS_PARENT_CHILD,
+  SPARKS_PAPERS_PEOPLE,
+  SPARKS_PAPERS_SOURCES,
+  SPARKS_PAPERS_UNIONS,
+} from "./sparks-papers";
+import {
   US_GAPS_ARTIFACTS,
   US_GAPS_PARENT_CHILD,
   US_GAPS_PEOPLE,
@@ -255,6 +263,7 @@ export const SEED_PEOPLE = [
   ...WAVE3_PEOPLE,
   ...KATHRYN_BOOK_PEOPLE,
   ...LINDA_DEPTH_PEOPLE,
+  ...SPARKS_PAPERS_PEOPLE,
 ].map(withPortraitAvatar);
 
 export const SEED_PARENT_CHILD = [
@@ -301,6 +310,7 @@ export const SEED_PARENT_CHILD = [
   ...WAVE3_PARENT_CHILD,
   ...KATHRYN_BOOK_PARENT_CHILD,
   ...LINDA_DEPTH_PARENT_CHILD,
+  ...SPARKS_PAPERS_PARENT_CHILD,
 ];
 export const SEED_UNIONS = [
   ...UNIONS,
@@ -330,6 +340,7 @@ export const SEED_UNIONS = [
   ...WAVE3_UNIONS,
   ...KATHRYN_BOOK_UNIONS,
   ...LINDA_DEPTH_UNIONS,
+  ...SPARKS_PAPERS_UNIONS,
 ];
 function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   if (artifact.blobUrl) return artifact;
@@ -345,7 +356,11 @@ function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   };
 }
 
-export const SEED_LIFE_EVENTS = [...LIFE_EVENTS, ...KATHRYN_BOOK_LIFE_EVENTS];
+export const SEED_LIFE_EVENTS = [
+  ...LIFE_EVENTS,
+  ...KATHRYN_BOOK_LIFE_EVENTS,
+  ...SPARKS_PAPERS_LIFE_EVENTS,
+];
 export const SEED_ARTIFACTS = [
   ...ARTIFACTS,
   ...EXTENDED_ARTIFACTS,
@@ -365,6 +380,7 @@ export const SEED_ARTIFACTS = [
   ...REVWAR_SPARKS_ARTIFACTS,
   ...WAVE3_ARTIFACTS,
   ...KATHRYN_BOOK_ARTIFACTS,
+  ...SPARKS_PAPERS_ARTIFACTS,
 ].map(withBlobMedia);
 export const SEED_SOURCES = [
   ...SOURCES,
@@ -386,4 +402,5 @@ export const SEED_SOURCES = [
   ...WAVE3_SOURCES,
   ...KATHRYN_BOOK_SOURCES,
   ...LINDA_DEPTH_SOURCES,
+  ...SPARKS_PAPERS_SOURCES,
 ];

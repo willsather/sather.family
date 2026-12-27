@@ -1592,5 +1592,45 @@
     "pathname": "archive/kathryn-book/notes/kb-notes-shiloh-cemetery-table.jpg",
     "size": 718637,
     "contentType": "image/jpeg"
+  },
+  "sp-betty-goodwin-siddle-notes": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-betty-goodwin-siddle-notes.jpg",
+    "pathname": "family/sparks-papers/sp-betty-goodwin-siddle-notes.jpg"
+  },
+  "sp-betty-wester-goodwin-chart": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-betty-wester-goodwin-chart.jpg",
+    "pathname": "family/sparks-papers/sp-betty-wester-goodwin-chart.jpg"
+  },
+  "sp-dr-sherman-farewell-2001": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-dr-sherman-farewell-2001.jpg",
+    "pathname": "family/sparks-papers/sp-dr-sherman-farewell-2001.jpg"
+  },
+  "sp-jackie-sparks-lineage-note": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-jackie-sparks-lineage-note.jpg",
+    "pathname": "family/sparks-papers/sp-jackie-sparks-lineage-note.jpg"
+  },
+  "sp-leigha-ancestral-chart": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-leigha-ancestral-chart.jpg",
+    "pathname": "family/sparks-papers/sp-leigha-ancestral-chart.jpg"
+  },
+  "sp-randy-ancestral-chart": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-randy-ancestral-chart.jpg",
+    "pathname": "family/sparks-papers/sp-randy-ancestral-chart.jpg"
+  },
+  "sp-tsq140-bateman-sparks": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-bateman-sparks.jpg",
+    "pathname": "family/sparks-papers/sp-tsq140-bateman-sparks.jpg"
+  },
+  "sp-tsq140-george-john-sparks-pensions": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-george-john-sparks-pensions.jpg",
+    "pathname": "family/sparks-papers/sp-tsq140-george-john-sparks-pensions.jpg"
+  },
+  "sp-tsq140-isaac-sparks-pension": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-isaac-sparks-pension.jpg",
+    "pathname": "family/sparks-papers/sp-tsq140-isaac-sparks-pension.jpg"
+  },
+  "sp-tsq140-walter-jr-griffey-proof": {
+    "url": "https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/sparks-papers/sp-tsq140-walter-jr-griffey-proof.jpg",
+    "pathname": "family/sparks-papers/sp-tsq140-walter-jr-griffey-proof.jpg"
   }
 }

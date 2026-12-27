@@ -179,10 +179,15 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Osteopathic Physician (D.O.), Inventor & Civic Founder",
     avatarUrl: blob("sherman-sparks-1986"),
     story:
-      "Born January 23, 1909 in Illinois to Ernest Melvin Sparks and Nancy J. Sparks. Family tradition connects his given name with General Sherman; Bateman’s Civil War roster confirms service in the 54th Illinois (Department of Arkansas, not Sherman's march). Earned 5+ years of college/osteopathic training (C-5 on the 1950 U.S. Census, which also recorded his grueling 84-hour workweek). Settled in Rockwall, Texas in 1946, founding the Sparks Clinic (Texas Treasure Business Award, 80th anniversary celebrated July 2026), delivering 3,000+ babies across 50 years of practice. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, founded Rockwall High School's chemistry program, helped build Rockwall Municipal Airport, and led the local Sons of the American Revolution. Memorialized on the U.S. House floor on April 18, 2002; entombed at Sparkman Hillcrest Memorial Park in Dallas (FG #204469508).",
+      "Born January 23, 1909 in Cumberland County, Illinois to Ernest Melvin Sparks and Nancy Jane Keller (named for General Sherman, under whom grandfather Bateman Sparks was remembered in family lore). Taught chemistry for ten years before entering osteopathic medical school in Kirksville, Missouri—where he also became a Master Mason—and married Billie June Wester in Dallas in February 1946. Settling in Rockwall, Texas that year, he practiced family medicine for 50 years, founding Rockwall Osteopathic Clinic-Hospital (the Sparks Clinic, Texas Treasure Business Award) and delivering 3,000+ babies across an 84-hour workweek. Held U.S. Patent #2,157,438 (1939) for a photoelectric turbidimeter, attended the Atomic Energy Commission school in 1950, served 30 years as team physician for Rockwall Yellowjackets football, chaired the 1954 Rockwall Centennial Association, led Rockwall Rotary's Goodwill Club Christmas gift room, pioneered Rockwall Municipal Airport as an avid pilot, founded the Rockwall County Republican Party, and served in the Sons of the American Revolution on ancestor Walter Sparks. Memorialized on the U.S. House floor (April 18, 2002) and remembered by Rockwall Success publisher Jane Bounds as 'a Renaissance man' who played music and boasted 'I can even sew a dress!'; entombed beside Billie June at Sparkman Hillcrest Memorial Park, Dallas.",
     notes:
-      "Burial confirmed at Sparkman Hillcrest Memorial Park, Dallas (Find a Grave #204469508), beside Billie June.",
+      "Burial confirmed at Sparkman Hillcrest Memorial Park, Dallas (Find a Grave #204469508). Enriched with Jane Bounds's May 2001 Rockwall Success tribute ('Farewell to Dr. Sherman') and Sparks ancestral charts.",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -213,8 +218,13 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     burialPlace: "Hillcrest Mausoleum, Dallas, Texas",
     avatarUrl: blob("portrait:billie-june-wester-sparks"),
     story:
-      "Born June 15, 1926 in Cooper, Delta County, Texas to Robert Corbert Wester and Carrie Ethel Siddle (Texas Death Certificate #28881, FamilySearch PID G97V-6WB). Married Dr. Sherman Paul Sparks in 1945 and settled at 710 W. Rusk St. in Rockwall, raising sons Dr. Randal Paul Sparks and Dr. Robert Dale Sparks. Photographed alongside Sherman setting the cornerstone of the rebuilt Sparks Clinic in 1952. Passed away suddenly of an acute myocardial infarction on April 13, 1959 at age 32; entombed at Hillcrest Mausoleum in Dallas.",
+      "Born June 15, 1926 in Cooper, Delta County, Texas to Robert Corbert ('Daddy Bob') Wester and school teacher Ethel Carrie Siddle (Texas Death Certificate #28881), sister of Robert Doyle, Betty Ruth (Groff), and infant Donald Lewis Wester. Married Dr. Sherman Paul Sparks in Dallas in February 1946 and settled at 710 W. Rusk St. in Rockwall, raising sons Dr. Randal Paul Sparks and Dr. Robert Dale Sparks. Photographed alongside Sherman setting the cornerstone of the rebuilt Sparks Clinic in 1952. Passed away suddenly of an acute myocardial infarction on April 13, 1959 at age 32; entombed at Hillcrest Mausoleum in Dallas.",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -228,10 +238,10 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     birthMonth: 9,
     birthDay: 3,
     birthDateText: "September 3, 1872",
-    birthPlace: "Indiana / Illinois",
+    birthPlace: "Terre Haute, Vigo County, Indiana",
     birthCountry: "US",
-    birthLat: 39.2742,
-    birthLng: -88.2431,
+    birthLat: 39.4667,
+    birthLng: -87.4139,
     deathYear: 1948,
     deathMonth: 6,
     deathDay: 12,
@@ -243,8 +253,15 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Real Estate Broker (Urbana, IL)",
     avatarUrl: blob("ernest-sparks-brothers-portrait"),
     story:
-      "Born September 3, 1872 to Civil War veteran Bateman Ross Sparks and Catherine E. Habermeier (Sparks Family Association ID 32.4.8.8.4; FamilySearch PID LB32-JSK). Married Nancy Jane Keller and lived in Chicago, Sumpter (Cumberland Co.), Marshall (Clark Co.), and at 205 E. Illinois St., Urbana, Illinois as a real estate broker. Passed down the family story connecting his father’s Civil War service with General Sherman — inspiring the name of his son, Dr. Sherman Paul Sparks. Died June 12, 1948.",
+      "Born September 3, 1872 in Terre Haute, Vigo County, Indiana to Civil War veteran Bateman R. Sparks and Catherine E. Habermeir (Sparks Family Association ID 32.4.8.8.4), youngest of four full brothers alongside John E. and twins George Augustus ('Augustus', a pharmacist) and Isaac W. Married Nancy Jane Keller on December 31, 1898 in Toledo, Illinois; father of Dr. Sherman Paul Sparks and young brothers Walter and Melvin Earl. Lived west of Toledo, in Chicago and Marshall, and at 205 E. Illinois St., Urbana as a real estate broker—passing down the battlefield story of Bateman's service under General Sherman that inspired his son's name. Died June 12, 1948.",
+    notes:
+      "Birth date Sept 3, 1872 comes from father Bateman's July 5, 1898 Bureau of Pensions questionnaire (TSQ #140 p. 3153); Leigha's & Randy's family charts record Sept 6, 1872, Terre Haute, IN and Dec 31, 1898 Toledo wedding.",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -259,10 +276,10 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     birthMonth: 12,
     birthDay: 14,
     birthDateText: "December 14, 1875",
-    birthPlace: "Illinois",
+    birthPlace: "Toledo, Cumberland County, Illinois",
     birthCountry: "US",
-    birthLat: 40.1095,
-    birthLng: -88.2054,
+    birthLat: 39.2739,
+    birthLng: -88.2439,
     deathYear: 1974,
     deathMonth: 9,
     deathDay: 7,
@@ -271,8 +288,13 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     occupation: "Self-Employed Masseuse (Urbana, IL)",
     story:
-      "Born December 14, 1875 in Illinois to Jacob Riley Keller (1848–1899) and Martha Jane Bean (1851–1936, who later remarried Peters; FamilySearch PID LB32-WJQ). Wife of Ernest Melvin Sparks and mother of Dr. Sherman Paul Sparks and Melvin Earl Sparks. Resided for decades at 205 E. Illinois St. in Urbana, Illinois; enumerated there on the April 10, 1950 U.S. Census at age 74 still working independently. Lived to age 98, passing away September 7, 1974.",
+      "Born December 14, 1875 in Toledo, Cumberland County, Illinois to Jacob Riley Keller (1848–1899) and Martha Jane Bean (1851–1936). Married Ernest Melvin Sparks on December 31, 1898 in Toledo; mother of Dr. Sherman Paul Sparks and sons Walter and Melvin Earl (who died at age three). Resided for decades at 205 E. Illinois St. in Urbana, Illinois—still working independently at age 74 on the 1950 U.S. Census—and lived to age 98, passing away September 7, 1974 (buried west of Toledo).",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -309,10 +331,10 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     lastName: "Sparks",
     sex: "Male",
     isLiving: false,
-    birthYear: 1878,
+    birthYear: 1879,
     birthMonth: 8,
     birthDay: 4,
-    birthDateText: "August 4, 1878",
+    birthDateText: "August 4, 1879",
     birthPlace: "Cumberland County, Illinois",
     birthCountry: "US",
     birthLat: 39.2742,
@@ -323,8 +345,9 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLng: -88.7901,
     occupation: "Founder of Sparks Business College & Illinois State Senator",
     story:
-      "Half-brother of Ernest Melvin Sparks (son of Bateman R. Sparks and 2nd wife Mary Jane Shup). Graduated Toledo High School (1894), founded Sparks Business College in Shelbyville, Illinois in 1908 (which operated for 101 years until 2009), and served across multiple terms in the Illinois House of Representatives and Illinois State Senate (40th District).",
+      "Half-brother of Ernest Melvin Sparks (son of Bateman R. Sparks and 2nd wife Mary Jane Shup, born August 4, 1879 per Bateman's pension file). Graduated Toledo High School (1894), founded Sparks Business College in Shelbyville, Illinois in 1908 (which operated for 101 years until 2009), and served across multiple terms in the Illinois House of Representatives and Illinois State Senate (40th District).",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -353,8 +376,13 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Union Civil War Soldier (54th IL Infantry) & Farmer",
     avatarUrl: blob("bateman-sparks-portrait"),
     story:
-      "Born April 10, 1841 in Lost Creek Township, Vigo County, Indiana to Ezra Sparks and Catherine Griffey. Enlisted June 1, 1862 in Company A, 54th Regiment Illinois Volunteer Infantry and served until May 30, 1865 (National Archives Pension #418,573). Suffered sunstroke marching in Tennessee (1862) and typhoid at Duvall's Bluff, Arkansas (1864); family lore preserved by grandson Dr. Sherman Sparks recalls his dramatic battlefield capture and rescue under General Sherman. Married Catherine E. Habermeir in 1866 (divorced 1876) and Mary Jane Shup in 1877, and served as a founding trustee of Toledo United Brethren Church (1907).",
+      "Born April 10, 1841 in Lost Creek Township, Vigo County, Indiana to Ezra Sparks and Catherine Griffey. Enlisted June 1, 1862 in Company A, 54th Illinois Infantry (5'7½\", light complexion, brown hair, blue eyes; NARA Pension #418,573), serving alongside younger brother Isaac H. Sparks until discharged near Little Rock, Arkansas on May 30, 1865. Suffered sunstroke on an August 1862 march, rejoined in 1864, and—in an April 1975 letter by grandson Dr. Sherman Sparks—was remembered for firing his musket at a charging Rebel horseman, getting struck with the flat of a sword and tied up, and being freed hours later when Union Regulars recaptured the ground. Married (1) Catherine E. Habermeir on July 1, 1866 (four sons: John E., twins Isaac W. & George A., and Ernest M.; divorced Nov. 1876) and (2) Mary J. Shup on Feb 22, 1876 (children Henry Donham & Mary C. 'Molly'); died April 29, 1918 at Kankakee State Hospital.",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -376,8 +404,9 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     avatarUrl: blob("catherine-habermeir-portrait"),
     story:
-      "Enumerated at age 4 on p. 162b of the 1850 U.S. Census in Lost Creek Township, Vigo County, Indiana as daughter of German immigrants John and Adaline Habermeyer — literally one page from her future husband Bateman Sparks. Married Bateman R. Sparks on July 1, 1866; mother of John E., twins Isaac W. & George A., and Ernest Melvin Sparks. Divorced November 22, 1876 and later married Mr. Hartley east of Terre Haute.",
+      "Enumerated at age 4 on p. 162b of the 1850 U.S. Census in Lost Creek Township, Vigo County, Indiana as daughter of German immigrants John and Adaline Habermeyer—literally one page from her future husband Bateman Sparks. Married Bateman R. Sparks on July 1, 1866; mother of John E., twins Isaac W. & George A., and Ernest Melvin Sparks. According to grandson Dr. Sherman Sparks, her father disliked Bateman and took her away; after divorcing in 1876 she married a Mr. Hartley east of Terre Haute and had a daughter, Anna Hartley.",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -472,8 +501,13 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Union Civil War Veteran (54th IL Infantry)",
     avatarUrl: blob("isaac-sparks-family-portrait"),
     story:
-      "Born June 14, 1844 in Vigo County, Indiana to Ezra Sparks and Catherine Griffey, he grew up as the younger brother of Bateman R. Sparks and moved with the family to Cumberland County, Illinois in the 1850s. Enlisting from Dement on March 4, 1865, he served alongside Bateman in Company A, 54th Illinois Volunteer Infantry in the Department of Arkansas until mustering out October 15, 1865 (NARA Pension Cert. #802,909; 1901 Illinois Adjutant General Roster, p. 660). He married Nancy Jane Scott, raised daughter Cora in Illinois, and died October 7, 1917.",
+      "Born June 14, 1844 in Vigo County, Indiana to Ezra Sparks and Catherine Griffey, he grew up as the younger brother of Bateman R. Sparks and moved with the family to Cumberland County, Illinois in the 1850s. Enlisting from Dement on March 4, 1865, he served alongside Bateman in Company A, 54th Illinois Volunteer Infantry in the Department of Arkansas until mustering out October 15, 1865 (NARA Pension Cert. #802,909; 1901 Illinois Adjutant General Roster, p. 660). He married (1) Nancy Jane Scott (1869, six children including Cora), (2) Barbara Grisamore, and (3) Elizabeth Dressler, and died October 7, 1917.",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -497,8 +531,13 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLng: -88.2439,
     occupation: "Frontier Farmer & Church Secretary",
     story:
-      "Born around 1795–1797 in Jefferson County, Kentucky to Revolutionary War patriot Walter Sparks and Phoebe Sparks. Married his first cousin once removed, Catherine Griffey, on April 18, 1819, purchased land on Broad Run of Floyds Fork from his parents, moved to Lost Creek Township, Vigo County, Indiana in 1835, and relocated to Cumberland County, Illinois by August 1853 — serving as Secretary and charter member of Mt. Zion Baptist Church near Neoga.",
+      "Born around 1795–1797 in Jefferson County, Kentucky to Revolutionary War patriot Walter Sparks and Phoebe Sparks. Married his first cousin once removed, Catherine Griffey, on April 18, 1819, purchased land on Broad Run of Floyds Fork from his parents, moved to Lost Creek Township, Vigo County, Indiana in 1835 (patenting land signed by President Andrew Jackson), and relocated to Cumberland County, Illinois by August 1853—serving as Secretary and charter member of Mt. Zion Baptist Church near Neoga and fathering Civil War veterans George W. G., Bateman R., and Isaac H. Sparks.",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -521,8 +560,9 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathPlace: "Cumberland County, Illinois",
     deathCountry: "US",
     story:
-      "Daughter of Samuel Griffey and Hannah (Ketchum) Griffey, and granddaughter of Elizabeth 'Betsey' Sparks — making her and Ezra Sparks first cousins once removed, both descending from Richard Sparks Sr. Married Ezra on April 18, 1819 in Jefferson County, Kentucky and helped charter Mt. Zion Baptist Church in Illinois in August 1853.",
+      "Daughter of Samuel Griffey and Hannah (Ketchum) Griffey, and granddaughter of Elizabeth 'Betsey' Sparks — making her and Ezra Sparks first cousins once removed, both descending from Richard Sparks Sr. Married Ezra on April 18, 1819 in Jefferson County, Kentucky, helped charter Mt. Zion Baptist Church in Illinois in August 1853, and raised children including Civil War veterans George William Griffey, Bateman R., and Isaac H. Sparks. According to daughter-in-law Sarah Sparks's 1890 pension deposition, Catherine died from cancer.",
     confidence: "verified",
+    factVerifications: { name: "confirmed", birth: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -538,8 +578,11 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     birthLat: 38.185,
     birthLng: -85.465,
     story:
-      "Married Hannah Ketchum in Jefferson County, Kentucky (bond dated January 20, 1792, guaranteed by Hannah's stepfather Moses Kuykendall, builder of Kuykendall Station). Appeared in person before the Jefferson County Court in March 1819 to give consent for his underage daughter Catherine's marriage to Ezra Sparks.",
+      "Married Hannah Ketchum in Jefferson County, Kentucky (bond January 20, 1792, guaranteed by Hannah's stepfather Moses Kuykendall; solemnized January 24, 1792). Appeared in person before the Jefferson County Court in March 1819 to give consent for his underage daughter Catherine's marriage to Ezra Sparks, and was still living in Jefferson County on July 22, 1846 when he appeared in person to consent to the marriage of his orphaned granddaughter Louisa Antle (Book 4, p. 111).",
+    notes:
+      "Note: 'Samuel Grissey' appears two lines below Richard Sparks Sr. on the 1773 Bedford Co., PA tax list (PA Archives 3rd Ser. Vol. 22 p. 38) — strong lead for western PA origins.",
     confidence: "verified",
+    factVerifications: { name: "confirmed" },
     familySide: "sparks",
   },
   {
@@ -621,8 +664,15 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLng: -85.465,
     occupation: "Revolutionary War Patriot & Kentucky Pioneer",
     story:
-      "Born around 1760 in Middlesex County, New Jersey to Richard Sparks Sr. Took the Revolutionary War Oath of Allegiance in Yohogania County, Virginia (now Allegheny County, PA) on May 25, 1778, and was drafted into Capt. Joseph Beckett's Company of Westmoreland County militia on August 8, 1782 — the patriot ancestor through whom Dr. Sherman Paul Sparks served in the Sons of the American Revolution. Migrated to Broad Run / Floyds Fork in Jefferson County, Kentucky around 1785–1786, raising ten children with Phoebe.",
+      "Born around 1760 in Middlesex County, New Jersey to Richard Sparks Sr. (SFA #32.4). Swore the Revolutionary War Oath of Allegiance and Fidelity in Yohogania County, Virginia (now Allegheny County, PA) on May 25, 1778 alongside Lt. Elijah Hart, and was drafted on August 6, 1782 into the 1st Class of Capt. Joseph Beckett's Company, 5th Battalion, Westmoreland County Militia (ordered to rendezvous Aug 8, 1782; PA Archives 6th Ser., Vol. II, p. 344)—further corroborated by fellow ranger Edward Brant's 1832 pension oath that he served as substitute for Walter Sparks. Approved NSSAR Patriot Ancestor through whom great-great-grandson Dr. Sherman Paul Sparks joined the Sons of the American Revolution. Migrated to Broad Run / Floyds Fork in Jefferson County, Kentucky around 1785–1786, raising ten children with Phoebe (including Ezra and War of 1812 veterans Elijah and James).",
+    notes:
+      "Primary RevWar proof: Yohogania Co. VA Minute Book May 25, 1778 (Crumrine Vol. II pp. 220–221) & PA Archives 6th Ser. Vol. II p. 344 (Capt. Joseph Beckett's Co., 5th Bn., Westmoreland Co. Militia — correcting earlier Capt. John Wall attribution). NSSAR Patriot (TSQ #103/108 p. 2172; #181 p. 4969).",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
   {
@@ -694,10 +744,15 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLng: -79.8889,
     occupation: "Colonial Landowner & Frontier Settler",
     story:
-      "Earliest documented ancestor in the archive (Sparks Family Association ID #32). Lived near Cranbury, Middlesex County, New Jersey — where he witnessed wills (1750–51), served as executor of Benjamin Applegate's estate (1752/53), and subscribed to build the Cranbury Presbyterian Church parsonage (Feb 6, 1758) — before settling the 'Jersey Settlement' in the Forks of the Youghiogheny in Allegheny County, Pennsylvania by 1773. Connects to Will along TWO distinct lines through both son Walter Sparks and daughter Elizabeth 'Betsey' Sparks!",
+      "Earliest documented Sparks ancestor in the archive (Sparks Family Association ID #32). Lived near Cranbury, Middlesex County, New Jersey—witnessing wills (1750–51), serving as co-executor of Benjamin Applegate's estate (1752/53), and subscribing £3 to build the Cranbury Presbyterian Church parsonage (Feb 6, 1758)—before settling the 'Jersey Settlement' on Applegate Run in the Forks of the Youghiogheny (Rostraver Twp., PA) by March 1770 (1786 PA warrant for 308 acres). Rendered Revolutionary War civil service to Yohogania County Court in 1778–1779 (appraising son-in-law Samuel Ketchum's estate and viewing frontier roads), while all five of his sons—James, Benjamin, Col. Richard Jr., Walter, and Daniel—served as Revolutionary War Patriots. Connects to Will along TWO distinct lines through both son Walter Sparks and daughter Elizabeth 'Betsey' Sparks!",
     notes:
-      "Wife is traditionally remembered as Johannah Applegate (unproven by primary marriage record).",
+      "1st wife traditionally remembered as Johannah Applegate (provisional); 2nd wife Sarah survived him (1800 Elizabeth Twp. census). Note: 'Richard Sparks' in Capt. Thomas Moore's 1778–1783 Rangers (PA Archives 3rd Ser. Vol. 23 pp. 224, 322; 6th Ser. Vol. 2 p. 341) is conflicted and more likely reflects son Richard Jr. (age ~25 in 1782) than Richard Sr. (age ~57–62).",
     confidence: "verified",
+    factVerifications: {
+      name: "confirmed",
+      birth: "confirmed",
+      death: "confirmed",
+    },
     familySide: "sparks",
   },
 ];
