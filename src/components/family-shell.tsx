@@ -17,7 +17,6 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { buildArchiveIndex, formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, FamilyArchive } from "@/lib/types";
 
-import { AddModal } from "./add-modal";
 import { ArtifactLightbox } from "./artifact-lightbox";
 import { ArtifactsView } from "./artifacts-view";
 import { ChatView } from "./chat-view";
@@ -212,7 +211,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   );
   const [fanZoom, setFanZoom] = useState<number>(0.48);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [addOpen, setAddOpen] = useState(false);
   const [rootMenuOpen, setRootMenuOpen] = useState(false);
   const [genMenuOpen, setGenMenuOpen] = useState(false);
   const [modeMenuOpen, setModeMenuOpen] = useState(false);
@@ -228,7 +226,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         : null,
     [archive.artifacts, selectedArtifactId],
   );
-  const anyOverlayOpen = Boolean(selectedArtifact || searchOpen || addOpen);
+  const anyOverlayOpen = Boolean(selectedArtifact || searchOpen);
 
   useEffect(() => {
     const lock = anyOverlayOpen || Boolean(selectedPerson);
@@ -540,14 +538,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
                   ⌘K
                 </kbd>
               </button>
-              <button
-                type="button"
-                onClick={() => setAddOpen(true)}
-                aria-label="Add person or upload artifact"
-                className="archival-pill flex size-9 items-center justify-center rounded-full text-ink transition-colors hover:bg-white"
-              >
-                <Plus className="size-4" />
-              </button>
             </div>
           ) : (
             <div className="w-9 sm:w-0" />
@@ -807,14 +797,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         onClose={() => setSearchOpen(false)}
         onSelectPerson={setSelectedPersonId}
         onSelectArtifact={setSelectedArtifact}
-      />
-
-      {/* ADD PERSON / UPLOAD ARTIFACT MODAL */}
-      <AddModal
-        open={addOpen}
-        people={archive.people}
-        onClose={() => setAddOpen(false)}
-        onRefreshArchive={refreshArchive}
       />
     </div>
   );

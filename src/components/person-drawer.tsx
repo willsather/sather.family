@@ -12,7 +12,7 @@ import {
   Plus,
   X,
 } from "lucide-react";
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 
 import {
   type ArchiveIndex,
@@ -80,7 +80,6 @@ export function PersonDrawer({
   const [editingUnionId, setEditingUnionId] = useState<string | null>(null);
   const [unionDateInput, setUnionDateInput] = useState("");
   const [unionPlaceInput, setUnionPlaceInput] = useState("");
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   // inline edit fields
   const [editFirst, setEditFirst] = useState("");
@@ -402,33 +401,6 @@ export function PersonDrawer({
 
   const imageArtifacts = personArtifacts.filter((a) => Boolean(a.blobUrl));
 
-  const handleAvatarUpload = async (file: File) => {
-    setSaving(true);
-    setErrorMsg(null);
-    try {
-      const fd = new FormData();
-      fd.append("file", file);
-      fd.append("title", `${formatDisplayName(person)} Portrait`);
-      fd.append("artifactType", "photo");
-      fd.append("personIds", person.id);
-      fd.append("setAsAvatar", "true");
-      const res = await fetch("/api/artifacts", { method: "POST", body: fd });
-      const data = await res.json();
-      if (!res.ok) {
-        setErrorMsg(data.error ?? "Upload failed");
-        return;
-      }
-      if (data.warning) {
-        setErrorMsg(data.warning);
-      }
-      await onRefreshArchive();
-    } catch {
-      setErrorMsg("Failed to upload photo");
-    } finally {
-      setSaving(false);
-    }
-  };
-
   const handleAddEvent = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!evTitle.trim()) return;
@@ -511,35 +483,17 @@ export function PersonDrawer({
                   getInitials(person)
                 )}
               </div>
-              <input
-                ref={fileInputRef}
-                type="file"
-                accept="image/*"
-                className="hidden"
-                onChange={(e) => {
-                  const file = e.target.files?.[0];
-                  if (file) void handleAvatarUpload(file);
-                }}
-              />
-              <button
-                type="button"
-                onClick={() => {
-                  if (imageArtifacts.length > 0) {
-                    setAvatarPickerOpen((v) => !v);
-                  } else {
-                    fileInputRef.current?.click();
-                  }
-                }}
-                aria-label="Change portrait photo"
-                title={
-                  imageArtifacts.length > 0
-                    ? "Pick from existing photos or upload a new portrait"
-                    : "Upload portrait photo"
-                }
-                className="-right-0.5 -bottom-0.5 absolute flex size-7 items-center justify-center rounded-full border border-ink/10 bg-white text-ink-muted shadow-sm transition-colors hover:text-ink"
-              >
-                <Camera className="size-3.5" />
-              </button>
+              {(imageArtifacts.length > 0 || Boolean(person.avatarUrl)) && (
+                <button
+                  type="button"
+                  onClick={() => setAvatarPickerOpen((v) => !v)}
+                  aria-label="Choose portrait from existing artifacts"
+                  title="Pick or remove portrait from existing artifacts"
+                  className="-right-0.5 -bottom-0.5 absolute flex size-7 items-center justify-center rounded-full border border-ink/10 bg-white text-ink-muted shadow-sm transition-colors hover:text-ink"
+                >
+                  <Camera className="size-3.5" />
+                </button>
+              )}
             </div>
 
             <div className="min-w-0 flex-1">
@@ -595,13 +549,6 @@ export function PersonDrawer({
                       Remove portrait
                     </button>
                   )}
-                  <button
-                    type="button"
-                    onClick={() => fileInputRef.current?.click()}
-                    className="font-medium text-[11px] text-ink underline decoration-ink/30 underline-offset-2 hover:decoration-ink"
-                  >
-                    Upload new…
-                  </button>
                 </div>
               </div>
               <div className="no-scrollbar mt-2.5 flex gap-2 overflow-x-auto pb-1">
