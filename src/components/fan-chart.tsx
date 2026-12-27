@@ -396,7 +396,7 @@ export function FanChart({
       {isVerificationMode && (
         <div
           onPointerDown={(e) => e.stopPropagation()}
-          className="-translate-x-1/2 fixed bottom-16 left-1/2 z-20 max-w-[calc(100vw-1.5rem)] md:bottom-4"
+          className="-translate-x-1/2 fixed top-16 left-1/2 z-20 max-w-[calc(100vw-1.5rem)] md:top-4"
         >
           <div className="archival-pill no-scrollbar flex items-center gap-2.5 overflow-x-auto rounded-full px-3.5 py-1.5 text-[11px] tabular-nums">
             <div className="flex shrink-0 items-center gap-2">

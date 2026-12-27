@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { type ReactNode, Suspense } from "react";
 
 import { FamilyShell } from "@/components/family-shell";
 import { getFamilyArchive } from "@/lib/archive";
@@ -13,7 +13,9 @@ export default async function ArchiveLayout({
   const archive = await getFamilyArchive();
   return (
     <>
-      <FamilyShell initialArchive={archive} />
+      <Suspense fallback={null}>
+        <FamilyShell initialArchive={archive} />
+      </Suspense>
       {children}
     </>
   );

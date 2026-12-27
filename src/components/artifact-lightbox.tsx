@@ -208,6 +208,15 @@ export function ArtifactLightbox({
                   <div className="relative inline-block leading-none">
                     <img
                       key={activeImageUrl}
+                      ref={(el) => {
+                        if (
+                          el?.complete &&
+                          el.naturalWidth > 0 &&
+                          loadedUrl !== activeImageUrl
+                        ) {
+                          setLoadedUrl(activeImageUrl);
+                        }
+                      }}
                       src={activeImageUrl}
                       alt={
                         viewMode === "fullpage"
@@ -408,10 +417,7 @@ export function ArtifactLightbox({
                       >
                         <button
                           type="button"
-                          onClick={() => {
-                            onClose();
-                            onSelectPerson(p.id);
-                          }}
+                          onClick={() => onSelectPerson(p.id)}
                           className="px-3 py-1 text-ink text-xs transition-colors hover:bg-parchment-200"
                         >
                           <span className="font-serif text-[13px]">

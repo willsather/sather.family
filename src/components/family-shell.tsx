@@ -11,7 +11,7 @@ import {
   Search,
 } from "lucide-react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 import { buildArchiveIndex, formatDisplayName } from "@/lib/genealogy";
@@ -49,7 +49,9 @@ const VIEW_ROUTES: ReadonlyArray<readonly [ActiveView, string, string]> = [
 ];
 
 function pathnameToView(pathname: string): ActiveView {
-  if (pathname.startsWith("/artifacts")) return "artifacts";
+  if (pathname.startsWith("/artifacts") || pathname.startsWith("/artifact/")) {
+    return "artifacts";
+  }
   if (pathname.startsWith("/timeline")) return "timeline";
   if (pathname.startsWith("/places")) return "places";
   if (pathname.startsWith("/summary")) return "summary";
@@ -58,25 +60,137 @@ function pathnameToView(pathname: string): ActiveView {
   return "tree";
 }
 
+function extractRouteId(pathname: string, prefix: string): string | null {
+  if (!pathname.startsWith(prefix)) return null;
+  const raw = pathname.slice(prefix.length).split("/")[0];
+  return raw ? decodeURIComponent(raw) : null;
+}
+
 interface FamilyShellProps {
   initialArchive: FamilyArchive;
 }
 
 export function FamilyShell({ initialArchive }: FamilyShellProps) {
   const pathname = usePathname();
+  const searchParams = useSearchParams();
   const router = useRouter();
   const activeView = pathnameToView(pathname);
   const [archive, setArchive] = useState<FamilyArchive>(initialArchive);
   const [artifactsMode, setArtifactsMode] = useState<"gallery" | "index">(
     "gallery",
   );
-  const [treeMode, setTreeMode] = useState<TreeMode>("fan");
-  const [treeColorMode, setTreeColorMode] = useState<"lineage" | "confidence">(
-    "lineage",
-  );
-  const [rootPreset, setRootPreset] = useState<RootPreset>("sather");
-  const [rootId, setRootId] = useState<string>("william-sather");
   const index = useMemo(() => buildArchiveIndex(archive), [archive]);
+
+  const routePersonId = extractRouteId(pathname, "/people/");
+  const routeArtifactId = extractRouteId(pathname, "/artifact/");
+  const selectedPersonId = searchParams.get("person") ?? routePersonId;
+  const selectedArtifactId = searchParams.get("artifact") ?? routeArtifactId;
+  const treeColorMode: "lineage" | "confidence" =
+    searchParams.get("view") === "verification" ? "confidence" : "lineage";
+  const treeMode: TreeMode =
+    searchParams.get("chart") === "pedigree" ? "pedigree" : "fan";
+  const urlRootId = searchParams.get("root");
+  const rootPreset: RootPreset =
+    urlRootId && index.byId.has(urlRootId) ? "custom" : "sather";
+  const rootId =
+    rootPreset === "custom" && urlRootId ? urlRootId : "william-sather";
+
+  const updateUrlParams = useCallback(
+    (
+      mutator: (params: URLSearchParams) => void,
+      options?: { push?: boolean; targetPath?: string },
+    ) => {
+      const next = new URLSearchParams(searchParams.toString());
+      mutator(next);
+      const basePath = options?.targetPath ?? pathname;
+      const qs = next.toString();
+      const href = qs ? `${basePath}?${qs}` : basePath;
+      if (options?.push) {
+        router.push(href, { scroll: false });
+      } else {
+        router.replace(href, { scroll: false });
+      }
+    },
+    [pathname, router, searchParams],
+  );
+
+  const setSelectedPersonId = useCallback(
+    (personId: string | null) => {
+      const targetPath = !personId && routePersonId ? "/" : undefined;
+      updateUrlParams(
+        (params) => {
+          if (personId) {
+            params.set("person", personId);
+          } else {
+            params.delete("person");
+          }
+        },
+        { push: true, targetPath },
+      );
+    },
+    [routePersonId, updateUrlParams],
+  );
+
+  const setSelectedArtifact = useCallback(
+    (artifact: Artifact | null) => {
+      const targetPath =
+        !artifact && routeArtifactId ? "/artifacts" : undefined;
+      updateUrlParams(
+        (params) => {
+          if (artifact) {
+            params.set("artifact", artifact.id);
+          } else {
+            params.delete("artifact");
+          }
+        },
+        { push: true, targetPath },
+      );
+    },
+    [routeArtifactId, updateUrlParams],
+  );
+
+  const handleSelectPersonFromArtifact = useCallback(
+    (personId: string) => {
+      updateUrlParams(
+        (params) => {
+          params.delete("artifact");
+          params.set("person", personId);
+        },
+        {
+          push: true,
+          targetPath: routeArtifactId ? "/artifacts" : undefined,
+        },
+      );
+    },
+    [routeArtifactId, updateUrlParams],
+  );
+
+  const setTreeColorMode = useCallback(
+    (mode: "lineage" | "confidence") => {
+      updateUrlParams((params) => {
+        if (mode === "confidence") {
+          params.set("view", "verification");
+        } else {
+          params.delete("view");
+        }
+      });
+    },
+    [updateUrlParams],
+  );
+
+  const setTreeMode = useCallback(
+    (mode: TreeMode) => {
+      updateUrlParams((params) => {
+        if (mode === "pedigree") {
+          params.set("chart", "pedigree");
+        } else {
+          params.delete("chart");
+        }
+      });
+    },
+    [updateUrlParams],
+  );
+
   const maxAvailableGenerations = useMemo(() => {
     const depth = (id: string, seen = new Set<string>()): number => {
       if (seen.has(id)) return 0;
@@ -97,10 +211,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     maxAvailableGenerations,
   );
   const [fanZoom, setFanZoom] = useState<number>(0.48);
-  const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null);
-  const [selectedArtifact, setSelectedArtifact] = useState<Artifact | null>(
-    null,
-  );
   const [searchOpen, setSearchOpen] = useState(false);
   const [addOpen, setAddOpen] = useState(false);
   const [rootMenuOpen, setRootMenuOpen] = useState(false);
@@ -111,6 +221,13 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   const selectedPerson = selectedPersonId
     ? (index.byId.get(selectedPersonId) ?? null)
     : null;
+  const selectedArtifact = useMemo(
+    () =>
+      selectedArtifactId
+        ? (archive.artifacts.find((a) => a.id === selectedArtifactId) ?? null)
+        : null,
+    [archive.artifacts, selectedArtifactId],
+  );
   const anyOverlayOpen = Boolean(selectedArtifact || searchOpen || addOpen);
 
   useEffect(() => {
@@ -174,26 +291,36 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   };
 
   const selectPreset = (preset: RootPreset, customId?: string) => {
-    setRootPreset(preset);
     if (preset === "sather") {
-      setRootId("william-sather");
       setMaxGenerations(maxAvailableGenerations);
+      updateUrlParams((params) => {
+        params.delete("root");
+      });
     } else if (customId) {
-      setRootId(customId);
+      updateUrlParams((params) => {
+        params.set("root", customId);
+      });
     }
     setRootMenuOpen(false);
   };
 
   const handleShowInTree = (personId: string) => {
-    if (activeView !== "tree") {
-      router.push("/");
+    const isDefaultCouple =
+      personId === "william-sather" || personId === "allison-sather";
+    if (isDefaultCouple) {
+      setMaxGenerations(maxAvailableGenerations);
     }
-    if (personId === "william-sather" || personId === "allison-sather") {
-      selectPreset("sather");
-    } else {
-      selectPreset("custom", personId);
-    }
-    setSelectedPersonId(personId);
+    updateUrlParams(
+      (params) => {
+        params.set("person", personId);
+        if (isDefaultCouple) {
+          params.delete("root");
+        } else {
+          params.set("root", personId);
+        }
+      },
+      { push: true, targetPath: "/" },
+    );
   };
 
   const setClampedFanZoom = (val: number) => {
@@ -371,34 +498,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             )}
           </div>
 
-          {/* TOP CENTER: TREE LINEAGE / VERIFICATION TOGGLE */}
-          {activeView === "tree" && (
-            <div className="pointer-events-auto">
-              <div className="archival-pill flex items-center gap-0.5 rounded-full p-1 sm:gap-1">
-                {(
-                  [
-                    ["lineage", "Lineage"],
-                    ["confidence", "Verification"],
-                  ] as const
-                ).map(([k, label]) => (
-                  <button
-                    key={k}
-                    type="button"
-                    aria-pressed={treeColorMode === k}
-                    onClick={() => setTreeColorMode(k)}
-                    className={`rounded-full px-2.5 py-1.5 font-medium text-[11px] transition-colors sm:px-3.5 sm:text-xs ${
-                      treeColorMode === k
-                        ? "bg-parchment-200 text-ink"
-                        : "text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    {label}
-                  </button>
-                ))}
-              </div>
-            </div>
-          )}
-
           {/* TOP CENTER (DESKTOP): CONTEXTUAL ARTIFACTS GALLERY / INDEX SWITCH */}
           {activeView === "artifacts" && (
             <div className="pointer-events-auto hidden md:block">
@@ -481,9 +580,61 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         </div>
       </nav>
 
+      {/* mobile: compact lineage / verification pill */}
+      {!selectedPerson && activeView === "tree" && (
+        <div className="fixed right-3 bottom-16 z-30 md:hidden">
+          <div className="archival-pill flex items-center gap-0.5 rounded-full p-1">
+            {(
+              [
+                ["lineage", "Lineage"],
+                ["confidence", "Verification"],
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                aria-pressed={treeColorMode === k}
+                onClick={() => setTreeColorMode(k)}
+                className={`rounded-full px-2.5 py-1 font-medium text-[11px] transition-colors ${
+                  treeColorMode === k
+                    ? "bg-parchment-200 text-ink"
+                    : "text-ink-muted hover:text-ink"
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* bottom right: tree controls */}
       {!selectedPerson && activeView === "tree" && (
         <div className="fixed right-4 bottom-4 z-30 hidden items-center gap-2 md:flex">
+          {/* lineage / verification toggle */}
+          <div className="archival-pill flex items-center gap-0.5 rounded-full p-1">
+            {(
+              [
+                ["lineage", "Lineage"],
+                ["confidence", "Verification"],
+              ] as const
+            ).map(([k, label]) => (
+              <button
+                key={k}
+                type="button"
+                aria-pressed={treeColorMode === k}
+                onClick={() => setTreeColorMode(k)}
+                className={`rounded-full px-3 py-1 font-medium text-xs transition-colors ${
+                  treeColorMode === k
+                    ? "bg-parchment-200 text-ink"
+                    : "text-ink-muted hover:text-ink"
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
           {/* generations selector */}
           <div className="relative">
             <button
@@ -646,7 +797,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         artifact={selectedArtifact}
         peopleById={index.byId}
         onClose={() => setSelectedArtifact(null)}
-        onSelectPerson={setSelectedPersonId}
+        onSelectPerson={handleSelectPersonFromArtifact}
         onRefreshArchive={refreshArchive}
       />
 
