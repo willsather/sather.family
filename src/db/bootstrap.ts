@@ -14,6 +14,8 @@ export const RETIRED_SOURCE_IDS = [
   "src-edwards-1950-ludlow-census",
 ] as const;
 
+export const RETIRED_PERSON_IDS = ["fs-sophie-lienemann-l8rh-9my"] as const;
+
 import { getDb } from "./index";
 import {
   archiveMeta,
@@ -262,6 +264,10 @@ export async function seedArchive() {
         verified: sql`excluded.verified`,
       },
     });
+
+  if (RETIRED_PERSON_IDS.length > 0) {
+    await db.delete(people).where(inArray(people.id, [...RETIRED_PERSON_IDS]));
+  }
 
   await db
     .insert(archiveMeta)
