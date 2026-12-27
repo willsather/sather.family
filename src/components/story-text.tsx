@@ -6,7 +6,7 @@ import type { ArchiveIndex } from "@/lib/genealogy";
 import { formatDisplayName } from "@/lib/genealogy";
 import type { Person } from "@/lib/types";
 
-import { InlinePersonPill } from "./chat/chat-markdown";
+import { PersonPill } from "./person-pill";
 
 interface StoryTextProps {
   story: string;
@@ -259,7 +259,7 @@ function renderInlineSegment(
     }
 
     nodes.push(
-      <InlinePersonPill
+      <PersonPill
         key={`${keyPrefix}-p-${start}-${person.id}`}
         personId={person.id}
         label={matched}
@@ -390,7 +390,7 @@ export function StoryText({
           if (target) {
             mentionedIds.add(target.id);
             parts.push(
-              <InlinePersonPill
+              <PersonPill
                 key={`p${pIdx}-tok-${m.index}-${pid}`}
                 personId={target.id}
                 label={m[2] ?? formatDisplayName(target)}

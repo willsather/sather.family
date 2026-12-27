@@ -12,6 +12,8 @@ import {
 } from "@/lib/genealogy";
 import type { Person } from "@/lib/types";
 
+import { PersonPill } from "./person-pill";
+
 interface PedigreeViewProps {
   index: ArchiveIndex;
   rootId: string;
@@ -121,43 +123,31 @@ export function PedigreeView({
               Immediate family
             </span>
             {spouses.map(({ spouse, union }) => (
-              <button
+              <PersonPill
                 key={union.id}
-                type="button"
-                onClick={() => onSelectPerson(spouse.id)}
-                className="flex items-center gap-2 rounded-full border border-ink/10 bg-parchment-100 px-3 py-1.5 text-xs transition-colors hover:bg-parchment-200"
-              >
-                <span className="text-ink-muted">Spouse:</span>
-                <span className="font-serif text-ink text-sm">
-                  {formatDisplayName(spouse)}
-                </span>
-              </button>
+                personId={spouse.id}
+                person={spouse}
+                prefix="Spouse:"
+                onSelectPerson={onSelectPerson}
+              />
             ))}
             {siblings.map((sib) => (
-              <button
+              <PersonPill
                 key={sib.id}
-                type="button"
-                onClick={() => onSelectPerson(sib.id)}
-                className="flex items-center gap-2 rounded-full border border-ink/10 bg-parchment-100 px-3 py-1.5 text-xs transition-colors hover:bg-parchment-200"
-              >
-                <span className="text-ink-muted">Sibling:</span>
-                <span className="font-serif text-ink text-sm">
-                  {formatDisplayName(sib)}
-                </span>
-              </button>
+                personId={sib.id}
+                person={sib}
+                prefix="Sibling:"
+                onSelectPerson={onSelectPerson}
+              />
             ))}
             {children.map((child) => (
-              <button
+              <PersonPill
                 key={child.id}
-                type="button"
-                onClick={() => onSelectPerson(child.id)}
-                className="flex items-center gap-2 rounded-full border border-ink/10 bg-parchment-100 px-3 py-1.5 text-xs transition-colors hover:bg-parchment-200"
-              >
-                <span className="text-ink-muted">Child:</span>
-                <span className="font-serif text-ink text-sm">
-                  {formatDisplayName(child)}
-                </span>
-              </button>
+                personId={child.id}
+                person={child}
+                prefix="Child:"
+                onSelectPerson={onSelectPerson}
+              />
             ))}
           </div>
         )}

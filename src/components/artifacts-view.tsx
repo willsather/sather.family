@@ -14,6 +14,7 @@ import { formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
 
 import { CountryFlag, inferCountryCode } from "./country-flag";
+import { PersonPill } from "./person-pill";
 
 interface ArtifactsViewProps {
   artifacts: Artifact[];
@@ -241,17 +242,14 @@ export function ArtifactsView({
                           </span>
                         )}
                         {linked.slice(0, 3).map((p) => (
-                          <button
+                          <PersonPill
                             key={p.id}
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              onSelectPerson(p.id);
-                            }}
-                            className="inline-flex items-center gap-1 rounded-full bg-parchment-200/80 px-2 py-0.5 font-serif text-[11px] text-ink hover:bg-parchment-300"
-                          >
-                            {formatDisplayName(p)}
-                          </button>
+                            personId={p.id}
+                            person={p}
+                            size="sm"
+                            stopPropagation
+                            onSelectPerson={onSelectPerson}
+                          />
                         ))}
                         {linked.length > 3 && (
                           <span className="inline-flex items-center gap-0.5 text-[11px] text-ink-muted">

@@ -36,8 +36,8 @@ import {
   submitFactConfirmation,
 } from "@/lib/verification";
 
-import { InlinePersonPill } from "./chat/chat-markdown";
 import { CountryFlag, inferCountryCode } from "./country-flag";
+import { PersonPill } from "./person-pill";
 import { StoryText } from "./story-text";
 import {
   FactProgressBadge,
@@ -763,13 +763,12 @@ export function PersonDrawer({
                                       key={`${fp.personIds.join("-")}-${pid}`}
                                       className="inline-flex items-center gap-1"
                                     >
-                                      <button
-                                        type="button"
-                                        onClick={() => onSelectPerson(pid)}
-                                        className="rounded-md border border-ink/8 bg-white px-2 py-0.5 font-serif text-ink text-xs hover:border-ink/30"
-                                      >
-                                        {node.firstName} {node.lastName}
-                                      </button>
+                                      <PersonPill
+                                        personId={pid}
+                                        person={node}
+                                        size="sm"
+                                        onSelectPerson={onSelectPerson}
+                                      />
                                       {idx < fp.personIds.length - 1 && (
                                         <span className="text-ink-subtle">
                                           →
@@ -1092,10 +1091,10 @@ export function PersonDrawer({
                               {ev.linkedPerson && ev.titlePrefix ? (
                                 <span className="flex flex-wrap items-center gap-1 font-medium text-ink text-xs">
                                   <span>{ev.titlePrefix}</span>
-                                  <InlinePersonPill
+                                  <PersonPill
                                     personId={ev.linkedPerson.id}
-                                    label={formatDisplayName(ev.linkedPerson)}
                                     person={ev.linkedPerson}
+                                    size="sm"
                                     onSelectPerson={onSelectPerson}
                                   />
                                 </span>

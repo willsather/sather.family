@@ -8,8 +8,11 @@ import {
   type InlineNode,
   parseChatBlocks,
 } from "@/lib/chat-markdown";
-import { formatDisplayName, formatLifespan } from "@/lib/genealogy";
 import type { Person } from "@/lib/types";
+
+import { PersonPill } from "../person-pill";
+
+export { PersonPill as InlinePersonPill } from "../person-pill";
 
 function resolvePerson(
   personId: string,
@@ -29,39 +32,6 @@ function resolvePerson(
   const byStripped = personIdByName.get(stripped);
   if (byStripped) return peopleById.get(byStripped);
   return undefined;
-}
-
-export function InlinePersonPill({
-  personId,
-  label,
-  person,
-  onSelectPerson,
-}: {
-  personId: string;
-  label: string;
-  person?: Person;
-  onSelectPerson: (personId: string) => void;
-}) {
-  const targetId = person?.id ?? personId;
-  const displayName = person ? formatDisplayName(person) : label;
-  const lifespan = person ? formatLifespan(person) : "";
-
-  return (
-    <button
-      type="button"
-      onClick={() => onSelectPerson(targetId)}
-      className="mx-0.5 inline-flex items-baseline gap-1.5 rounded-full border border-ink/12 bg-parchment-50 px-2.5 py-0.5 align-baseline not-italic leading-snug transition-colors hover:border-ink/35 hover:bg-white"
-    >
-      <span className="font-normal font-serif text-[13.5px] text-ink">
-        {displayName}
-      </span>
-      {lifespan && (
-        <span className="font-sans text-[11px] text-ink-muted tabular-nums">
-          {lifespan}
-        </span>
-      )}
-    </button>
-  );
 }
 
 export function InlineArtifactPill({
@@ -241,7 +211,7 @@ function RenderInlineNodes({
             personIdByName,
           );
           return (
-            <InlinePersonPill
+            <PersonPill
               key={key}
               personId={node.personId}
               label={node.label}
@@ -293,7 +263,7 @@ function RenderInlineNodes({
             const matchedId = personIdByName.get(inner.trim().toLowerCase());
             if (matchedId) {
               return (
-                <InlinePersonPill
+                <PersonPill
                   key={key}
                   personId={matchedId}
                   label={inner}

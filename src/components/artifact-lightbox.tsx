@@ -15,10 +15,10 @@ import {
 import { useEffect, useState } from "react";
 
 import { getArtifactEnhancement } from "@/lib/artifact-enhancements";
-import { formatDisplayName, formatLifespan } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
 
 import { CountryFlag, inferCountryCode } from "./country-flag";
+import { PersonPill } from "./person-pill";
 
 interface ArtifactLightboxProps {
   artifact: Artifact | null;
@@ -400,19 +400,12 @@ export function ArtifactLightbox({
                 </div>
                 <div className="flex flex-wrap gap-1.5">
                   {linkedPeople.map((p) => (
-                    <button
+                    <PersonPill
                       key={p.id}
-                      type="button"
-                      onClick={() => onSelectPerson(p.id)}
-                      className="inline-flex items-center rounded-full border border-ink/10 bg-parchment-100 px-3 py-1 text-ink text-xs transition-colors hover:bg-parchment-200"
-                    >
-                      <span className="font-serif text-[13px]">
-                        {formatDisplayName(p)}
-                      </span>
-                      <span className="ml-1.5 text-[11px] text-ink-muted tabular-nums">
-                        {formatLifespan(p)}
-                      </span>
-                    </button>
+                      personId={p.id}
+                      person={p}
+                      onSelectPerson={onSelectPerson}
+                    />
                   ))}
                 </div>
               </div>
