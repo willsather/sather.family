@@ -74,7 +74,7 @@ export async function seedArchive() {
           burialLng: sql`excluded.burial_lng`,
           occupation: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.occupation} ELSE excluded.occupation END`,
           avatarUrl: sql`CASE WHEN ${people.avatarUrl} IS NOT NULL AND ${people.avatarUrl} <> '' THEN ${people.avatarUrl} ELSE excluded.avatar_url END`,
-          story: sql`excluded.story`,
+          story: sql`CASE WHEN ${people.notes} LIKE '%[Family %' AND ${people.story} IS NOT NULL AND ${people.story} NOT LIKE 'Documented ancestor in%' AND length(${people.story}) >= 200 THEN ${people.story} ELSE excluded.story END`,
           notes: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.notes} ELSE excluded.notes END`,
           confidence: sql`CASE WHEN ${people.notes} LIKE '%[Family %' THEN ${people.confidence} ELSE excluded.confidence END`,
           factVerifications: sql`COALESCE(excluded.fact_verifications, '{}'::jsonb) || COALESCE(${people.factVerifications}, '{}'::jsonb)`,
@@ -327,6 +327,14 @@ export function ensureMigratedAndSeeded(): Promise<void> {
           eq(unions.id, "union-linda-fs-edward-forrest--fs-goldie-pearl-gi"),
         );
       const edwardsUnionCurrent = edwardsUnion?.status === "unmarried";
+      const storiesCurrent =
+        !peopleRows.some((p) =>
+          (p.story ?? "").startsWith("Documented ancestor in"),
+        ) &&
+        (
+          peopleRows.find((p) => p.id === "joshua-hudson-siddall-sr")?.story ??
+          ""
+        ).includes("Ripley");
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||
@@ -336,7 +344,8 @@ export function ensureMigratedAndSeeded(): Promise<void> {
         !linksCurrent ||
         !willStoryCurrent ||
         hasRetiredArtifacts ||
-        !edwardsUnionCurrent
+        !edwardsUnionCurrent ||
+        !storiesCurrent
       ) {
         await seedArchive();
       }

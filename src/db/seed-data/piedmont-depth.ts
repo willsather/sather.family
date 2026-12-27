@@ -25,7 +25,7 @@ export const PIEDMONT_PEOPLE: NewPersonRow[] = [
     deathPlace: "Torino Province, Piedmont, Italy",
     occupation: "Ox-herder / Farmer (Bovaro)",
     story:
-      "Son of Giovanni Neirotti; lived in Nichelino (1838) and Borgaro Torinese (1842), where he signed his son Giuseppe Antonio Neirotti's baptismal register. Deceased before Giuseppe's 1871 Torino marriage.",
+      "Son of Giovanni Neirotti, Francesco worked as a bovaro (ox-herder and tenant farmer) on the fertile plains ringing Turin in the Kingdom of Sardinia-Piedmont. He and his wife Teresa Malacarne lived in Nichelino when their son Giovanni Antonio was baptized in 1838, and in Borgaro Torinese when their son Giuseppe Antonio arrived on May 24, 1842—a baptismal register Francesco signed in his own hand. He passed away before Giuseppe's February 1871 wedding in Lingotto.",
   },
   {
     ...piedmont,
@@ -38,7 +38,7 @@ export const PIEDMONT_PEOPLE: NewPersonRow[] = [
     deathDateText: "Between May 1842 and January 14, 1871",
     deathPlace: "Torino Province, Piedmont, Italy",
     story:
-      "Wife of Francesco Neirotti and mother of Giovanni Antonio (b. 1838 Nichelino) and Giuseppe Antonio Neirotti (b. 1842 Borgaro Torinese). Deceased before January 1871.",
+      "Born into the Malacarne family of Torino Province in Piedmont, Teresa married ox-herder Francesco Neirotti before March 1838 and raised her family in the agricultural communes just outside Turin. She gave birth to sons Giovanni Antonio in Nichelino (1838) and Giuseppe Antonio in Borgaro Torinese (May 24, 1842), whose descendants later crossed the Atlantic to Minnesota's Mesabi Iron Range. Teresa died before her son Giuseppe's marriage in early 1871.",
     notes:
       "Six original Italian civil and parish acts establish her surname as Malacarne, resolving the truncated 'Malara*' transcription on Giuseppe's 1929 Minnesota death index.",
   },
@@ -52,7 +52,7 @@ export const PIEDMONT_PEOPLE: NewPersonRow[] = [
     deathDateText: "Before February 5, 1871",
     deathPlace: "Torino Province, Piedmont, Italy",
     story:
-      "Paternal grandfather of Giuseppe Antonio Neirotti, named as 'fu Giovanni' (father of Francesco Neirotti) on the February 5, 1871 Lingotto parish marriage act.",
+      "Earliest identified patriarch of the Neirotti line in the Turin countryside of Piedmont, living during the late eighteenth and early nineteenth centuries under the House of Savoy. He was the father of ox-herder Francesco Neirotti and paternal grandfather of Giuseppe Antonio Neirotti, who honored his memory as 'fu Giovanni' on his February 5, 1871 marriage register in the parish of Lingotto.",
   },
   {
     ...piedmont,
@@ -66,7 +66,7 @@ export const PIEDMONT_PEOPLE: NewPersonRow[] = [
     deathDateText: "Before June 26, 1848",
     deathPlace: "Montanaro, Torino, Piedmont, Italy",
     story:
-      "Father of Angelo Bretto (b. c. 1824–1825, Montanaro), named on Angelo's 1864 Montanaro marriage act and children's baptisms; deceased before June 1848.",
+      "Born in the Canavese town of Montanaro northeast of Turin, Domenico married Maria Ferrero and established his household in the shadow of the Alpine foothills. Together they raised their son Angelo Bretto (born c. 1824–1825), whose daughter Maria would eventually bring the Bretto lineage to Hibbing, Minnesota. Domenico passed away in Montanaro before June 1848, when his son's first child was brought to the font.",
   },
   {
     ...piedmont,
@@ -81,7 +81,7 @@ export const PIEDMONT_PEOPLE: NewPersonRow[] = [
     deathDateText: "Between November 1855 and January 19, 1864",
     deathPlace: "Montanaro, Torino, Piedmont, Italy",
     story:
-      "Wife of Domenico Bretto and mother of Angelo Bretto; presented her grandson Angelo Domenico Bretto for baptism in Montanaro in November 1855 ('nonna paterna') and died before January 19, 1864.",
+      "A native of Montanaro in Piedmont's Canavese district, Maria Ferrero married Domenico Bretto and became the mother of Angelo Bretto. Even after Domenico's death before 1848, she remained a steady presence in her grandchildren's lives, stepping forward at the parish church of Montanaro in November 1855 to present her grandson Angelo Domenico for baptism as his 'nonna paterna.' She died in Montanaro before Angelo's second marriage in January 1864.",
   },
   {
     ...piedmont,
@@ -93,7 +93,7 @@ export const PIEDMONT_PEOPLE: NewPersonRow[] = [
     deathDateText: "Between November 1855 and November 14, 1860",
     deathPlace: "Torino Province, Piedmont, Italy",
     story:
-      "Father of Maria Cornelio/Carneglia; recorded as living in 1848 and 1855 Montanaro baptisms and deceased ('fu Antonio') by November 14, 1860.",
+      "Patriarch of the Cornelio (also rendered Carneglia or Cerneglio) family of Torino Province in northern Italy. He was the father of Maria Cornelio, who married Angelo Bretto and raised their family between Montanaro and the outskirts of Turin; parish registers show Antonio still living through his grandchildren's 1848 and 1855 baptisms before his death prior to November 14, 1860.",
   },
 ];
 

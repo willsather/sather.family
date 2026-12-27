@@ -60,7 +60,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Son of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born April 27, 1955 while the family lived on Grafton Street in Dallas. Married Lindsay (b. June 26, 1951) on October 10, 2009.",
+      "Middle son of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born April 27, 1955 while the family lived on Grafton Street in Dallas—a milestone fondly recalled in older sister Linda's childhood notes. Younger brother of Dan and Linda and older brother of twins Patti and Mike, he married Lindsay (b. June 26, 1951) on October 10, 2009.",
     notes:
       "DOB April 27, 1955 and marriage to Lindsay (b. June 26, 1951) on Oct 10, 2009 confirmed by Kathryn's handwritten family date questionnaire and Linda's childhood notes.",
   },
@@ -82,7 +82,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Twin daughter of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards (twin sister of Mike Edwards), born January 3, 1962.",
+      "Twin daughter of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born January 3, 1962 in Dallas, Texas alongside her twin brother Mike. She grew up as the youngest daughter in the lively Edwards household in Dallas and Euless with older siblings Dan, Linda, and Bill.",
     notes:
       "DOB January 3, 1962 (twin with Mike Edwards) confirmed by Kathryn's handwritten family date questionnaire.",
   },
@@ -140,7 +140,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Son of Ernest Neophus Pendley and Lena Greenfield, and brother of Kathryn Ann (Pendley) Edwards ('Uncle Bud' / 'Buddy'). Photographed with Granny Lu right before enlisting in the U.S. Navy in 1942; married Fairy Lee Plant (1922–2001).",
+      "Born September 9, 1925 in Midlothian/Ovilla, Ellis County, Texas to Ernest Neophus Pendley and Lena Greenfield, and known throughout the family as 'Uncle Bud' or 'Buddy.' Photographed alongside Granny Lu right before enlisting in the U.S. Navy during World War II in 1942, he later worked as a masonry craftsman for Baylor Hospital in Dallas until retiring in 1988. Married to Fairy Lee Plant (1922–2001) and father of daughters Belinda, Susanne, and Tammy, he lived at Cedar Creek Lake from 1974 until his death on September 7, 2004, and was buried at Shiloh Cemetery in Ovilla.",
     notes:
       "Verified via SSA NUMIDENT, Kathryn's memory book, and Kathryn's sibling date sheet (born 9-9-1925, died 9-7-2004).",
   },
@@ -172,7 +172,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Wife of Eugene M. ('Uncle Bud') Pendley; born November 9, 1922 in Giddings, Lee County, Texas and died August 11, 2001.",
+      "Born November 9, 1922 in Giddings, Lee County, Texas to Charlie Plant and Laomi Clampet, she married World War II Navy veteran Eugene M. ('Uncle Bud') Pendley. Together they raised three daughters—Belinda, Susanne, and Tammy—in the Dallas area before settling in 1974 near Cedar Creek Lake in eastern Texas. She died on August 11, 2001, remembered fondly in Kathryn Ann Edwards's family records.",
     notes:
       "Dates Nov 9, 1922 – Aug 2001 on Kathryn's sibling sheet; exact Aug 11, 2001 death and maiden name Fairy Lee Plant corroborated by SSA NUMIDENT.",
   },
@@ -191,7 +191,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Elder sister of Kathryn Ann (Pendley) Edwards and daughter of Ernest Neophus Pendley and Lena Greenfield. Featured throughout Kathryn's memory book as a child with Granny Lu, Aunt Mary, Buddy, Louine, and five-year-old Kathryn.",
+      "Born in Ellis County, Texas to Ernest Neophus Pendley and Lena Greenfield, she grew up as the elder sister of Kathryn Ann (Pendley) Edwards alongside siblings Eugene ('Bud'), Louine, and Delaine. Her childhood years in rural North Texas are vividly preserved across four captioned photographs in Kathryn's memory book, pictured with Granny Lu, Aunt Mary, Uncle Earl, and five-year-old Kathryn.",
     notes:
       "Documented across 4 captioned photographs in Kathryn's memory book. Confirm exact birth/death dates and married surname.",
   },
@@ -275,7 +275,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Eldest child of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and elder sister of Lena (Greenfield) Pendley. Photographed in the Ovilla one-room schoolhouse class portrait (c. 1900) and throughout Kathryn's memory book with Granny Lu, Lena, Earl, Duke, and Tom.",
+      "Born in 1891 in Williamsport, Maury County, Tennessee as the eldest child of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and elder sister of Lena (Greenfield) Pendley. After her father's death in 1899, she moved west with her widowed mother to Ellis County, Texas, where she was photographed in the c. 1900 Ovilla one-room schoolhouse class portrait. Beloved as 'Aunt Mary' across six family photos in Kathryn's memory book alongside Granny Lu, Lena, Earl, Duke, and Tom, she lived nearly a full century until 1990.",
     notes:
       "Aunt Mary in Kathryn's memory book (6 photos); birth/death years 1891–1990 corroborated by Greenfield family records.",
   },
@@ -342,7 +342,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and brother of Lena (Greenfield) Pendley. Served in the U.S. Navy during World War I (photographed in sailor dress uniform in Kathryn's memory book) and married Aunt Kathryn.",
+      "Born in 1894 in Williamsport, Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, he moved as a young boy to Ellis County, Texas after his father's death in 1899. Known fondly as 'Uncle Earl,' he served in the U.S. Navy during World War I—captured in a crisp sailor dress uniform portrait in Kathryn's memory book—and later married Aunt Kathryn. He lived to age ninety, dying in Texas in 1984.",
     notes:
       "Uncle Earl in Kathryn's memory book (WWI Navy portrait & family reunion photos with wife Aunt Kathryn); years 1894–1984 corroborated by Greenfield family records.",
   },
@@ -358,7 +358,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Wife of Earl Moore ('Uncle Earl') Greenfield, photographed in Kathryn's memory book alongside Uncle Tom, Uncle Earl, Witt Lavender, and her brother Jack.",
+      "Married World War I U.S. Navy veteran Earl Moore ('Uncle Earl') Greenfield, becoming a cherished aunt in the extended Greenfield and Pendley family of North Texas. She appears in Kathryn Ann Edwards's family memory book at a Greenfield–Lavender reunion, photographed outdoors alongside Uncle Earl, Uncle Tom, cousin Witt Lavender, and her own brother Jack.",
     notes:
       "Identified in Kathryn's memory book caption: 'Aunt Kathryn (Earl's wife), Uncle Tom, Uncle Earl, Witt & Jack (Aunt Kathryn's brother)'.",
   },
@@ -393,7 +393,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Youngest son of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, and brother of Lena (Greenfield) Pendley (March 8, 1898 – September 11, 1969). Known in the family as 'Uncle Duke'; father of sons Bobby and Harold Greenfield.",
+      "Born March 8, 1898 in Williamsport, Maury County, Tennessee as the youngest child of Dr. James Thomas Sanford Greenfield and Luticia ('Granny Lu') Lavender, just months before his father's death in 1899. Raised in the close-knit Lavender–Greenfield settlement around Ovilla, Ellis County, Texas and known across the family as 'Uncle Duke,' he became the father of sons Bobby and Harold Greenfield. He died September 11, 1969 in Texas and was laid to rest alongside his parents and siblings at Shiloh Cemetery in Ovilla.",
     notes:
       "Exact dates March 8, 1898 – September 11, 1969 confirmed by Shiloh Cemetery ledger and Kathryn's memory book.",
   },
@@ -455,7 +455,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Son of John Calvert Lavender and Mary Frances ('Babe') Potts, and brother of Luticia ('Granny Lu') Lavender Greenfield (January 8, 1873 – September 21, 1963; married Carrie, Sep 12, 1882 – Dec 21, 1962). Resided on Route #2, Midlothian, Texas in April 1932.",
+      "Born January 8, 1873 in Maury County, Tennessee to Civil War veteran John Calvert Lavender and Mary Frances ('Babe') Potts, he joined the family's westward move to northern Ellis County, Texas. Known as 'Pete' or 'P. L.' Lavender, he married Carrie (September 12, 1882 – December 21, 1962) and lived on Route #2 near Midlothian, where he was listed among the eight living Lavender siblings in the April 30, 1932 sworn heirship affidavit. He lived to age ninety, dying September 21, 1963, and is buried at Shiloh Cemetery in Ovilla.",
     notes:
       "Confirmed by April 30, 1932 sworn affidavit ('P. L. Lavender, Midlothian, Texas, R#2') and Shiloh Cemetery ledger ('Pete Lavender, 8 Jan 1873 / 21 Sep 1963').",
   },
@@ -521,7 +521,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Husband of Viola Frances ('Aunt Viola') Lavender Cox; October 5, 1880 – February 27, 1925, buried at Shiloh Cemetery, Ovilla, Texas.",
+      "Born October 5, 1880, he married Viola Frances ('Aunt Viola') Lavender—daughter of John Calvert Lavender and Mary Frances ('Babe') Potts—and settled in the Ovilla–Midlothian farming community of Ellis County, Texas. Father of daughters Mary Elizabeth and Selma, he died young at age forty-four on February 27, 1925 and was buried at Shiloh Cemetery in Ovilla, where Viola was later laid beside him.",
     notes:
       "Dates confirmed by Shiloh Cemetery ledger in Kathryn's family papers.",
   },
@@ -555,7 +555,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Son of John Calvert Lavender and Mary Frances ('Babe') Potts, and brother of Luticia ('Granny Lu') Lavender Greenfield. Born May 8, 1884 in Williamsport, Tennessee; resided in Midlothian, Ellis County, Texas and died February 10, 1956.",
+      "Born May 8, 1884 in Williamsport, Maury County, Tennessee to John Calvert Lavender and Mary Frances ('Babe') Potts, he was the younger brother of Luticia ('Granny Lu') Lavender Greenfield. Known as 'J. B.,' he relocated with the Lavender family to northern Ellis County, Texas—enumerated there on the 1910 census and recorded on Route #2 in Midlothian in the April 30, 1932 Potts–Lavender heirship affidavit. He died in Ellis County on February 10, 1956 at age seventy-one.",
     notes:
       "Full name John Bolten Lavender and exact dates confirmed by March 1944 SSA NUMIDENT (454-38-0766), 1910 Ellis Co. census, and April 30, 1932 sworn affidavit (#5 'J. B. Lavender, Midlothian, Texas, R#2').",
   },
@@ -689,7 +689,7 @@ export const KATHRYN_BOOK_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Husband of triplet Dena Frances ('Aunt Dena') Lavender Petty; December 2, 1885 – November 19, 1978, buried at Shiloh Cemetery, Ovilla, Texas.",
+      "Born December 2, 1885 in Tennessee to Horatio M. Petty and Edna Ann Chapman, he moved to Texas as a youth and married triplet Dena Frances ('Aunt Dena') Lavender on March 30, 1910 in Ellis County. Together they raised their daughter Erline (1912–1972) and later resided near Lewisville in North Texas, staying closely tied to the Ovilla Lavender–Greenfield clan. He died November 19, 1978 at age ninety-two and rests beside Dena at Shiloh Cemetery in Ovilla.",
     notes:
       "Dates confirmed by Shiloh Cemetery ledger in Kathryn's family papers.",
   },

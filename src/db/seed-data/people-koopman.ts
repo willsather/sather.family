@@ -111,7 +111,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthPlace: "Minnesota",
     birthCountry: "US",
     story:
-      "Sister of Bryan Koopman and daughter of Ronald and Audrey (Jasper) Koopman; resides in Monticello, Minnesota.",
+      "Daughter of Ronald Gene Koopman and Audrey Kay (Jasper) Koopman, and younger sister of Bryan Koopman. Raised in Tracy, Minnesota from 1975 in a close-knit family active in civic life and church community, she later made her home in Monticello, Minnesota.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -353,7 +353,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     deathLat: 43.0792,
     deathLng: -75.5374,
     story:
-      "Christened October 28, 1798 in Bethersden, Kent, England to Thomas and Amelia Heathfield. Married Amy Burbridge at Smarden, Kent on June 27, 1820 and emigrated around 1853 to Vernon, Oneida County, New York.",
+      "Christened October 28, 1798 in the Wealden village of Bethersden, Kent to Thomas and Amelia Heathfield. He married Amy Burbridge (Busbridge) at neighboring Smarden on June 27, 1820, and raised their sons—including James and future Civil War veteran Charles Heathfield—at Snoad Hill in Bethersden (1841 census) before following his sons across the Atlantic around 1853 to farm in Vernon, Oneida County, New York.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -379,7 +379,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     deathLat: 43.0792,
     deathLng: -75.5374,
     story:
-      "Married John H. Heathfield on June 27, 1820 at Smarden, Kent, England; emigrated with her husband to Vernon, Oneida County, New York (~1853).",
+      "Born around 1799–1800 in Smarden, Kent to John Busbridge and Frances Cox, Amy married John H. Heathfield at Smarden parish church on June 27, 1820. They raised their family at Snoad Hill in neighboring Bethersden—enduring the loss of young son John in 1831—before joining their emigrated sons James and Charles in Vernon, Oneida County, New York around 1853, where Amy lived with James's household until her death around 1860.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -394,7 +394,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthLat: 51.1257,
     birthLng: 0.7524,
     story:
-      "Recorded in Bethersden, Kent parish registers as father of John H. Heathfield (christened October 28, 1798).",
+      "A late-eighteenth-century resident of Bethersden in the Kentish Weald, Thomas Heathfield married Amelia and brought their son John H. Heathfield to St. Margaret's parish church in Bethersden for christening on October 28, 1798. His family line remained rooted in East Kent's hop-and-orchard countryside for another half century before emigrating to New York, Wisconsin, and southwestern Minnesota.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -409,7 +409,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthLat: 51.1257,
     birthLng: 0.7524,
     story:
-      "Recorded in Bethersden, Kent parish registers alongside husband Thomas Heathfield as mother of John H. Heathfield (1798).",
+      "Wife of Thomas Heathfield in the rural parish of Bethersden, East Kent, England during the Georgian era. Together they raised their son John H. Heathfield (christened October 28, 1798 in Bethersden), grandmother of Union soldier and Pipestone County pioneer Charles Heathfield.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -471,7 +471,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLng: -96.149,
     occupation: "Farmer",
     story:
-      "Born in Germany in 1874 and emigrated to America at age 17 (~1891). Settled in Plymouth County, Iowa, married Maria Louise Bohlken, and later farmed near Pipestone, Minnesota. Buried alongside Mary at Le Mars Memorial Cemetery.",
+      "Born May 25, 1874 (baptized July 5) in Marx, Wittmund, Ostfriesland to Johann Heinrich Lüschen and Folke (Vohlke) Gerdes de Wall, and known to friends as 'Gert.' Emigrated to America alone at age 17 around 1891, settled in Plymouth County, Iowa, and married fellow East Frisian descendant Maria Louise Bohlken—raising five children (Margaret, Henry, Clifford, Walter, and Aileen) before farming near Pipestone, Minnesota. Passed away June 9, 1938 and buried beside Mary at Le Mars Memorial Cemetery.",
     notes:
       "Strong Ostfriesland origin lead: Johann Heinrich Lüschen (1831–1885) & Vohlke Gerdes de Wall of Marx, Friedeburg — matching Margaret's middle name 'Volga'.",
     confidence: "verified",
@@ -584,7 +584,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthLat: 53.4956,
     birthLng: 7.8386,
     story:
-      "Father of Iowa pioneer Gerd Siefken Bohlken (1846–1931) of Hoheesche, Reepsholt parish, Ostfriesland, Germany.",
+      "Patriarch of the Bohlken family in the East Frisian Geest hamlet of Hoheesche in Reepsholt parish, Wittmund—a quiet farming settlement of hereditary Erbhöfe and smallholdings near the North Sea coast. With his wife Gebke Sophia Kleihauer, he raised five children, sending a whole generation of pioneers across the Atlantic to Iowa, including sons Gerd Siefken (1868) and Gerrit and daughter Marie Trinka (Bohlken) Eilts (1873).",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -601,7 +601,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthLat: 53.4956,
     birthLng: 7.8386,
     story:
-      "Wife of Wilhelm Bohlken and mother of Gerd Siefken Bohlken in Reepsholt parish, Ostfriesland, Germany.",
+      "Born into the Kleihauer family of Hoheesche in Reepsholt parish, Ostfriesland, Gebke Sophia married Wilhelm Bohlken and raised five children in rural Wittmund. She watched multiple children leave for the American Midwest in the late 1860s and 1870s—including Plymouth County homesteader Gerd Siefken Bohlken and Sioux County pioneer Marie Trinka (Bohlken) Eilts—rooting the Bohlken name across northwestern Iowa.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -745,7 +745,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     deathPlace: "Pipestone County, Minnesota",
     deathCountry: "US",
     story:
-      "Daughter of Dutch immigrants Isaac ('Izaäk') Visser and Bastiana Lems (MN Death Index explicitly records mother's maiden name Lems). Married James Jasper and raised six children on their farm west of Edgerton, Minnesota.",
+      "Born April 21, 1894 to Barendrecht, Zuid-Holland immigrants Isaac ('Izaäk') Visser and Bastiana Lems, Henrietta grew up in the Dutch Reformed farming communities of northwestern Iowa. She married WWI veteran James Jasper and made her life on their family farm in Burke Township west of Edgerton and Woodstock, Minnesota, raising six children—Donald, Esther, twins Bernard and Bernice, Harold, and LeRoy—before passing away in Pipestone County just two days shy of her 74th birthday.",
     notes:
       "MN Death Index records birth April 21, 1894 (parent memorial #76696104 prints 1899).",
     confidence: "verified",
@@ -776,7 +776,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 43.2797,
     burialLng: -96.2336,
     story:
-      "Born August 17, 1868 in Barendrecht, Zuid-Holland, Netherlands to Hendrik Visser and Hendrika van Vuren. Married Bastiana Lems in 1893 and emigrated to northwestern Iowa (Lyon County), where he farmed near Doon and Rock Rapids.",
+      "Born August 17, 1868 in Barendrecht, Zuid-Holland to Hendrik Visser and Hendrika van Vuren, carrying the name of his grandfather Isaäk Visser. In 1893 he married Bastiana Lems and joined the wave of South Holland Reformed families emigrating to northwestern Iowa, where he farmed in Lyon County near Doon and Rock Rapids and raised children including Henrietta (Visser) Jasper. Widowed in 1919, he lived until February 14, 1937 and rests beside Bastiana at Hillside Cemetery in Doon.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -805,7 +805,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialLat: 43.2797,
     burialLng: -96.2336,
     story:
-      "Born June 15, 1870 in Barendrecht, Zuid-Holland, Netherlands to Pleun Lems (1826–1901) and Maria De Jong (1835–1910). Married Isaac Visser in 1893 and emigrated to Lyon County, Iowa.",
+      "Born June 15, 1870 in Barendrecht, Zuid-Holland into the Christian Reformed household of Pleun Lems and Maria de Jong, Bastiana married Isaac ('Izaäk') Visser in 1893. Joining her brothers and parents in the chain migration from South Holland to the prairies of Sioux and Lyon Counties, Iowa, she raised her family near Doon—including daughter Henrietta (Visser) Jasper—before passing away at age 49 on October 31, 1919; she is buried at Hillside Cemetery in Doon.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -820,7 +820,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthLat: 51.8567,
     birthLng: 4.5347,
     story:
-      "Father of Isaac ('Izaäk') Visser (1868–1937) of Barendrecht, Zuid-Holland, Netherlands.",
+      "Son of Isaäk Visser and Anna Hemmes, Hendrik Visser grew up in the river-polder villages south of Rotterdam in Zuid-Holland. He married Hendrika van Vuren in Heerjansdam on April 30, 1862 (civil marriage act #10) and settled in nearby Barendrecht, where their son Isaac ('Izaäk') Visser was born in August 1868 before carrying the Visser family name to Lyon County, Iowa.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -836,7 +836,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     birthLat: 51.8567,
     birthLng: 4.5347,
     story:
-      "Wife of Hendrik Visser and mother of Isaac Visser (1868–1937) in Zuid-Holland, Netherlands.",
+      "Daughter of Dingena van Vuren (1814–1839), Hendrika grew up in Zuid-Holland along the Waal and Oude Maas waterways south of Rotterdam. She married Hendrik Visser in Heerjansdam on April 30, 1862 and raised their family in Barendrecht, where they welcomed son Isaac ('Izaäk') Visser in 1868—passing her own given name down to her granddaughter Henrietta (Visser) Jasper in Minnesota.",
     confidence: "verified",
     familySide: "koopman",
   },
@@ -1018,7 +1018,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     burialPlace: "Maple Hill Cemetery, Hibbing, Minnesota",
     avatarUrl: blob("margaret-rutar-hermann-portrait"),
     story:
-      "Older sister of Walter Ferdinand Rutar (enumerated alongside him as Margaret A. Mayo on the 1950 Hibbing census). Her October 2021 obituary confirmed all 14 children of Anthony and Wanda (Deleski) Rutar.",
+      "Born June 6, 1929 in the north-woods logging and farming settlement of Greaney in St. Louis County, Minnesota, Margaret was an older sister of Walter Ferdinand Rutar in the lively fourteen-child household of Anthony Rutar and Wanda (Deleski) Rutar. Enumerated alongside Walter in Hibbing on the 1950 census as Margaret A. Mayo, she lived to age 92 and rests at Maple Hill Cemetery; her October 2021 obituary became a vital family record confirming all fourteen Rutar children.",
     confidence: "verified",
     familySide: "rutar",
   },
@@ -1070,7 +1070,7 @@ export const KOOPMAN_PEOPLE: NewPersonRow[] = [
     occupation: "WWII U.S. Navy Veteran & Co-Owner, Panichi Drive-In Liquors",
     avatarUrl: blob("peter-panichi-portrait"),
     story:
-      "Older brother of Roseann (Panichi) Rutar. Joined the U.S. Navy at age 16 during World War II and fought at the Battle of Okinawa; co-owned Panichi Drive-In Liquors in Hibbing with brother Joe.",
+      "Born November 1, 1927 in Hibbing to Alipio and Rose (Maracchini) Panichi, Pete enlisted in the U.S. Navy at just 16 during World War II and served in the South Pacific, fighting at the Battle of Okinawa. After returning home to bartend at his father's Monarch Bar—where the 1950 census captures him at 1833 8th Ave East—he married Ruby Maras in 1953, raised two children (Paul and Mary Beth), and co-owned Panichi Drive-In Liquors with his brother Joe. Known around Hibbing for his ready smile, he played hockey goalie, softball, and league bowling, belonged to the VFW and American Legion, and lived to age 93 before burial at Maple Hill Cemetery.",
     confidence: "verified",
     familySide: "rutar",
   },

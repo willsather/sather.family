@@ -14,6 +14,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     birthCountry: "NL",
     birthLat: 51.835,
     birthLng: 4.565,
+    story:
+      "Living along the fertile river polders of Zuid-Holland south of Rotterdam, Isaäk Visser married Anna Hemmes and fathered Hendrik Visser, whose April 30, 1862 civil wedding to Hendrika van Vuren in Heerjansdam preserves both parents' names. His own biblical given name lived on through his grandson Isaac ('Izaäk') Visser, who carried the family name from Barendrecht to Lyon County, Iowa in 1893.",
     notes:
       "Established father of Hendrik Visser (Heerjansdam civil marriage #10, April 30, 1862, OpenArchieven rad:898FA473).",
     confidence: "verified",
@@ -30,6 +32,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     birthCountry: "NL",
     birthLat: 51.835,
     birthLng: 4.565,
+    story:
+      "Anna Hemmes married Isaäk Visser in the river-island district of Zuid-Holland and raised their son Hendrik Visser near Heerjansdam and Barendrecht. Named on Hendrik's April 30, 1862 Heerjansdam marriage act, she was the paternal grandmother of Iowa immigrant Isaac Visser and great-grandmother of Henrietta (Visser) Jasper.",
     notes:
       "Established mother of Hendrik Visser (Heerjansdam civil marriage #10, April 30, 1862, OpenArchieven rad:898FA473).",
     confidence: "verified",
@@ -48,6 +52,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     birthLat: 52.978,
     birthLng: 5.908,
     occupation: "Veenwerker (peat worker), Luinjeberd",
+    story:
+      "Working as a veenwerker (peat cutter and bog laborer) in the fen village of Luinjeberd in Aengwirden, Friesland, Hendrik Alberts Jasper dug the turf that heated nineteenth-century Dutch towns and canals. He and his wife Rinske Jans Haxe raised son Jan Hendriks Jasper (b. 1802), who married Caatje Jans van den Burg in Aengwirden on August 18, 1825 and founded the Jasper line that later farmed in Sioux and Pipestone Counties.",
     notes:
       "Established father of Jan Hendriks Jasper (Aengwirden civil marriage #9, Aug 18, 1825 & Berlikum 1849 death act).",
     confidence: "verified",
@@ -65,6 +71,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     birthCountry: "NL",
     birthLat: 52.978,
     birthLng: 5.908,
+    story:
+      "Rinske Jans Haxe (also written Renske Jans Haksen in Frisian civil registers) married Luinjeberd peat worker Hendrik Alberts Jasper in the low-lying fenlands of Aengwirden, Friesland. She was the mother of Jan Hendriks Jasper—named on both his August 18, 1825 Aengwirden marriage act and his 1849 Berlikum death record—and great-great-grandmother of Minnesota farmer James Jasper.",
     notes:
       "Established mother of Jan Hendriks Jasper (Aengwirden civil marriage #9, Aug 18, 1825; spelled Renske Jans Haksen on 1849 death act).",
     confidence: "verified",
@@ -85,6 +93,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     deathDateText: "1815",
     deathPlace: "Berlikum, Menaldumadeel, Friesland, Netherlands",
     deathCountry: "NL",
+    story:
+      "Jan Berends van den Burg lived in northwestern Friesland between Leeuwarden and the market village of Berlikum in Menaldumadeel, where he and his wife Dieuwke Ymes van Schepen welcomed daughter Caatje around 1806. Widowed when Dieuwke died in Leeuwarden in July 1810, Jan passed away himself in Berlikum in 1815—leaving young Caatje orphaned a decade before her 1825 marriage to Jan Hendriks Jasper.",
     notes:
       "Established father of Caatje Jans van den Burg (Aengwirden civil marriage #9, Aug 18, 1825 & 1846 Berlikum death act).",
     confidence: "verified",
@@ -108,6 +118,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     deathDateText: "July 1, 1810",
     deathPlace: "Leeuwarden, Friesland, Netherlands",
     deathCountry: "NL",
+    story:
+      "Born into the Frisian van Schepen family, Dieuwke Ymes married Jan Berends van den Burg and became the mother of Caatje Jans van den Burg (born c. 1806). Dieuwke passed away in Leeuwarden on July 1, 1810—just days before the Kingdom of Holland was annexed into Napoleon's empire—when her daughter Caatje was still a toddler.",
     notes:
       "Established mother of Caatje Jans van den Burg (Aengwirden civil marriage #9, Aug 18, 1825).",
     confidence: "verified",
@@ -131,6 +143,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     deathDateText: "August 14, 1828",
     deathPlace: "Huins, Baarderadeel, Friesland, Netherlands",
     deathCountry: "NL",
+    story:
+      "Son of mid-eighteenth-century Frisians Jacob Walters and Geertje Johannes, Meike Jacobs Elsma made his home in the small terp village of Huins in Baarderadeel, Friesland. He married Rimke Pieters de Vries and fathered Jacob Meikes Elsma (1802–1869), whose given name Meike later echoed across the Atlantic in Iowa immigrant Meike ('Mike') Jasper. Meike died at Huins on August 14, 1828.",
     notes:
       "Established father of Jacob Meikes Elsma (Baarderadeel marriage #24, May 28, 1831, which also names his parents Jacob Walters & Geertje Johannes).",
     confidence: "verified",
@@ -154,6 +168,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     deathDateText: "May 10, 1818",
     deathPlace: "Huins, Baarderadeel, Friesland, Netherlands",
     deathCountry: "NL",
+    story:
+      "Daughter of Pieter Gijskes de Vries and Akke Geerds, Rimke Pieters married Meike Jacobs Elsma and lived in the green dairy pastures surrounding the mound village of Huins in Baarderadeel, Friesland. She was the mother of Jacob Meikes Elsma (1802–1869) and grandmother of Riemke Elsma Jasper, who carried her name forward. Rimke died in Huins on May 10, 1818.",
     notes:
       "Established mother of Jacob Meikes Elsma (Baarderadeel marriage #24, May 28, 1831, which also names her parents Pieter Gijskes de Vries & Akke Geerds).",
     confidence: "verified",
@@ -176,6 +192,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     deathDateText: "September 16, 1808",
     deathPlace: "Engelum, Menaldumadeel, Friesland, Netherlands",
     deathCountry: "NL",
+    story:
+      "Bearing the Latinized Frisian surname Hempenius, Jacob Sikkes married Hendrikje Jacobs and settled in the village of Engelum in Menaldumadeel, just northwest of Leeuwarden. Father of Tjamke Jacobs Hempenius (who later married Jacob Meikes Elsma in Baarderadeel in May 1831), Jacob passed away in Engelum on September 16, 1808.",
     notes:
       "Established father of Tjamke Jacobs Hempenius (Baarderadeel civil marriage #24, May 28, 1831).",
     confidence: "verified",
@@ -192,6 +210,8 @@ export const WAVE3_PEOPLE: NewPersonRow[] = [
     birthCountry: "NL",
     birthLat: 52.98,
     birthLng: 5.443,
+    story:
+      "Wife of Jacob Sikkes Hempenius of Engelum in Menaldumadeel, Hendrikje Jacobs was widowed in September 1808 and later made her home in the historic Zuiderzee port town of Workum in southwestern Friesland. More than two decades after her husband's death, she traveled to Baarderadeel to attend the May 28, 1831 civil wedding of her daughter Tjamke Jacobs Hempenius to Jacob Meikes Elsma.",
     notes:
       "Established mother of Tjamke Jacobs Hempenius (present at daughter's May 28, 1831 marriage, residing at Workum).",
     confidence: "verified",

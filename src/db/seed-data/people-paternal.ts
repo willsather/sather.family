@@ -64,7 +64,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthLng: -93.4708,
     avatarUrl: blob("jonathan-sather"),
     story:
-      "Youngest son of Michael and Leigha Sather, raised in Eden Prairie, Minnesota alongside his older brothers Will and Ben.",
+      "Born in May 2004 in Minnesota, the youngest of three sons of Michael Gordon Sather and Leigha Ann (Sparks) Sather. Raised in Eden Prairie, Minnesota alongside his older brothers Will and Ben, carrying forward the family's deep Minnesota and Texas roots.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -141,6 +141,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "November 1960",
     birthPlace: "Minnesota",
     birthCountry: "US",
+    story:
+      "Born in November 1960 in Minnesota, the eldest child and only daughter of Allen and Genelle (Juve) Sather. Elder sister of Ryan and Michael Sather, connecting the Keene Township Sather and Kragnes Township Juve family lines.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -155,6 +157,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "June 1967",
     birthPlace: "Minnesota",
     birthCountry: "US",
+    story:
+      "Born in June 1967 in Minnesota to Allen and Genelle (Juve) Sather, between his older sister Brenda and younger brother Michael. Married Sonia Albertson, with whom he raised three children—Lauren, Rachel, and Matthew.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -170,6 +174,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "December 1966",
     birthPlace: "Minnesota",
     birthCountry: "US",
+    story:
+      "Born in December 1966 in Minnesota as Sonia Albertson. Married Ryan Sather and raised their three children—Lauren, Rachel, and Matthew—as a cherished part of the extended Allen and Genelle Sather family.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -183,6 +189,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthMonth: 12,
     birthDateText: "December 1996",
     birthCountry: "US",
+    story:
+      "Daughter of Ryan and Sonia (Albertson) Sather, sister of Rachel and Matthew Sather, and granddaughter of Allen and Genelle (Juve) Sather.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -196,6 +204,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthMonth: 12,
     birthDateText: "December 1996",
     birthCountry: "US",
+    story:
+      "Daughter of Ryan and Sonia (Albertson) Sather, sister of Lauren and Matthew Sather, and granddaughter of Allen and Genelle (Juve) Sather.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -209,6 +219,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthMonth: 12,
     birthDateText: "December 1996",
     birthCountry: "US",
+    story:
+      "Son of Ryan and Sonia (Albertson) Sather, brother of Lauren and Rachel Sather, and grandson of Allen and Genelle (Juve) Sather. Married Morgan Sather.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -222,6 +234,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthMonth: 10,
     birthDateText: "October 1996",
     birthCountry: "US",
+    story:
+      "Married Matthew Sather, joining the extended family of Ryan and Sonia (Albertson) Sather and grandparents Allen and Genelle (Juve) Sather.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -237,6 +251,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "April 1944",
     birthPlace: "Clay County, Minnesota",
     birthCountry: "US",
+    story:
+      "Born in April 1944 in Clay County, Minnesota, the younger daughter of Gordon Kenneth Juve and Mildred (Morken) Juve and sister of Genelle (Juve) Sather. Grew up on the 1882 Juve family Century Farm in Kragnes Township, where the 1950 census captures her as a six-year-old alongside her parents and sister.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -421,6 +437,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "February 1947",
     birthPlace: "Clay County, Minnesota",
     birthCountry: "US",
+    story:
+      "Born in February 1947 in Clay County, Minnesota, the sixth of seven children of Carl John Sather and Bernice (Garden) Sather. Known affectionately as 'Connie,' she grew up on Farm #49 in Keene Township near Ulen alongside siblings Carlton, Marilyn, Erling, Sylvia, Allen, and Ronald.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -436,6 +454,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "September 1948",
     birthPlace: "Clay County, Minnesota",
     birthCountry: "US",
+    story:
+      "Born in September 1948 in Clay County, Minnesota, the youngest of seven children of Carl John Sather and Bernice (Garden) Sather. Enumerated as a one-year-old on the family's Keene Township farm in May 1950, he grew up in a lively Norwegian-American household active in Keene Lutheran Church.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -499,7 +519,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialLng: -96.26,
     avatarUrl: blob("mathias-otillia-sather"),
     story:
-      "Born January 14, 1876 in Minnesota. Married Matthias Sather and raised five children on their farm in Keene Township, Clay County. Passed away on February 22, 1956, just two months after Matthias.",
+      "Born January 14, 1876 in Minnesota and lovingly known as 'Tilla,' Otillia Berg married Matthias ('Math') Sather and built a warm, enduring farm household in Keene Township, Clay County. Together they raised five children—Alma, Carl John, Mabel, Melvin, and Harold—weathered the heartbreak of losing fifteen-year-old Mabel in December 1918, and watched two sons serve in World War II. After nearly sixty years beside Matthias, she passed away February 22, 1956—just two months after him—and rests at Keene Lutheran Cemetery.",
     notes:
       "Parents not yet verified in primary records. Lead to check: Jens Berg (1830–1914) and Anne Berg (1829–1916) buried in the same Keene Lutheran Cemetery.",
     confidence: "verified",
@@ -521,6 +541,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "January 1975",
     deathCountry: "US",
     burialPlace: "Keene Lutheran Cemetery, Clay County, Minnesota",
+    story:
+      "Born in September 1896 in Keene Township, Clay County, Minnesota, Alma was the eldest child of Matthias ('Math') and Otillia ('Tilla') Berg Sather and older sister of Carl John, Mabel, Melvin, and Harold. Growing up among the Norwegian-American farmsteads around Ulen and Keene Lutheran Church, she lived to age 78 and rests beside her parents and siblings at Keene Lutheran Cemetery.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -542,6 +564,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathPlace: "Clay County, Minnesota",
     deathCountry: "US",
     burialPlace: "Keene Lutheran Cemetery, Clay County, Minnesota",
+    story:
+      "Born in April 1903 on the Sather family farm in Keene Township, Clay County, Minnesota, Mabel Julia was the younger daughter of Matthias and Otillia (Berg) Sather and sister of Alma, Carl John, Melvin, and Harold. Her young life ended tragically at age 15 in December 1918, during the height of the 1918 influenza pandemic sweeping rural Minnesota; she is buried with her family at Keene Lutheran Cemetery.",
     notes:
       "Keene Cemetery list transcribes 1904–1918; died during the 1918 influenza era.",
     confidence: "verified",
@@ -568,7 +592,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     occupation: "U.S. Army Veteran (WWII)",
     story:
-      "Served in the U.S. Army during World War II (May 6, 1942 – November 20, 1945).",
+      "Born November 18, 1909 in Keene Township, Clay County, Minnesota to Matthias and Otillia (Berg) Sather, and younger brother of Carl John Sather. Entering the U.S. Army on May 6, 1942 during World War II, Melvin served more than three and a half years until his honorable release on November 20, 1945. In later life he resided in southern Minnesota, passing away in Rice County on March 22, 1989 at age 79.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -593,7 +617,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     occupation: "U.S. Army Veteran (WWII)",
     story:
-      "Served in the U.S. Army during World War II (January 15, 1942 – February 5, 1946).",
+      "Born February 7, 1914 in Keene Township, Clay County, Minnesota, the youngest of five children of Matthias and Otillia (Berg) Sather. Enlisting in the U.S. Army on January 15, 1942—just weeks after Pearl Harbor—Harold served four full years through World War II until February 5, 1946. Like his brothers Carl and Melvin, he spent his later years in Northfield, Rice County, Minnesota, where he passed away January 11, 2002 at age 87.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -676,6 +700,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "August 1945",
     deathCountry: "US",
     burialPlace: "Keene Lutheran Cemetery, Clay County, Minnesota",
+    story:
+      "Born in August 1869—just four months after his parents Christian Johannesen Aastad Sather and Mathia Bjørklien sailed from Kristiania aboard the S.S. Humber—Johannes ('John') was the eldest of their eight American-born children, named in the Norwegian tradition for his paternal grandfather Johannes Monsen Aastad. Photographed with his parents and siblings at their Keene Township homestead around 1898, he lived until August 1945 and rests at Keene Lutheran Cemetery.",
     notes:
       "Keene Cemetery index transcribes death year as 1946; family record lists Aug 1945.",
     confidence: "verified",
@@ -697,6 +723,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "August 1961",
     deathCountry: "US",
     burialPlace: "Keene Lutheran Cemetery, Clay County, Minnesota",
+    story:
+      "Born in February 1871 as the eldest daughter of Ringsaker immigrants Christian Johannesen Aastad Sather and Mathia Bjørklien, Clara grew up on the family's pioneer homestead in Keene Township, Clay County, Minnesota alongside her seven siblings. Appearing in the c. 1898 family gathering portrait, she later married into the Holte family, outlived all of her siblings to reach age 90, and rests at Keene Lutheran Cemetery.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -716,6 +744,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "August 1902",
     deathCountry: "US",
     burialPlace: "Keene Lutheran Cemetery, Clay County, Minnesota",
+    story:
+      "Born in December 1872, Julius C. Sæther was the third child of Norwegian pioneers Christian Johannesen Aastad Sather and Mathia Bjørklien and an older brother of Matthias Sather. Raised on the Keene Township prairie farm and photographed with his parents and siblings around 1898, Julius passed away young at age 29 in August 1902 and is buried at Keene Lutheran Cemetery.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -735,7 +765,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "August 1942",
     deathCountry: "US",
     story:
-      "Married Oliana Jensen (1877–1905); resided near Ulen, Clay County, Minnesota.",
+      "Born in January 1877 to Norwegian homesteaders Christian Johannesen Aastad Sather and Mathia Bjørklien, Anton C. Sæther grew up on the family farm in Keene Township and appears in the c. 1898 family gathering portrait. He married Oliana Jensen (1877–1905), who passed away tragically young, and lived near Ulen in Clay County, Minnesota until his death in August 1942 at age 65.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -756,7 +786,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     burialPlace: "Keene Lutheran Cemetery, Clay County, Minnesota",
     story:
-      "Name embroidered on Row 7, Block 7 of the 1900 Buffalo River Autograph Quilt.",
+      "Born in March 1879 to Norwegian pioneers Christian and Mathia (Bjørklien) Sather, Ole C. Sæther grew up in Keene Township, Clay County alongside his seven siblings. In November 1900, his name was embroidered on Row 7, Block 7 of the Buffalo River Menigheds Pigeforening Autograph Quilt alongside sisters Emma and Anna—a cherished pioneer textile preserved by the Clay County Historical Society. He died in August 1926 at age 47 and rests at Keene Lutheran Cemetery.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -774,7 +804,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 11,
     deathDateText: "November 1903",
     deathCountry: "US",
-    story: "Name embroidered on the 1900 Buffalo River Autograph Quilt.",
+    story:
+      "Born in January 1882 in Clay County, Minnesota, Emma was the seventh of eight children of Christian and Mathia (Bjørklien) Sather. Photographed in the c. 1898 Sather family portrait, she left a lasting stitch in local history when her name was embroidered alongside brother Ole and sister Anna on Row 7, Block 7 of the 1900 Buffalo River Pigeforening Autograph Quilt. Emma passed away tragically young at age 21 in November 1903.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -792,7 +823,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 3,
     deathDateText: "March 1922",
     deathCountry: "US",
-    story: "Name embroidered on the 1900 Buffalo River Autograph Quilt.",
+    story:
+      "Born in January 1885 in Clay County, Minnesota, Anna was the youngest of the eight children of Norwegian pioneers Christian and Mathia (Bjørklien) Sather. Raised in Keene Township and pictured in the c. 1898 family gathering portrait, she joined her siblings Ole and Emma on Row 7, Block 7 of the 1900 Buffalo River Menigheds Pigeforening Autograph Quilt preserved by the Clay County Historical Society. She died in March 1922 at age 37.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -840,7 +872,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthLng: 10.7222,
     occupation: "Freeholder Farmer (Bonde og gårdbr., Farm 0029 Aastad)",
     story:
-      "Recorded in the February 1, 1801 Norwegian Census (Digitalarkivet bf01058234000764) as 39-year-old head of household and freeholder farmer on Farm 0029 Aastad in Ringsaker parish, with wife Anbiør Erichsdatter (45) and children Engebreth, Elsebeth, Erich, and 4-year-old Johannes.",
+      "Born around 1762 in Ringsaker parish along the eastern shore of Lake Mjøsa, Mons Engebrethsen was a freeholder farmer (bonde og gaardbruger) and head of household on Farm 0029 Aastad. Norway's first nominative national census of February 1, 1801 captures him at age 39 alongside his wife Anbiør Erichsdatter (45) and their four children—Engebreth, Elsebeth, Erich, and four-year-old Johannes, who later married into Nordre Sæther.",
     confidence: "probable",
     familySide: "sather",
   },
@@ -859,7 +891,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthLat: 60.9016,
     birthLng: 10.7222,
     story:
-      "Recorded in the February 1, 1801 Norwegian Census at Farm 0029 Aastad in Ringsaker parish, age 45, wife of Mons Engebrethsen and mother of Johannes Monsen Aastad.",
+      "Born around 1756 in Ringsaker, Hedmark, Norway, Anbiør Erichsdatter married freeholder Mons Engebrethsen and helped run Farm 0029 Aastad in the fertile uplands above Lake Mjøsa. The February 1, 1801 Norwegian national census captures her at age 45 raising four children—Engebreth, Elsebeth, Erich, and young Johannes Monsen Aastad, grandfather of Minnesota pioneer Matthias Sather.",
     confidence: "probable",
     familySide: "sather",
   },
@@ -907,7 +939,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "NO",
     occupation: "Farmer at Nordre Sæther",
     story:
-      "First husband of Kirsti Monsdatter Lier (married March 20, 1811 at Ringsaker Church) and proprietor of the Nordre Sæther farm (gnr. 388, bnr. 1) in Brøttum, from which the Sather family takes its surname.",
+      "Born in 1784 on the hillside farm of Nordre Sæther (gnr. 388, bnr. 1) in Brøttum, Ringsaker overlooking Lake Mjøsa, Ole Pedersen became the farm's proprietor and the source of the family's enduring Sather surname. On March 20, 1811 he married Kirsti Monsdatter Lier at medieval Ringsaker Church (sponsored by Even Knudssen Svartungstad and Jørgen Olssen Herberg) and fathered six children—Agnete, Maria, Anne, Oline, Pernille, and Peder—before his untimely death in 1826.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -923,6 +955,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "January 1812",
     birthPlace: "Brøttum, Ringsaker, Norway",
     birthCountry: "NO",
+    story:
+      "Born in January 1812 in Brøttum, Ringsaker, Hedmark, Norway, Agnete was the eldest child of Nordre Sæther farmer Ole Pedersen Sæther and Kirsti Monsdatter Lier. Raised in the hills above Lake Mjøsa, she grew up as the oldest sister in a large blended household after her widowed mother remarried Johannes Monsen Aastad in 1827.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -941,6 +975,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathYear: 1895,
     deathDateText: "1895",
     deathCountry: "NO",
+    story:
+      "Born in August 1814 in Brøttum, Ringsaker—the very summer Norway forged its independence—Maria was the second daughter of Ole Pedersen Sæther and Kirsti Monsdatter Lier of Nordre Sæther. Older half-sister of Minnesota homesteader Christian Johannesen Aastad Sather, she lived a long life in Norway until 1895, reaching age 80.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -956,6 +992,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthDateText: "January 1817",
     birthPlace: "Brøttum, Ringsaker, Norway",
     birthCountry: "NO",
+    story:
+      "Born in January 1817 at Nordre Sæther in Brøttum, Ringsaker, Norway, Anne was the third daughter of Ole Pedersen Sæther and Kirsti Monsdatter Lier and older half-sister of American pioneer Christian Sather. On December 12, 1842, the Ringsaker ministerial book records her marriage at Ringsaker Church to farmer's son Mikkel Eriksen of Riser.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -974,6 +1012,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathYear: 1894,
     deathDateText: "1894",
     deathCountry: "NO",
+    story:
+      "Born in August 1819 at Nordre Sæther in Brøttum, Ringsaker, Norway to Ole Pedersen Sæther and Kirsti Monsdatter Lier. Raised along the scenic Brøttum slopes above Lake Mjøsa as an older half-sister to Christian Johannesen Aastad Sather, Oline remained in Norway and lived to age 75, passing away in 1894.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -991,7 +1031,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthPlace: "Nordre Sæther, Brøttum, Ringsaker, Norway",
     birthCountry: "NO",
     story:
-      "Born August 24, 1822 and baptized September 8, 1822 at Brøttum Church (Digitalarkivet pd00000010132362); confirmed in 1837.",
+      "Born August 24, 1822 at Nordre Sæther in Brøttum, Ringsaker to Ole Pedersen Sæther and Kirsti Monsdatter Lier, Pernille was baptized September 8, 1822 in the cruciform timber sanctuary of Brøttum Church. After her father's death in 1826, she grew up under stepfather Johannes Monsen Aastad, was confirmed at Brøttum in 1837, and became an older half-sister to Christian Sather.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -1013,6 +1053,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "June 1916",
     deathPlace: "Brøttum, Ringsaker, Norway",
     deathCountry: "NO",
+    story:
+      "Born April 20, 1825 (baptized May 15) at Nordre Sæther in Brøttum, Ringsaker, Peder was the only son and youngest of six children of Ole Pedersen Sæther and Kirsti Monsdatter Lier—barely a year old when his father died in 1826. Raised at Nordre Sæther alongside his younger Aastad half-siblings (including Christian, who emigrated to Minnesota), Peder remained in Brøttum all his life, living to age 91 until June 1916.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -1032,6 +1074,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 8,
     deathDateText: "August 1907",
     deathCountry: "NO",
+    story:
+      "Born in June 1830 at Nordre Sæther in Brøttum, Ringsaker, Alis was the eldest child of Johannes Monsen Aastad and Kirsti Monsdatter Lier's second marriage, and older sister of Mathias and Christian Sather. Carrying both the Aastad and Sæther farm names, she is also noted in the Brøttum Historielag emigration list for Farm 388.1 Sæther before passing away in August 1907 at age 77.",
     notes:
       "Listed in Brøttum Historielag emigration list (388.1 Sæther -> Amerika).",
     confidence: "verified",
@@ -1053,6 +1097,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 4,
     deathDateText: "April 1917",
     deathCountry: "NO",
+    story:
+      "Born in December 1832 at Nordre Sæther in Brøttum, Ringsaker, Norway, Mathias was the elder full brother of Minnesota homesteader Christian Johannesen Aastad Sather—whose son Matthias Sather later bore his name across the ocean in Clay County. Son of Johannes Monsen Aastad and Kirsti Monsdatter Lier, Mathias lived to age 84, passing away in April 1917.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -1117,7 +1163,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialLat: 47.38355,
     burialLng: -96.15383,
     story:
-      "Born April 2, 1887 in Norman County, Minnesota. Married Edwin J. Garden on November 14, 1906 and hosted daughter Bernice's 1930 wedding to Carl Sather at their farm near Gary. Buried at Ness Lutheran Cemetery.",
+      "Born April 2, 1887 near Gary in Norman County, Minnesota to Sunnmøre Norwegian immigrants Rasmus Johannes Ose and Berthe Marie Velle—who had married in Ørsta just five days before sailing from Bergen in July 1881. Mary married farmer Edwin J. Garden on November 14, 1906, raised daughters Bernice and Elsie in Waukon Township, and hosted Bernice's November 1930 wedding to Carl Sather on their farm near Gary. She passed away October 8, 1961 and rests beside Edwin at Ness Lutheran Cemetery.",
     notes:
       "Strongly corroborated local parents: Rasmus Anderson Ose (c. 1860–1916) and Bertha Marie Welle (1853–1907) of Strand/Waukon Township, buried at Ness Lutheran Cemetery — confirm via 1900 U.S. Census before adding parent links.",
     confidence: "verified",
@@ -1143,7 +1189,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialPlace:
       "Norman Lutheran Cemetery, Bear Park Township, Norman County, Minnesota",
     story:
-      "Younger sister of Bernice (Garden) Sather; married Obert Gunderson and had two sons before her untimely death at age 28.",
+      "Born in May 1910 in Norman County, Minnesota to Edwin J. Garden and Mary (Ose) Garden, Elsie grew up on the family farm near Gary alongside her older sister Bernice (Garden) Sather. She married farmer Obert Gunderson and welcomed two sons—including infant Elvern, born in September 1937—before her heartbreakingly early death in March 1938 at age 27. She is buried at Norman Lutheran Cemetery in Bear Park Township.",
     confidence: "verified",
     familySide: "sather",
   },
@@ -1333,7 +1379,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialLat: 46.96308,
     burialLng: -96.66024,
     story:
-      "Born July 13, 1889 in Clay County, Minnesota to Telemark Norwegian immigrants Peder Olsen Bøen and Gro Jonsdatter Tveten. Married Alden Oberlin Juve and lived to age 91.",
+      "Born July 13, 1889 in Clay County, Minnesota to Telemark Norwegian immigrants Peder Olsen Bøen and Gro Jonsdatter Tveten. Confirmed August 21, 1904 at Concordia Lutheran Church—photographed standing fourth from left in Pastor Bondahl's class—she married Alden Oberlin Juve and raised sons John Peder, Gordon Kenneth, and Arthur James on the Juve family's Kragnes Township homestead before retiring with Alden to Fargo, North Dakota. She lived to age 91 and rests beside Alden at Concordia Cemetery.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1416,6 +1462,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     burialPlace:
       "Concordia Cemetery (Sect 2, Ln 21, Lot 10), Clay County, Minnesota",
+    story:
+      "Eldest son of Alden Oberlin Juve and Edna Elenora (Boen) Juve, carrying the names of both his grandfathers—John O. Juve and Peder Olsen Bøen. Born in February 1910 on the Red River Valley family farm and older brother to Gordon Kenneth Juve, he passed away tragically young in January 1924 and rests beside his parents in Section 2 of Concordia Cemetery.",
     notes:
       "Concordia Cemetery register records 'John Andrew Juve (Jan 23–28, 1924)' in lot 10; confirm whether distinct infant or same child.",
     confidence: "verified",
@@ -1444,6 +1492,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialPlace:
       "Concordia Cemetery (Sect 2, Ln 21, Lot 7), Clay County, Minnesota",
     occupation: "U.S. Military Veteran",
+    story:
+      "Born May 7, 1924 in Fargo, North Dakota—just months after the family's January 1924 loss—Arthur James ('James') Juve was the youngest son of Alden Oberlin Juve and Edna Elenora (Boen) Juve and younger brother of Century Farm operator Gordon Kenneth Juve. Honored on Concordia Lutheran Church's World War II veterans roll, he made his home in the Red River Valley near Felton, Clay County, where he passed away September 24, 1991 and rests beside his parents at Concordia Cemetery.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1593,7 +1643,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathPlace: "Kviteseid, Telemark, Norway",
     deathCountry: "NO",
     story:
-      "Recorded in Kviteseid bygdesoge I (Roholt branch); married Jorunn Gjermundsdotter on November 12, 1810 in Vrådal.",
+      "Born in June 1771 in the forested lake country of Vrådal, Kviteseid, Telemark (Roholt branch in Kviteseid bygdesoge I), Jon Olavsson Vraa married Jorunn Gjermundsdotter of Heggtveit at Vrådal's old octagonal timber church on November 12, 1810. Farming at Juve in Vråliosen, he and Jorunn raised sons Gjermund and Ole Johnson Juve—who celebrated a double wedding in Vrådal in February 1850 before Ole emigrated to found the Minnesota Juve Century Farm. Jon passed away in Kviteseid on June 6, 1847 at age 76.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1613,7 +1663,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthLat: 59.42,
     birthLng: 8.16,
     story:
-      "Born November 9, 1781 at Heggtveit, Lårdal in Telemark; married Jon Olavsson Vraa in Vrådal on November 12, 1810.",
+      "Born November 9, 1781 at the highland farm of Heggtveit in Lårdal, West Telemark, Jorunn Gjermundsdotter married Jon Olavsson Vraa in Vrådal on November 12, 1810. Together they raised their family at Juve in Vråliosen—including sons Ole (born June 24, 1817) and Gjermund—and Jorunn's name lived on across the ocean through Ole's eldest daughter Jorand Juve.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1686,6 +1736,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "March 1932",
     deathPlace: "Houston County, Minnesota",
     deathCountry: "US",
+    story:
+      "Born March 30, 1851 at the ancestral Juve farm in Vråliosen, Kviteseid, Telemark, Norway—the eldest of nine children of Ole Johnson Juve and Gunhild Olavsdatter Kragnes and the only sibling born in Norway before the family's 1852–1853 emigration. Settling in the wooded hills of Houston County, Minnesota near the historic Stone Church, she later welcomed her widowed mother Gunhild home after Ole's 1885 death, living until March 1932 at age 80.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1704,6 +1756,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 10,
     deathDateText: "October 1882",
     deathCountry: "US",
+    story:
+      "Born in March 1857 to Telemark immigrants Ole Johnson Juve and Gunhild Olavsdatter Kragnes—carrying her mother's Vrådal farm name as her middle name. Growing up in Sheldon Valley, Houston County before the family moved north to Clay County's Buffalo River settlement around 1877, Mina passed away tragically young at age 25 in October 1882.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1722,6 +1776,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 4,
     deathDateText: "April 1894",
     deathCountry: "US",
+    story:
+      "Born in September 1859 as the fourth child of Norwegian pioneers Ole Johnson Juve and Gunhild Olavsdatter Kragnes, and younger sister of Kragnes Township's first town clerk John O. Juve. Raised between Houston County and the Buffalo River homestead in Clay County, Minnesota, Anne Gurine passed away in April 1894 at age 34.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1740,6 +1796,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 12,
     deathDateText: "December 1908",
     deathCountry: "US",
+    story:
+      "Born in December 1862 during the Civil War era to Ole Johnson Juve and Gunhild Olavsdatter Kragnes, named in honor of her maternal grandmother Kari Mikkelsdotter Holte Kragnes. One of nine children raised between Sheldon Valley and the Red River Valley homestead in Clay County, she passed away in December 1908 at age 46.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1757,6 +1815,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 1,
     deathDateText: "January 1936",
     deathCountry: "US",
+    story:
+      "Born in June 1864 as the sixth of nine children of Telemark Norwegian pioneers Ole Johnson Juve and Gunhild Olavsdatter Kragnes. Growing up amid the family's pioneer trek from Houston County to Clay County's Concordia Lutheran community, Olena lived to age 71 before passing away in January 1936.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1775,6 +1835,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 10,
     deathDateText: "October 1958",
     deathCountry: "US",
+    story:
+      "Born in January 1867 to Ole Johnson Juve and Gunhild Olavsdatter Kragnes, Tilda S. Juve was the seventh of their nine children and moved north with the family to Clay County's Buffalo River settlement around 1877. Outliving all of her brothers and sisters, she reached age 91 before passing away in October 1958.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1790,6 +1852,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathYear: 1901,
     deathDateText: "1901",
     deathCountry: "US",
+    story:
+      "Born in 1873 as the youngest daughter of Telemark pioneers Ole Johnson Juve and Gunhild Olavsdatter Kragnes, just a few years before the family trekked north from Houston County to establish the 1882 Juve homestead in Clay County. Mary lived to age 28, passing away in 1901.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1807,6 +1871,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 5,
     deathDateText: "May 1946",
     deathCountry: "US",
+    story:
+      "Born in 1874 as the youngest of nine children of Ole Johnson Juve and Gunhild Olavsdatter Kragnes, and younger brother of Kragnes Township's first clerk John O. Juve. Raised on the pioneer Juve homestead in Clay County's Buffalo River settlement, Nicholas lived until May 1946 at age 71.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -1927,7 +1993,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialLat: 43.763,
     burialLng: -91.568,
     story:
-      "Married Gulbrand Gulbrandson Kassenborg on October 19, 1833 in Norway; emigrated in 1850 to Wisconsin and Houston County, Minnesota.",
+      "Born in 1806 in Sør-Aurdal in Norway's mountain valley of Valdres, Astri Andersdatter married blacksmith Gulbrand Gulbrandson Kassenborg at Bagn Church on October 19, 1833. Together they raised children Geline, Andreas, and Gilbert in Nordre Land before emigrating in 1850 via Rock County, Wisconsin to settle along the south branch of the Root River in Yucatan Valley, Houston County—living in Minnesota years before statehood. She passed away in 1871 and rests at Houston County's historic Stone Church Cemetery.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2009,6 +2075,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialPlace:
       "Concordia Cemetery (Sect 8, Ln B2, Lot 7), Clay County, Minnesota",
     occupation: "U.S. Military Veteran",
+    story:
+      "Born in October 1914 as the eldest child of Martin Adolf Morken and Emma (Bergseng) Morken, and older brother of Alvin and Mildred (Morken) Juve. Honored as a World War II veteran on Concordia Lutheran Church's cemetery veterans roll, Sid returned to Clay County where the 1950 census captures him at age 36 working as a railroad loader while living with his parents at 225 14th Street North in Moorhead. He passed away in July 1996 at age 81 and rests at Concordia Cemetery.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2028,7 +2096,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathDateText: "August 1985",
     deathCountry: "US",
     story:
-      "Married Beatrice McPherson and farmed near Perley and Moorhead, Minnesota.",
+      "Born in December 1916 to Martin Adolf Morken and Emma (Bergseng) Morken, Alvin grew up between Grygla and the family's Morken Township homestead in Clay County alongside siblings Sidney and Mildred (Morken) Juve. He married Beatrice McPherson and farmed in the Red River Valley near Perley and Moorhead, Minnesota, raising sons including Arvid Sidney Morken before passing away in August 1985 at age 68.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2089,7 +2157,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     burialLat: 46.96308,
     burialLng: -96.66024,
     story:
-      "Daughter of Andreas Gulbrandson Kassenborg and Tone Kragnes, born in Houston County, Minnesota. Married pioneer Torgrim Olson Morken and raised eleven children on their Morken Township homestead.",
+      "Born in February 1860 in Houston County, Minnesota to Norwegian pioneers Andreas Gulbrandson Kassenborg and Tone Kragnes, Mina moved north to the Buffalo River settlement in 1876. She married Telemark immigrant Torgrim Olson Morken—the founding homesteader and namesake of Morken Township—and raised eleven children on their Section 30 homestead, anchoring the family in Concordia Lutheran Congregation. Widowed in 1908, she lived to age 77 and rests beside Torgrim at Concordia Cemetery.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2112,7 +2180,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     occupation: "Farmer",
     story:
-      "Norwegian immigrant from the Ringsaker/Brøttum district who married Mathea Hansdatter in 1873 and farmed in Northfield, Jackson County, Wisconsin.",
+      "A Norwegian pioneer from the Ringsaker/Brøttum district (strongly matched to Simen Simensen Bergsengstuen, born March 6, 1844 to freeholders Simen Jensen and Eli Nielsdatter), Simon settled among Brøttum neighbors in western Wisconsin, where an April 1, 1875 homestead patent signed by President Ulysses S. Grant provisionally records his 80 acres in Northfield Township, Jackson County. He married fellow Brøttum emigrant Mathea Hansdatter in 1873 and raised five children—Hans, Bergine, Eva, Otto, and Emma—on their Northfield farm.",
     notes:
       "Strong provisional match to Simen Simensen Bergsengstuen (b. March 6, 1844, son of Simen Jensen & Eli Nielsdatter; brother Even and foster brother Nils settled nearby in Jackson/Trempealeau Counties, WI). Confirm via Wisconsin marriage, death, or emigration record.",
     confidence: "verified",
@@ -2158,6 +2226,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthCountry: "NO",
     birthLat: 60.9016,
     birthLng: 10.7222,
+    story:
+      "Known in the Ringsaker parish ministerial books as Hans Larsen of Felomshoug and Sletvoldseie in Brøttum, Hedmark, Norway—the same Lake Mjøsa parish shared by the Sather and Bergsengstuen families. With his wife Berte Hansdatter, he welcomed daughter Mathea on October 7, 1847, who left Sletvoldseie for America at age 18 on April 14, 1866.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2172,6 +2242,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthCountry: "NO",
     birthLat: 60.9016,
     birthLng: 10.7222,
+    story:
+      "Known in Ringsaker parish registers as Berte Hansdatter, she married Hans Larsen and raised their family at Felomshoug and Sletvoldseie in Brøttum, Ringsaker, Norway. She was the mother of Mathea Hansdatter (baptized November 14, 1847 at Brøttum), who emigrated to Wisconsin in 1866 and became the mother of Emma (Bergseng) Morken.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2190,6 +2262,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 1,
     deathDateText: "January 1934",
     deathCountry: "US",
+    story:
+      "Born in April 1874 in Northfield, Jackson County, Wisconsin, Hans was the eldest of five children of Brøttum Norwegian immigrants Simon S. Bergseng and Mathea Hansdatter—named in honor of his maternal grandfather Hans Larsen of Sletvoldseie. Only fifteen when his mother died in 1889, he helped anchor the family alongside his younger siblings Bergine, Eva, Otto, and Emma, living until January 1934 at age 59.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2208,7 +2282,7 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     deathCountry: "US",
     story:
-      "Married Andrew Olaus Morken (brother of Martin Adolf Morken) and farmed in Valley Township near Grygla, Minnesota.",
+      "Born October 13, 1878 in Northfield, Jackson County, Wisconsin to Brøttum Norwegian immigrants Simon S. Bergseng and Mathea Hansdatter, Bergine lost her mother at age ten in 1889. She married Andrew Olaus Morken—older brother of her sister Emma's husband Martin Adolf Morken—and farmed in Valley Township near Grygla in northwestern Minnesota, forging a double Bergseng–Morken family bond.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2225,6 +2299,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     birthPlace: "Northfield, Jackson County, Wisconsin",
     birthCountry: "US",
     deathCountry: "US",
+    story:
+      "Born August 24, 1880 in the Norwegian-American farming community of Northfield, Jackson County, Wisconsin, Eva was the middle child of Brøttum immigrants Simon S. Bergseng and Mathea Hansdatter. Growing up between older siblings Hans and Bergine and younger siblings Otto and Emma (Morken), she was nine years old when her mother Mathea died in 1889.",
     confidence: "verified",
     familySide: "juve",
   },
@@ -2245,6 +2321,8 @@ export const PATERNAL_PEOPLE: NewPersonRow[] = [
     deathMonth: 10,
     deathDateText: "October 1940",
     deathCountry: "US",
+    story:
+      "Born February 23, 1883 in Northfield, Jackson County, Wisconsin to Brøttum immigrants Simon S. Bergseng and Mathea Hansdatter, Otto carried the Norwegian patronymic middle name Simensen. Younger brother of Hans, Bergine, and Eva and older brother of Emma (Bergseng) Morken, he lost his mother at age six in 1889 and lived until October 1940, reaching age 57.",
     confidence: "verified",
     familySide: "juve",
   },

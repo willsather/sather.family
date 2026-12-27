@@ -30,7 +30,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "probable",
     story:
-      "Documented ancestor in the koopman branch (1 attached primary sources on FamilySearch, PID LV7F-SYZ).",
+      "Born around 1836 in Germany, he emigrated to Wisconsin with his wife Metta Teucher and settled in the North German farming community of Ozaukee County (Thiensville and Fredonia). Father of Henry Deadrick Koopman—born July 3, 1863 in Thiensville and enumerated in Fredonia on the 1880 federal census before pioneering Pipestone and Lyon Counties in southwestern Minnesota.",
     notes: "FamilySearch Tree PID: LV7F-SYZ (1 primary sources attached).",
   },
   {
@@ -57,7 +57,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "probable",
     story:
-      "Documented ancestor in the koopman branch (1 attached primary sources on FamilySearch, PID LV7F-SBY).",
+      "Born in Germany, she emigrated to the United States with her husband Gerhardt Koopman and settled among North German farming families in Ozaukee County, Wisconsin. Mother of Henry Deadrick Koopman (born July 3, 1863 in Thiensville), whose 1889 marriage to Mary Emma Heathfield in Fountain Prairie Township rooted the Koopman name in Pipestone County, Minnesota.",
     notes: "FamilySearch Tree PID: LV7F-SBY (1 primary sources attached).",
   },
   {
@@ -84,7 +84,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (19 attached primary sources on FamilySearch, PID G97V-CJ6).",
+      "Born April 25, 1897 (April 23 on his WWI draft card) in Delta County, Texas to Mississippi-born William S. Wester and Louisiana native Lula Elizabeth Armstrong. Registered for the WWI draft from Rural Route 1 in Cooper ('Bob C. Wester', tall, medium build, gray eyes), farmed in Delta County, and married Carrie Ethel Siddle in 1922, raising Billie June (Sparks), Betty Ruth (Groff), and Robert Doyle Wester. Attended for fifty days at Rockwall Osteopathic Clinic & Hospital by his son-in-law Dr. Sherman Sparks—who signed his Texas death certificate (#70632)—he died August 18, 1957 at age sixty and rests at Oak Lawn Cemetery in Cooper.",
     notes: "FamilySearch Tree PID: G97V-CJ6 (19 primary sources attached).",
   },
   {
@@ -112,7 +112,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (19 attached primary sources on FamilySearch, PID K41K-VYR).",
+      "Born June 8, 1900 in Delta County, Texas to Henry Joshua Siddle (1879–1909) and Bessie Goodwin (1883–1971), losing her father as a young girl before her mother's 1910 remarriage to William Macklin Toon. Married Delta County farmer Robert Corbert Wester in 1922—becoming the mother of Billie June (Wester) Sparks, Betty Ruth (Groff), and Robert Doyle Wester—and later married into the Thomas family. Outliving both Robert and daughter Billie June, she died December 19, 1972 in Pilot Point, Denton County at age seventy-two and rests in Pilot Point Community Cemetery.",
     notes: "FamilySearch Tree PID: K41K-VYR (19 primary sources attached).",
   },
   {
@@ -139,7 +139,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (7 attached primary sources on FamilySearch, PID 9C4P-TN5).",
+      "Leap-day son born February 29, 1848 in Grassy Fork Township, Jackson County, Indiana to Black Hawk War veteran Riley Keller and Harriet M. Miller, one of twelve children. Moved west with his parents in 1851 to Neoga in Cumberland County, Illinois, where he married Martha Jane Bean—daughter of Mule Creek sorghum-mill farmer Jesse Monroe Bean and Rosalinda Elder. Father of Nancy Jane (Keller) Sparks (1875–1974), grandmother of Dr. Sherman Paul Sparks, he died November 15, 1899 at age fifty-one in Jewett, Cumberland County.",
     notes: "FamilySearch Tree PID: 9C4P-TN5 (7 primary sources attached).",
   },
   {
@@ -199,7 +199,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (33 attached primary sources on FamilySearch, PID LLMH-7JY).",
+      "Born November 19, 1870 in Franekeradeel, Friesland, Netherlands to farmhand Sybe Hiddes de Vries and Achlum native Akke Klazes Wiersma, losing her mother at age nine in 1880 before emigrating with her father to the Dutch colony of Sioux County, Iowa. Known as 'Anna,' she married fellow Frisian immigrant Meike ('Mike') Jasper on March 7, 1894 in Orange City and bore WWI veteran Jacobus ('James') M. Jasper (1895–1962), future Burke Township, Minnesota farmer. She died young—nine days before her thirty-eighth birthday—on November 10, 1908 in Orange City and rests in West Lawn Cemetery.",
     notes: "FamilySearch Tree PID: LLMH-7JY (33 primary sources attached).",
   },
   {
@@ -226,7 +226,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (42 attached primary sources on FamilySearch, PID 26LX-X1R).",
+      "Born November 27, 1831 in Marx, Friedeburg, Wittmund, Kingdom of Hannover as the posthumous son of Johann Hinrich Lüschen (who died March 4, 1831 at age twenty-seven) and Oldenburg native Sophie Lienemann. On January 6, 1860 he married Zwischenbergen native Folke Gerdes Dewall in Marx, where the parish baptismal register records the birth of their son Gerhard ('Gert/Garrett') Lüschen on May 25, 1874 (baptized July 5). His son later crossed the Atlantic at age seventeen around 1891 to settle in Plymouth County, Iowa.",
     notes: "FamilySearch Tree PID: 26LX-X1R (42 primary sources attached).",
   },
   {
@@ -254,7 +254,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (50 attached primary sources on FamilySearch, PID M5RM-F26).",
+      "Born April 15, 1839 in the East Frisian fen hamlet of Zwischenbergen, Strackholt, Aurich, Kingdom of Hannover to Gerd Harms De Wall and Gretje Epkes Meinen. On January 6, 1860 she married Johann Heinrich Lüschen in Marx, Wittmund, raising son Gerhard ('Gert/Garrett', born May 25, 1874 and baptized July 5 in the Marx parish register). Joining the late-nineteenth-century East Frisian migration to northwestern Iowa, she lived to age seventy-three in Akron, Plymouth County, dying June 10, 1912 and resting in Riverside Cemetery.",
     notes: "FamilySearch Tree PID: M5RM-F26 (50 primary sources attached).",
   },
   {
@@ -281,7 +281,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Killed in the Dawson Mine No. 1 explosion, listed as Gios Marachino in the February 15 Dawson News. His granddaughter Roseann recalled his family moving seasonally between Minnesota and New Mexico for mining work.",
+      "Born in November 1877 in Italy (probably November 2/4 in Montelago, Sassoferrato, Ancona, Marche to Luigi Maracchini and Maria Baiocco), he married Piedmontese immigrant Clara Neirotti on January 11, 1901 in St. Louis County, Minnesota (MOMS R-089). Returning from a 1906 visit to Sassoferrato aboard S.S. Moltke to Hibbing, he and Clara raised Rose (Panichi, b. 1904) and Joseph Anthony (b. 1915) before relocating to the coal-mining camp of Dawson, New Mexico. Working as a machine coal contractor for Phelps-Dodge Corp., he was killed at age forty-five in the catastrophic February 8, 1923 Stag Canon No. 1 Mine explosion ('Gios Marachino' in The Dawson News) and rests in Dawson Cemetery.",
     notes:
       "His Dawson certificate gives November 4, 1877 and “Sanaforato,” Italy. The likely matching Sassoferrato act gives November 2, registered November 4, in Montelago to Luigi Maracchini and Maria Baiocco. The transatlantic link and voyage remain unconfirmed.",
     deathMonth: 2,
@@ -311,7 +311,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Clara Marachini died at Dawson on October 11, 1919. Her death certificate names Italy as her birthplace and gives age 33.",
+      "Born in Piedmont, Italy to Giuseppe Antonio Neirotti and Maria Bretto (probable match to the October 6, 1884 Santa Caterina baptism), she emigrated from Caselle aboard S.S. La Champagne in May 1900 at age fifteen with her mother and sister Teresa to join her father in Duluth and Hibbing, Minnesota. Eight months later, on January 11, 1901, she married Giuseppe Maracchini in St. Louis County (Cert. R-089), becoming the mother of Rose (Panichi, b. August 28, 1904) and Joseph Anthony (b. 1915). Moving southwest to the coal camp of Dawson, Colfax County, New Mexico, she died young on October 11, 1919 (death certificate age 33) and is buried in Dawson Cemetery.",
     notes:
       "Conflicted birth year: the certificate age implies about 1886, while a cemetery transcription gives 1884. This certificate does not name her parents.",
   },
@@ -339,7 +339,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (20 attached primary sources on FamilySearch, PID LVCW-ZL3).",
+      "Born December 27, 1859 at Ose in Volda/Ørsta, Møre og Romsdal, Norway to Anders Colbensen and Berte Maria Davidsdatter Mork (Volda/Ørsta MINI baptism). On July 3, 1881 he married Berthe Marie Velle in Ørsta on express banns—just five days before the newlyweds departed Bergen on July 8, 1881 aboard a State Line steamer alongside Velle neighbors (Bergen Police Emigrant Protocol f. 99). Settling in Norman County, Minnesota where they raised daughter Mary (Ose) Garden (1887–1961), he died July 12, 1916 at age fifty-six and rests at Gary, Minnesota.",
     notes: "FamilySearch Tree PID: LVCW-ZL3 (20 primary sources attached).",
   },
   {
@@ -366,7 +366,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (19 attached primary sources on FamilySearch, PID LVCW-ZYL).",
+      "Born June 29, 1852 in the dramatic fjord parish of Hjørundfjord, Møre og Romsdal, Norway to Lars Knudsen Velle and Oline Severine Larsdatter Hustadnæs (Hjørundfjord baptism register). Married Rasmus Johannes Ose on July 3, 1881 in Ørsta on express banns—departing Bergen just five days later on July 8 aboard a State Line vessel bound for America with Velle neighbors. Pioneering a prairie farm in Norman County, Minnesota where daughter Mary (Ose) Garden was born in 1887, she died April 25, 1907 at age fifty-four and is buried at Gary, Minnesota.",
     notes: "FamilySearch Tree PID: LVCW-ZYL (19 primary sources attached).",
   },
   {
@@ -396,7 +396,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Cagli death act 18 records that Pietro died at home in Acquaviva, age 66, and names his parents Antonio Panichi and Anna Petroni and wife Erminia Donini.",
+      "Born around 1864–1865 in the Apennine hill town of Cagli, Pesaro e Urbino, Marche, Italy to Acquaviva farmer Antonio Panichi and Anna Petroni. Working as an agricoltore (farmer), he married neighbor Erminia Teresa Donini on October 30, 1892 in Cagli and fathered Alipio Vitale Gualtiero Panichi—born December 11, 1893 at Acquaviva (reported by grandfather Antonio while Pietro was away), who sailed aboard S.S. La Gascogne to Minnesota's Mesabi Iron Range in 1909. Pietro remained in Acquaviva, dying at home on February 10, 1931 at age sixty-six (Cagli Death Act #18).",
     notes:
       "Birth year remains approximate pending his birth act; death act records age 66.",
   },
@@ -426,7 +426,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Born Erminia Teresa Donini at La Madonna in the parish of Acquaviva, as recorded in Cagli birth act 318. She married Pietro Panichi in Cagli on October 30, 1892.",
+      "Born at 7 p.m. on November 28, 1869 at La Madonna in the parish of Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy to Giovanni Donini (31) and Filomena Maestrini (27), recorded by the midwife in Cagli Birth Act #318. Working as an agricoltora in Cagli, she married neighbor Pietro Panichi on October 30, 1892 and bore son Alipio Vitale Gualtiero Panichi on December 11, 1893 at Acquaviva—whose 1909 voyage to Hibbing, Minnesota brought the Panichi family to America. She outlived Pietro following his February 1931 death in Acquaviva.",
     notes:
       "The original birth act gives November 28, 1869. The reported 1953 death remains a memorial lead.",
   },
@@ -454,7 +454,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "probable",
     story:
-      "Documented ancestor in the sather branch (1 attached primary sources on FamilySearch, PID KG3H-KM3).",
+      "Norwegian farm patriarch of the Bjerkelien district in Brøttum parish, Ringsaker, Hedmark, overlooking the eastern shore of Lake Mjøsa. With his wife Maria Johnson he raised daughter Mathia (Bjerklein) Sather (born August 1845), whose marriage to Christian Johannesen Aastad Sather carried their Ringsaker roots to the Minnesota prairie.",
     notes: "FamilySearch Tree PID: KG3H-KM3 (1 primary sources attached).",
   },
   {
@@ -481,7 +481,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "probable",
     story:
-      "Documented ancestor in the sather branch (1 attached primary sources on FamilySearch, PID KG3H-K9H).",
+      "Wife of Johannes Bjerklein of the Bjerkelien farmstead in Brøttum parish, Ringsaker, Hedmark, Norway. Mother of Mathia (Bjerklein) Sather (1845–1933), who emigrated to America with Christian Johannesen Aastad Sather and raised eight children on their Minnesota prairie homestead.",
     notes: "FamilySearch Tree PID: KG3H-K9H (1 primary sources attached).",
   },
   {
@@ -538,7 +538,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the sather branch (33 attached primary sources on FamilySearch, PID LWVQ-M1L).",
+      "Born August 18, 1829 in Nannestad, Akershus, Norway to Ole Gulbrandsen and Kari Gulbrandsdatter (Nannestad KLOK baptism scan), she married fellow parishioner Jens Kristian Augustinusen on March 21, 1853 in Nannestad. At age fifty-two she departed Kristiania (Oslo) with Jens on April 20, 1883 aboard the Wilson Line steamship S.S. Angelo on prepaid tickets bound for Lake Park, Minnesota (Oslo Emigrant Protocol p. 391). Mother of Otillia ('Tilla') Sather (1876–1956), she lived to age eighty-seven in Keene Township, Clay County, dying October 26, 1916 and resting at Hitterdal.",
     notes: "FamilySearch Tree PID: LWVQ-M1L (33 primary sources attached).",
   },
   {
@@ -601,7 +601,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Polish immigrant (maiden name Lasota, established across the MNHS death records of three children: Wanda, Zigmond, and Helen) enumerated beside daughter Wanda in Virginia (1910) and Leiding Township, St. Louis County (1930–1940). Died February 4, 1947 in St. Louis County (MNHS 1947-MN-014908).",
+      "Polish immigrant born around 1872 in Russian Poland (maiden name Lasota, proved across the Minnesota death records of three children: Wanda, Zigmond, and Helen, and recorded variously as Helena, Magdelin, and Michalena). Following husband Michael ('Mike') Delesky to America around 1905–1906, she lived briefly in Kansas before settling at 227 Oak Street in Virginia, Minnesota (1910 Census) alongside newly married daughter Wanda and later in Cusson and Leiding Township (1930–1940), supported by logging-camp cookee son Zigmond. Outliving Mike by four years, she died February 4, 1947 in St. Louis County (MNHS 1947-MN-014908).",
     notes:
       "Given name varies across records: Helena (1910), Magdelin (1930), Mihaleno (1940), and Michalena (1947 death cert)—likely Polish Michalina or Magdalena. Order MNHS 1947-MN-014908 for parents and exact Polish birthplace.",
   },
@@ -629,7 +629,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (16 attached primary sources on FamilySearch, PID L2GR-VFF).",
+      "Norwegian schoolteacher of Østre Toten, Oppland, Norway (known in family records as Lars Garden) who married Regine Olsdatter on May 2, 1837 in Østre Toten parish. Father of Johannes Larsen ('John L.') Garden (born January 21, 1838), who homesteaded Section 4 of Waukon Township in Norman County, Minnesota, Lars later emigrated to Minnesota himself and retired in St. Peter.",
     notes: "FamilySearch Tree PID: L2GR-VFF (16 primary sources attached).",
   },
   {
@@ -656,7 +656,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (21 attached primary sources on FamilySearch, PID LVC3-7NR).",
+      "Born January 9, 1819 in Oppland, Norway to Ole Rasmussen and Marthe Larsdatter, she married Østre Toten schoolteacher Lars Johannessen (Lars Garden) on May 2, 1837. Mother of Waukon Township, Minnesota homesteader Johannes Larsen ('John L.') Garden (1838–1926), she later joined her family's migration to northwestern Minnesota. She died on her seventy-fourth birthday, January 9, 1893, and rests in Gary, Norman County.",
     notes: "FamilySearch Tree PID: LVC3-7NR (21 primary sources attached).",
   },
   {
@@ -683,7 +683,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (11 attached primary sources on FamilySearch, PID GCWP-DMV).",
+      "Born August 21, 1822 in Fåberg parish near Lillehammer, Oppland, Norway to Christopher and Johanna, he married fellow Fåberg native Mathia Vatestad at the southern gateway of the Gudbrandsdal valley. Father of Ingeborg Christiansdatter (Mahlum) Garden (born February 2, 1851), who emigrated to America in 1881 and married Johannes Larsen Garden in Norman County, Christian later settled in northwestern Minnesota himself, dying October 28, 1902 in Polk County at age eighty and resting at Rindal in Norman County.",
     notes: "FamilySearch Tree PID: GCWP-DMV (11 primary sources attached).",
   },
   {
@@ -710,7 +710,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (6 attached primary sources on FamilySearch, PID GCWP-895).",
+      "Born March 15, 1828 in Fåberg parish near Lillehammer, Oppland, Norway, she married Christian Christofferson Mahlum and raised her family in the fertile Gudbrandsdal valley. Mother of Ingeborg Christiansdatter (Mahlum) Garden (1851–1926), who emigrated to Minnesota in 1881 and raised sons Christian, Edwin, and Roseus in Norman County, Mathia lived until 1898.",
     notes: "FamilySearch Tree PID: GCWP-895 (6 primary sources attached).",
   },
   {
@@ -738,7 +738,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the morken branch (27 attached primary sources on FamilySearch, PID 273M-SCY).",
+      "Born April 12, 1808 at Midgarden in Moland, Telemark, Norway to Torgrim Morken and Liva; married first Todne Tarjeisdotter Maetvet (1837, who died in childbirth) and second Gro Nielsdatter on January 5, 1844 in Fyresdal, settling at the Morken farm under Bondal. On March 26, 1867 he out-migrated from Fyresdal for America alongside Gro and children Torgrim, Thone, Niels, and Saave, putting down roots in the Norwegian bluff-country settlement of Sheldon/Yucatan in Houston County, Minnesota. He died in September 1888 at age eighty and rests at historic Stone Church Cemetery.",
     notes: "FamilySearch Tree PID: 273M-SCY (27 primary sources attached).",
   },
   {
@@ -766,7 +766,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the morken branch (25 attached primary sources on FamilySearch, PID 273M-SFH).",
+      "Born in 1811 in Fyresdal, Telemark, Norway, she married widower Ole Torgrimsen Morken on January 5, 1844 in Fyresdal and raised children including Torgrim Olson Morken (born October 10, 1846 at Morken under Bondal), Thone, Niels, and Saave. Departing Telemark on March 26, 1867 with Ole and their children for America, she helped build a new life in Houston County, Minnesota. Outliving Ole by just five months, she died February 25, 1889 and rests beside him at Stone Church Cemetery.",
     notes: "FamilySearch Tree PID: 273M-SFH (25 primary sources attached).",
   },
   {
@@ -793,7 +793,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the kassenborg branch (5 attached primary sources on FamilySearch, PID MFML-R51).",
+      "Born in 1781 in the Valdres mountain parish of Nord-Aurdal, Oppland, Norway to Knud Iverson and Ingri Olesdr. Raised in the upland farms of Oppland, she became the mother of Gulbrand Gulbrandson Kassenborg ('Gilbert Gilbertson', born February 10, 1811 in Sør-Aurdal)—the storied 1850 Norwegian immigrant blacksmith who hauled his heavy iron anvil all the way from Norway to Wisconsin and Minnesota. She rests in the churchyard of Norsinni church in Oppland.",
     notes: "FamilySearch Tree PID: MFML-R51 (5 primary sources attached).",
   },
   {
@@ -820,7 +820,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the kragnes branch (11 attached primary sources on FamilySearch, PID KCJM-3XB).",
+      "Born in 1766 in Fyresdal, Telemark, Norway, he married Seljord native Gunnild Torgrimsdatter Bardalslien on January 3, 1796 in Mo parish before settling in the lakeside mountain parish of Vrådal, Kviteseid. Father of Olav Aamundsson Kragnes (1800–1873)—patriarch of the Kragnes clan who emigrated to Badger Valley, Houston County, Minnesota in 1853—Anund died in Vrådal on March 5, 1821 at about age fifty-five.",
     notes: "FamilySearch Tree PID: KCJM-3XB (11 primary sources attached).",
   },
   {
@@ -847,7 +847,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the kragnes branch (11 attached primary sources on FamilySearch, PID MV92-W19).",
+      "Born around November 1766 in Seljord, Telemark, Norway, she married Fyresdal native Anund Knudsen on January 3, 1796 in Mo parish and made her home in Vrådal, Kviteseid. Mother of 1853 Houston County, Minnesota pioneer Olav Aamundsson Kragnes (1800–1873), she stands as an ancestral link to two converging branches of the Sather–Juve tree through Olav's daughters Gunhild (Juve) and Tone (Kassenborg).",
     notes: "FamilySearch Tree PID: MV92-W19 (11 primary sources attached).",
   },
   {
@@ -874,7 +874,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the boen branch (13 attached primary sources on FamilySearch, PID LRT5-76H).",
+      "Born September 14, 1814 in Tinn, Telemark, Norway to Peder Olsen and Helge Nilsdatter Boen, losing his mother at age three in 1818. On April 16, 1838 he married Birgit Olsdatter in Tinn and farmed the Øvre Bøen homestead in Dal parish west of Lake Tinnsjø near Rjukan, fathering Peder Olsen Boen (1842–1930)—who emigrated to America with his wife Gro and infant son Ole in April 1869. Widowed in 1867, Ole died five days after his sixty-first birthday on September 19, 1875 and is buried in Dal.",
     notes: "FamilySearch Tree PID: LRT5-76H (13 primary sources attached).",
   },
   {
@@ -901,7 +901,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the boen branch (13 attached primary sources on FamilySearch, PID MXPC-S24).",
+      "Born August 23, 1817 at Øverland in Tinn, Bratsberg (Telemark), Norway to Ole Jonsen and Aslaug Johnsdatter, she married Dal farmer Ole Pedersen Boen on April 16, 1838 in Tinn. Together they worked the Øvre Bøen farmstead near Rjukan and raised son Peder Olsen Boen (1842–1930), who carried the family name to America two years after her passing. She died June 3, 1867 in Dal at age forty-nine and is buried in Tinn.",
     notes: "FamilySearch Tree PID: MXPC-S24 (13 primary sources attached).",
   },
   {
@@ -928,7 +928,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (17 attached primary sources on FamilySearch, PID L5KL-6R6).",
+      "Born December 19, 1811 in North Carolina, he moved west to southern Indiana as a young man and volunteered at Charlestown as a Mounted Ranger during the Black Hawk War of 1832. On April 29, 1835 he married Indiana native Harriet M. Miller in Clark County, raising twelve children—including leap-day son Jacob Riley Keller (born 1848 in Jackson County)—before relocating to Neoga, Cumberland County, Illinois in 1851. He died July 25, 1885 at age seventy-three and rests in Drummond Cemetery near Mt. Zion Baptist Church.",
     notes: "FamilySearch Tree PID: L5KL-6R6 (17 primary sources attached).",
   },
   {
@@ -955,7 +955,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (18 attached primary sources on FamilySearch, PID L5KL-2MQ).",
+      "Born July 6, 1814 in Jeffersonville Township, Clark County, Indiana to Pennsylvania-born pioneers Martin Miller and Susan Catherine Mitchell, she married Black Hawk War veteran Riley Keller on April 29, 1835 in Clark County. Together they raised twelve children across Jackson County, Indiana and—after moving west in 1851—Neoga, Cumberland County, Illinois, including Jacob Riley Keller (1848–1899). Outliving Riley by twenty-one years, she died June 26, 1906—just ten days before her ninety-second birthday—and rests beside him at Drummond Cemetery.",
     notes: "FamilySearch Tree PID: L5KL-2MQ (18 primary sources attached).",
   },
   {
@@ -982,7 +982,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (24 attached primary sources on FamilySearch, PID L6M6-499).",
+      "Born in September 1859 in Mississippi to Alabama-born James M. Wester and Georgia native Nancy Caroline Godfrey, he moved west to Northeast Texas where he married Shreveport native Lula Elizabeth Armstrong on November 5, 1884 in Lamar County. Settling near Cooper in Delta County, he and Lula raised a large farming family including Robert Corbert Wester (1897–1957) and WWII veteran Sgt. John E. Wester.",
     notes: "FamilySearch Tree PID: L6M6-499 (24 primary sources attached).",
   },
   {
@@ -1009,7 +1009,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Born October 21, 1867 in Louisiana (consistently confirmed across the 1900–1930 Delta County censuses and her 1944 Texas death certificate #22452). Married William S. Wester and lived in Cooper, Delta County, Texas, where she died May 11, 1944.",
+      "Born October 21, 1867 in Shreveport, Louisiana to North Carolina-born John Armstrong and Louisiana native Elizabeth Goldsmith (Texas Death Certificate #22452), she moved to Texas at age thirteen. On November 5, 1884 she married William S. Wester in Lamar County and settled in Cooper, Delta County, raising children including Robert Corbert Wester and Sgt. John E. Wester. When she died May 11, 1944 at age seventy-six—buried at Oak Lawn Cemetery—her front-page Cooper Review obituary proudly noted Sgt. John stationed in Northern Ireland and nine of her grandsons serving in World War II.",
     notes:
       "Death certificate #22452 names parents John Armstrong (North Carolina) and Elizabeth Goldsmith (Louisiana)—explaining the erroneous 'North Carolina' birthplace given for Lula on son Robert Wester's 1957 death certificate.",
   },
@@ -1037,7 +1037,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (16 attached primary sources on FamilySearch, PID KG3W-C4S).",
+      "Born March 27, 1879 in Scottsboro, Jackson County, Alabama as the second of sixteen children of James William Toon and Mary Tabitha ('Doll') McCutchen, he moved to Texas with his parents at age eight in 1887 and grew up in the Liberty Grove community of Delta County. On May 10, 1910 he married widow Bessie (Goodwin) Siddle in Cooper, becoming stepfather to her four Siddle children (including Carrie Ethel) and father of Irene, Weldon, Myrtle, Gladys, and Hazel. Living to age eighty-five, he died May 13, 1964 in Dallas and rests at Grove Hill Memorial Park.",
     notes: "FamilySearch Tree PID: KG3W-C4S (16 primary sources attached).",
   },
   {
@@ -1064,7 +1064,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (15 attached primary sources on FamilySearch, PID KHWF-H7N).",
+      "Born March 24, 1883 in Bowie, Montague County, Texas to Andrew Jackson Goodwin and Laura Maranda Clifford. She married first Henry Joshua Siddle in 1899 (enumerated in Lamar County on the 1900 census), bearing Carrie Ethel (Wester/Thomas), Richard Elmer, Lorene, and Beatrice before Henry's untimely death in 1909. On May 10, 1910 she married William Macklin Toon in Cooper, Delta County, welcoming five more children—Irene, Weldon, Myrtle, Gladys, and Hazel—and lived to age eighty-seven in Dallas, dying March 9, 1971 and resting beside William at Grove Hill Memorial Park.",
     notes: "FamilySearch Tree PID: KHWF-H7N (15 primary sources attached).",
   },
   {
@@ -1092,7 +1092,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (11 attached primary sources on FamilySearch, PID KLBQ-2SR).",
+      "Born July 24, 1826 in North Carolina to Joel and Barbara Bean—who sold out in September 1830 to move overland to Morgan County, Indiana—he married Rosalinda ('Rosa') Elder on July 6, 1848 in Morgan County. In 1850–51 he and Rosa moved to Neoga Township five miles west of Toledo, Cumberland County, Illinois, building a log cabin near Mule Creek where he farmed, operated a sorghum mill, and raised seven children including Martha/Malinda Jane (Bean) Keller. Widowed in 1868, he later married widow Elizabeth (Miles) Henderson, raising her two sons plus two more children; he died January 17, 1911 at age eighty-four and rests beside Rosa at Salem Cemetery.",
     notes: "FamilySearch Tree PID: KLBQ-2SR (11 primary sources attached).",
   },
   {
@@ -1119,7 +1119,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (5 attached primary sources on FamilySearch, PID 2CTY-GG5).",
+      "Born November 23, 1829 in Indiana to James Elder and Virginia-born Barbara Peevler, she married Jesse Monroe Bean on July 6, 1848 in Morgan County, Indiana, where eldest daughter Martha/Malinda Jane (Keller) was born. Around 1850–51 she and Jesse moved to Cumberland County, Illinois, raising six more children in a pioneer log cabin near Mule Creek west of Toledo while Jesse farmed and ran a sorghum mill. Known as 'Rosa,' she died at age thirty-eight on January 4, 1868 and rests at Salem Cemetery in Sumpter Township beside her mother and husband.",
     notes: "FamilySearch Tree PID: 2CTY-GG5 (5 primary sources attached).",
   },
   {
@@ -1146,7 +1146,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (29 attached primary sources on FamilySearch, PID K42G-RCH).",
+      "Born October 13, 1834 in Schraard, Wonseradeel, Friesland, Netherlands to Hidde Jacobs de Vries and Antje Sybes Jorna, he worked as a boerenknecht (farmhand) in the Frisian clay-pasturelands. On May 16, 1863 he married Achlum native Akke Klazes Wiersma in Franekeradeel (Marriage Act #20), raising daughter Antje ('Anna') de Vries (1870–1908). Widowed in 1880, he later emigrated to the Dutch colony of Orange City, Sioux County, Iowa, where he died August 29, 1905 at age seventy and rests in West Lawn Cemetery.",
     notes: "FamilySearch Tree PID: K42G-RCH (29 primary sources attached).",
   },
   {
@@ -1173,7 +1173,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (29 attached primary sources on FamilySearch, PID KN7H-MBR).",
+      "Born April 13, 1838 in the historic Frisian village of Achlum, Franekeradeel, Netherlands to Klaas Aukes Wiersma and Klaaske Douwes Westra—granddaughter of an Achlum carpenter and a local farmer. On May 16, 1863 she married Schraard farmhand Sybe Hiddes de Vries in Franekeradeel (Civil Marriage Act #20), becoming the mother of Antje ('Anna') de Vries (1870–1908), who later emigrated to Orange City, Iowa. Akke died in her native Achlum on February 5, 1880 at age forty-one.",
     notes: "FamilySearch Tree PID: KN7H-MBR (29 primary sources attached).",
   },
   {
@@ -1236,7 +1236,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Born June 7, 1841 in Huins, Friesland to Jacob Meikes Elsma and Tjamke Jacobs Hempenius (Baarderadeel Birth Act #67). Married Jacobus Jans Jasper in 1864 and departed Huins for North America on April 1, 1871 with young sons Jan and Meike.",
+      "Born June 7, 1841 in Huins, Baarderadeel, Friesland to Jacob Meikes Elsma and Tjamke Jacobs Hempenius (Baarderadeel Birth Act #67), she married Berlikum native Jacobus Jans Jasper on May 14, 1864 in Baarderadeel. After Jacobus auctioned their Huins farmhouse 'de Weerhaan' on February 7, 1871 (advertised in the Leeuwarder Courant), they departed Huins on April 1, 1871 for North America with young sons Jan and seventeen-month-old Meike ('Mike'), pioneering Sioux County, Iowa. Outliving Jacobus by fourteen years, she died February 24, 1910 in Orange City at age sixty-eight and rests beside him in West Lawn Cemetery.",
     notes:
       "Original Birth Act #67 and Huins Blad 22 establish June 7, 1841, correcting the earlier tree date (June 9, 1841).",
   },
@@ -1264,7 +1264,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "probable",
     story:
-      "Documented ancestor in the koopman branch (2 attached primary sources on FamilySearch, PID L718-X4G).",
+      "Born August 25, 1781 in Reepsholt in the East Frisian Geest of Lower Saxony, Germany, she spent her life in the rural parishes of Reepsholt and Dose near the North Sea coast. Mother of Gebke Sophia (Kleihauer) Bohlken of Hoheesche—whose children joined the late-1860s and 1870s East Frisian emigration wave to Iowa and Minnesota—Trienke died January 14, 1835 in Dose at age fifty-three.",
     notes: "FamilySearch Tree PID: L718-X4G (2 primary sources attached).",
   },
   {
@@ -1291,7 +1291,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (3 attached primary sources on FamilySearch, PID 9J33-85M).",
+      "Born February 28, 1804 in Friedeburg, Wittmund, Kingdom of Hannover to Clas Lüschen and Gesche Engelbrecht, he married Oldenburg native Sophie Lienemann of Littel. Tragically, he died at age twenty-seven on March 4, 1831 in Friedeburg—the exact same day his mother Gesche passed away, and eight months before his son Johann Heinrich Lüschen was born in Marx that November. He rests in Friedeburg.",
     notes: "FamilySearch Tree PID: 9J33-85M (3 primary sources attached).",
   },
   {
@@ -1318,7 +1318,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (8 attached primary sources on FamilySearch, PID L8RH-9MY).",
+      "Born February 24, 1804 in the Oldenburg village of Littel, Wardenburg, Lower Saxony, she married East Frisian Johann Hinrich Lüschen of Friedeburg. Widowed at age twenty-seven when Johann Hinrich died on March 4, 1831—eight months before their son Johann Heinrich Lüschen was born in Marx—she raised her son and lived to see him marry Folke Gerdes Dewall in 1860. Returning to her native Littel, she died March 1, 1863 at age fifty-nine.",
     notes: "FamilySearch Tree PID: L8RH-9MY (8 primary sources attached).",
   },
   {
@@ -1345,7 +1345,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (33 attached primary sources on FamilySearch, PID LZNL-GPP).",
+      "Born in 1780 in the East Kent village of Hothfield, England to lifelong Hothfield resident John Giles and Biddenden native Thomasin Groves. On Christmas Day, December 25, 1826, he married fellow villager Mary Ellis at Hothfield parish church, fathering Jane (Giles) Heathfield (1833–1930)—who later migrated through New York and Wisconsin to pioneer Pipestone County, Minnesota. William died in Hothfield in 1837 at about age fifty-seven and is buried there.",
     notes: "FamilySearch Tree PID: LZNL-GPP (33 primary sources attached).",
   },
   {
@@ -1372,7 +1372,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (10 attached primary sources on FamilySearch, PID GCCG-N82).",
+      "Born in 1802 in Hothfield, Kent, England, she married fellow parishioner William Giles on Christmas Day, December 25, 1826 in her home village. Mother of Jane (Giles) Heathfield (1833–1930), she was widowed when William died in 1837 and passed away herself in Hothfield in 1844 at about age forty-two, leaving eleven-year-old Jane—who later married Charles Heathfield and lived to age ninety-seven on the Minnesota prairie.",
     notes: "FamilySearch Tree PID: GCCG-N82 (10 primary sources attached).",
   },
   {
@@ -1400,7 +1400,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (32 attached primary sources on FamilySearch, PID GQ8M-5G6).",
+      "Born May 17, 1800 in Neuemoor, Hesel, Leer, East Frisia to Harm Gerdes De Wall and Janna Albers, he married Großefehn native Gretje Epkes Meinen on September 4, 1825 in Aurich-Oldendorf. Making his home in the fen-colony hamlet of Zwischenbergen in Strackholt parish, he fathered Folke Gerdes (Dewall) Lüschen (1839–1912), whose family later settled in Plymouth County, Iowa. Outliving Gretje by six years, he died August 25, 1871 at age seventy-one and rests at Suurhusen near Emden.",
     notes: "FamilySearch Tree PID: GQ8M-5G6 (32 primary sources attached).",
   },
   {
@@ -1427,7 +1427,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (29 attached primary sources on FamilySearch, PID LDB7-3GX).",
+      "Born January 31, 1806 in Großefehn, Aurich, East Frisia—the oldest canal-cut peat colony in the region—to Epke Janssen Meinen and Folke Peters. On September 4, 1825 she married Gerd Harms De Wall in Aurich-Oldendorf and settled in Zwischenbergen, Strackholt, where she raised daughter Folke Gerdes (Dewall) Lüschen (1839–1912), future Iowa immigrant. She died February 26, 1865 at age fifty-nine and is buried at Strackholt.",
     notes: "FamilySearch Tree PID: LDB7-3GX (29 primary sources attached).",
   },
   {
@@ -1454,7 +1454,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (6 attached primary sources on FamilySearch, PID LBLP-D56).",
+      "East Frisian family patriarch in Lower Saxony, Germany (recorded as Terese H. Grerke Bohlken in FamilySearch records) who married Gesche Margarete Tholen. He was the father of Wilhelm Bohlken of Hoheesche in Reepsholt parish, Wittmund, whose five children included the Bohlken siblings who emigrated to the American Midwest in the late 1860s and 1870s.",
     notes: "FamilySearch Tree PID: LBLP-D56 (6 primary sources attached).",
   },
   {
@@ -1481,7 +1481,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (4 attached primary sources on FamilySearch, PID LBLP-HSW).",
+      "East Frisian matriarch of Lower Saxony, Germany who married Terese H. Grerke Bohlken and raised son Wilhelm Bohlken. Through Wilhelm's household in the Geest hamlet of Hoheesche in Reepsholt parish, Wittmund, her lineage carried across the Atlantic to the Midwestern Koopman–Bohlken families.",
     notes: "FamilySearch Tree PID: LBLP-HSW (4 primary sources attached).",
   },
   {
@@ -1509,7 +1509,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Farmer domiciled in Acquaviva, Cagli; reported age 39 in 1876 and 56 in December 1893 when he declared grandson Alipio's birth while son Pietro was away. Living at wife Anna Petroni's death on December 13, 1908 and deceased before Pietro's death on February 10, 1931.",
+      "Born around 1836–1837 in the Apennine parish of Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy, he farmed there across the nineteenth century with his wife Anna Petroni. Documented at age thirty-nine in 1876 and age fifty-six in December 1893—when he walked to the Cagli civil office to declare the birth of grandson Alipio Vitale Gualtiero Panichi while son Pietro was away—Antonio was still living when Anna died at Acquaviva #36 on December 13, 1908, and passed away before Pietro's death in February 1931.",
     notes:
       "Parents remain open. Note that Portale Antenati's 1912 Cagli Morti volume (an_ua3096438) is mislabeled with Tarugo's 18-page register; 1912–1914 Cagli death acts require direct archive check.",
   },
@@ -1540,7 +1540,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Born circa 1836 in Cagli to Vitale Petroni and Francesca Petrelli. Died December 13, 1908 at Acquaviva #36, age 72, recorded as wife of living Antonio Panichi (Cagli Morti 1908, act 265).",
+      "Born around 1836 in Cagli, Pesaro e Urbino, Marche, Italy to Castell'Onesto landowner (possidente) Vitale Petroni and Francesca Petrelli. Married Acquaviva farmer Antonio Panichi and worked as a contadina (peasant farmer), raising son Pietro Panichi (1864–1931) and welcoming grandson Alipio (b. 1893) before his 1909 emigration to Hibbing, Minnesota. She died at Acquaviva #36 on December 13, 1908 at age seventy-two (Cagli Morti Act #265), survived by Antonio.",
     notes: "Original death act verified on Portale Antenati (an_ud3092885).",
   },
   {
@@ -1567,7 +1567,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (20 attached primary sources on FamilySearch, PID KHJR-QFL).",
+      "Born in 1834 in Møre og Romsdal, Norway, he married Oline Severine Larsdatter Hustadnæs in the steep fjord parish of Hjørundfjord in Sunnmøre. Father of Berthe Marie (Velle) Ose—born June 29, 1852 and baptized at Hjørundfjord—who married Rasmus Johannes Ose on July 3, 1881 in Ørsta and sailed five days later from Bergen for Norman County, Minnesota alongside Velle neighbors.",
     notes: "FamilySearch Tree PID: KHJR-QFL (20 primary sources attached).",
   },
   {
@@ -1594,7 +1594,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "probable",
     story:
-      "Documented ancestor in the garden branch (2 attached primary sources on FamilySearch, PID MX8J-ZMR).",
+      "Native of Hustadnæs in Hjørundfjord parish, Sunnmøre, Møre og Romsdal, Norway, where she married Lars Knudsen Velle. Mother of Berthe Marie (Velle) Ose (born June 29, 1852, recorded in the Hjørundfjord parish baptism register), whose July 1881 wedding and departure from Bergen brought her family's Sunnmøre heritage to Norman County, Minnesota.",
     notes: "FamilySearch Tree PID: MX8J-ZMR (2 primary sources attached).",
   },
   {
@@ -1657,7 +1657,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Born April 3, 1850 in Pozzo di Strada, Torino to Angelo Bretto and Maria Cornelio/Carneglia. Married Giuseppe Antonio Neirotti on February 5, 1871 in Lingotto, immigrated to Hibbing with daughters Clara and Teresa aboard La Champagne in May 1900, and died April 19, 1931 (MNHS 1931-MN-013341).",
+      "Born April 3, 1850 in Pozzo di Strada, Torino, Piedmont, Italy to Montanaro kiln worker (fornaciaio) Angelo Bretto and Maria Cornelio/Carneglia (Parish Act #17, distinct from older sister Maria Cattarina, b. 1848). On February 5, 1871 she married Borgaro Torinese native Giuseppe Antonio Neirotti at Lingotto parish in Turin, emigrating from Caselle aboard S.S. La Champagne in May 1900 with daughters Clara and Teresa to join Giuseppe in Hibbing, Minnesota. Living to age eighty-one, she died April 19, 1931 in Hibbing (MNHS 1931-MN-013341) and rests at Maple Hill Cemetery.",
     notes:
       "Distinct from older sister Maria Cattarina Bretto (b. June 26, 1848 Montanaro; m. Domenico Milano 1880; d. 1912 Montalenghe).",
   },
@@ -1685,7 +1685,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (5 attached primary sources on FamilySearch, PID MX6H-KNF).",
+      "Born before October 30, 1808 at Hagen in Møre og Romsdal, Norway, he married Berte Maria Davidsdatter Mork on July 7, 1844 in Volda parish and settled on the Ose farmstead in Sunnmøre. Father of Rasmus Johannes Ose (born December 27, 1859, Volda/Ørsta MINI baptism), he lived to see Rasmus marry Berthe Marie Velle in Ørsta on July 3, 1881 and sail five days later for Norman County, Minnesota, dying in Norway around 1891 at about age eighty-three.",
     notes: "FamilySearch Tree PID: MX6H-KNF (5 primary sources attached).",
   },
   {
@@ -1712,7 +1712,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (7 attached primary sources on FamilySearch, PID MX6W-265).",
+      "Born August 22, 1821 at Mork in Møre og Romsdal, Norway, she married Anders Colbensen on July 7, 1844 in Volda parish and made her home on the Ose farmstead in Sunnmøre. Mother of 1881 Minnesota emigrant Rasmus Johannes Ose (born December 27, 1859, recorded in the Volda/Ørsta baptismal register), she died at Ose on December 14, 1872 at age fifty-one and is buried at Ørsta.",
     notes: "FamilySearch Tree PID: MX6W-265 (7 primary sources attached).",
   },
   {
@@ -1739,7 +1739,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the sather branch (48 attached primary sources on FamilySearch, PID KDB5-X63).",
+      "Born December 17, 1786 at Amundrud in Oppland, Norway, he settled in Nannestad parish north of Christiania (Oslo) at the Herberg farm and married Lybekk native Anne Davidsdatter on November 12, 1818. Father of Jens Kristian Augustinusen (born July 11, 1830, Nannestad KLOK baptism)—whose 1883 voyage aboard S.S. Angelo carried the family to Clay County, Minnesota—Augustinus died in Nannestad on December 16, 1866, one day shy of his eightieth birthday.",
     notes: "FamilySearch Tree PID: KDB5-X63 (48 primary sources attached).",
   },
   {
@@ -1766,7 +1766,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the sather branch (39 attached primary sources on FamilySearch, PID KHSR-4F4).",
+      "Born February 14, 1793 at Lybekk in Akershus, Norway, she married Augustinus Jensen Herberg on November 12, 1818 in Nannestad parish north of Christiania (Oslo). Mother of Jens Kristian Augustinusen (born July 11, 1830, Nannestad KLOK baptismal register)—who later married Anne Olsdatter and sailed for Lake Park, Minnesota in 1883—she spent her life in Akershus and died at Lybekk.",
     notes: "FamilySearch Tree PID: KHSR-4F4 (39 primary sources attached).",
   },
   {
@@ -1793,7 +1793,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (8 attached primary sources on FamilySearch, PID 27TY-5K1).",
+      "Norwegian family patriarch of Oppland, Norway who with his wife Marthe Larsdatter raised daughter Regine Olsdatter (Garden) (born January 9, 1819 in Oppland). Through Regine's 1837 Østre Toten marriage to schoolteacher Lars Johannessen, he was the maternal grandfather of Waukon Township, Minnesota homesteader Johannes Larsen ('John L.') Garden.",
     notes: "FamilySearch Tree PID: 27TY-5K1 (8 primary sources attached).",
   },
   {
@@ -1820,7 +1820,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the garden branch (8 attached primary sources on FamilySearch, PID 27TY-52S).",
+      "Wife of Ole Rasmussen of Oppland, Norway and mother of Regine Olsdatter (Garden) (1819–1893). Through Regine's 1837 marriage to Østre Toten schoolteacher Lars Johannessen and later migration to Minnesota, her descendants established the Garden farmstead near Gary in Norman County.",
     notes: "FamilySearch Tree PID: 27TY-52S (8 primary sources attached).",
   },
   {
@@ -1847,7 +1847,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the sather branch (55 attached primary sources on FamilySearch, PID MDYW-YMK).",
+      "Born in 1797 in Enebakk, Akershus, Norway southeast of Christiania (Oslo), he moved north to Nannestad parish where he married Kari Gulbrandsdatter on December 28, 1829 (confirmed by original Nannestad marriage and baptism scans). Father of Anne Olsdatter (born August 18, 1829), who married Jens Kristian Augustinusen in Nannestad in 1853 and emigrated aboard S.S. Angelo to Clay County, Minnesota in 1883.",
     notes: "FamilySearch Tree PID: MDYW-YMK (55 primary sources attached).",
   },
   {
@@ -1874,7 +1874,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "verified",
     story:
-      "Documented ancestor in the sather branch (33 attached primary sources on FamilySearch, PID 2WMG-4R2).",
+      "Born September 12, 1803 in Nannestad, Akershus, Norway, she married Enebakk native Ole Gulbrandsen on December 28, 1829 in Nannestad parish (Nannestad MINI marriage register). Mother of Anne Olsdatter (1829–1916)—whose 1853 marriage to Jens Kristian Augustinusen and 1883 passage aboard S.S. Angelo carried the family to Lake Park and Keene Township, Minnesota.",
     notes: "FamilySearch Tree PID: 2WMG-4R2 (33 primary sources attached).",
   },
   {
@@ -1901,7 +1901,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "probable",
     story:
-      "Documented ancestor in the garden branch (2 attached primary sources on FamilySearch, PID GCWP-V45).",
+      "Norwegian patriarch of Fåberg parish near Lillehammer, Oppland, at the mouth of the Gudbrandsdal valley. With his wife Johanna he fathered Christian Christofferson Mahlum (born August 21, 1822 in Fåberg), whose descendants emigrated to Polk and Norman Counties in northwestern Minnesota.",
     notes: "FamilySearch Tree PID: GCWP-V45 (2 primary sources attached).",
   },
   {
@@ -1928,7 +1928,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sather",
     confidence: "probable",
     story:
-      "Documented ancestor in the garden branch (2 attached primary sources on FamilySearch, PID GCWP-LLG).",
+      "Wife of Christopher of Fåberg parish near Lillehammer, Oppland, Norway, and mother of Christian Christofferson Mahlum (1822–1902). Through her granddaughter Ingeborg Christiansdatter (Mahlum) Garden's 1881 emigration, her Gudbrandsdal roots took hold on the Minnesota prairie.",
     notes: "FamilySearch Tree PID: GCWP-LLG (2 primary sources attached).",
   },
   {
@@ -1955,7 +1955,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the kassenborg branch (3 attached primary sources on FamilySearch, PID MFMP-41Z).",
+      "Born in 1747 in the Valdres valley parish of Nord-Aurdal, Oppland, Norway, he married fellow parishioner Ingri Olesdr on May 12, 1768 in Nord-Aurdal. Father of Siri Knudsdr (born 1781), he was the maternal grandfather of Gulbrand Gulbrandson Kassenborg ('Gilbert Gilbertson', 1811–1888), the famed 1850 emigrant blacksmith who carried his iron anvil from Norway to Minnesota.",
     notes: "FamilySearch Tree PID: MFMP-41Z (3 primary sources attached).",
   },
   {
@@ -1982,7 +1982,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the kassenborg branch (6 attached primary sources on FamilySearch, PID KCKW-XCJ).",
+      "Born in 1751 in Nord-Aurdal, Valdres, Oppland, Norway, she married Knud Iverson on May 12, 1768 in Nord-Aurdal at about age seventeen. Mother of Siri Knudsdr (born 1781) and maternal grandmother of anvil-bearing pioneer blacksmith Gulbrand Gulbrandson Kassenborg (1811–1888), she helped anchor the deep Valdres heritage of the Minnesota Juve–Sather line.",
     notes: "FamilySearch Tree PID: KCKW-XCJ (6 primary sources attached).",
   },
   {
@@ -2009,7 +2009,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the boen branch (23 attached primary sources on FamilySearch, PID LY41-B5C).",
+      "Born July 18, 1779 at Haddeland in Dal parish, Tinn, Telemark, Norway, he married Helge Nilsdatter Boen on November 8, 1812 at her family's Bøen farm west of Lake Tinnsjø near Rjukan. Father of Øvre Bøen farmer Ole Pedersen Boen (1814–1875), he was widowed young when Helge died in 1818 and remained at Bøen until dying on New Year's Eve, December 31, 1839, at age sixty; buried in Dal.",
     notes: "FamilySearch Tree PID: LY41-B5C (23 primary sources attached).",
   },
   {
@@ -2036,7 +2036,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the boen branch (10 attached primary sources on FamilySearch, PID M6P7-LJR).",
+      "Born in 1792 on the Bøen farmstead in Dal parish, Tinn, Telemark, Norway near Rjukan, she married Haddeland native Peder Olsen on November 8, 1812 at Bøen. Mother of Ole Pedersen Boen (1814–1875) and grandmother of 1869 American emigrant Peder Olsen Boen, she died young at about age twenty-six on May 27, 1818 in Dal.",
     notes: "FamilySearch Tree PID: M6P7-LJR (10 primary sources attached).",
   },
   {
@@ -2063,7 +2063,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "probable",
     story:
-      "Documented ancestor in the morken branch (2 attached primary sources on FamilySearch, PID L11X-SFV).",
+      "Telemark, Norway patriarch who with his wife Liva raised son Ole Torgrimsen Morken (born April 12, 1808 in Moland, Telemark). Through Ole's March 1867 emigration from Morken under Bondal in Fyresdal, the Morken name was transplanted to Houston County, Minnesota.",
     notes: "FamilySearch Tree PID: L11X-SFV (2 primary sources attached).",
   },
   {
@@ -2090,7 +2090,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "probable",
     story:
-      "Documented ancestor in the morken branch (2 attached primary sources on FamilySearch, PID L11X-VZS).",
+      "Wife of Torgrim Morken in Telemark, Norway and mother of Ole Torgrimsen Morken (1808–1888). Her son and grandson Torgrim Olson Morken carried the family's Telemark roots across the Atlantic in 1867 to settle near Stone Church in Houston County, Minnesota.",
     notes: "FamilySearch Tree PID: L11X-VZS (2 primary sources attached).",
   },
   {
@@ -2117,7 +2117,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the boen branch (29 attached primary sources on FamilySearch, PID K8DB-GQ8).",
+      "Born December 16, 1786 in Tinn, Bratsberg (Telemark), Norway, he married Dal native Aslaug Johnsdatter on June 3, 1811 in Tinn parish. Father of Birgit Olsdatter (born August 23, 1817 at Øverland, wife of Øvre Bøen farmer Ole Pedersen Boen), he outlived Aslaug by thirty-two years in the Rjukan–Dal valley, dying October 6, 1866 at age seventy-nine and resting at Rjukan.",
     notes: "FamilySearch Tree PID: K8DB-GQ8 (29 primary sources attached).",
   },
   {
@@ -2144,7 +2144,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "juve",
     confidence: "verified",
     story:
-      "Documented ancestor in the boen branch (21 attached primary sources on FamilySearch, PID KFYK-VNT).",
+      "Born around April 14, 1789 in Dal parish, Tinn, Bratsberg (Telemark), Norway, she married Ole Jonsen on June 3, 1811 in Tinn. Mother of Birgit Olsdatter (1817–1867) and maternal grandmother of 1869 American emigrant Peder Olsen Boen, she died in Dal on April 4, 1834 at age forty-four and is buried there.",
     notes: "FamilySearch Tree PID: KFYK-VNT (21 primary sources attached).",
   },
   {
@@ -2172,7 +2172,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (18 attached primary sources on FamilySearch, PID 2DXR-8CF).",
+      "Born August 28, 1791 in Northumberland County, Pennsylvania to pioneer John L. Miller (who later settled at Chilo on the Ohio River), he moved west to Ohio and married Lancaster County, Pennsylvania native Susan Catherine Mitchell on April 22, 1813 in Clermont County. Settling briefly in Jeffersonville, Clark County, Indiana—where daughter Harriet M. (Keller) was born in 1814—he later farmed in Neoga Township, Cumberland County, Illinois, dying October 11, 1870 at age seventy-nine and resting in Drummond Cemetery.",
     notes: "FamilySearch Tree PID: 2DXR-8CF (18 primary sources attached).",
   },
   {
@@ -2199,7 +2199,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (12 attached primary sources on FamilySearch, PID L6Y6-LBX).",
+      "Born January 6, 1791 in Lancaster County, Pennsylvania to John Mitchell and Juda Holligern, she migrated west to the Ohio River valley and married Northumberland County native Martin Miller on April 22, 1813 in Clermont County, Ohio. After bearing daughter Harriet M. (Miller) Keller in Jeffersonville, Indiana in 1814, she moved west with the family to Cumberland County, Illinois; outliving Martin by six years, she died February 6, 1877 at age eighty-six and rests beside him at Drummond Cemetery near Neoga.",
     notes: "FamilySearch Tree PID: L6Y6-LBX (12 primary sources attached).",
   },
   {
@@ -2226,7 +2226,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (4 attached primary sources on FamilySearch, PID L6M6-WBX).",
+      "Born in 1837 in Alabama, he pushed west into the hill country of northern Mississippi as a young man, marrying Georgia-born Nancy Caroline Godfrey on September 8, 1857 in Pontotoc County. Father of William S. Wester (born September 1859 in Mississippi), he launched the Wester branch that moved on to Lamar and Delta Counties in Northeast Texas.",
     notes: "FamilySearch Tree PID: L6M6-WBX (4 primary sources attached).",
   },
   {
@@ -2253,7 +2253,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (4 attached primary sources on FamilySearch, PID L8WD-X8Y).",
+      "Born in 1838 in Georgia, she migrated west with her family to northern Mississippi and married Alabama-born James M. Wester on September 8, 1857 in Pontotoc County. Mother of William S. Wester (born September 1859 in Mississippi), she was the paternal grandmother of Delta County farmer Robert Corbert Wester.",
     notes: "FamilySearch Tree PID: L8WD-X8Y (4 primary sources attached).",
   },
   {
@@ -2280,7 +2280,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (24 attached primary sources on FamilySearch, PID KGCH-92N).",
+      "Born June 11, 1850 near Scottsboro, Jackson County, Alabama to Robert Ellison Toon and Mary Martha Hogue, he married Mary Tabitha ('Doll') McCutchen on January 11, 1876 and fathered an extraordinary family of sixteen children, including William Macklin Toon (1879–1964). Migrating from northern Alabama to Texas in 1887, he settled around 1896 on a farm in the Liberty Grove community of Delta County near Cooper. Outliving Doll by twenty-five years, he died of influenza and pneumonia on New Year's Day, January 1, 1931, at age eighty and rests beside her in Liberty Grove Cemetery.",
     notes: "FamilySearch Tree PID: KGCH-92N (24 primary sources attached).",
   },
   {
@@ -2307,7 +2307,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (16 attached primary sources on FamilySearch, PID MXVJ-54P).",
+      "Born January 24, 1858 in Scottsboro, Jackson County, Alabama and fondly known as 'Doll,' she married James William Toon on January 11, 1876 and bore sixteen children, including William Macklin Toon (1879–1964). Joining the 1887 migration from Jackson County, Alabama to Texas, she helped establish the family's farm in the Liberty Grove community of Delta County around 1896, where her children attended school and church singings at the old Liberty Grove schoolhouse. She died October 16, 1905 at age forty-seven and rests in Liberty Grove Cemetery.",
     notes: "FamilySearch Tree PID: MXVJ-54P (16 primary sources attached).",
   },
   {
@@ -2334,7 +2334,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (11 attached primary sources on FamilySearch, PID LKPW-9YS).",
+      "Born April 12, 1850 in Mississippi, he moved west across the Mississippi River into southwestern Arkansas where he married North Carolina-born Laura Maranda Clifford on September 28, 1873 in Lafayette County. Relocating into Northeast Texas—living in Bowie, Montague County and Cooper, Delta County—he and Laura raised daughters including Bessie (Goodwin) Siddle Toon (b. 1883), Hautensie (b. 1888 in Cooper), and Mayme. Widowed in 1898, he died in Texas on January 20, 1920 at age sixty-nine.",
     notes: "FamilySearch Tree PID: LKPW-9YS (11 primary sources attached).",
   },
   {
@@ -2361,7 +2361,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (10 attached primary sources on FamilySearch, PID LKPW-SSS).",
+      "Born August 24, 1854 in North Carolina, she migrated west to southwestern Arkansas and married Mississippi-born Andrew Jackson Goodwin on September 28, 1873 in Lafayette County. Moving with Andrew to Northeast Texas—where they lived in Bowie and Cooper, Delta County—she raised children including Bessie (Siddle/Toon, b. 1883), Hautensie (b. 1888), and Mayme before her early death at age forty-four on October 15, 1898 in Rusk, Texas.",
     notes: "FamilySearch Tree PID: LKPW-SSS (10 primary sources attached).",
   },
   {
@@ -2388,7 +2388,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (4 attached primary sources on FamilySearch, PID LH25-ZFL).",
+      "Born around 1801 in Randolph/Burke County, North Carolina to Jesse and Mary Bean, he married North Carolina native Barbara around 1822 and fathered Jesse Monroe Bean (1826–1911). On September 15, 1830 he and his father sold out in North Carolina and migrated overland to frontier Jefferson Township, Morgan County, Indiana, where he cleared a farm and lived through the 1850 federal census.",
     notes: "FamilySearch Tree PID: LH25-ZFL (4 primary sources attached).",
   },
   {
@@ -2415,7 +2415,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "probable",
     story:
-      "Documented ancestor in the sparks branch (2 attached primary sources on FamilySearch, PID 2YR3-GGN).",
+      "Born May 4, 1801 in North Carolina, she married Joel Bean around 1822 and became the mother of future Cumberland County, Illinois pioneer Jesse Monroe Bean (1826–1911). Traveling overland with Joel and the Bean clan in September 1830 to settle Jefferson Township, Morgan County, Indiana, she spent the rest of her life on the Indiana frontier, dying August 16, 1852 at age fifty-one and resting in Schultz Cemetery.",
     notes: "FamilySearch Tree PID: 2YR3-GGN (2 primary sources attached).",
   },
   {
@@ -2442,7 +2442,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in the sparks branch (3 attached primary sources on FamilySearch, PID KZBV-JWH).",
+      "Born July 29, 1791 in Abingdon, Washington County, Virginia, she married James Elder and migrated west through Indiana—raising seven children including Joseph, William, James, Robert, Eliza Ann, Rosalinda ('Rosa') Bean (1829–1868), and Gabriel—before settling in Cumberland County, Illinois. Known as 'Barbary,' she died March 14, 1864 at age seventy-two years, seven months, and fourteen days and rests in Salem Cemetery near Toledo alongside daughter Rosa.",
     notes: "FamilySearch Tree PID: KZBV-JWH (3 primary sources attached).",
   },
   {
@@ -2469,7 +2469,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (11 attached primary sources on FamilySearch, PID LHZ8-T5V).",
+      "Born May 22, 1806 in Wonseradeel, Friesland, Netherlands to Jacob Hiddes de Vries and Baukjen Yebs of Schettens, he married Leeuwarden native Antje Sybes Jorna on April 11, 1829 in Wonseradeel (Civil Marriage Act #11). Father of Schraard-born farmhand Sybe Hiddes de Vries (1834–1905)—who later emigrated to Orange City, Iowa—Hidde was widowed young when Antje died in 1839 and lived on in Schettens until his death on June 8, 1873 at age sixty-seven.",
     notes: "FamilySearch Tree PID: LHZ8-T5V (11 primary sources attached).",
   },
   {
@@ -2496,7 +2496,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (6 attached primary sources on FamilySearch, PID GVQX-BV8).",
+      "Born March 4, 1801 in Leeuwarden, Friesland, Netherlands to Sybe Tjeerds Jorna (who passed away in Jelsum just weeks before her wedding) and Tjetje Tjeerds, she married Hidde Jacobs de Vries on April 11, 1829 in Wonseradeel (Civil Marriage Act #11). Mother of Sybe Hiddes de Vries (born October 13, 1834 in Schraard), grandfather of Pipestone County farmer James Jasper, she died young in Schettens on February 27, 1839—five days short of her thirty-eighth birthday.",
     notes: "FamilySearch Tree PID: GVQX-BV8 (6 primary sources attached).",
   },
   {
@@ -2523,7 +2523,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (16 attached primary sources on FamilySearch, PID K4P3-6RJ).",
+      "Born June 21, 1772 in Egerton in the Weald of Kent, England, he married Frances Cox on November 22, 1794 in neighboring Boughton Malherbe. Father of Amy (Busbridge) Heathfield (born around 1799–1800 in Smarden), who married John H. Heathfield at Smarden parish church in 1820 before their branch emigrated to America, John died December 29, 1819 in Boughton Malherbe at age forty-seven and rests at Headcorn, Kent.",
     notes: "FamilySearch Tree PID: K4P3-6RJ (16 primary sources attached).",
   },
   {
@@ -2550,7 +2550,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (14 attached primary sources on FamilySearch, PID KHCH-LQJ).",
+      "Born around 1770 in Boughton Malherbe, Kent, England, she married Egerton native John Busbridge on November 22, 1794 in her native parish church. Mother of Amy (Busbridge) Heathfield (1800–1860)—whose descendants carried the family's East Kent roots to Pipestone County, Minnesota—Frances outlived John by sixteen years and died March 4, 1836 in Boughton Malherbe at about age sixty-six.",
     notes: "FamilySearch Tree PID: KHCH-LQJ (14 primary sources attached).",
   },
   {
@@ -2577,7 +2577,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (20 attached primary sources on FamilySearch, PID 9V32-MY9).",
+      "Born in 1802 in Oudehaske, Friesland, Netherlands to Hendrik Alberts Jasper and Rinske Jans, he married Berlikum native Kaatje ('Caatje') Jans van den Burg on August 18, 1825 in Aengwirden (Civil Marriage Act #9). Father of Jacobus Jans Jasper (born December 31, 1840 in Berlikum)—who auctioned his Huins farmhouse 'de Weerhaan' in 1871 and led the Jasper family to Sioux County, Iowa—Jan was widowed on February 5, 1846 when Caatje died aboard a barge at Berlikum.",
     notes: "FamilySearch Tree PID: 9V32-MY9 (20 primary sources attached).",
   },
   {
@@ -2604,7 +2604,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (21 attached primary sources on FamilySearch, PID 9V32-MYQ).",
+      "Born May 16, 1806 in Berlikum, Friesland, Netherlands to Jan Berends van den Burg (d. 1815) and Dieuwke Ymes (d. 1810), she was orphaned by age nine before marrying Oudehaske native Jan Hendrik Jasper on August 18, 1825 in Aengwirden (Civil Marriage Act #9). Mother of 1871 American emigrant Jacobus Jans Jasper (born December 31, 1840 in Berlikum), she died young at age thirty-nine on February 5, 1846—her Frisian civil death act poignantly noting she passed away 'in een schip te Berlikum' (aboard a barge in Berlikum).",
     notes: "FamilySearch Tree PID: 9V32-MYQ (21 primary sources attached).",
   },
   {
@@ -2631,7 +2631,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (10 attached primary sources on FamilySearch, PID GMT9-DHK).",
+      "Born March 21, 1802 in Winsum, Baarderadeel, Friesland, Netherlands to Meike Jacobs Elsma (d. 1828) and Rimke Pieters (d. 1818), grandson of Jacob Walters, Geertje Johannes, Pieter Gijskes de Vries, and Akke Geerds. On May 28, 1831 he married Tjamke Jacobs Hempenius in Baarderadeel (Civil Marriage Act #24), raising daughter Riemke Jacobs (Elsma) Jasper (born June 7, 1841 in Huins), who emigrated to Orange City, Iowa in 1871. Jacob died in Baarderadeel on February 27, 1869 at age sixty-six.",
     notes: "FamilySearch Tree PID: GMT9-DHK (10 primary sources attached).",
   },
   {
@@ -2658,7 +2658,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (9 attached primary sources on FamilySearch, PID GMTM-1Z9).",
+      "Daughter of Jacob Sikkes Hempenius (d. 1808) and Hendrikje Jacobs of Friesland, Netherlands, she married Winsum native Jacob Meikes Elsma on May 28, 1831 in Baarderadeel (Civil Marriage Act #24). Mother of Riemke Jacobs (Elsma) Jasper (born June 7, 1841 at Huins), whose April 1871 emigration with Jacobus Jans Jasper established the Jasper family in Sioux County, Iowa and Pipestone County, Minnesota.",
     notes: "FamilySearch Tree PID: GMTM-1Z9 (9 primary sources attached).",
   },
   {
@@ -2685,7 +2685,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (16 attached primary sources on FamilySearch, PID 2WVC-8LC).",
+      "Born September 19, 1795 in Minnertsga, Friesland, Netherlands to Achlum carpenter Auke Klaazes Wiersma and Grietje Tjeerds, he married Achlum farmer's daughter Klaaske Douwes Westra on June 15, 1823 in Franekeradeel (Civil Marriage Act #17). Making his home in the ancient Frisian terpdorp of Achlum, he raised daughter Akke Klazes (Wiersma) de Vries (1838–1880) and died there December 14, 1853 at age fifty-eight.",
     notes: "FamilySearch Tree PID: 2WVC-8LC (16 primary sources attached).",
   },
   {
@@ -2712,7 +2712,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (18 attached primary sources on FamilySearch, PID L8QK-3MS).",
+      "Born March 18, 1797 in Achlum, Franekeradeel, Friesland, Netherlands to local farmer Douwe Klaazes Westra and Grietje Sikkes, she married carpenter's son Klaas Aukes Wiersma on June 15, 1823 in Franekeradeel (Civil Marriage Act #17). Spending her entire life in her native Frisian mound village of Achlum, she raised daughter Akke Klazes (Wiersma) de Vries (1838–1880) and died February 24, 1855 at age fifty-seven.",
     notes: "FamilySearch Tree PID: L8QK-3MS (18 primary sources attached).",
   },
   {
@@ -2739,7 +2739,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (8 attached primary sources on FamilySearch, PID KDBK-819).",
+      "Born in 1774 in Lower Saxony, Germany, he married Marx native Gesche Engelbrecht on June 3, 1802 in Friedeburg, Wittmund in East Frisia, fathering Johann Hinrich Lüschen (1804–1831). He suffered the devastating double tragedy of losing both his wife Gesche and his twenty-seven-year-old son Johann Hinrich on the exact same day—March 4, 1831—before dying in Friedeburg five years later on March 10, 1836 at about age sixty-two.",
     notes: "FamilySearch Tree PID: KDBK-819 (8 primary sources attached).",
   },
   {
@@ -2766,7 +2766,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (4 attached primary sources on FamilySearch, PID KNHP-DH6).",
+      "Born in 1781 in the East Frisian village of Marx, Friedeburg, Wittmund, Hannover, she married Clas Lüschen on June 3, 1802 in Friedeburg and raised son Johann Hinrich Lüschen (1804–1831), great-grandfather of 1891 Iowa emigrant Gerhard ('Gert') Lüschen. She died in Friedeburg at age fifty on March 4, 1831—the very same day her twenty-seven-year-old son Johann Hinrich passed away.",
     notes: "FamilySearch Tree PID: KNHP-DH6 (4 primary sources attached).",
   },
   {
@@ -2793,7 +2793,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (24 attached primary sources on FamilySearch, PID LZNP-1C7).",
+      "Born December 5, 1736 in Hothfield, Kent, England, he lived nearly nine decades in his native East Kent village—spanning the reigns of King George II, George III, and George IV. On October 15, 1775 he married Biddenden native Thomasin Groves at Hothfield parish church and fathered William Giles (1780–1837), grandfather of Minnesota pioneer Jane (Giles) Heathfield. He died December 11, 1825 at age eighty-nine and rests at Hothfield.",
     notes: "FamilySearch Tree PID: LZNP-1C7 (24 primary sources attached).",
   },
   {
@@ -2820,7 +2820,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (28 attached primary sources on FamilySearch, PID LRRC-ZMW).",
+      "Born June 3, 1753 in the historic Weald clothmaking village of Biddenden, Kent, England, she married Hothfield resident John Giles on October 15, 1775 at Hothfield parish church. Mother of William Giles (1780–1837) and great-grandmother of the Heathfield family that pioneered Fountain Prairie Township in Pipestone County, Minnesota, she was laid to rest at Hothfield.",
     notes: "FamilySearch Tree PID: LRRC-ZMW (28 primary sources attached).",
   },
   {
@@ -2847,7 +2847,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (3 attached primary sources on FamilySearch, PID P9NW-9CS).",
+      "Born April 15, 1764 in Aurich, East Frisia, Hannover, he married Friedeburg native Janna Albers on April 20, 1799 in Bagband parish. Settling in the East Frisian fen-colony village of Zwischenbergen, he fathered Gerd Harms De Wall (1800–1871)—grandfather of Plymouth County, Iowa emigrant Folke Gerdes (Dewall) Lüschen—and lived to age eighty-five, dying April 21, 1849.",
     notes: "FamilySearch Tree PID: P9NW-9CS (3 primary sources attached).",
   },
   {
@@ -2875,7 +2875,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (8 attached primary sources on FamilySearch, PID KNMP-DHQ).",
+      "Born July 28, 1774 in Friedeburg, Wittmund, East Frisia, she married Aurich native Harm Gerdes De Wall on April 20, 1799 in Bagband parish. Helping build a household in the East Frisian peat-colony hamlet of Zwischenbergen near Großefehn, she raised son Gerd Harms De Wall (1800–1871) and died there March 9, 1846 at age seventy-one.",
     notes: "FamilySearch Tree PID: KNMP-DHQ (8 primary sources attached).",
   },
   {
@@ -2902,7 +2902,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (7 attached primary sources on FamilySearch, PID LCXN-LMQ).",
+      "Born May 10, 1762 in Großefehn, Aurich, East Frisia—the region's oldest canal-cut peat colony—he married fellow villager Folke Peters on December 13, 1788 in Timmel parish. Father of Gretje Epkes (Meinen) De Wall (1806–1865), whose daughter Folke later emigrated to Akron, Iowa, Epke spent his entire seventy-one years in Großefehn and died there August 22, 1833.",
     notes: "FamilySearch Tree PID: LCXN-LMQ (7 primary sources attached).",
   },
   {
@@ -2929,7 +2929,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the koopman branch (7 attached primary sources on FamilySearch, PID L8M5-8JD).",
+      "Born April 18, 1761 in the East Frisian peat-colony village of Großefehn, Aurich, Hannover, she married Epke Janssen Meinen on December 13, 1788 in Timmel parish. Mother of Gretje Epkes (Meinen) De Wall (1806–1865) and namesake of her granddaughter Folke Gerdes Dewall—who later emigrated to Plymouth County, Iowa—she lived to age eighty-one in Großefehn, dying July 13, 1842.",
     notes: "FamilySearch Tree PID: L8M5-8JD (7 primary sources attached).",
   },
   {
@@ -2960,7 +2960,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Landowner (possidente) of Castell'Onesto, Cagli; died August 1, 1892 at age 84, widower of Francesca Petrelli. Original death act #189 names his parents as the late Luca Petroni and Maria Rovelli.",
+      "Born around 1808 in Cagli, Pesaro e Urbino, Marche, Italy to Luca Petroni and Maria Rovelli, he lived as a respected landowner (possidente) in the Apennine hamlet of Castell'Onesto above Cagli. Married to Francesca Petrelli—who predeceased him—he was the father of Anna (Petroni) Panichi (c. 1836–1908) and great-grandfather of Mesabi Iron Range immigrant Alipio Panichi. He died at Castell'Onesto #8 on August 1, 1892 at age eighty-four (Cagli Morti Act #189).",
     notes: "Original death act verified on Portale Antenati (an_ud3074843).",
   },
   {
@@ -2987,7 +2987,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Wife of Vitale Petroni and mother of Anna Petroni (confirmed in both Vitale's 1892 and Anna's 1908 original Cagli death acts). Deceased before August 1, 1892.",
+      "Native of Cagli, Pesaro e Urbino, Marche, Italy, she married Castell'Onesto landowner (possidente) Vitale Petroni (c. 1808–1892) and became the mother of Acquaviva farmer Anna (Petroni) Panichi (c. 1836–1908)—a parentage confirmed across both Vitale's 1892 and Anna's 1908 original Cagli civil death acts. She died in Cagli prior to August 1, 1892.",
     notes:
       "No own death act appears in Cagli's 1875–1892 nominative index; check unindexed 1866–1874 Cagli Morti registers or pre-1866 parish books for her parents.",
   },
@@ -3015,7 +3015,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (13 attached primary sources on FamilySearch, PID L1PK-GDN).",
+      "Born in 1814 in the Netherlands, she became the mother of Hendrika (van Vuren) Visser in the river-island region of South Holland around Dordrecht and the Oude Maas south of Rotterdam. She died tragically young at age twenty-five on February 25, 1839 in Dordrecht, leaving daughter Hendrika to grow up in Zuid-Holland before marrying Hendrik Visser in Heerjansdam in 1862.",
     notes: "FamilySearch Tree PID: L1PK-GDN (13 primary sources attached).",
   },
   {
@@ -3044,7 +3044,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Kiln worker (fornaciaio) native of Montanaro, son of Domenico Bretto and Maria Ferrero. Widowed by Maria Cornelio between 1860 and 1864, he remarried Maria Viola in Montanaro on January 19, 1864 at age 39. Still living in July 1888 and deceased before December 1912.",
+      "Born around 1824–1825 in Montanaro, Torino, Piedmont, Italy to Domenico Bretto and Maria Ferrero, he worked as a kiln worker (fornaciaio) in the Canavese plain north of Turin. With his first wife Maria Cornelio/Carneglia he fathered Maria Cattarina (b. 1848), Maria (Bretto) Neirotti (b. April 3, 1850 at Pozzo di Strada, Torino, who emigrated to Hibbing in 1900), and Geltrude (b. 1860); widowed between 1860 and 1864, he remarried Maria Viola in Montanaro on January 19, 1864 at age thirty-nine and lived past July 1888.",
     notes:
       "Original Montanaro marriage act (3Q9M-CS8K-XSNN-Z) and 1848–1888 parish acts establish parents Domenico Bretto & Maria Ferrero.",
   },
@@ -3074,7 +3074,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "rutar",
     confidence: "verified",
     story:
-      "Daughter of Antonio Cornelio and first wife of Angelo Bretto of Montanaro; mother of Maria (Bretto) Neirotti. Died between November 14, 1860 (birth of daughter Geltrude) and January 19, 1864 (Angelo's remarriage as her widower).",
+      "Born around 1829 in Torino Province, Piedmont, Italy to Antonio Cornelio (spelled Cornelio, Corneglio, and Carneglia across Piedmont parish acts and granddaughter Teresa Romani's 1988 Minnesota death record). First wife of Montanaro kiln worker (fornaciaio) Angelo Bretto, she bore Maria Cattarina (b. 1848), Maria (Bretto) Neirotti (b. April 3, 1850 in Pozzo di Strada, Torino, who emigrated to Hibbing in 1900), and Geltrude (b. November 14, 1860), dying in Montanaro between November 1860 and January 1864.",
     notes:
       "Spelled Cornelio, Corneglio, Cornaglio, and Carneglia across Piedmont parish acts and granddaughter Teresa Romani's 1988 Minnesota death record.",
   },
@@ -3102,7 +3102,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (4 attached primary sources on FamilySearch, PID 9QYC-PQ7).",
+      "Born September 19, 1798 in the polder village of Rhoon on the South Holland island of IJsselmonde south of Rotterdam, he married Heerjansdam native Hilligje Veldhoen on November 10, 1825 in neighboring Kleine Lindt. Father of Pleun Lems (1826–1901)—whose 1857 marriage to Maria de Jong united two Heerjansdam families later connected to Sioux County, Iowa—Gerrit lived on as a widower in Heerjansdam until dying August 18, 1874 at age seventy-five, twenty-seven years to the day after Hilligje's death.",
     notes: "FamilySearch Tree PID: 9QYC-PQ7 (4 primary sources attached).",
   },
   {
@@ -3129,7 +3129,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (6 attached primary sources on FamilySearch, PID LZ5B-YNB).",
+      "Born September 13, 1804 in the South Holland dike village of Heerjansdam along the Waal waterway south of Rotterdam, she married Rhoon native Gerrit Lems on November 10, 1825 in neighboring Kleine Lindt. Mother of Pleun Lems (1826–1901) and paternal grandmother of Bastiana (Lems) Visser, she died in her native Heerjansdam on August 18, 1847 at age forty-two.",
     notes: "FamilySearch Tree PID: LZ5B-YNB (6 primary sources attached).",
   },
   {
@@ -3156,7 +3156,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (14 attached primary sources on FamilySearch, PID 2CYS-ZS9).",
+      "Born January 20, 1786 in Heerjansdam, South Holland, Netherlands, he married fellow villager Maria Kapteijn on June 23, 1819 in Heerjansdam. Father of Maria (de Jong) Lems (1835–1910), whose 1857 marriage to Pleun Lems united two Zuid-Holland families later tied to Sioux County, Iowa, Bastiaan died across the Nieuwe Maas at Katendrecht in Rotterdam on September 25, 1853 at age sixty-seven.",
     notes: "FamilySearch Tree PID: 2CYS-ZS9 (14 primary sources attached).",
   },
   {
@@ -3183,7 +3183,7 @@ export const FS_PEOPLE: NewPersonRow[] = [
     familySide: "koopman",
     confidence: "verified",
     story:
-      "Documented ancestor in the jasper branch (16 attached primary sources on FamilySearch, PID KZ7P-3JW).",
+      "Born October 8, 1794 in the South Holland polder village of Heerjansdam south of Rotterdam, she married fellow resident Bastiaan de Jong on June 23, 1819 in Heerjansdam. Mother of Maria (de Jong) Lems (1835–1910) and maternal grandmother of Bastiana (Lems) Visser, she outlived Bastiaan by eighteen years and died in Heerjansdam on December 5, 1871 at age seventy-seven.",
     notes: "FamilySearch Tree PID: KZ7P-3JW (16 primary sources attached).",
   },
 ];

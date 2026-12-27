@@ -292,6 +292,14 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         existing.unions.find(
           (u) => u.id === "union-linda-fs-edward-forrest--fs-goldie-pearl-gi",
         )?.status === "unmarried";
+      const storiesCurrent =
+        !existing.people.some((p) =>
+          (p.story ?? "").startsWith("Documented ancestor in"),
+        ) &&
+        (
+          existing.people.find((p) => p.id === "joshua-hudson-siddall-sr")
+            ?.story ?? ""
+        ).includes("Ripley");
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&
@@ -301,7 +309,8 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
         linksCurrent &&
         willStoryCurrent &&
         noRetiredArtifacts &&
-        edwardsUnionCurrent
+        edwardsUnionCurrent &&
+        storiesCurrent
       ) {
         return existing;
       }

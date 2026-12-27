@@ -68,6 +68,8 @@ export const SLOVENIA_RUTAR_PEOPLE: NewPersonRow[] = [
     birthLat: 45.9206,
     birthLng: 14.5586,
     occupation: "Zimmermaler (house painter)",
+    story:
+      "A skilled Zimmermaler (interior house painter) in Habsburg-era Carniola, Rochus Rutar married Johana Pirc and fathered Anton Rutar Sr. (born c. 1844 outside the parish of Golo). On Anton's 1876 Golo marriage register, the parish priest carefully wrote his name as 'Rochus Rutar (Rütter)'—preserving the exact phonetic link behind the 'Anton Ruter' spelling on his grandson's 1907 S.S. Kroonland ship manifest.",
     notes:
       "Named in both of Anton Rutar Sr.'s Golo marriages (1876 p. 26 writes 'Rochus Rutar (Rütter), Zimmermaler'; 1880 p. 29 writes 'Rochus Rutar, Zimmermaler'). Provisional Gen 7 ancestor pending NŠAL 1888 baptism confirmation of Anton Jr.",
     confidence: "probable",
@@ -84,6 +86,8 @@ export const SLOVENIA_RUTAR_PEOPLE: NewPersonRow[] = [
     birthPlace: "Carniola, Austria (now Slovenia)",
     birthLat: 45.9206,
     birthLng: 14.5586,
+    story:
+      "Born into the Pirc family of nineteenth-century Carniola in the Austrian Empire, Johana married house painter Rochus Rutar. Together they raised their son Anton Rutar Sr., who moved to the hilltop parish of Župnija Golo south of Ljubljana as a young farmhand before acquiring house Dolenje Golo 1 and raising the next generation of the Rutar line.",
     notes:
       "Named as mother of Anton Rutar Sr. in both Golo marriages (1876 p. 26 & 1880 p. 29). Provisional Gen 7 ancestor pending NŠAL 1888 baptism confirmation of Anton Jr.",
     confidence: "probable",
@@ -100,6 +104,8 @@ export const SLOVENIA_RUTAR_PEOPLE: NewPersonRow[] = [
     birthLat: 45.9206,
     birthLng: 14.5586,
     occupation: "1/2 Hübler (smallholder farmer), later Auszügler",
+    story:
+      "A half-holder smallholder farmer (1/2 Hübler) at house Gorenje Golo 6 in the forested hills of Župnija Golo south of Ljubljana, Valentin Volek married Maria Susman and celebrated the birth and baptism of their daughter Ursula on November 7, 1858. By the time Ursula married Anton Rutar Sr. on January 28, 1880, Valentin had retired as an Auszügler and proudly served as one of the witnesses at her wedding.",
     notes:
       "Established father of Ursula Volek (1858 baptism, 1880 marriage; witnessed 1880 marriage). Provisional Gen 7 ancestor pending NŠAL 1888 baptism confirmation of Anton Jr.",
     confidence: "probable",
@@ -116,6 +122,8 @@ export const SLOVENIA_RUTAR_PEOPLE: NewPersonRow[] = [
     birthPlace: "Gorenje Golo 6, Ig, Carniola, Austria (now Slovenia)",
     birthLat: 45.9206,
     birthLng: 14.5586,
+    story:
+      "Maria Susman married smallholder farmer Valentin Volek and made her home at house Gorenje Golo 6 in the upland parish of Golo, Carniola. Together they welcomed daughter Ursula on November 7, 1858, whose marriage down the hill at Dolenje Golo 1 in January 1880 connected the Volek and Susman families to the Rutar household.",
     notes:
       "Established mother of Ursula Volek (1858 baptism, 1880 marriage). Provisional Gen 7 ancestor pending NŠAL 1888 baptism confirmation of Anton Jr.",
     confidence: "probable",

@@ -38,7 +38,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthLng: 10.618,
     confidence: "verified",
     story:
-      "Named as father of Kirsti Monsdatter Lier on her April 4, 1827 Ringsaker marriage entry to Johannes Monsen Aastad (Ringsaker MINI 1826–1837, p. 281, no. 11).",
+      "Rooted at the Lier farm in the Brøttum hills of Ringsaker parish overlooking Lake Mjøsa, Mons Eriksen was the father of Kirsti Monsdatter Lier—named in the Ringsaker ministerial book when Kirsti married her second husband, Johannes Monsen Aastad, on April 4, 1827. Through Kirsti's marriages at Nordre Sæther, he stands at the Norwegian headwaters of the American Sather family.",
   },
   // gro jonsdatter tveten's established tinn/dal lineage (gen 6-7)
   {
@@ -63,7 +63,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     occupation: "Freeholder farmer (Selveier)",
     confidence: "verified",
     story:
-      "Born January 24, 1818 at Gaustad in Tinn and farmed Tveten in Dal parish with wife Aaste Gunnufsdatter Svadde. Married April 9, 1848 at Dal Church with Ole Pedersen Bøen—his future son-in-law's father—serving as witness.",
+      "Born January 24, 1818 at Gaustad beneath the steep walls of Vestfjorddalen in Tinn, Telemark to Niels Gjermundsen and Gro Jonsdatter Søum, John became a freeholder farmer (selveier) at Tveten in Dal parish. On April 9, 1848 he married Aaste Gunnufsdatter Svadde at Dal Church—with neighbor Ole Pedersen Bøen, who would become his daughter Gro's father-in-law twenty years later, standing as witness. John and Aaste raised nine children on Tveten, including Gro (who emigrated to Minnesota aboard the Bark Rjukan in 1869), and John lived to age 96 at Tveito.",
   },
   {
     ...tinn,
@@ -82,7 +82,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthLng: 8.636,
     confidence: "verified",
     story:
-      "Born January 25, 1827 at Svadde in Dal parish, Tinn, to Gunnuf Torbjørnsen and Gunhild Østensdatter. Married John Nielsen Tveten on April 9, 1848 and raised nine children on Tveten farm.",
+      "Born January 25, 1827 at the mountain farm of Svadde in Dal parish, Tinn, Telemark to Gunnuf Torbjørnsen and Gunhild Østensdatter Ingulfsland. She married freeholder John Nielsen Tveten at Dal Church on April 9, 1848 and managed a lively upland farmstead at Tveten, raising nine children—among them daughter Gro (b. February 17, 1849) and teenage son Nils, who crossed the Atlantic together in April 1869 to homestead in Clay County, Minnesota.",
   },
   {
     ...tinn,
@@ -96,7 +96,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthPlace: "Tinn, Telemark, Norway",
     confidence: "verified",
     story:
-      "Father of John Nielsen Tveten; married Gro Jonsdatter Søum on May 31, 1814 at Dal Church and lived as a retired farmer (føderaadsmand) at Tveten in the 1865 census, age 77.",
+      "Born around 1789–1790 in the highland parish of Tinn, Telemark, Niels Gjermundsen married Gro Jonsdatter Søum at Dal Church on May 31, 1814—just two weeks after Norway signed its constitution at Eidsvoll. Father of freeholder John Nielsen Tveten, Niels spent his retirement years as a føderaadsmand (retired farm pensioner) on the Tveten farm, where the 1865 Norwegian census captured him at age 77 surrounded by his grandchildren.",
   },
   {
     ...tinn,
@@ -108,7 +108,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthPlace: "Søum, Tinn, Telemark, Norway",
     confidence: "verified",
     story:
-      "Married Niels Gjermundsen on May 31, 1814 at Dal Church; mother of John Nielsen Tveten.",
+      "Raised at the Søum farm in Tinn, Telemark, Gro Jonsdatter married Niels Gjermundsen at Dal Church on May 31, 1814. Together they established their household in Vestfjorddalen and welcomed son John Nielsen Tveten in January 1818; Gro's own given name passed down to her granddaughter Gro Jonsdatter Tveten Bøen, who carried the family's Telemark traditions to the Red River Valley.",
   },
   {
     ...tinn,
@@ -122,7 +122,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthPlace: "Svadde, Dal, Tinn, Telemark, Norway",
     confidence: "verified",
     story:
-      "Farmer at Svadde in Dal parish, Tinn; married Gunhild Østensdatter Ingulfsland on January 15, 1826.",
+      "Born around 1796 at Svadde in the rugged mountain valley of Dal parish, Tinn, Telemark, Gunnuf Torbjørnsen farmed his ancestral upland holding above Vestfjorddalen. He married Gunhild Østensdatter Ingulfsland at Dal Church on January 15, 1826, and a year later they celebrated the birth of their daughter Aaste, who married into the neighboring Tveten farm.",
   },
   {
     ...tinn,
@@ -137,7 +137,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthPlace: "Ingulfsland, Dal, Tinn, Telemark, Norway",
     confidence: "verified",
     story:
-      "Married Gunnuf Torbjørnsen Svadde on January 15, 1826 at Dal Church; mother of Aaste Gunnufsdatter.",
+      "Born around 1808 at the Ingulfsland farm in Dal parish, Tinn—set along the steep valley leading toward Mount Gaustatoppen—Gunhild Østensdatter married farmer Gunnuf Torbjørnsen Svadde at Dal Church on January 15, 1826. She and Gunnuf raised their family at Svadde, including daughter Aaste (born January 25, 1827), grandmother of Minnesota pioneer Edna Elenora (Boen) Juve.",
   },
 
   // simen simensen bergsengstuen's parents (us-norway bridge remains provisional)
@@ -156,7 +156,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthLng: 10.404,
     confidence: "verified",
     story:
-      "Born in Fåberg and married Eli Nielsdatter of Bergsengstuen at Brøttum Church on November 15, 1821. Enumerated as a 70-year-old retired farmer at Bergsengstuen in 1865.",
+      "Born December 29, 1796 in Fåberg near Lillehammer, Simen Jensen crossed the parish border south into Brøttum, Ringsaker to marry freeholder's daughter Eli Nielsdatter of Bergsengstuen at Brøttum Church on November 15, 1821. Farming as a selveier (freeholder) at Bergsengstuen, he and Eli raised a large household including son Simen (born March 6, 1844, provisionally matched to Wisconsin homesteader Simon S. Bergseng); the 1865 census records Simen at age 70 still living in retirement on Bergsengstuen.",
     notes:
       "Father of Simen Simensen Bergsengstuen (b. March 6, 1844). Link to Wisconsin immigrant Simon S. Bergseng is provisional pending a U.S. marriage, death, or emigration record.",
   },
@@ -174,7 +174,7 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthLng: 10.618,
     confidence: "verified",
     story:
-      "Freeholder's daughter at Bergsengstuen in Brøttum; married Simen Jensen on November 15, 1821.",
+      "Born around 1801 as a freeholder's daughter on the Bergsengstuen farm in Brøttum, Ringsaker—the very same parish along Lake Mjøsa that nurtured the Sather and Sletvold families. She married Fåberg native Simen Jensen at Brøttum Church on November 15, 1821 and raised their children at Bergsengstuen, including son Simen (b. March 6, 1844) and son Even, whose family name echoed across western Wisconsin.",
   },
 
   // margaretha willms's ostfriesland parents (compiled osb + brother's indexed records: provisional)
@@ -197,6 +197,8 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     deathDateText: "Buried April 3, 1897",
     deathPlace: "Reepsholt, Ostfriesland, Germany",
     confidence: "probable",
+    story:
+      "Born March 27, 1818 in Wiesede, Reepsholt parish, Ostfriesland—son of colonist Johann Focken Willms—Johann came of age among the moorland farms and heathlands of East Frisia. He married Gesche Maria Dirks on October 1, 1848 in Reepsholt; before Gesche's early death in 1856, they welcomed children including Dirck Janßen Willms and (provisionally) Margaretha (Willms) Bohlken, both of whom emigrated to Plymouth County, Iowa. Johann remained in Ostfriesland and was buried at Reepsholt on April 3, 1897.",
     notes:
       "Provisional via OSB Reepsholt #6804/#6812, OSB Leerhafe #5286a, OSB Ardorf #1342, and brother Dirck Janßen Willms's indexed Iowa records (FS KNHS-JW9). Original Reepsholt church book scan not yet checked.",
   },
@@ -221,6 +223,8 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     deathDateText: "January 13, 1856",
     deathPlace: "Reepsholt, Ostfriesland, Germany",
     confidence: "probable",
+    story:
+      "Born July 12, 1826 in Ovelgönne in the East Frisian parish of Leerhafe, Gesche Maria Dirks married Johann Willms of neighboring Wiesede on October 1, 1848 in Reepsholt. Their first child arrived in 1849—matching the October 18, 1849 Upschört birth of Iowa pioneer Margaretha (Willms) Bohlken—alongside son Dirck Janßen Willms. Gesche died tragically young at age 29 on January 13, 1856 in Reepsholt.",
     notes:
       "Provisional via OSB Reepsholt #6812 (married Johann Willms October 1, 1848; first child born 1849) and Dirck Janßen Willms's indexed Iowa records (FS KNHS-JW9). Original church book scan not yet checked.",
   },
@@ -234,6 +238,8 @@ export const NORTHERN_EUROPE_PEOPLE: NewPersonRow[] = [
     birthPlace: "Wiesede, Reepsholt, Ostfriesland, Germany",
     occupation: "Colonist (Kolonist)",
     confidence: "probable",
+    story:
+      "A Kolonist (moorland settler-farmer) in Wiesede within Reepsholt parish, Ostfriesland, Johann Focken Willms carved out a livelihood reclaiming sandy heath and fenland along the East Frisian Geest during the early nineteenth century. Local parish lineage books (OSB Reepsholt and Ardorf) identify him as the father of Johann Willms (born March 27, 1818 in Wiesede) and provisional grandfather of Plymouth County pioneer Margaretha (Willms) Bohlken.",
     notes:
       "Lead via OSB Ardorf #1343 and OSB Reepsholt #6804 naming him as father of Johann Willms (b. March 27, 1818 Wiesede). Verify full OSB Reepsholt #6804 sheet and parish book.",
   },

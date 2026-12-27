@@ -200,6 +200,114 @@ const marriages: Marriage[] = [
   },
 ];
 
+const DUTCH_DEPTH_STORIES: Record<string, string> = {
+  // Slagter–Westra (Grootegast & Kollumerland c.a.)
+  "johannes-klasens-slagter":
+    "Son of Klaas Wijbes and Janke Joannes, Johannes Klasens Slagter came of age in the Westerkwartier borderlands of Groningen during the early years of the Kingdom of the Netherlands. On January 20, 1825 he married Sietske Alberts Suiderhof (recorded as Sijtske Zuiderhoff) in Grootegast. Together they raised son Albert Slagter, whose April 27, 1861 Grootegast wedding launched the Slagter line that later crossed the Atlantic aboard the S.S. Rotterdam in 1912.",
+  "sietske-alberts-suiderhof":
+    "Daughter of Albert Hattums Zuiderhoff and Froukjen Sijes, Sietske (also spelled Sijtske) married Johannes Klasens Slagter in Grootegast, Groningen on January 20, 1825. Living along the rural clay-and-peat border between Groningen and Friesland, she and Johannes raised son Albert Slagter, grandfather of Michigan and Iowa immigrant Andrew Slagter.",
+  "jan-theunis-westra":
+    "Son of Teunis Jans Westra and Gerritje Gerrits Kingma, Jan Theunis Westra grew up among the green dairy polders of northeastern Friesland. He married Maaike Jans Kiestra in Kollumerland c.a. on May 14, 1840 and named their daughter Gerritje after his mother; Gerritje's 1861 marriage to Albert Slagter in nearby Grootegast united the Frisian Westra and Groningen Slagter families.",
+  "maaike-jans-kiestra":
+    "Daughter of Jan Jans Kiestra and Trijntje Tebbes de Boer, Maaike Jans Kiestra married Jan Theunis Westra in Kollumerland c.a., Friesland on May 14, 1840. Together they raised daughter Gerritje Westra, who crossed into neighboring Grootegast, Groningen to marry Albert Slagter in April 1861 and became the grandmother of Dutch-American pioneer Andrew Slagter.",
+
+  // Dijkstra–Malda (Oostdongeradeel & Kollumerland c.a.)
+  "luitjen-brands-dijkstra":
+    "Son of Brand Luitjens Dijkstra and Anke Luitjens Bakker, Luitjen Brands Dijkstra lived in the coastal terp-and-dike farmland of Oostdongeradeel in northeastern Friesland. Serving in the 2nd Division of the Frisian Civic Guard (schutterij) during the uneasy years after the 1830 Belgian Revolution, he obtained written marriage consent from his commanding officer before marrying Trijntje Tjerks Stelma on May 3, 1836. Their son Anne Dijkstra later married Pieterke Malda in Kollumerland c.a. in 1870.",
+  "trijntje-tjerks-stelma":
+    "Daughter of Tjerk Willems Schoenmaker Stellema and Antje Cornelis, Trijntje Tjerks Stelma married Frisian Civic Guard member Luitjen Brands Dijkstra in Oostdongeradeel, Friesland on May 3, 1836. Together they raised son Anne Dijkstra, whose daughter Lutske Dijkstra (born 1873 in Waarden, Grijpskerk) married Jan Slagter and helped bring the family to America in 1912.",
+  "lipke-malda":
+    "Son of Sijtse Malda and Grietje Sijtzes, Lipke Malda (recorded as Liepke Sijtzes Molda on his wedding act) married Trijntje Pieters Dijker in Oostdongeradeel, Friesland on November 12, 1821. By January 6, 1839, Lipke and Trijntje were living in the village of Oudwoude in Kollumerland c.a., where they welcomed their daughter Pieterke Malda, future wife of Anne Dijkstra.",
+  "trijntje-dijker":
+    "Daughter of Pieter Hendriks Dijker and Antje Drewes, Trijntje Pieters Dijker married Lipke Malda in Oostdongeradeel, Friesland on November 12, 1821. Making her home in the quiet village of Oudwoude in Kollumerland c.a., she gave birth to daughter Pieterke Malda on January 6, 1839, whose descendants bridged rural Friesland and Groningen to the American Midwest.",
+
+  // Oosterhuis–Leutscher (Bedum & Hoogkerk)
+  "freerk-alberts-oosterhuis":
+    "Son of Albert Gerrits Oosterhuis and Aafke Freerks Oudman, Freerk Alberts Oosterhuis came from the rich clay farmland of Groningen's Hogeland north of Groningen city. He married Martje Klaasen Teisman in Bedum on October 27, 1825, and together they raised son Freerk Oosterhuis, whose grandson Jakob Oosterhuis later sailed aboard the Noordam in 1909 to settle near Hospers, Iowa.",
+  "martje-klaasen-teisman":
+    "Daughter of Klaas Jans Teisman and Janna Jans Havinga, Martje Klaasen Teisman married Freerk Alberts Oosterhuis in Bedum, Groningen on October 27, 1825. She and Freerk raised their son Freerk Oosterhuis, whose April 23, 1866 wedding in Hoogkerk joined the Oosterhuis and Leutscher lineages.",
+  "jakob-rudolfs-leutscher":
+    "Son of Rudolf Izaks Leutscher and Trientje Pieters Leutscher, Jakob Rudolfs Leutscher married Barber Jannes Leutscher in Hoogkerk, just west of Groningen city, on May 8, 1833—a union connecting two branches of the local Leutscher family whose fathers shared the patronymic Izaks. Their daughter Trientje Leutscher married Freerk Oosterhuis in Hoogkerk in April 1866.",
+  "barber-jannes-leutscher":
+    "Daughter of Jannes Izaks Leutscher and Grietje Maniels Leutscher, Barber Jannes Leutscher married Jakob Rudolfs Leutscher in Hoogkerk, Groningen on May 8, 1833. Together they raised daughter Trientje Leutscher (named in the Dutch tradition after Jakob's mother), grandmother of Iowa immigrant Katie (Trientje Oosterhuis) Slagter.",
+
+  // Tamminga–Huisman (Slochteren & Ten Boer)
+  "willem-remkes-tamminga":
+    "Son of Remke Willems Tamminga and Grietje Derks van der Schuur, Willem Remkes Tamminga lived in the Duurswold parish of Slochteren east of Groningen city. He married Jantje Kornelis van Timmeren in Slochteren on May 23, 1826; their son Derk Tamminga married Tiebegien Huisman in Ten Boer in 1871 and became the grandfather of Katie (Oosterhuis) Slagter.",
+  "jantje-kornelis-van-timmeren":
+    "Daughter of Kornelis Kornelis van Timmeren and Jantje Harms Huttinga, Jantje Kornelis van Timmeren married Willem Remkes Tamminga in Slochteren, Groningen on May 23, 1826. She and Willem raised son Derk Tamminga, whose daughter Hendrikje Tamminga was born in Garmerwolde before emigrating with her husband Jakob Oosterhuis to Iowa in 1909.",
+  "gerrit-hindriks-huisman":
+    "Son of Hindrik Gerrits Huisman and Tibechijn Arends Visscher, Gerrit Hindriks Huisman settled in the canal-laced clay country of Ten Boer northeast of Groningen city. On July 19, 1845 he married Hindriktje Jans Schoonveld in Ten Boer; they named their daughter Tiebegien after Gerrit's mother, and Tiebegien married Derk Tamminga in Ten Boer in May 1871.",
+  "hindriktje-jans-schoonveld":
+    "Daughter of Jan Arends Schoonveld and Grietje Harmannus Wierenga, Hindriktje Jans Schoonveld was 27 years old when she married Gerrit Hindriks Huisman in Ten Boer, Groningen on July 19, 1845. Together they raised daughter Tiebegien Huisman, maternal grandmother of Dutch-American immigrant Katie (Oosterhuis) Slagter.",
+
+  // Earlier generation (Gen 9/10 parents from 1821–1845 civil marriage acts)
+  "klaas-wijbes":
+    "Living in the Groningen–Friesland borderlands during the late eighteenth and early nineteenth centuries, Klaas Wijbes married Janke Joannes and fathered Johannes Klasens Slagter. His patronymic name marks the final generation before the 1811 Dutch civil registry standardized the family surname Slagter, attested on Johannes's January 20, 1825 Grootegast marriage act.",
+  "janke-joannes":
+    "Wife of Klaas Wijbes in rural Groningen during the transition from patronymics to hereditary family names. Named on the January 20, 1825 Grootegast civil marriage register as the mother of Johannes Klasens Slagter, she stands among the earliest verified foremothers of the Slagter line.",
+  "albert-hattums-zuiderhoff":
+    "Patriarch of the Zuiderhoff (Suiderhof) household in the Westerkwartier region of Groningen, Albert Hattums married Froukjen Sijes in the late eighteenth or early nineteenth century. He is preserved in Groningen's civil archives as the father of Sietske (Sijtske) Alberts Zuiderhoff on her January 20, 1825 marriage act in Grootegast.",
+  "froukjen-sijes":
+    "Bearing a classic Frisian-Groningen patronymic, Froukjen Sijes married Albert Hattums Zuiderhoff and raised their family near Grootegast. She is named on the January 20, 1825 Grootegast civil marriage act as the mother of bride Sijtske Alberts Zuiderhoff, bridging eighteenth-century northern Dutch parish life to the Slagter lineage.",
+  "teunis-jans-westra":
+    "Born into the rural Frisian Westra family of the late eighteenth century, Teunis Jans Westra married Gerritje Gerrits Kingma in northeastern Friesland. Named on the May 14, 1840 Kollumerland c.a. marriage act of his son Jan Theunis Westra, he anchored the Westra branch that later united with the Slagters of Grootegast.",
+  "gerritje-gerrits-kingma":
+    "Member of the longstanding Frisian Kingma family, Gerritje Gerrits married Teunis Jans Westra and raised son Jan Theunis Westra in northeastern Friesland. Remembered on Jan's May 14, 1840 Kollumerland c.a. marriage register, her distinctive given name passed directly to her granddaughter Gerritje (Westra) Slagter.",
+  "jan-jans-kiestra":
+    "Living in northeastern Friesland around the turn of the nineteenth century, Jan Jans Kiestra married Trijntje Tebbes de Boer and raised their family in the farming communities around Kollumerland c.a. He is documented on the May 14, 1840 Kollumerland c.a. civil marriage act as the father of Maaike Jans Kiestra.",
+  "trijntje-tebbes-de-boer":
+    "Daughter of a Tebbe in the Frisian de Boer family, Trijntje Tebbes married Jan Jans Kiestra and raised daughter Maaike Jans Kiestra in northeastern Friesland. Her name is preserved on Maaike's May 14, 1840 Kollumerland c.a. marriage register to Jan Theunis Westra.",
+  "brand-luitjens-dijkstra":
+    "Patriarch of the Oostdongeradeel Dijkstra branch in coastal northeastern Friesland, Brand Luitjens Dijkstra married Anke Luitjens Bakker and passed his own father's name to his son Luitjen Brands Dijkstra. He is documented on Luitjen's May 3, 1836 Oostdongeradeel civil marriage act.",
+  "anke-luitjens-bakker":
+    "Born into the Frisian Bakker family, Anke Luitjens married Brand Luitjens Dijkstra in the coastal polder district of Oostdongeradeel, Friesland. She is named on the May 3, 1836 Oostdongeradeel marriage register as the mother of Civic Guard militiaman Luitjen Brands Dijkstra.",
+  "tjerk-willems-schoenmaker-stellema":
+    "Carrying the evocative double name Schoenmaker ('shoemaker') Stellema, Tjerk Willems lived in northeastern Friesland during the turn of the nineteenth century, when village craft names were crystallizing into permanent family surnames. He and his wife Antje Cornelis were the parents of Trijntje Tjerks Stelma, who married in Oostdongeradeel on May 3, 1836.",
+  "antje-cornelis":
+    "Wife of Tjerk Willems Schoenmaker Stellema in coastal northeastern Friesland, Antje Cornelis raised daughter Trijntje Tjerks Stelma in the rural communities of Oostdongeradeel. Her name is preserved on Trijntje's May 3, 1836 civil marriage register.",
+  "sijtse-malda":
+    "Eighteenth-century Frisian patriarch of the Malda (Molda) family in the coastal region of Oostdongeradeel. He and his wife Grietje Sijtzes were the parents of Lipke Malda—named on Lipke's November 12, 1821 Oostdongeradeel marriage act—whose family later settled in Oudwoude.",
+  "grietje-sijtzes":
+    "Married to Sijtse Malda in northeastern Friesland, Grietje Sijtzes raised son Lipke (Liepke Sijtzes) Malda during the Napoleonic era. She is preserved in Frisian civil archives through Lipke's November 12, 1821 Oostdongeradeel marriage register.",
+  "pieter-hendriks-dijker":
+    "Living in the dike-lined polders of northeastern Friesland, Pieter Hendriks Dijker married Antje Drewes and fathered Trijntje Pieters Dijker. Named on Trijntje's November 12, 1821 Oostdongeradeel marriage act to Lipke Malda, his surname reflects the sea-wall landscape of coastal Friesland.",
+  "antje-drewes":
+    "Wife of Pieter Hendriks Dijker in northeastern Friesland, Antje Drewes raised daughter Trijntje Pieters Dijker before Trijntje's November 12, 1821 wedding in Oostdongeradeel. Through her granddaughter Pieterke Malda of Oudwoude, her line connects directly to the Slagter–Jasper family in America.",
+  "albert-gerrits-oosterhuis":
+    "Living in Groningen's agricultural Hogeland during the late eighteenth and early nineteenth centuries, Albert Gerrits Oosterhuis married Aafke Freerks Oudman and raised son Freerk Alberts Oosterhuis. He is documented on Freerk's October 27, 1825 Bedum civil marriage act, anchoring four generations of Groningen Oosterhuis ancestors before the family's 1909 Iowa migration.",
+  "aafke-freerks-oudman":
+    "Born into the Oudman family of northern Groningen, Aafke Freerks married Albert Gerrits Oosterhuis and passed her father's name Freerk to her son Freerk Alberts Oosterhuis—a name carried through multiple generations. She is named on Freerk's October 27, 1825 civil marriage register in Bedum.",
+  "klaas-jans-teisman":
+    "Resident of the rural Groningen villages around Bedum in the late eighteenth and early nineteenth centuries, Klaas Jans Teisman married Janna Jans Havinga. Named on the October 27, 1825 Bedum marriage act of his daughter Martje Klaasen Teisman, he represents the deep Hogeland roots of the Oosterhuis line.",
+  "janna-jans-havinga":
+    "Bearing the quintessential Groningen surname Havinga, Janna Jans married Klaas Jans Teisman and raised daughter Martje Klaasen Teisman near Bedum. Her name is preserved on Martje's October 27, 1825 Bedum civil marriage register to Freerk Alberts Oosterhuis.",
+  "rudolf-izaks-leutscher":
+    "Son of an Izak in the Leutscher family of western Groningen, Rudolf Izaks married Trientje Pieters Leutscher and raised son Jakob Rudolfs Leutscher near Hoogkerk. Named on Jakob's May 8, 1833 Hoogkerk civil marriage act, Rudolf stood at the head of a close-knit Groningen family that remained rooted in Hoogkerk for generations.",
+  "trientje-pieters-leutscher":
+    "Wife of Rudolf Izaks Leutscher in the Hoogkerk area just west of Groningen city, Trientje Pieters raised son Jakob Rudolfs Leutscher. Named on Jakob's May 8, 1833 Hoogkerk marriage act, her given name Trientje echoed down through her granddaughter Trientje Leutscher and great-great-granddaughter Trientje ('Katie') Oosterhuis.",
+  "jannes-izaks-leutscher":
+    "Sharing the patronymic Izaks with his counterpart Rudolf in the Hoogkerk Leutscher clan, Jannes Izaks Leutscher married Grietje Maniels Leutscher in rural Groningen. He is recorded on the May 8, 1833 Hoogkerk civil marriage act as the father of bride Barber Jannes Leutscher.",
+  "grietje-maniels-leutscher":
+    "Wife of Jannes Izaks Leutscher in the countryside near Hoogkerk, Groningen, Grietje Maniels raised daughter Barber Jannes Leutscher. She is preserved in the Groninger Archieven on Barber's May 8, 1833 Hoogkerk civil marriage register.",
+  "remke-willems-tamminga":
+    "Patriarch of the Slochteren Tamminga branch in Groningen's Duurswold district, Remke Willems Tamminga married Grietje Derks van der Schuur and passed his father's given name to son Willem Remkes Tamminga. He is documented on Willem's May 23, 1826 Slochteren civil marriage act.",
+  "grietje-derks-van-der-schuur":
+    "Member of the Groningen van der Schuur family, Grietje Derks married Remke Willems Tamminga in the Slochteren district east of Groningen city. Named on her son Willem Remkes Tamminga's May 23, 1826 Slochteren marriage act, she passed her father's name Derk down to her grandson Derk Tamminga.",
+  "kornelis-kornelis-van-timmeren":
+    "Carrying the doubled patronymic Kornelis Kornelis, van Timmeren lived in the rural parishes of eastern Groningen during the late eighteenth and early nineteenth centuries. Married to Jantje Harms Huttinga, he is documented on the May 23, 1826 Slochteren civil marriage register as the father of Jantje Kornelis van Timmeren.",
+  "jantje-harms-huttinga":
+    "Bearing the Groningen surname Huttinga, Jantje Harms married Kornelis Kornelis van Timmeren and passed her own name to their daughter Jantje Kornelis van Timmeren. She is recorded in the Groninger Archieven on her daughter's May 23, 1826 Slochteren marriage act.",
+  "hindrik-gerrits-huisman":
+    "Living in the fertile Fivelingo claylands around Ten Boer, Groningen, Hindrik Gerrits Huisman married Tibechijn Arends Visscher and fathered Gerrit Hindriks Huisman. Named on Gerrit's July 19, 1845 Ten Boer civil marriage act, he belongs to the deep eastern-Groningen farming stock of the Tamminga–Huisman line.",
+  "tibechijn-arends-visscher":
+    "Wife of Hindrik Gerrits Huisman in the Ten Boer district of Groningen, Tibechijn Arends Visscher raised son Gerrit Hindriks Huisman during the early nineteenth century. Preserved on Gerrit's July 19, 1845 Ten Boer marriage register, her distinctive regional name passed to her granddaughter Tiebegien (Huisman) Tamminga.",
+  "jan-arends-schoonveld":
+    "Rooted in the canal-drained meadows of Groningen near Ten Boer, Jan Arends Schoonveld married Grietje Harmannus Wierenga and fathered Hindriktje Jans Schoonveld. He is recorded on Hindriktje's July 19, 1845 Ten Boer civil marriage act to Gerrit Hindriks Huisman.",
+  "grietje-harmannus-wierenga":
+    "Bearing the classic Groningen surname Wierenga (derived from the ancient dwelling mounds, or wierden, of the northern coast), Grietje Harmannus married Jan Arends Schoonveld. Named on the July 19, 1845 Ten Boer marriage act of her daughter Hindriktje Jans Schoonveld, she anchors the Wierenga–Schoonveld line in Groningen.",
+};
+
 export const DUTCH_DEPTH_PEOPLE: NewPersonRow[] = marriages.flatMap(
   ({ parents }) =>
     parents.map(([id, firstName, lastName], index) => ({
@@ -208,6 +316,7 @@ export const DUTCH_DEPTH_PEOPLE: NewPersonRow[] = marriages.flatMap(
       lastName,
       sex: index % 2 ? "Female" : "Male",
       isLiving: false,
+      story: DUTCH_DEPTH_STORIES[id],
       familySide: "koopman",
       confidence: "verified",
     })),

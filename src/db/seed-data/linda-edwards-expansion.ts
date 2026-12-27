@@ -232,7 +232,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (29 attached primary sources on FamilySearch, PID LRJ2-SY5).",
+      "Born July 11, 1866 in Washington County, Ohio as one of ten children of Edward Carner Edwards and Naomi McVay, growing up along the hilly Little Muskingum and Ohio River borderlands. On March 2, 1890 he married Nancy Jane Hendershot in Monroe County, and together they raised son Edward Forrest ('Forrest') Edwards in Ludlow Township. Living to age eighty-five, he died March 20, 1952 and was laid to rest in Rinard Mills Cemetery in Washington Township, Monroe County alongside his parents and grandfather.",
     notes: "FamilySearch Tree PID: LRJ2-SY5 (29 primary sources attached).",
   },
   {
@@ -259,7 +259,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (31 attached primary sources on FamilySearch, PID 9Z91-J71).",
+      "Born April 13, 1871 in Ludlow Township, Washington County, Ohio to George Washington Hendershot and Rachel McMullen, growing up alongside older brother Asa Thomas and younger sister Elizabeth. On March 2, 1890 she married neighbor John Edwards in Monroe County, raising son Edward Forrest ('Forrest') Edwards in the rural hills of eastern Washington County. Outliving John by a year, she died in 1953 at age eighty-two and was buried at Belpre along the Ohio River.",
     notes: "FamilySearch Tree PID: 9Z91-J71 (31 primary sources attached).",
   },
   {
@@ -287,7 +287,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (17 attached primary sources on FamilySearch, PID KHR8-9XK).",
+      "Born March 28, 1870 in Noble County, Ohio to Eli Gill and Rebecca DeVolld, growing up among the pioneer farming families of southeastern Ohio's Duck Creek and Little Muskingum valleys. On November 23, 1902 he married Julia Ann Ronshausen, daughter of German-born Christopher Ronshausen, and together they raised daughter Goldie ('Golda') Pearl Gill in Washington County. He died January 23, 1943 at age seventy-two and is buried at Grandview Cemetery near New Matamoras overlooking the Ohio River.",
     notes: "FamilySearch Tree PID: KHR8-9XK (17 primary sources attached).",
   },
   {
@@ -314,7 +314,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (19 attached primary sources on FamilySearch, PID LYJX-MXQ).",
+      "Born in August 1884 in Washington County, Ohio to Hessian-born Christopher Ronshausen and Ohio native Ellen Cline, granddaughter of 1846 Datterode blacksmith Conrad Ronshausen. On November 23, 1902 she married Isaac M. Gill, becoming the mother of Goldie ('Golda') Pearl Gill and maternal grandmother of U.S. Navy veteran Dora Eugene Edwards. Outliving Isaac by nearly three decades along the Ohio River, she lived to age eighty-eight and died September 30, 1972 in Newport, Washington County, where she is buried.",
     notes: "FamilySearch Tree PID: LYJX-MXQ (19 primary sources attached).",
   },
   {
@@ -388,7 +388,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born December 7, 1882 in Ovilla, Ellis County, Texas to Abe Looney Tune and Annie B. Shull. Married Spanish-American War veteran Milburn Pendley on December 3, 1899 in Ellis County; mother of Ernest Neophus Pendley. Died December 19, 1958 in Dallas and buried at Shiloh Cemetery, Ovilla.",
+      "Born December 7, 1882 in the rural farming town of Ovilla, Ellis County, Texas to Tennessee migrants Abe Looney Tune and Annie B. Shull. On December 3, 1899—just four days before her seventeenth birthday—she married Spanish-American War veteran Milburn Pendley (Pvt., 4th Texas Infantry) in Ellis County and became the mother of Ernest Neophus Pendley. Living in North Texas for her entire seventy-six years, she died December 19, 1958 in Dallas and rests beside Milburn at Shiloh Cemetery in Ovilla.",
     notes:
       "FamilySearch Tree PID: LZ5Q-S53 (FS listed Dec 8, 1882; updated to Dec 7, 1882 per Shiloh/Ovilla cemetery ledger in Kathryn's family papers).",
   },
@@ -488,7 +488,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (24 attached primary sources on FamilySearch, PID 974Q-DC9).",
+      "Born December 18, 1826 in Ludlow Township, Washington County, Ohio to Maryland-born land patentee Edward Edwards and Preshia Ridgeway—losing his father when he was only three months old. On January 24, 1846 he married neighbor Naomi McVay in Washington County, and together they raised ten children along the Washington–Monroe County ridge: Jane, Harvey, Preshia, Sarah, Marshal, Martin Van Buren, Mary, Nathan, John, and Warren. He died June 22, 1902 at age seventy-five and rests in Rinard Mills Cemetery.",
     notes: "FamilySearch Tree PID: 974Q-DC9 (24 primary sources attached).",
   },
   {
@@ -515,7 +515,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (21 attached primary sources on FamilySearch, PID KDB2-Z6W).",
+      "Born January 5, 1828 in Washington County, Ohio as the eldest child of John McVay and Mary ('Polly') Cline—granddaughter of the Cline pioneers who built the first cabins in Washington Township, Monroe County in 1804. On January 24, 1846 she married Edward Carner Edwards in Washington County and raised ten children, including John Edwards (1866–1952), across five decades of Appalachian Ohio farm life. Outliving Edward by five years, she died in 1907 at age seventy-nine and is buried beside him at Rinard Mills Cemetery.",
     notes: "FamilySearch Tree PID: KDB2-Z6W (21 primary sources attached).",
   },
   {
@@ -543,7 +543,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Born May 12, 1845 in Washington County, Ohio; married Rachel McMullen and fathered Nancy Jane (Hendershot) Edwards. Died May 15, 1910 in Wayne Township, Monroe County, Ohio.",
+      "Born May 12, 1845 in Washington County, Ohio into the pioneering Hendershot clan of southeastern Ohio's hill country. Around 1865 he married Rachel McMullen, daughter of Monroe County farmer Asa McMullen, and together they raised children Asa Thomas (born in Winget Run), Nancy Jane (Edwards), and Elizabeth (Landis), after losing an infant son William. He farmed along the Washington–Monroe county line until dying three days after his sixty-fifth birthday on May 15, 1910 in Wayne Township, Monroe County, and rests at Hartshorn Ridge Cemetery.",
     notes:
       "FamilySearch Tree PID: K673-6DX. Parentage conflict to check: FS/WikiTree link him to William Hendershot & Margaret Winland, whereas Alfred E. Hendershot's 1961 'Hendershot Family in America' (pp. 59–60) places him under William's brother Samuel Hendershot & Rebecca Cronin—verify via his May 15, 1910 Ohio death certificate.",
   },
@@ -571,7 +571,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (22 attached primary sources on FamilySearch, PID K6QN-R17).",
+      "Born November 7, 1845 in Washington County, Ohio as one of eleven children of Pennsylvania-born Asa McMullen and Belmont County native Mary Spencer Smith. Around 1865 she married George Washington Hendershot, raising children Asa Thomas, Nancy Jane (Edwards), and Elizabeth (Landis) in the rural hills of Washington and Monroe Counties. Outliving George by a decade, she died March 8, 1920 at age seventy-four and is buried beside her husband and parents at Hartshorn Ridge Cemetery in Wayne Township, Monroe County.",
     notes: "FamilySearch Tree PID: K6QN-R17 (22 primary sources attached).",
   },
   {
@@ -598,7 +598,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (31 attached primary sources on FamilySearch, PID KH23-LX7).",
+      "Born August 27, 1824 in Ohio to Pennsylvania-born William Lowry Gill and New Jersey native Hannah Sutton, growing up in the southeastern Ohio hill country as Belmont, Monroe, and Noble Counties were cleared for farming. On February 8, 1858 he married Rebecca DeVolld in newly formed Noble County, and together they settled in Ludlow Township, Washington County, where they raised son Isaac M. Gill. He died August 24, 1890—three days short of his sixty-sixth birthday—in Ludlow Township and is buried at Hooper Cemetery.",
     notes: "FamilySearch Tree PID: KH23-LX7 (31 primary sources attached).",
   },
   {
@@ -625,7 +625,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (23 attached primary sources on FamilySearch, PID KNQF-SNY).",
+      "Born December 1, 1833 in Smithfield Township, Jefferson County, Ohio to pioneer woodsman Daniel DeVolld and Matilda Morris, growing up alongside brothers Stephen and Jesse and sister Mary E. as the family settled in the Noble County hills. On February 8, 1858 she married Eli Gill in Noble County, relocating south to Ludlow Township, Washington County where they raised son Isaac M. Gill. Outliving Eli by fourteen years, she died on her seventy-first birthday, December 1, 1904, in Washington County.",
     notes: "FamilySearch Tree PID: KNQF-SNY (23 primary sources attached).",
   },
   {
@@ -652,7 +652,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (27 attached primary sources on FamilySearch, PID LWBR-G1X).",
+      "Born February 11, 1844 in Datterode, Electorate of Hesse-Kassel, Germany as the young son of village blacksmith Conrad Ronshausen and Dorothea Juliane Lange. At age two he crossed the Atlantic with his parents aboard the ship Averon, departing Bremen June 4, 1846 and landing at Baltimore August 3 before settling in Grandview Township, Washington County, Ohio. Around 1879 he married Ohio native Ellen Cline, raising daughter Julia Ann (Gill) in Washington County until his death in 1895 at age fifty-one.",
     notes: "FamilySearch Tree PID: LWBR-G1X (27 primary sources attached).",
   },
   {
@@ -679,7 +679,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (11 attached primary sources on FamilySearch, PID MQHS-9RH).",
+      "Born in 1852 in Ohio into the expansive Cline pioneer family of Washington and Monroe Counties along the upper Ohio River valley. Around 1879 she married German-born Christopher Ronshausen—son of 1846 Hessian immigrant blacksmith Conrad Ronshausen—in Washington County, uniting old frontier Ohio roots with the German-American community of Grandview Township. She was the mother of Julia Ann (Ronshausen) Gill and maternal great-grandmother of Dora Eugene Edwards.",
     notes: "FamilySearch Tree PID: MQHS-9RH (11 primary sources attached).",
   },
   {
@@ -706,7 +706,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (25 attached primary sources on FamilySearch, PID KLYD-5FT).",
+      "Born December 29, 1848 in Butler County, Kentucky to North Carolina-born pioneer Larkin Sylvester Pendley and Virginia native Nancy Childress, growing up along the Green River watershed of western Kentucky. On December 11, 1871 he married Butler County neighbor Nancy J. Bunch across the state line in Robertson County, Tennessee, settling in the Rochester district of Butler County (1880 Census) where they raised sons including Spanish-American War veteran Milburn Pendley and Vyron. He died April 10, 1914 in Rockfield, Warren County, Kentucky and was brought home for burial at Morgantown.",
     notes: "FamilySearch Tree PID: KLYD-5FT (25 primary sources attached).",
   },
   {
@@ -734,7 +734,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Born 1854 in Butler County, Kentucky to William Calloway Bunch and Evaline W. Turner; married Nelson Byron Pendley on December 11, 1871 in Robertson County, Tennessee; mother of Spanish-American War veteran Milburn Pendley.",
+      "Born in 1854 in Butler County, Kentucky to lifelong Rochester/Morgantown farmer William Calloway Bunch and Virginia-born Evaline W. Turner, enumerated in her father's Butler County household on the 1860 and 1870 federal censuses. On December 11, 1871 she married Nelson Byron Pendley in Robertson County, Tennessee, returning to farm in Rochester, Butler County (1880 Census) and raising children including Spanish-American War soldier Milburn Pendley and Vyron. She died in Kentucky around 1889 in her mid-thirties.",
     notes:
       "FamilySearch Tree PID: KVKB-CTC (earlier OCR'd as 'Benesh'; directly inspected Dec 11, 1871 Robertson Co., TN marriage license ARK 1:1:QK41-Y3B4 and 1860 Butler Co., KY census confirm maiden surname 'Bunch').",
   },
@@ -762,7 +762,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (31 attached primary sources on FamilySearch, PID 9WL4-B71).",
+      "Born January 11, 1857 in Lawrence County, Tennessee to Maury County natives William Pickard Tune and Elizabeth Ann Beckum—losing his father at age twelve in 1869. On New Year's Day, January 1, 1881, he married Annie B. Shull in Maury County before joining the post-Reconstruction wave of Middle Tennessee families settling in the blackland prairies of Ovilla and Waxahachie, Ellis County, Texas. Father of Florence Earl (Pendley) and Clifford Tune, he lived to age eighty-three, dying March 13, 1940 in Ellis County, and rests beside Annie in Waxahachie City Cemetery.",
     notes: "FamilySearch Tree PID: 9WL4-B71 (31 primary sources attached).",
   },
   {
@@ -789,7 +789,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (29 attached primary sources on FamilySearch, PID 9WL4-BWH).",
+      "Born February 15, 1864 in Middle Tennessee during the final year of the Civil War to Samuel Adley Shull and Mary Ellen Jones of Maury and Lewis Counties. On January 1, 1881 she married Abe Looney Tune in Maury County, soon moving west with the Tune and Shull families to Ovilla and Waxahachie in Ellis County, Texas—where daughter Florence Earl (Pendley) was born in December 1882 and son Clifford in 1892. Outliving Abe by nearly eight years, she died January 22, 1948 in Waxahachie at age eighty-three and rests beside him in Waxahachie City Cemetery.",
     notes: "FamilySearch Tree PID: 9WL4-BWH (29 primary sources attached).",
   },
   {
@@ -817,7 +817,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (10 attached primary sources on FamilySearch, PID KNHB-984).",
+      "Born in 1783 in Berkeley County, Virginia to Revolutionary War officer Capt. Thomas Truman Greenfield and Priscilla Beckett, he graduated in medicine from Transylvania University and emigrated from Maryland to Maury County, Tennessee around 1812. Acquiring roughly 4,200 acres inside a fertile oxbow of the Duck River near Williamsport, he established the plantation community that still bears his name—Greenfield Bend. He married first Kerenhappuch Turner Sandford in 1822 (fathering physician Dr. James Thomas Sanford Greenfield) and second Jane Hawkins Young; dying February 25, 1847 in his sixty-fourth year, he rests beneath a tall spire memorial in Greenfield Cemetery.",
     notes: "FamilySearch Tree PID: KNHB-984 (10 primary sources attached).",
   },
   {
@@ -845,7 +845,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "probable",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (2 attached primary sources on FamilySearch, PID LHGJ-ZVC).",
+      "Daughter of U.S. Congressman Col. James Turner Sandford and Winnefred Speight Turner of Spring Hill, Maury County, Tennessee, carrying the distinctive biblical name of her Revolutionary War heroine great-grandmother Kerenhappuch Norman Turner. On November 2, 1822 she married physician Dr. Thomas Gerrard Truman Greenfield of Greenfield Bend in Maury County, becoming the mother of Dr. James Thomas Sanford Greenfield and Thomas Gerrard Truman Greenfield Jr. She died young on June 20, 1832 in Maury County and was laid to rest in Old Brick Church / Jackson College Cemetery near Spring Hill.",
     notes:
       "FamilySearch Tree PID: LHGJ-ZVC (2 primary sources attached). GPS chronology flag: 1809 birth vs. Nov 2, 1822 Maury Co., TN marriage implies age 13 — verify original 1822 marriage bond and birth year.",
   },
@@ -946,7 +946,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (4 attached primary sources on FamilySearch, PID M8MS-Z23).",
+      "Born November 5, 1790 in Washington County, Maryland, he pushed west across the Ohio River as a pioneer settler of Ludlow Township, Washington County, Ohio, where he married Bedford County, Pennsylvania native Preshia Ridgeway around 1813. On May 25, 1825 he and David Edwards received U.S. Land Patent Certificate No. 246—signed by President John Quincy Adams—for 162.23 acres of federal land in Washington County. Father of Edward Carner Edwards and siblings Mary, Elzy, Catherine, and Benjamin, he died young at age thirty-six on March 13, 1827 and rests in Rinard Mills Cemetery.",
     notes: "FamilySearch Tree PID: M8MS-Z23 (4 primary sources attached).",
   },
   {
@@ -974,7 +974,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (3 attached primary sources on FamilySearch, PID KNCV-B5J).",
+      "Born June 12, 1797 in Bedford County, Pennsylvania to Benjamin Ridgeway and Mary Ann ('Polly') Riggs, she moved west to the Washington–Monroe County borderlands of southeastern Ohio as a child. Around 1813 she married Maryland-born pioneer Edward Edwards in Ludlow Township, bearing children Mary, Elzy, Catherine, Benjamin, and Edward Carner Edwards before Edward's untimely death in 1827. She later married Isaac Flint in 1833, raising a second family before dying August 13, 1849 at age fifty-two; she rests in Rinard Mills Cemetery.",
     notes: "FamilySearch Tree PID: KNCV-B5J (3 primary sources attached).",
   },
   {
@@ -1001,7 +1001,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (33 attached primary sources on FamilySearch, PID L7NR-R91).",
+      "Born October 27, 1808 in Belmont County, Ohio into the pioneering McVay family of southeastern Ohio, he married Monroe County neighbor Mary ('Polly') Cline on October 17, 1829. Farming the ridges between Ludlow Township, Washington County and Washington Township, Monroe County for six decades, they raised a large family including Naomi (Edwards), Esau, Malinda, Ruth, John Jehu, Anna Mary, Bishop, James, Lewis, Lucy, and Amanda. Devoted to Mary through sixty years of marriage, he survived her by only seventeen days, dying October 17, 1889—ten days short of his eighty-first birthday—and resting beside her at Low Gap Cemetery.",
     notes: "FamilySearch Tree PID: L7NR-R91 (33 primary sources attached).",
   },
   {
@@ -1028,7 +1028,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (20 attached primary sources on FamilySearch, PID L7NR-5PZ).",
+      "Born April 5, 1808 in southeastern Ohio as the daughter of Joseph George Cline—who with his brother William built the first settler cabins in Washington Township, Monroe County in 1804—and Sarah Linn, born at frontier Fort Henry, Virginia. On October 17, 1829 she married Belmont County native John McVay in Monroe County, raising a large frontier family of over ten children including Naomi (McVay) Edwards. She lived to age eighty-one, dying September 30, 1889—just seventeen days before John—and rests beside him at Low Gap Cemetery near Rinard Mills.",
     notes: "FamilySearch Tree PID: L7NR-5PZ (20 primary sources attached).",
   },
   {
@@ -1055,7 +1055,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (10 attached primary sources on FamilySearch, PID GQ9B-5TX).",
+      "Born in 1820 in Monroe County, Ohio during the first generation of settlement along the wooded ridges above the Ohio River. In 1842 he married fellow Monroe County native Margaret Winland, farming across the Monroe and Washington County borderlands and raising family in Ludlow Township (linked in FamilySearch records as father of George Washington Hendershot). He lived to about age seventy-one, dying March 4, 1891 in Ludlow Township, Washington County, and was buried near New Matamoras.",
     notes: "FamilySearch Tree PID: GQ9B-5TX (10 primary sources attached).",
   },
   {
@@ -1082,7 +1082,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (7 attached primary sources on FamilySearch, PID KHPS-V43).",
+      "Born in 1825 in Monroe County, Ohio into the Winland farming community of southeastern Ohio's Appalachian foothills. In 1842 she married Monroe County native William Hendershot (1820–1891) and helped build a rural homestead along the Monroe–Washington county line in Ludlow Township, where they raised children linked to the Hendershot–Edwards line of New Matamoras.",
     notes: "FamilySearch Tree PID: KHPS-V43 (7 primary sources attached).",
   },
   {
@@ -1110,7 +1110,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (24 attached primary sources on FamilySearch, PID GSH3-MQM).",
+      "Born March 5, 1817 in Somerset Township, Somerset County, Pennsylvania, he moved west across the Ohio River as a young man and married Belmont County native Mary Spencer Smith on December 30, 1841. Settling in Wayne Township, Monroe County, Ohio, he and Mary farmed the hill country and raised eleven children—Nancy Jane, Rachel (Hendershot), Civil War soldier Pvt. William E., Spencer, Margaret, John, Martin Luther, Thomas, Mahlon, George, and Ellsworth. He died April 20, 1891 at age seventy-four and is buried at Hartshorn Ridge Cemetery in Wayne Township.",
     notes: "FamilySearch Tree PID: GSH3-MQM (24 primary sources attached).",
   },
   {
@@ -1138,7 +1138,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (26 attached primary sources on FamilySearch, PID L63X-GRR).",
+      "Born December 7, 1820 in Somerton, Belmont County, Ohio, she married Pennsylvania-born farmer Asa McMullen on December 30, 1841 and moved into neighboring Wayne Township, Monroe County. Together they raised eleven children—including Rachel (McMullen) Hendershot and Civil War veteran William E. McMullen—anchoring a large southeastern Ohio family that later spread as far west as Nebraska and Kansas. Outliving Asa by sixteen years, she died April 11, 1907 at age eighty-six and rests beside him at Hartshorn Ridge Cemetery.",
     notes: "FamilySearch Tree PID: L63X-GRR (26 primary sources attached).",
   },
   {
@@ -1165,7 +1165,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (10 attached primary sources on FamilySearch, PID K87D-Y2F).",
+      "Born September 25, 1797 in Pennsylvania, he migrated west to the newly settled Ohio River counties of eastern Ohio as a young man and married New Jersey-born Hannah Sutton on October 5, 1818 in Belmont County. Together they raised a farming family—including son Eli Gill (1824–1890)—across the Belmont, Noble, and Washington County hills as southeastern Ohio transformed from timbered frontier into rural townships. He died March 26, 1869 at age seventy-one in Washington County, Ohio.",
     notes: "FamilySearch Tree PID: K87D-Y2F (10 primary sources attached).",
   },
   {
@@ -1192,7 +1192,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (10 attached primary sources on FamilySearch, PID 99L5-742).",
+      "Born October 13, 1797 in New Jersey, she moved west over the Alleghenies to eastern Ohio where she married Pennsylvania-born William Lowry Gill on October 5, 1818 in Belmont County. Raising children including Eli Gill in the hill country of Washington and newly created Noble County, she lived through the entire arc of Ohio's nineteenth-century rural settlement. Outliving William by nearly six years, she died February 2, 1875 at age seventy-seven in Enoch Township, Noble County, Ohio.",
     notes: "FamilySearch Tree PID: 99L5-742 (10 primary sources attached).",
   },
   {
@@ -1219,7 +1219,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (12 attached primary sources on FamilySearch, PID MZBZ-KG9).",
+      "Born February 4, 1806 in Monroe Township, Guernsey County, Ohio into the pioneering woodsman family of Daniel Devolld Sr., who had emigrated from Washington County, Pennsylvania and settled along Salt Run in future Noble County in 1814. On March 23, 1827 he married Matilda Morris in Monroe County, raising Stephen, Rebecca (Gill), Mary E., and Jesse Maurice across Jefferson and Noble Counties. Widowed in 1858, he farmed in Olive Township, Noble County until his death on March 23, 1885 at age seventy-nine and is buried in Caldwell.",
     notes: "FamilySearch Tree PID: MZBZ-KG9 (12 primary sources attached).",
   },
   {
@@ -1246,7 +1246,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "probable",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's edwards lineage (2 attached primary sources on FamilySearch, PID K6Q6-P2P).",
+      "Born June 26, 1807 in eastern Ohio (recorded in Smithfield / Noble County traditions), she married Daniel DeVolld on March 23, 1827 in Monroe County at age nineteen. Together they raised four children—Stephen, Rebecca (DeVolld) Gill, Mary E., and Jesse Maurice—moving between Smithfield Township in Jefferson County and the newly formed townships of Noble County. She died in 1858 at about age fifty, remembered on her children's Ohio death records.",
     notes: "FamilySearch Tree PID: K6Q6-P2P (2 primary sources attached).",
   },
   {
@@ -1318,7 +1318,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born June 17, 1820 in Datterode, Hessen, Germany to Johann Christoph Lange and Catharina Elisabeth Wieditz. Emigrated from Bremen June 4, 1846 aboard the ship Averon with husband Conrad Ronshausen and son Christoph, arriving in Baltimore August 3, 1846 (her parents followed from Datterode in 1847).",
+      "Born June 17, 1820 in the Hessian village of Datterode, Eschwege district, Germany to Johann Christoph Lange and Catharina Elisabeth Wieditz, she married village blacksmith Conrad Ronshausen. Amid the mid-1840s Hessian emigration wave, they sailed from Bremen on June 4, 1846 aboard the ship Averon with their two-year-old son Christoph—landing in Baltimore August 3, 1846 and establishing a new home in Grandview Township, Washington County, Ohio (where her parents followed in 1847). Outliving Conrad by a decade, she died in Washington County in 1907 at age eighty-seven and is buried at Grandview.",
     notes:
       "FamilySearch Tree PID: L55J-6ND; exact village Datterode, parents, and 1846 Averon voyage established via Heimatverein Datterode e.V. emigration registers.",
   },
@@ -1346,7 +1346,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (7 attached primary sources on FamilySearch, PID LHND-T6W).",
+      "Born January 16, 1797 in Burke County, North Carolina to frontier pioneers James H. Pendley and Amelia Moness ('Millie') Smith, he traveled west as a boy when his parents relocated across the mountains to Butler County, Kentucky by 1820. On October 6, 1830 his aging father divided the Butler County home farm equally between Larkin and his brother Solomon, and on September 27, 1831 Larkin married Virginia-born Nancy Childress. A longtime Green River valley farmer who joined his siblings in the September 1852 Big Muddy Creek heirs deed, he fathered Nelson Byron Pendley and died in Butler County on June 19, 1874 at age seventy-seven.",
     notes: "FamilySearch Tree PID: LHND-T6W (7 primary sources attached).",
   },
   {
@@ -1373,7 +1373,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (7 attached primary sources on FamilySearch, PID K26N-W7Q).",
+      "Born in December 1811 in Virginia, she migrated west to western Kentucky where she married Butler County farmer Larkin Sylvester Pendley on September 27, 1831—just a year after Larkin and his brother Solomon acquired their father James Pendley's home farm. Joining Larkin in the September 6, 1852 Butler County heirs deed conveying 170 acres on Big Muddy Creek, she raised a Kentucky farming family including son Nelson Byron Pendley (b. 1848).",
     notes: "FamilySearch Tree PID: K26N-W7Q (7 primary sources attached).",
   },
   {
@@ -1401,7 +1401,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (35 attached primary sources on FamilySearch, PID LZF7-PPQ).",
+      "Born March 17, 1818 in Kentucky (known as 'Calloway' Bunch), he spent more than five decades farming near Rochester and Morgantown in Butler County, Kentucky—appearing on every federal census there from 1850 through 1900. Across four marriages—to Elvira Jameson (1838), Helen E. Berry (1846), Virginia-born Evaline W. Turner (May 14, 1853, mother of Nancy J. Bunch Pendley), and Emily Frances Barbre (1864)—he fathered twelve children. He lived to age eighty-two, dying September 12, 1900 in Morgantown, and rests in Monticello Cemetery.",
     notes: "FamilySearch Tree PID: LZF7-PPQ (35 primary sources attached).",
   },
   {
@@ -1428,7 +1428,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (13 attached primary sources on FamilySearch, PID KF8L-VPT).",
+      "Born in 1817 in Virginia, she migrated west to western Kentucky where on May 14, 1853 she became the third wife of Butler County farmer William Calloway Bunch. Together they made their home in the Rochester district of Butler County and had three children—daughter Nancy J. (Bunch) Pendley (b. 1854) and two sons, Charles Clinton and John C. Bunch—before Evaline's death prior to September 1864.",
     notes: "FamilySearch Tree PID: KF8L-VPT (13 primary sources attached).",
   },
   {
@@ -1455,7 +1455,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (6 attached primary sources on FamilySearch, PID LCJ4-QL1).",
+      "Born in 1834 near Mount Pleasant, Maury County, Tennessee to Virginia-born farmer Joshua Tune and Rhoda Pickard, grandson of early Maury County pioneer John D. Pickard. Around 1856 he married Elizabeth Ann Beckum, farming in District 4 of neighboring Lewis County just two doors from her parents Alexander and Phoebe Beckum, and fathering Abe Looney Tune (b. 1857) and Henry G. Tune. He died young at about age thirty-five in 1869 near Mount Pleasant, after which Elizabeth Ann and their children joined the great Tennessee migration to Ellis County, Texas.",
     notes: "FamilySearch Tree PID: LCJ4-QL1 (6 primary sources attached).",
   },
   {
@@ -1483,7 +1483,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (19 attached primary sources on FamilySearch, PID LCJ4-QTP).",
+      "Born November 3, 1839 in Maury County, Tennessee to Orange County, North Carolina native Alexander Beckum and Phoebe Bailey, she married William Pickard Tune around 1856 and lived two doors from her parents in District 4 of Lewis County. Widowed at age twenty-nine when William died in 1869, she raised sons including Abe Looney Tune and later moved west to Ellis County, Texas alongside the Tune and Shull families. Living to age eighty-two, she died March 11, 1922 in Cushing, Nacogdoches County, Texas and was brought back to Waxahachie City Cemetery near her son Abe.",
     notes: "FamilySearch Tree PID: LCJ4-QTP (19 primary sources attached).",
   },
   {
@@ -1510,7 +1510,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (13 attached primary sources on FamilySearch, PID L5P7-YLQ).",
+      "Born in November 1842 in Middle Tennessee to Samuel G. Shull and Margaret Millie Craig of Maury and Lewis Counties (confirmed by his 1920 Texas death certificate #31707). Around 1862–1863 he married Maury County native Mary Ellen Jones, and together they raised daughter Annie B. (Shull) Tune before joining the post-Civil War wave of Middle Tennessee families who settled the fertile blackland prairies around Ovilla and Waxahachie in Ellis County, Texas. Outliving Mary Ellen by three years, he died October 22, 1920 at age seventy-seven and rests in Ovilla Cemetery.",
     notes: "FamilySearch Tree PID: L5P7-YLQ (13 primary sources attached).",
   },
   {
@@ -1537,7 +1537,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (12 attached primary sources on FamilySearch, PID 9CCM-Q6L).",
+      "Born February 10, 1844 in Maury County, Tennessee to North Carolina-born David C. Jones and Nancy Sarah Pickard (confirmed by her 1917 Texas death certificate #2035), she grew up in the close-knit farming districts straddling Maury and Lewis Counties. Around 1862–1863 she married Samuel Adley Shull, bearing daughter Annie B. (Shull) Tune in 1864 before moving west with the Shull and Tune families to Ellis County, Texas. She died July 15, 1917 in Waxahachie at age seventy-three and is buried in Ellis County.",
     notes: "FamilySearch Tree PID: 9CCM-Q6L (12 primary sources attached).",
   },
   {
@@ -1601,7 +1601,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (3 attached primary sources on FamilySearch, PID KJZ3-QBQ).",
+      "Born around 1760 in Calvert County, Maryland to Tidewater planters John Beckett Jr. and Elizabeth Bond, descending from generations of Patuxent River landowners. On April 7, 1782 she married Revolutionary War militia captain Thomas Truman Greenfield at St. James Parish in Anne Arundel County, Maryland, soon moving west to Berkeley County in Virginia's Shenandoah Valley where their son—future Maury County physician Dr. Thomas Gerrard Truman Greenfield—was born in 1783. She died young around age thirty in 1790 in Berkeley County, Virginia.",
     notes: "FamilySearch Tree PID: KJZ3-QBQ (3 primary sources attached).",
   },
   {
@@ -1629,7 +1629,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (3 attached primary sources on FamilySearch, PID KZCV-ZRQ).",
+      "Born in 1770 in Virginia (traditionally Loudoun County) to Robert Sandford and Susannah Kerenhappuch Turner, grandson of Revolutionary War heroine Kerenhappuch Norman Turner. Married his first cousin Winnefred Speight Turner and settled at Spring Hill, Maury County, Tennessee in 1809, serving as Justice of the Peace, County Court Chairman, War of 1812 Captain, cotton-gin operator, and Presbyterian elder. Elected as a Jackson Republican to the 18th U.S. Congress (March 4, 1823 – March 3, 1825)—succeeded in Tennessee's 6th District by future President James K. Polk—he donated 11¾ acres just two weeks before his death on December 13, 1830 to found the Manual Labor Academy (later Jackson College), where he rests beneath a box tomb.",
     notes: "FamilySearch Tree PID: KZCV-ZRQ (3 primary sources attached).",
   },
   {
@@ -1657,7 +1657,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (3 attached primary sources on FamilySearch, PID KJH9-4D4).",
+      "Born April 17, 1775 in Halifax County, Virginia—just two days before the battles of Lexington and Concord—to Revolutionary War officer Capt. James Turner Jr. and Elizabeth ('Betty') Speight, and named for her aunt Winifred Speight. She married her first cousin, future U.S. Congressman Col. James Turner Sandford, moving with him to Spring Hill, Maury County, Tennessee in 1809 and raising ten children including Kerenhappuch Turner (Sandford) Greenfield. Outliving James by fourteen years, she died December 16, 1844 at age sixty-nine in Spring Hill and rests in Myrna Thompson Cemetery.",
     notes: "FamilySearch Tree PID: KJH9-4D4 (3 primary sources attached).",
   },
   {
@@ -1684,7 +1684,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Born c. 1794 in Virginia; farmer in Williamson and Maury Counties, Tennessee (1830 Williamson Census; 1842 Trust Deed to George Lavender, Book Q p. 576; 1850 & 1860 Maury Co. Censuses). Married Catherine Fortune; father of Civil War veteran John Calvert Lavender.",
+      "Born around 1794 in Nelson County in the Blue Ridge foothills of Virginia, he migrated west across the Appalachians to Middle Tennessee, where he married fellow Virginia native Catherine Fortune on September 11, 1826 in Williamson County. Farming across Williamson and Maury Counties—documented on the 1830 Williamson Census, an 1842 trust deed to George Lavender (Book Q, p. 576), and the 1850 and 1860 Maury County censuses—he fathered Civil War veteran John Calvert Lavender (1833–1921). He died in Williamson County in 1866 at about age seventy-two.",
     notes:
       "FamilySearch Tree PID: LWFV-PM5 (standardized spelling 'Lavendar' -> 'Lavender'). Open check: 1826 Williamson Co. marriage bond not in online index; George Lavender Sr. (1846–1850 Williamson estate) is provisional father pending settlement inspection.",
   },
@@ -1712,7 +1712,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "probable",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (2 attached primary sources on FamilySearch, PID LWFV-L2C).",
+      "Born in 1805 in Virginia, she joined the post-1800 Virginia migration into Middle Tennessee and married Nelson County native Anderson Lavender on September 11, 1826 in Williamson County. Alongside Anderson she helped establish a farming household across Williamson and Maury Counties, becoming the mother of Civil War veteran John Calvert Lavender (1833–1921) and grandmother of 103-year-old family matriarch Luticia ('Granny Lu') Lavender Greenfield.",
     notes: "FamilySearch Tree PID: LWFV-L2C (2 primary sources attached).",
   },
   {
@@ -1739,7 +1739,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (13 attached primary sources on FamilySearch, PID LR4V-PHN).",
+      "Born in 1803 in Burke County, North Carolina as the son of Revolutionary War militia veteran James Potts Sr., he moved west with his father to Middle Tennessee in 1812 and built his livelihood as a blacksmith and farmer near Santa Fe in Maury County. On May 16, 1826 he married Fluvanna County, Virginia native Martha ('Patsey') Humphrey in Maury County, and together they raised fifteen children—including Martha Jane (Potts) Byers, who swore the 1932 heirship affidavit at age ninety-one, and Mary Frances ('Babe') Lavender. He died in Maury County in 1861 on the eve of the Civil War and is buried at Potts Cemetery near Santa Fe.",
     notes: "FamilySearch Tree PID: LR4V-PHN (13 primary sources attached).",
   },
   {
@@ -1766,7 +1766,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Documented ancestor in Linda Ann (Edwards) Sparks's pendley lineage (13 attached primary sources on FamilySearch, PID 2W3Y-B57).",
+      "Born in 1805 in Fluvanna County, Virginia to Lewis ('Louis') and Delphia Humphrey, she moved west to Middle Tennessee with her family and married blacksmith and farmer John Calvin Potts on May 16, 1826 in Maury County. Known affectionately as 'Patsey,' she raised a remarkable household of fifteen children near Santa Fe—including Martha Jane (Byers), whose 1932 sworn affidavit preserved the family's ties across Texas and Tennessee, and Mary Frances ('Babe') Potts. She died in 1860 at age fifty-five and rests in Potts Cemetery near Santa Fe beneath a fieldstone inscribed with her initials.",
     notes: "FamilySearch Tree PID: 2W3Y-B57 (13 primary sources attached).",
   },
   {
@@ -1792,7 +1792,7 @@ export const LINDA_PEOPLE: NewPersonRow[] = [
     familySide: "sparks",
     confidence: "verified",
     story:
-      "Young daughter of Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks, born August 21, 1972 in Missouri while Randy was finishing medical school at Kirksville. Passed away July 24, 1975 in Waco, Texas (remembered in her uncle Dr. Bob Sparks's 2022 obituary).",
+      "Beloved young daughter of Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks, and younger sister of Leigha, born August 21, 1972 in Missouri while her father was completing medical school at Kirksville College of Osteopathic Medicine. Her brief life ended far too soon on July 24, 1975 in Waco, McLennan County, Texas at nearly age three; buried in Dallas, she remained deeply cherished across generations, remembered on grandmother Kathryn Edwards's handwritten family chart and in her uncle Dr. Bob Sparks's 2022 obituary.",
     notes:
       "Texas Death Record ARK 1:1:K38D-RLH & Find a Grave ARK 1:1:6944-3Z2M.",
   },

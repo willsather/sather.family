@@ -36,7 +36,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Son of Jobe B. Dearth (1857–1909) and Permelia Ellen McElfresh (1861–1944). Married Golda Pearl Gill in 1929 in Pleasants County, West Virginia; died April 1, 1942.",
+      "Born June 26, 1904 in Ohio as the youngest child of Jobe B. Dearth (1857–1909) and Permelia Ellen McElfresh (1861–1944), whose family settled along the Ohio River at St. Marys, Pleasants County, West Virginia. Married Golda Pearl Gill in 1929 in Pleasants County and became the father of Charles R., Mary Louise, Jean, and Carolyn—the maternal half-siblings of Dora Eugene Edwards. He died young at age thirty-seven on April 1, 1942 in Pleasants County.",
     notes:
       "Verified via Pleasants County, WV marriage record (1929), Find a Grave #110334388, and SSA/WV vital indexes.",
   },
@@ -89,7 +89,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Maternal half-brother of Dora Eugene Edwards; son of Charles Edward Dearth and Golda Pearl Gill. Resided in Dayton, Ohio in 1980; married Carolyn.",
+      "Born around 1929 as the eldest son of Charles Edward Dearth and Golda Pearl Gill of Pleasants County, West Virginia, making him the eldest maternal half-brother of Dora Eugene Edwards. After his father's early death in 1942 and his mother's later marriage to WWII veteran Fred R. Francis, Charles grew up in the Ohio River valley before settling in Dayton, Ohio with his wife Carolyn, where he was living at the time of his stepfather's 1980 obituary.",
     notes:
       "Established via Fred R. Francis's Oct 2, 1980 Pleasants County Leader obituary and Linda Sparks's handwritten Ohio/WV family notes.",
   },
@@ -124,7 +124,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Maternal half-sister of Dora Eugene Edwards; daughter of Charles Edward Dearth and Golda Pearl Gill. Married (1) Delbert Pryor (mother of Stephen, Roger, Rick, and Jonathan Scott Pryor) and (2) John Carlton Lyne of Belmont, WV.",
+      "Born January 7, 1931 in St. Marys, Pleasants County, West Virginia to Charles Edward Dearth and Golda Pearl Gill, she was a maternal half-sister of Dora Eugene Edwards. She married first Delbert Pryor—raising four sons, Stephen, Roger, Rick, and Jonathan Scott Pryor—and later married John Carlton Lyne of neighboring Belmont. Rooted along the West Virginia bank of the Ohio River her whole life, she died October 6, 2006 at age seventy-five.",
     notes:
       "Established via SSA NUMIDENT, Fred R. Francis's 1980 obituary, Pleasants County Leader (1970, 1982, 1985), and Linda Sparks's notes ('Delbert / Mary (Steven)').",
   },
@@ -141,7 +141,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Maternal half-sister of Dora Eugene Edwards; daughter of Charles Edward Dearth and Golda Pearl Gill. Married James ('Jim') Clovis and lived in St. Marys, West Virginia.",
+      "Born in Pleasants County, West Virginia to Charles Edward Dearth and Golda Pearl Gill, she grew up in the Ohio River valley as a maternal half-sister of Dora Eugene Edwards alongside siblings Charles R., Mary Louise, Carolyn, and David Neal. She married James ('Jim') Clovis and made her home in St. Marys, West Virginia, remaining a close link to the family's Ohio–West Virginia relatives preserved in Linda Sparks's notes.",
     notes:
       "Established via Fred R. Francis's Oct 2, 1980 obituary, St. Marys Oracle (July 1, 1982), and Linda Sparks's notes.",
   },
@@ -158,7 +158,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Maternal half-sister of Dora Eugene Edwards; daughter of Charles Edward Dearth and Golda Pearl Gill. Moved to Bend, Oregon (noted in Fred Francis's 1980 obituary and Linda Sparks's notes).",
+      "Born in Pleasants County, West Virginia to Charles Edward Dearth and Golda Pearl Gill, she grew up along the Ohio River as a maternal half-sister of Dora Eugene Edwards. She married into the Houser family and carried her branch west to Bend, Oregon—where she was recorded as 'Mrs. Carolyn Houser of Bend, Ore.' in stepfather Fred R. Francis's October 2, 1980 Pleasants County Leader obituary and remembered in Linda Sparks's family notes.",
     notes:
       "Established via Fred R. Francis's Oct 2, 1980 obituary ('Mrs. Carolyn Houser of Bend, Ore.') and Linda Sparks's notes.",
   },
@@ -190,7 +190,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Youngest maternal half-brother of Dora Eugene Edwards; son of Golda Pearl (Gill) Dearth. Born December 13, 1946 in St. Marys, West Virginia and died in June 1990.",
+      "Born December 13, 1946 in St. Marys, Pleasants County, West Virginia to Golda Pearl (Gill) Dearth, he was the youngest maternal half-brother of Dora Eugene Edwards. Raised in the Ohio River town of St. Marys alongside his older Dearth siblings and later stepfather Fred R. Francis, he remained a lifelong Pleasants County resident until his death in June 1990 at age forty-three.",
     notes:
       "Established as Golda's son via SSA NUMIDENT, Fred R. Francis's 1980 obituary, and Pleasants County Leader (June 23, 1990). Note: born 4.5 years after Charles E. Dearth's 1942 death, so linked to mother Golda Pearl Gill only.",
   },
@@ -239,7 +239,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Born December 18, 1795 in Datterode, Hessen, Germany. Wife of Johann Christoph Lange and mother of Dorothea Juliane (Lange) Ronshausen; emigrated to the United States in 1847.",
+      "Born December 18, 1795 in the Hessian farming village of Datterode in the Eschwege district of the Electorate of Hesse-Kassel, Germany. She married fellow villager Johann Christoph Lange and became the mother of Dorothea Juliane (Lange) Ronshausen. During the great mid-nineteenth-century Hessen emigration wave, she and Johann departed Datterode for America in 1847—following just one year after Dorothea and son-in-law Conrad Ronshausen sailed for Ohio.",
     notes:
       "Established via Heimatverein Datterode e.V. archival emigration registers (1847 Datterode departure list).",
   },
@@ -299,7 +299,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Born c. 1780–1782 in Virginia; married Lewis Humphrey on October 30, 1800 in Fluvanna County, Virginia (officiated by Rev. William Baskett). Migrated to Maury County, Tennessee by 1828; mother of Martha ('Patsey') Humphrey Potts.",
+      "Born around 1780–1782 in Fluvanna County in Virginia's Piedmont, she married Lewis Humphrey there on October 30, 1800 in a ceremony officiated by Rev. William Baskett. Known as 'Delphy,' she made the overland migration across the Appalachians with Lewis to the fertile Duck River valley of Maury County, Tennessee by 1828. Mother of Martha ('Patsey') Humphrey Potts, she lived to at least age seventy-eight in Maury County, appearing alongside Lewis on both the 1850 and 1860 federal censuses.",
     notes:
       "Established via Oct 30, 1800 Fluvanna Co., VA Marriage Certificate (FS 3:1:3QSQ-G9XF-NKMX) and 1850/1860 Maury Co., TN federal censuses (age 70 in 1850, age 78 in 1860).",
   },
@@ -362,7 +362,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born October 1, 1722 in Calvert County, Maryland; married Gerrard Truman Greenfield and died in June 1810 in Prince George's County, Maryland (Will Book Liber TT#1, p. 29).",
+      "Born October 1, 1722 in Calvert County, Maryland, she married Prince George's County planter Gerrard Truman Greenfield, uniting two Tidewater Maryland families along the Patuxent River. Together they raised Capt. Thomas Truman Greenfield (1744–1825) and siblings Walter, Gabriel, and Maria Amne on the 'Golden Race' and 'Retaliation' estates. Outliving Gerrard by thirteen years, she wrote her own will on March 11, 1809 and died in Prince George's County in June 1810 at age eighty-seven (Will Book Liber TT#1, p. 29).",
     notes:
       "Established via Prince George's County probate network (1797 will of husband Gerrard & her own March 11, 1809 will).",
   },
@@ -394,7 +394,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born 1682 in Calvert County, Maryland to Col. Thomas Greenfield and Martha Truman. Prominent colonial planter of Trent Hall, St. Mary's County and Member of the Maryland Lower House; died December 10, 1733 (Maryland Prerogative Court Will Liber 20, f. 892).",
+      "Born in 1682 in Calvert County, Maryland as the eldest son of Col. Thomas Greenfield and Martha Truman, he inherited over 2,300 acres including the historic 2,354-acre Patuxent River plantation 'Trent Hall' in St. Mary's County. A second-generation colonial burgess, he represented St. Mary's County in the Maryland Lower House across multiple terms (1708–1731), served as county justice (1708–1733), Sheriff (1721), and militia colonel by 1723. Married first Susannah Cheseldyne (mother of Gerrard Truman Greenfield) and later Anne Smith Wilkinson; died December 10, 1733 and rests beneath an inscribed tomb at Trent Hall.",
     notes:
       "Established via Archives of Maryland Vol. 426 p. 375 and Maryland Wills Liber 20 f. 892 (proved Mar 11, 1733/34, naming son Gerard Truman Greenfield).",
   },
@@ -420,7 +420,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Daughter of Kenelm Cheseldyne (1640–1708) and Mary Gerard, and granddaughter of Dr. Thomas Gerard (1608–1673), Lord of St. Clement's Manor. First wife of Col. Thomas Truman Greenfield and mother of Gerrard Truman Greenfield (b. 1722).",
+      "Born in 1680 in St. Mary's County, Maryland to Kenelm Cheseldyne (1640–1708)—Maryland's Attorney General, Commissary General, and Provincial Councillor—and Mary Gerard, and granddaughter of Dr. Thomas Gerard (1608–1673), Lord of St. Clement's Manor. By 1708 she became the first wife of Col. Thomas Truman Greenfield of Trent Hall on the Patuxent River, bearing children including Gerrard Truman Greenfield (b. 1722). She died around 1724 in St. Mary's County, her noble colonial lineage preserved in the Trent Hall epitaphs and Archives of Maryland.",
     notes:
       "Established via Trent Hall epitaph and Archives of Maryland Vol. 426 p. 375 (Col. Thomas did not marry 2nd wife Anne Smith Wilkinson until Aug 5, 1725, three years after Gerrard's birth).",
   },
@@ -480,7 +480,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Daughter of Dr. James Truman and Ann Stoner; married Col. Thomas Greenfield. Her 1738/1739 Prince George's County will explicitly bequeaths the 200-acre 'Golden Race' tract to her grandson 'Garratt Truman Greenfield'.",
+      "Born around 1656 in colonial Maryland as the daughter of Dr. James Truman and Ann Stoner, and niece of Privy Councillor Maj. Thomas Truman of Trent Hall. By 1677 she married English immigrant attorney and future Maryland Upper House councillor Col. Thomas Greenfield, bearing four sons—including Col. Thomas Truman Greenfield (1682–1733)—and four daughters. Outliving her husband by twenty-four years at Magoonskin Plantation in Prince George's County, she died in 1739, bequeathing the 200-acre 'Golden Race' tract to her grandson 'Garratt Truman Greenfield.'",
     notes:
       "Established via Maryland Wills Liber 1 f. 293 (proved Mar 27, 1739) and husband's 1715 will.",
   },
@@ -505,7 +505,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Son of John Beckett Sr. and Priscilla Hutchins of Calvert County, Maryland; married Elizabeth Bond by Feb 1755 and fathered Priscilla (Beckett) Greenfield.",
+      "Born around 1719 in Calvert County, Maryland to planter John Beckett Sr. and Priscilla Hutchins, he grew up along the Patuxent River peninsula of southern Maryland. By February 1755 he married Elizabeth Bond, daughter of Calvert County neighbors Benson Bond and Mary Holdsworth, and together they raised daughter Priscilla Beckett—who later married Capt. Thomas Truman Greenfield. He died in Calvert County in 1766, leaving an estate recorded in Maryland Prerogative Court Will Liber 34, folio 86.",
     notes:
       "Established via Calvert County Will Liber 34 f. 86 (1766) and MSA Marriage Reference S1527-B / SE27-0014.",
   },
@@ -531,7 +531,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Daughter of Benson Bond and Mary Holdsworth of Calvert County, Maryland; married (1) John Beckett Jr. (mother of Priscilla Beckett Greenfield) and (2) George Gantt by 1770.",
+      "Born around 1736 in Calvert County, Maryland to Benson Bond and Mary Holdsworth, she belonged to the interconnected Tidewater planter families of the Patuxent valley. By February 1755 she married John Beckett Jr. and became the mother of Priscilla (Beckett) Greenfield, through whom the Calvert County line passed to Virginia and Tennessee. Widowed in 1766, she married George Gantt by 1770 and lived in Calvert County until her death in 1787.",
     notes:
       "Established via Maryland Wills Liber 27:419, 34:86, 39:204 and Inventory Liber 104:247 (MSA SE27-0014).",
   },
@@ -554,7 +554,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Planter of Calvert County, Maryland; married Priscilla (Hutchins) Johns by 1727; died 1758 (MSA S538-000045).",
+      "Born around 1690 in Calvert County, Maryland, he established himself as a colonial planter on the peninsula between the Chesapeake Bay and the Patuxent River. By 1727 he married widow Priscilla (Hutchins) Johns, and together they raised son John Beckett Jr. (c. 1719–1766), grandfather of Dr. Thomas Gerrard Truman Greenfield. He died in Calvert County in 1758, leaving a will preserved in the Maryland State Archives (MSA S538-000045).",
     notes:
       "Established via Calvert County Will (1758) & MSA Marriage References S1527-B.",
   },
@@ -585,7 +585,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born August 12, 1690 in Calvert County, Maryland; married (1) Richard Johns Jr. and (2) John Beckett Sr. Died March 24, 1766 (Inventory Liber 99, f. 103).",
+      "Born August 12, 1690 in Calvert County, Maryland during the first generation of provincial settlement along the Patuxent River. She married first Richard Johns Jr. and later planter John Beckett Sr. (by 1727), becoming the mother of John Beckett Jr. and matriarch of the Calvert County Beckett branch. Outliving John by eight years, she died in Calvert County on March 24, 1766 at age seventy-five, with her estate recorded in Calvert County Inventory Liber 99, folio 103.",
     notes:
       "Established via MSA S1527-B and Calvert County Inventory Liber 99 f. 103 (Sept 6, 1766).",
   },
@@ -608,7 +608,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Resident of Calvert County, Maryland; husband of Mary Holdsworth and father of Elizabeth (Bond) Beckett (Maryland Wills Liber 27, f. 419, 1750).",
+      "Born around 1710 in Calvert County, Maryland, he lived as a Tidewater planter in the tobacco-growing parishes along the Patuxent River. He married Mary Holdsworth and fathered Elizabeth (Bond) Beckett, connecting the Bond and Holdsworth families to the Beckett and Greenfield lines of southern Maryland. He died at about age forty in Calvert County in 1750, leaving a will recorded in Maryland Prerogative Court Wills Liber 27, folio 419.",
     notes: "Established via Maryland Wills Liber 27:419 and MSA SE27-0014.",
   },
   {
@@ -631,7 +631,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Wife of Benson Bond and mother of Elizabeth (Bond) Beckett of Calvert County, Maryland (Maryland Wills Liber 39, f. 204, 1770).",
+      "Born around 1713 in Calvert County, Maryland, she married planter Benson Bond and raised daughter Elizabeth (Bond) Beckett in colonial southern Maryland. After Benson's death in 1750, she remained in Calvert County for another two decades, seeing her daughter marry John Beckett Jr. and later George Gantt. She died in Calvert County in 1770, leaving a will and estate settlement recorded in Maryland Wills Liber 39, folio 204 and Accounts Liber 19, folio 318.",
     notes:
       "Established via Maryland Wills Liber 39:204 and Accounts Liber 19:318 (MSA SE27-0014).",
   },
@@ -684,7 +684,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Daughter of Capt. William Speight Sr. and Abigail of Wake County, North Carolina. Married Capt. James Turner Jr. on December 9, 1771 in Wake County; mother of Winnefred Speight Turner (named for Betty's sister Winifred Speight).",
+      "Born around 1745–1751 in Johnston (later Wake) County, North Carolina to colonial militia officer Capt. William Speight Sr. and Abigail, she was known as 'Betty.' On December 9, 1771 she married future Revolutionary War officer Capt. James Turner Jr. in Wake County with her father serving as bondsman, moving north to Halifax County, Virginia. Named as 'Betty Turner' in her father's 1773 will, she was the mother of Winnefred Speight Turner—named for Betty's own sister Winifred Speight—who later married U.S. Congressman Col. James Turner Sandford.",
     notes:
       "Established via Wake Co., NC Marriage Bond (Dec 9, 1771, p. 528) and father William Speight Sr.'s July 2, 1773 will naming daughter 'Betty Turner' and daughter 'Winifred Speight'.",
   },
@@ -706,7 +706,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Virginia planter who married Kerenhappuch Norman by 1733 and died in Halifax County, Virginia in 1773 (Will Book 1, p. 45). Father of Capt. James Turner Jr. and Susannah Kerenhappuch (Turner) Sandford.",
+      "Colonial Virginia tobacco planter who married Kerenhappuch Norman in Spotsylvania County by 1733, settling on land deeded by her father Isaac Norman before moving south to Halifax County, Virginia in 1765. Father of Revolutionary War officer Capt. James Turner Jr. and Susannah Kerenhappuch (Turner) Sandford—making him a double ancestor of Kerenhappuch Turner (Sandford) Greenfield. He died in Halifax County in 1773, leaving an estate recorded in Will Book 1, page 45.",
     notes:
       "Established via Halifax Co., VA Will Book 1 p. 45 (Jul 21 / Oct 21, 1773) and WB 2 p. 11 (1783).",
   },
@@ -734,7 +734,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Celebrated Revolutionary War patriot and battlefield nurse (honored at Guilford Courthouse National Military Park). Married James Turner Sr. in Virginia; namesake of her great-granddaughter Kerenhappuch Turner (Sandford) Greenfield.",
+      "Born around 1709–1710 in Spotsylvania County, Virginia to planter Isaac Norman and Frances Courtney, she married James Turner Sr. by 1733 and settled in Halifax County, Virginia. Celebrated as a Revolutionary War courier and battlefield nurse (DAR Patriot #A117148), she rode on horseback to the Guilford Courthouse battlefield in March 1781 to nurse her gravely wounded son Capt. James Turner Jr., suspending pierced wooden water tubs above him to cool his wounds and save his leg. Honored with a 1902–1903 bronze statue at Guilford Courthouse National Military Park—widely cited as America's first monument to a Revolutionary heroine—she died in North Carolina around 1803–1805 and gave her rare biblical name to her great-granddaughter Kerenhappuch Turner (Sandford) Greenfield.",
     notes:
       "Established via Halifax Co., VA Will Book 1 p. 45 (1773) and Halifax Deed Book 13 p. 138 (1785, naming mother Kerenhappuch Turner).",
   },
@@ -761,7 +761,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Born c. 1715 in Isle of Wight County, Virginia; served as Captain of the Johnston County Militia (1754) and settled on Swift Creek, Wake County, North Carolina. Bondsman for his daughter Elizabeth ('Betty')'s 1771 marriage to Capt. James Turner Jr.",
+      "Born around 1715 in Isle of Wight County, Virginia, he moved south into the Carolina Piedmont where he served as Captain of the Johnston County Colonial Militia in 1754 and established a plantation along Swift Creek in newly formed Wake County, North Carolina. Married to Abigail, he stood as bondsman for his daughter Elizabeth ('Betty') Speight's December 9, 1771 marriage to Capt. James Turner Jr. He wrote his will on July 2, 1773—naming daughter 'Betty Turner' and sister Winifred—and died on Swift Creek in May 1774 (Wake County Will Book A, p. 40).",
     notes:
       "Established via Wake Co., NC Will Book A p. 40 (written Jul 2, 1773 / proved Jun 22, 1774) and Dec 9, 1771 marriage bond.",
   },
@@ -780,7 +780,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Wife of Capt. William Speight Sr. and mother of Elizabeth ('Betty') Speight Turner of Wake County, North Carolina.",
+      "Matriarch of the Swift Creek Speight household in Wake County, North Carolina, where she and her husband Capt. William Speight Sr. raised daughters Elizabeth ('Betty') Turner and Winifred Speight during the late colonial period. After William's death in May 1774, she lived through the turbulent years of the American Revolution in Wake County until her own death in 1781, documented in Wake County probate records.",
     notes: "Established via Wake County, NC probate records (1774 & 1781).",
   },
 
@@ -815,7 +815,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Pioneer of Burke & Wilkes Counties, North Carolina who migrated via Grayson County to Butler County, Kentucky by 1820. Married Amelia Moness ('Millie') Smith; father of Larkin Sylvester Pendley (1797–1874) and eight siblings named in the September 6, 1852 Butler County heirs deed.",
+      "Born May 10, 1765, he farmed in Burke and Wilkes Counties in western North Carolina—where he married Amelia Moness ('Millie') Smith—before leading his large family across the Appalachians via Grayson County to Butler County, Kentucky by 1820. There he worked and later purchased Thomas Wilson's farm in September 1821 before dividing it equally between sons Larkin Sylvester and Solomon on October 6, 1830. After Millie's death in 1831 he lived with son Austin until dying September 21, 1846; buried at Sandy Creek Cemetery in Leetown, with nine heirs named in the 1852 Big Muddy Creek deed.",
     notes:
       "Established via Oct 6, 1830 Butler Co. farm division deed, Sept 6, 1852 Butler Co. Deed Book G p. 175 (heirs of James Pendley), and 1790–1840 censuses.",
   },
@@ -851,7 +851,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Daughter of Solomon Smith of Burke County, North Carolina; married James Pendley Sr. and migrated to Butler County, Kentucky; mother of Larkin Sylvester Pendley.",
+      "Born August 30, 1778 in Burke County, North Carolina as the daughter of early land-grant holder Solomon Smith, she married James H. Pendley and helped raise eleven children—including Larkin Sylvester Pendley—across the mountain migration to Butler County, Kentucky. A September 21, 1821 Butler County deed confirms her maiden parentage as she and James conveyed her share of Solomon Smith's Burke County estate while purchasing their Kentucky homestead. After falling ill with a breathing ailment, she spent her final year in son Solomon's home, died December 6, 1831, and rests at Sandy Creek Cemetery in Leetown.",
     notes:
       "Established via Sept 21, 1821 Butler County, KY Deed Book B ('James Pendley and wife Amelia, formerly Amelia Smith daughter of the late Solomon Smith, deceased, of the County of Burke, State of North Carolina').",
   },
@@ -876,7 +876,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", death: "confirmed" },
     story:
-      "Early land-grant holder in Burke County, North Carolina (Grants #2204, #2919, #2938) and father of Amelia Moness (Smith) Pendley.",
+      "Born around 1745 in North Carolina, he settled in the western foothills of Burke County during the Revolutionary era and accumulated frontier acreage through North Carolina State Land Grants #2204, #2919, and #2938. Father of Amelia Moness (Smith) Pendley and several siblings, he died in Burke County before 1803—his estate later proving the link between western North Carolina and Kentucky when James and Amelia Pendley conveyed her inheritance in Butler County Deed Book B in September 1821.",
     notes:
       "Established via Sept 21, 1821 Butler Co., KY Deed Book B and Burke Co., NC Land Grants & Estate Files (FS 3:1:33S7-91KJ-SSCM).",
   },
@@ -905,7 +905,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born c. 1811 in Virginia; married Rhoda Pickard on October 31, 1833 in Maury County, Tennessee. Farmer in District 4, Lewis County, Tennessee; father of William Pickard Tune (1834–1869).",
+      "Born around 1811 in Virginia, he migrated west to Middle Tennessee as a young man and married Rhoda Pickard on October 31, 1833 in Maury County (license issued October 29). Settling as a farmer in District 4 of neighboring Lewis County—carved partly from Maury County in 1843—he and Rhoda raised children including William Pickard Tune (1834–1869) and Joshua Craig Tune. Enumerated in Lewis County on the 1850 and 1860 federal censuses, he lived in Tennessee until his death in 1878.",
     notes:
       "Established via Oct 31, 1833 Maury Co. marriage (p. 734 #9332) and 1850/1860 Lewis Co., TN federal censuses.",
   },
@@ -932,7 +932,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed" },
     story:
-      "Youngest daughter of John Pickard Jr. (named in his Oct 27, 1826 Maury County will). Married Joshua Tune on October 31, 1833 in Maury County, Tennessee; mother of William Pickard Tune.",
+      "Born around 1812 in Maury County, Tennessee as the youngest daughter of early Mount Pleasant pioneer John D. Pickard, she was fourteen when her father explicitly named her in his October 27, 1826 will (Maury County Will Book F, p. 173). On October 31, 1833 she married Virginia-born farmer Joshua Tune in Maury County and settled with him in District 4 of Lewis County, Tennessee. Mother of William Pickard Tune and Joshua Craig Tune, she died in Lewis County around 1855.",
     notes:
       "Established via John Pickard's Oct 27, 1826 Maury Co. Will Book F p. 173, Oct 31, 1833 Maury Co. marriage, and 1850 Lewis Co. census.",
   },
@@ -964,7 +964,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born c. 1763 in Orange County, North Carolina; early pioneer of Mount Pleasant, Maury County, Tennessee. His October 27, 1826 will (Will Book F, p. 173) explicitly names his youngest daughter Rhoda (Pickard) Tune.",
+      "Born around 1763 in Orange County, North Carolina, he was among the earliest pioneers to settle southeast of Mount Pleasant in Maury County, Tennessee, where his family helped anchor the Mount Joy church community. Married first to Ruth (d. May 1, 1812—the earliest inscribed grave in Hunter Cemetery) and later to Nancy Grimes, he fathered a large family including youngest daughter Rhoda (Pickard) Tune. Three days before his death on October 30, 1826 at age sixty-three, he signed his will (Will Book F, p. 173) naming Rhoda; he rests beside Ruth in historic Hunter Cemetery.",
     notes: "Established via Maury County Will Book F p. 173 (Oct 27, 1826).",
   },
   {
@@ -986,7 +986,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Born c. 1812 in Orange County, North Carolina; married Phoebe Bailey in Maury County, Tennessee and farmed in District 4, Lewis County two doors from his daughter Elizabeth Ann (Beckum) Tune.",
+      "Born around 1812–1813 in Orange County, North Carolina, he joined the great Carolina migration to Middle Tennessee's Duck River valley and married Tennessee-born Phoebe Bailey in Maury County. Enumerated on both the 1850 and 1860 federal censuses as a farmer in District 4 of Lewis County, Tennessee, he worked land just two doors away from his daughter Elizabeth Ann (Beckum) Tune and son-in-law William Pickard Tune—preserving close family ties across the Maury–Lewis county border.",
     notes:
       "Established via Maury Co. marriage record (FS 1:1:QK41-SM44) and 1850/1860 Lewis Co., TN censuses.",
   },
@@ -1010,7 +1010,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
     confidence: "verified",
     factVerifications: { name: "confirmed", birth: "confirmed" },
     story:
-      "Wife of Alexander Beckum and mother of Elizabeth Ann (Beckum) Tune of Maury & Lewis Counties, Tennessee.",
+      "Born around 1815 in Tennessee, she married North Carolina-born farmer Alexander Beckum in Maury County and helped build a homestead in District 4 of neighboring Lewis County, documented on the 1850 and 1860 federal censuses. She was the mother of Elizabeth Ann (Beckum) Tune—whose family lived just two doors away in Lewis County before later migrating to Texas—and remained in Tennessee until her death in 1872.",
     notes:
       "Established via Maury Co. marriage record and 1850/1860 Lewis Co., TN censuses.",
   },
@@ -1039,7 +1039,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born c. 1810 in Tennessee; married Margaret Millie Craig on December 20, 1829 in Maury County, Tennessee. Father of Samuel Adley Shull (1842–1920).",
+      "Born around 1810 in Tennessee during the early decades of Duck River settlement, he married Orange County, North Carolina native Margaret Millie Craig on December 20, 1829 in Maury County. Farming in neighboring Lewis County by the 1850 federal census, he and Margaret raised children including Rebecca Adelaide and Samuel Adley Shull (1842–1920), whose 1920 Ellis County, Texas death certificate preserved his parents' names. Samuel died in Maury County in July 1859 at about age forty-nine.",
     notes:
       "Established via Dec 20, 1829 Maury Co. marriage bond (FS 1:1:Q2QK-QW6S), 1850 Lewis Co. census, and son Samuel A. Shull's 1920 TX death certificate #31707.",
   },
@@ -1072,7 +1072,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born c. 1804 in Orange County, North Carolina; married Samuel G. Shull on December 20, 1829 in Maury County, Tennessee; mother of Samuel Adley Shull.",
+      "Born around 1804 in Orange County, North Carolina—remembered in Maury County cemetery records as a daughter of William W. Craig and Mary Blackwood—she moved west with the Craig family to Middle Tennessee. On December 20, 1829 she married Samuel G. Shull in Maury County, farming alongside him in Lewis County (1850 Census) and raising children including Rebecca Adelaide and Samuel Adley Shull. Outliving Samuel by fourteen years after his 1859 death, she died in Maury County on July 7, 1873.",
     notes:
       "Established via Dec 20, 1829 Maury Co. marriage bond, 1850 Lewis Co. census, and son's 1920 TX death certificate #31707.",
   },
@@ -1103,7 +1103,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born December 26, 1799 in North Carolina; married Nancy Sarah Pickard on November 15, 1838 in Maury County, Tennessee; father of Mary Ellen (Jones) Shull (1844–1917).",
+      "Born December 26, 1799 in North Carolina, he moved west to Middle Tennessee's Duck River region and married Nancy Sarah Pickard on November 15, 1838 in Maury County (Marriage License #7151). Enumerated in Lewis County on the 1850 federal census, he and Nancy raised daughter Mary Ellen (Jones) Shull (1844–1917), whose 1917 Waxahachie, Texas death certificate confirms their parentage. Outliving Nancy by fourteen years, he died in Maury County on December 27, 1876—the day after his seventy-seventh birthday.",
     notes:
       "Established via Nov 15, 1838 Maury Co. marriage license #7151, 1850 Lewis Co. census, and daughter Mary Ellen Shull's 1917 TX death certificate #2035.",
   },
@@ -1135,7 +1135,7 @@ export const LINDA_DEPTH_PEOPLE: NewPersonRow[] = [
       death: "confirmed",
     },
     story:
-      "Born October 25, 1821; married David C. Jones on November 15, 1838 in Maury County, Tennessee; mother of Mary Ellen (Jones) Shull.",
+      "Born October 25, 1821 in North Carolina or Middle Tennessee into the widespread Pickard clan of Maury County, she married North Carolina-born farmer David C. Jones on November 15, 1838 in Maury County (Marriage License #7151) at age seventeen. Raising her family in Lewis and Maury Counties (enumerated in the 1850 Lewis County census), she was the mother of Mary Ellen (Jones) Shull—whose descendants later settled in Ellis County, Texas. She died at age forty on March 18, 1862 in Maury County during the first winter of the Civil War.",
     notes:
       "Established via Nov 15, 1838 Maury Co. marriage license #7151, 1850 Lewis Co. census, and daughter's 1917 TX death certificate #2035.",
   },

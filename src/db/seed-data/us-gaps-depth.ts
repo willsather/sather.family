@@ -26,7 +26,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     occupation: "Farmer",
     confidence: "verified",
     story:
-      "Born in Mississippi to Joshua Siddall Jr. and Margaret M. Siddall; moved to Lamar County, Texas before 1877 and farmed in Precinct 2 next to his sons J. D. and Henry Joshua Siddle in 1900.",
+      "Born August 1855 near Ruckersville in Tippah County, Mississippi to Joshua Siddall Jr. and Margaret M. Wilhite, growing up next door to his grandfather Joshua Sr. Joining the post-Reconstruction migration west to the blackland prairies of Northeast Texas, he married Melissa (provisionally Braddock) around 1876 and settled in Lamar County. By 1900, three consecutive households in Precinct 2 held Josh and Melissa alongside their farming sons J. D. and newlywed Henry Joshua Siddle.",
   },
   {
     ...sparks,
@@ -42,7 +42,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     confidence: "verified",
     story:
-      "Mother of Henry Joshua Siddle; enumerated with husband Joshua H. Siddle in Lamar County, Texas in 1880 (as Matitia/Malitia) and 1900 (as Melissa, mother of 8 children, 6 living).",
+      "Born February 1853 in Mississippi to parents from South Carolina and Tennessee, Melissa married fellow Mississippian Joshua Hudson Siddall around 1876 and journeyed with him to Lamar County, Texas. Across the 1880 and 1900 censuses in Precinct 2, she ran a bustling farm household as the mother of eight children—six surviving in 1900, including sons J. D., Henry Joshua, and William Holmes Siddle, whose 1968 Texas death record preserves her Braddock surname.",
     notes:
       "Maiden name Braddock is provisional via son William Holmes Siddle's 1968 Texas death certificate (which wrote 'Rebecca Barddock', conflating Melissa's given name with her mother's).",
   },
@@ -61,7 +61,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     occupation: "Farmer",
     confidence: "verified",
     story:
-      "Enumerated in Tippah County, Mississippi in 1860 (Ruckersville, Dwelling 335, right next to his father Joshua Siddall Sr.) and 1870 (Dwelling 3) with wife Margaret and son Joshua.",
+      "Born around 1826–1828 in Tennessee or northern Alabama to Tippah County pioneer Joshua Hudson Siddall Sr. and Nancy, Joshua Jr. came of age on the freshly settled Chickasaw Cession frontier of north Mississippi. He married Margaret M. Wilhite, co-administered George Wilhite's Tippah County estate in 1858, and farmed in Ruckersville right beside his father in 1860 (Dwellings 334 and 335). Remaining in Tippah County through the Civil War and 1870, he raised sons John and Joshua Hudson Siddall.",
     notes:
       "Birthplace varies between Tennessee (1860 census; sons' 1900 census reports) and Alabama (1870 census).",
   },
@@ -80,7 +80,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     confidence: "verified",
     story:
-      "Wife of Joshua Siddall Jr. in Tippah County, Mississippi (1860 and 1870 censuses) and mother of Joshua Hudson Siddall.",
+      "Born in Tennessee around 1830–1834, Margaret married farmer Joshua Siddall Jr. and settled in the crossroads village of Ruckersville in Tippah County, Mississippi, where they raised sons John and Joshua Hudson Siddall. Tippah County probate records from January 1861 name Joshua and Margaret among the heirs of George Wilhite, and by the 1870 census Margaret welcomed 77-year-old North Carolina native Nancy Wilhite into her household.",
     notes:
       "Maiden name Wilhite is provisional, supported by 77-year-old Nancy Wilhite (b. North Carolina) living in her 1870 Tippah County household.",
   },
@@ -99,7 +99,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     confidence: "verified",
     story:
-      "Born circa 1792 in North Carolina; enumerated at Ruckersville, Tippah County, Mississippi in 1860 (Dwelling 334, age 68) with wife Nancy directly adjacent to son Joshua Siddall Jr.",
+      "Born around 1792 in North Carolina, Joshua Hudson Siddall Sr. pushed west through Tennessee and Alabama to become one of the earliest American pioneers of Tippah County, Mississippi. In 1836 he was one of three landowners who sold tracts to establish the new county seat of Ripley—contributing 18 acres in Section 14, remembered today by Siddall Street on the eastern edge of Ripley's Historic District. He and his wife Nancy later farmed at Ruckersville right next to their son Joshua Jr. in 1860.",
   },
   {
     ...sparks,
@@ -114,7 +114,7 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     birthCountry: "US",
     confidence: "verified",
     story:
-      "Born circa 1807–1810 in Virginia; enumerated with Joshua Siddall Sr. in 1860 and widowed in Tippah County, Mississippi in 1870 next to son Joshua Jr.",
+      "Born in Virginia around 1807–1810, Nancy married North Carolina native Joshua Hudson Siddall Sr. and shared in the rugged pioneer founding of Tippah County, Mississippi during the 1830s, signing county land deeds by her mark alongside him in 1841. She raised their family—including son Joshua Siddall Jr.—near Ripley and Ruckersville, and remained in Tippah County next door to Joshua Jr. as a widow on the 1870 census.",
   },
 
   // lula elizabeth armstrong's parents (provisional via 1944 texas death certificate #22452)
@@ -127,6 +127,8 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     birthPlace: "North Carolina",
     birthCountry: "US",
     confidence: "probable",
+    story:
+      "A North Carolina native who moved south to Louisiana during the mid-nineteenth century, John Armstrong married Louisiana-born Elizabeth Goldsmith. Together they welcomed daughter Lula Elizabeth Armstrong in Louisiana on October 21, 1867—the family memory of John's North Carolina roots enduring through Lula's 1910 and 1930 Texas censuses and her May 1944 Delta County death certificate.",
     notes:
       "Provisional: named on daughter Lula Elizabeth (Armstrong) Wester's 1944 Texas death certificate #22452 (b. North Carolina), matching Lula's 1910 and 1930 census reports. No 1870/1880 census confirmed yet.",
   },
@@ -140,6 +142,8 @@ export const US_GAPS_PEOPLE: NewPersonRow[] = [
     birthPlace: "Louisiana",
     birthCountry: "US",
     confidence: "probable",
+    story:
+      "Born into the Goldsmith family of Louisiana, Elizabeth married North Carolina native John Armstrong and gave birth to their daughter Lula Elizabeth Armstrong in Louisiana on October 21, 1867. Her name and Louisiana heritage were preserved decades later in Cooper, Delta County, Texas on Lula's 1930 census return and 1944 Texas death certificate.",
     notes:
       "Provisional: named on daughter Lula Elizabeth (Armstrong) Wester's 1944 Texas death certificate #22452 (b. Louisiana), matching Lula's 1930 census report. No 1870/1880 census confirmed yet.",
   },

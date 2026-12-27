@@ -399,7 +399,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLng: -87.3367,
     occupation: "Farmer",
     story:
-      "German immigrant farmer enumerated on the 1850 U.S. Census of Lost Creek Township, Vigo County, Indiana (p. 162b, dwelling 24, age 46, $500 real estate) with wife Adaline and Indiana-born children Catharine (4) and George (2) — adjacent to the Ezra Sparks farm and near Habermeyer Cemetery.",
+      "German immigrant farmer who settled in Lost Creek Township, Vigo County, Indiana near Habermeyer Cemetery. Enumerated at age 46 on the 1850 U.S. Census (p. 162b, Dwelling 24, $500 in real estate) with his wife Adaline and Indiana-born children Catharine (4) and George (2). Their homestead stood directly adjacent to Ezra and Catherine Sparks's farm—placing young Catharine just one census page away from her future husband, ten-year-old Bateman R. Sparks.",
     confidence: "verified",
     familySide: "sparks",
   },
@@ -421,7 +421,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLat: 39.4453,
     deathLng: -87.3367,
     story:
-      "Born in Germany around 1822; emigrated to Indiana where she and husband John Habermeyer farmed in Lost Creek Township, Vigo County (1850 Census, p. 162b).",
+      "Born in Germany around 1822, she emigrated to western Indiana where she and husband John Habermeyer established a farm in Lost Creek Township, Vigo County near Habermeyer Cemetery. Enumerated at age 28 on the 1850 U.S. Census (p. 162b, Dwelling 24) raising Indiana-born children Catharine (4) and George (2), she lived right next door to the Ezra Sparks family—connecting the two households that united when Catharine married Bateman R. Sparks in 1866.",
     confidence: "verified",
     familySide: "sparks",
   },
@@ -447,7 +447,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathCountry: "US",
     avatarUrl: blob("hannah-sparks-christy-portrait"),
     story:
-      "Older sister of Bateman R. Sparks; married Henry D. Christy on September 12, 1850 in Vigo County, Indiana. Featured on the cover of The Sparks Quarterly #140 from Bateman's own family photo album preserved by Dr. Sherman Sparks.",
+      "Born January 7, 1829 in Jefferson County, Kentucky to Ezra Sparks and Catherine Griffey, she traveled north as a six-year-old when her parents moved to Lost Creek Township, Vigo County, Indiana in 1835. Older sister of Bateman R. Sparks, she married Henry D. Christy on September 12, 1850 in Vigo County and lived there until her death on October 6, 1909. A portrait of Hannah and Henry from Bateman's own family photo album—preserved by Dr. Sherman Sparks—was featured on the cover of The Sparks Quarterly #140.",
     confidence: "verified",
     familySide: "sparks",
   },
@@ -472,7 +472,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     occupation: "Union Civil War Veteran (54th IL Infantry)",
     avatarUrl: blob("isaac-sparks-family-portrait"),
     story:
-      "Younger brother of Bateman R. Sparks who served alongside him in Company A, 54th Illinois Volunteer Infantry in 1865 (NARA Pension Cert. #802,909).",
+      "Born June 14, 1844 in Vigo County, Indiana to Ezra Sparks and Catherine Griffey, he grew up as the younger brother of Bateman R. Sparks and moved with the family to Cumberland County, Illinois in the 1850s. Enlisting from Dement on March 4, 1865, he served alongside Bateman in Company A, 54th Illinois Volunteer Infantry in the Department of Arkansas until mustering out October 15, 1865 (NARA Pension Cert. #802,909; 1901 Illinois Adjutant General Roster, p. 660). He married Nancy Jane Scott, raised daughter Cora in Illinois, and died October 7, 1917.",
     confidence: "verified",
     familySide: "sparks",
   },
@@ -556,7 +556,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     birthLat: 38.185,
     birthLng: -85.465,
     story:
-      "Daughter of Samuel Ketchum and Elizabeth 'Betsey' Sparks (confirmed by Jefferson County deed of Moses & Elizabeth Kuykendall naming Hannah Griffy as 'the daughter of her, the said Betsey' — Sparks Quarterly #163B). Married Samuel Griffey in 1792.",
+      "Daughter of Samuel Ketchum and Elizabeth 'Betsey' Sparks—a parentage confirmed by a Jefferson County, Kentucky deed of Moses and Elizabeth Kuykendall naming Hannah Griffy as 'the daughter of her, the said Betsey' (The Sparks Quarterly #163B). Raised on the Kentucky frontier after her mother's remarriage to station builder Moses Kuykendall, she married Samuel Griffey in Jefferson County (marriage bond January 20, 1792, guaranteed by Kuykendall). She was the mother of Catherine Griffey, whose 1819 marriage to Ezra Sparks reunited two branches of Richard Sparks Sr.'s family.",
     confidence: "verified",
     familySide: "sparks",
   },
@@ -574,7 +574,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLat: 40.2681,
     deathLng: -79.8889,
     story:
-      "First husband of Elizabeth 'Betsey' Sparks and father of Hannah (Ketchum) Griffey; died on the western Pennsylvania frontier prior to August 24, 1778.",
+      "Early settler of Yohogania and Washington Counties on the western Pennsylvania frontier, and first husband of Elizabeth 'Betsey' Sparks, daughter of Richard Sparks Sr. He was the father of Hannah (Ketchum) Griffey, establishing the second Sparks lineage that later rejoined Walter Sparks's descendants in Kentucky. He died on the Pennsylvania frontier prior to August 24, 1778, after which Betsey married Moses Kuykendall and moved down the Ohio River to Jefferson County, Kentucky.",
     confidence: "verified",
     familySide: "sparks",
   },
@@ -640,7 +640,7 @@ export const MATERNAL_PEOPLE: NewPersonRow[] = [
     deathLat: 38.185,
     deathLng: -85.465,
     story:
-      "Married Revolutionary War patriot Walter Sparks around 1781; co-signed Jefferson County, Kentucky land deeds through December 20, 1825 and raised ten children on the Kentucky frontier.",
+      "Frontier matriarch who married Revolutionary War patriot Walter Sparks around 1781 in western Pennsylvania before migrating with him to Broad Run and Back Run of Floyds Fork in Jefferson County, Kentucky around 1785–1786. Together they built a homestead on the early Kentucky frontier and raised ten children, including Ezra Sparks. She co-signed Jefferson County land deeds with Walter through December 20, 1825 and died there around 1827–1830.",
     confidence: "verified",
     familySide: "sparks",
   },
