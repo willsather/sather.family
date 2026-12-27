@@ -1,8 +1,9 @@
-import { asc } from "drizzle-orm";
+import { asc, eq } from "drizzle-orm";
 
 import { getDb, hasDatabaseConfig } from "@/db";
-import { ensureMigratedAndSeeded, RETIRED_ARTIFACT_IDS } from "@/db/bootstrap";
+import { ensureMigratedAndSeeded, SEED_HASH_META_KEY } from "@/db/bootstrap";
 import {
+  archiveMeta,
   artifactPeople,
   artifacts,
   lifeEvents,
@@ -13,6 +14,7 @@ import {
 } from "@/db/schema";
 import {
   SEED_ARTIFACTS,
+  SEED_GEDCOM_HASH,
   SEED_LIFE_EVENTS,
   SEED_PARENT_CHILD,
   SEED_PEOPLE,
@@ -249,77 +251,15 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
   }
 
   try {
-    const existing = await queryArchiveFromDb();
-    if (existing) {
-      const dbArtById = new Map(
-        existing.artifacts.map((a) => [a.id, a.blobUrl]),
-      );
-      const dbPersonAvatarById = new Map(
-        existing.people.map((p) => [p.id, p.avatarUrl]),
-      );
-      const dbPersonBirthById = new Map(
-        existing.people.map((p) => [p.id, p.birthDateText]),
-      );
-      const blobsCurrent = SEED_ARTIFACTS.every(
-        (a) => !a.blobUrl || dbArtById.get(a.id) === a.blobUrl,
-      );
-      const avatarsCurrent = SEED_PEOPLE.every(
-        (p) => !p.avatarUrl || Boolean(dbPersonAvatarById.get(p.id)),
-      );
-      const birthsCurrent = SEED_PEOPLE.every(
-        (p) => !p.birthDateText || Boolean(dbPersonBirthById.get(p.id)),
-      );
-      const dbLinkConfByKey = new Map(
-        existing.parentChild.map((r) => [
-          `${r.parentId}->${r.childId}`,
-          r.confidence,
-        ]),
-      );
-      const linksCurrent = SEED_PARENT_CHILD.every(
-        (r) =>
-          (r.confidence ?? "verified") !== "verified" ||
-          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) === "verified",
-      );
-      const dbWillStory =
-        existing.people.find((p) => p.id === "william-sather")?.story ?? "";
-      const willStoryCurrent = !dbWillStory.includes(
-        "created the sather.family archive",
-      );
-      const noRetiredArtifacts = !existing.artifacts.some((a) =>
-        (RETIRED_ARTIFACT_IDS as readonly string[]).includes(a.id),
-      );
-      const edwardsUnionCurrent =
-        existing.unions.find(
-          (u) => u.id === "union-linda-fs-edward-forrest--fs-goldie-pearl-gi",
-        )?.status === "unmarried";
-      const storiesCurrent =
-        !existing.people.some((p) =>
-          (p.story ?? "").startsWith("Documented ancestor in"),
-        ) &&
-        (
-          existing.people.find((p) => p.id === "joshua-siddall-sr")?.story ?? ""
-        ).includes("Ripley") &&
-        Boolean(
-          existing.people.find((p) => p.id === "luigi-maracchini-montelago")
-            ?.story,
-        ) &&
-        (
-          existing.people.find(
-            (p) => p.id === "fs-luticia-lutitia-lavendar-k2qq-y8b",
-          )?.story ?? ""
-        ).includes("74 years");
-      if (
-        existing.people.length >= SEED_PEOPLE.length &&
-        existing.artifacts.length >= SEED_ARTIFACTS.length &&
-        blobsCurrent &&
-        avatarsCurrent &&
-        birthsCurrent &&
-        linksCurrent &&
-        willStoryCurrent &&
-        noRetiredArtifacts &&
-        edwardsUnionCurrent &&
-        storiesCurrent
-      ) {
+    const db = getDb();
+    const [metaRow] = await db
+      .select({ value: archiveMeta.value })
+      .from(archiveMeta)
+      .where(eq(archiveMeta.key, SEED_HASH_META_KEY));
+
+    if (metaRow?.value === SEED_GEDCOM_HASH) {
+      const existing = await queryArchiveFromDb();
+      if (existing) {
         return existing;
       }
     }

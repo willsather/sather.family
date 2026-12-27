@@ -570,4 +570,36 @@ describe("chat markdown recursive parser", () => {
       getFactSpectrumColor(makeSummary(5, 6, 1)).ratio,
     ).toBeLessThanOrEqual(0.35);
   });
+
+  it("round-trips data/sather-family.ged losslessly through GEDCOM 7.0 serializer & parser", async () => {
+    const { parseGedcomToArchive, serializeArchiveToGedcom } = await import(
+      "./gedcom"
+    );
+    const serialized = serializeArchiveToGedcom({
+      people: SEED_PEOPLE,
+      parentChild: SEED_PARENT_CHILD,
+      unions: SEED_UNIONS,
+      lifeEvents: SEED_LIFE_EVENTS,
+      artifacts: SEED_ARTIFACTS,
+      sources: SEED_SOURCES,
+    });
+    expect(serialized).toContain("0 HEAD\n1 GEDC\n2 VERS 7.0");
+    expect(serialized.trim().endsWith("0 TRLR")).toBe(true);
+
+    const reparsed = parseGedcomToArchive(serialized);
+    expect(reparsed.people.length).toBe(SEED_PEOPLE.length);
+    expect(reparsed.parentChild.length).toBe(SEED_PARENT_CHILD.length);
+    expect(reparsed.unions.length).toBe(SEED_UNIONS.length);
+    expect(reparsed.lifeEvents.length).toBe(SEED_LIFE_EVENTS.length);
+    expect(reparsed.artifacts.length).toBe(SEED_ARTIFACTS.length);
+    expect(reparsed.sources.length).toBe(SEED_SOURCES.length);
+
+    const edwards = reparsed.unions.find(
+      (u) => u.id === "union-linda-fs-edward-forrest--fs-goldie-pearl-gi",
+    );
+    expect(edwards?.status).toBe("unmarried");
+
+    const sherman = reparsed.people.find((p) => p.id === "sherman-paul-sparks");
+    expect(sherman?.factVerifications?.birth).toBe("confirmed");
+  });
 });

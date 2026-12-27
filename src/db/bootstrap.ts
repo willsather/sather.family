@@ -16,6 +16,7 @@ export const RETIRED_SOURCE_IDS = [
 
 import { getDb } from "./index";
 import {
+  archiveMeta,
   artifactPeople,
   artifacts,
   lifeEvents,
@@ -26,12 +27,15 @@ import {
 } from "./schema";
 import {
   SEED_ARTIFACTS,
+  SEED_GEDCOM_HASH,
   SEED_LIFE_EVENTS,
   SEED_PARENT_CHILD,
   SEED_PEOPLE,
   SEED_SOURCES,
   SEED_UNIONS,
 } from "./seed-data";
+
+export const SEED_HASH_META_KEY = "gedcom_seed_hash";
 
 export async function seedArchive() {
   const db = getDb();
@@ -258,11 +262,26 @@ export async function seedArchive() {
         verified: sql`excluded.verified`,
       },
     });
+
+  await db
+    .insert(archiveMeta)
+    .values({
+      key: SEED_HASH_META_KEY,
+      value: SEED_GEDCOM_HASH,
+      updatedAt: new Date(),
+    })
+    .onConflictDoUpdate({
+      target: archiveMeta.key,
+      set: {
+        value: sql`excluded.value`,
+        updatedAt: new Date(),
+      },
+    });
 }
 
 let bootstrapPromise: Promise<void> | null = null;
 
-// applies pending drizzle migrations and seeds once when a fresh environment database is empty
+// applies pending drizzle migrations and syncs data/sather-family.ged whenever its SHA-256 hash changes
 export function ensureMigratedAndSeeded(): Promise<void> {
   if (!bootstrapPromise) {
     bootstrapPromise = (async () => {
@@ -270,90 +289,11 @@ export function ensureMigratedAndSeeded(): Promise<void> {
       await migrate(db, {
         migrationsFolder: path.join(process.cwd(), "drizzle"),
       });
-      const [peopleRows, artRows, linkRows] = await Promise.all([
-        db
-          .select({
-            id: people.id,
-            avatarUrl: people.avatarUrl,
-            birthDateText: people.birthDateText,
-            story: people.story,
-          })
-          .from(people),
-        db
-          .select({ id: artifacts.id, blobUrl: artifacts.blobUrl })
-          .from(artifacts),
-        db
-          .select({
-            parentId: parentChild.parentId,
-            childId: parentChild.childId,
-            confidence: parentChild.confidence,
-          })
-          .from(parentChild),
-      ]);
-      const dbAvatarById = new Map(peopleRows.map((p) => [p.id, p.avatarUrl]));
-      const dbBirthById = new Map(
-        peopleRows.map((p) => [p.id, p.birthDateText]),
-      );
-      const dbBlobById = new Map(artRows.map((a) => [a.id, a.blobUrl]));
-      const dbLinkConfByKey = new Map(
-        linkRows.map((r) => [`${r.parentId}->${r.childId}`, r.confidence]),
-      );
-      const blobsCurrent = SEED_ARTIFACTS.every(
-        (a) => !a.blobUrl || dbBlobById.get(a.id) === a.blobUrl,
-      );
-      const avatarsCurrent = SEED_PEOPLE.every(
-        (p) => !p.avatarUrl || Boolean(dbAvatarById.get(p.id)),
-      );
-      const birthsCurrent = SEED_PEOPLE.every(
-        (p) => !p.birthDateText || Boolean(dbBirthById.get(p.id)),
-      );
-      const linksCurrent = SEED_PARENT_CHILD.every(
-        (r) =>
-          (r.confidence ?? "verified") !== "verified" ||
-          dbLinkConfByKey.get(`${r.parentId}->${r.childId}`) === "verified",
-      );
-      const dbWillStory =
-        peopleRows.find((p) => p.id === "william-sather")?.story ?? "";
-      const willStoryCurrent = !dbWillStory.includes(
-        "created the sather.family archive",
-      );
-      const hasRetiredArtifacts = artRows.some((a) =>
-        (RETIRED_ARTIFACT_IDS as readonly string[]).includes(a.id),
-      );
-      const [edwardsUnion] = await db
-        .select({ status: unions.status })
-        .from(unions)
-        .where(
-          eq(unions.id, "union-linda-fs-edward-forrest--fs-goldie-pearl-gi"),
-        );
-      const edwardsUnionCurrent = edwardsUnion?.status === "unmarried";
-      const storiesCurrent =
-        !peopleRows.some((p) =>
-          (p.story ?? "").startsWith("Documented ancestor in"),
-        ) &&
-        (
-          peopleRows.find((p) => p.id === "joshua-siddall-sr")?.story ?? ""
-        ).includes("Ripley") &&
-        Boolean(
-          peopleRows.find((p) => p.id === "luigi-maracchini-montelago")?.story,
-        ) &&
-        (
-          peopleRows.find(
-            (p) => p.id === "fs-luticia-lutitia-lavendar-k2qq-y8b",
-          )?.story ?? ""
-        ).includes("74 years");
-      if (
-        peopleRows.length < SEED_PEOPLE.length ||
-        artRows.length < SEED_ARTIFACTS.length ||
-        !blobsCurrent ||
-        !avatarsCurrent ||
-        !birthsCurrent ||
-        !linksCurrent ||
-        !willStoryCurrent ||
-        hasRetiredArtifacts ||
-        !edwardsUnionCurrent ||
-        !storiesCurrent
-      ) {
+      const [metaRow] = await db
+        .select({ value: archiveMeta.value })
+        .from(archiveMeta)
+        .where(eq(archiveMeta.key, SEED_HASH_META_KEY));
+      if (metaRow?.value !== SEED_GEDCOM_HASH) {
         await seedArchive();
       }
     })().catch((err) => {

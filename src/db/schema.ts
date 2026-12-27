@@ -220,6 +220,14 @@ export const sources = pgTable(
   (table) => [index("sources_person_idx").on(table.personId)],
 );
 
+export const archiveMeta = pgTable("archive_meta", {
+  key: text("key").primaryKey(),
+  value: text("value").notNull(),
+  updatedAt: timestamp("updated_at", { withTimezone: true })
+    .defaultNow()
+    .notNull(),
+});
+
 export type PersonRow = typeof people.$inferSelect;
 export type NewPersonRow = typeof people.$inferInsert;
 export type ParentChildRow = typeof parentChild.$inferSelect;

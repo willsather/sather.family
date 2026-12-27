@@ -11,7 +11,7 @@ const nextConfig = {
     ],
   },
   outputFileTracingIncludes: {
-    "/**": ["./drizzle/**/*"],
+    "/**": ["./drizzle/**/*", "./data/**/*"],
   },
 };
 
