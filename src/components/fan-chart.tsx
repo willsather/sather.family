@@ -398,18 +398,18 @@ export function FanChart({
           onPointerDown={(e) => e.stopPropagation()}
           className="-translate-x-1/2 fixed bottom-16 left-1/2 z-20 max-w-[calc(100vw-1.5rem)] md:bottom-4"
         >
-          <div className="archival-pill no-scrollbar flex items-center gap-2.5 overflow-x-auto rounded-full px-3 py-1.5 text-[11px] tabular-nums">
+          <div className="archival-pill no-scrollbar flex items-center gap-2.5 overflow-x-auto rounded-full px-3.5 py-1.5 text-[11px] tabular-nums">
             <div className="flex shrink-0 items-center gap-2">
-              <span className="font-medium text-ink-muted">0% Needs info</span>
+              <span className="font-medium text-ink-muted">Unverified</span>
               <span
                 aria-hidden="true"
-                className="h-2.5 w-24 rounded-full ring-1 ring-ink/10 ring-inset sm:w-36"
+                className="h-2 w-20 rounded-full ring-1 ring-ink/10 ring-inset"
                 style={{
                   background:
                     "linear-gradient(90deg, #C4625B 0%, #D48660 25%, #D8B464 50%, #9DB072 75%, #6F9F78 100%)",
                 }}
               />
-              <span className="font-medium text-ink">100% All confirmed</span>
+              <span className="font-medium text-ink">Verified</span>
             </div>
             <span
               aria-hidden="true"
@@ -427,7 +427,7 @@ export function FanChart({
               title="Toggle spotlight on unknown parent gaps"
             >
               <span className="size-2.5 shrink-0 rounded-full border border-ink/50 border-dashed bg-[#F4F0E8]" />
-              <span>Unknown parent</span>
+              <span>Unknown</span>
               <span
                 className={
                   spotlightUnknown ? "text-white/75" : "text-ink-subtle"

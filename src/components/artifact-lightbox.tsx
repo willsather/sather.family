@@ -78,6 +78,7 @@ export function ArtifactLightbox({
     viewMode === "fullpage"
       ? (enhancement?.fullPageHighlights ?? [])
       : (enhancement?.highlights ?? []);
+  const labeledHighlights = activeHighlights.filter((h) => Boolean(h.label));
 
   const linkedPeople = artifact.personIds
     .map((id) => peopleById.get(id))
@@ -118,76 +119,80 @@ export function ArtifactLightbox({
           <div className="flex flex-col bg-parchment-200 lg:min-h-0 lg:flex-1">
             {activeImageUrl && (
               <div className="flex flex-wrap items-center justify-between gap-2 border-ink/10 border-b bg-parchment-100/80 px-4 py-2.5">
-                <div className="flex flex-wrap items-center gap-1.5">
-                  {hasFullPage && (
-                    <div className="inline-flex rounded-full border border-ink/12 bg-white p-0.5 text-xs">
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setViewMode("clip");
-                          setZoomed(false);
-                        }}
-                        className={`rounded-full px-2.5 py-1 font-medium transition-colors ${
-                          viewMode === "clip"
-                            ? "bg-ink text-parchment-100"
-                            : "text-ink-muted hover:text-ink"
-                        }`}
-                      >
-                        {enhancement?.clipLabel ?? "Clip"}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setViewMode("fullpage");
-                          setZoomed(false);
-                        }}
-                        className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium transition-colors ${
-                          viewMode === "fullpage"
-                            ? "bg-ink text-parchment-100"
-                            : "text-ink-muted hover:text-ink"
-                        }`}
-                      >
-                        <Newspaper className="size-3" />
-                        {enhancement?.fullPageLabel ?? "Full page"}
-                      </button>
-                    </div>
-                  )}
+                {hasFullPage && (
+                  <div className="inline-flex rounded-full border border-ink/12 bg-white/90 p-0.5 text-xs shadow-sm">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setViewMode("clip");
+                        setZoomed(false);
+                      }}
+                      className={`rounded-full px-2.5 py-1 font-medium transition-colors ${
+                        viewMode === "clip"
+                          ? "bg-ink text-parchment-100"
+                          : "text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      {enhancement?.clipLabel ?? "Clip"}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setViewMode("fullpage");
+                        setZoomed(false);
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium transition-colors ${
+                        viewMode === "fullpage"
+                          ? "bg-ink text-parchment-100"
+                          : "text-ink-muted hover:text-ink"
+                      }`}
+                    >
+                      <Newspaper className="size-3" />
+                      {enhancement?.fullPageLabel ?? "Full page"}
+                    </button>
+                  </div>
+                )}
 
+                <div className="ml-auto inline-flex items-center gap-0.5 rounded-full border border-ink/12 bg-white/90 p-0.5 text-xs shadow-sm">
                   {activeHighlights.length > 0 && (
                     <button
                       type="button"
                       aria-pressed={showHighlights}
                       onClick={() => setShowHighlights((v) => !v)}
-                      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-medium text-xs transition-colors ${
+                      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-medium transition-colors ${
                         showHighlights
-                          ? "border-amber-500/70 bg-amber-200/80 text-ink"
-                          : "border-ink/12 bg-white text-ink-muted hover:text-ink"
+                          ? "bg-amber-50 text-amber-900 shadow-sm ring-1 ring-amber-400/40"
+                          : "text-ink-muted hover:text-ink"
                       }`}
                     >
                       <Highlighter className="size-3.5" />
-                      {showHighlights ? "Highlight on" : "Highlight"}
+                      Highlight
                     </button>
                   )}
-                </div>
 
-                <button
-                  type="button"
-                  aria-pressed={zoomed}
-                  onClick={() => setZoomed((z) => !z)}
-                  className="inline-flex items-center gap-1 rounded-full border border-ink/12 bg-white px-2.5 py-1 font-medium text-ink-muted text-xs transition-colors hover:text-ink"
-                >
-                  {zoomed ? (
-                    <>
-                      <ZoomOut className="size-3.5" />
-                      Fit
-                    </>
-                  ) : (
-                    <>
-                      <ZoomIn className="size-3.5" />
-                      Zoom
-                    </>
-                  )}
-                </button>
+                  <button
+                    type="button"
+                    aria-pressed={zoomed}
+                    onClick={() => setZoomed((z) => !z)}
+                    className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-medium transition-colors ${
+                      zoomed
+                        ? "bg-parchment-200/90 text-ink shadow-sm"
+                        : "text-ink-muted hover:text-ink"
+                    }`}
+                  >
+                    {zoomed ? (
+                      <>
+                        <ZoomOut className="size-3.5" />
+                        Fit
+                      </>
+                    ) : (
+                      <>
+                        <ZoomIn className="size-3.5" />
+                        Zoom
+                      </>
+                    )}
+                  </button>
+                </div>
               </div>
             )}
 
@@ -229,23 +234,26 @@ export function ArtifactLightbox({
                             width: `${h.w}%`,
                             height: `${h.h}%`,
                           }}
-                          className="pointer-events-none absolute rounded-sm bg-amber-300/35 ring-2 ring-amber-500/90"
+                          className="pointer-events-none absolute rounded-[3px] border-[1.5px] border-amber-500/85 bg-amber-300/18"
                         />
                       ))}
                   </div>
-                  {showHighlights && activeHighlights.some((h) => h.label) && (
-                    <div className="mt-3 flex flex-wrap justify-center gap-2">
-                      {activeHighlights.map(
-                        (h) =>
-                          h.label && (
-                            <span
+                  {showHighlights && labeledHighlights.length > 0 && (
+                    <div className="mx-auto mt-3 max-w-2xl border-amber-500/70 border-l-2 pl-3 text-left text-ink/85 text-xs leading-relaxed">
+                      {labeledHighlights.length === 1 ? (
+                        <p>{labeledHighlights[0].label}</p>
+                      ) : (
+                        <ul className="space-y-1">
+                          {labeledHighlights.map((h) => (
+                            <li
                               key={`lbl-${h.x}-${h.y}-${h.w}-${h.h}`}
-                              className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-100/90 px-3 py-1 text-ink text-xs"
+                              className="flex items-start gap-2"
                             >
-                              <span className="size-2 shrink-0 rounded-full bg-amber-500" />
-                              {h.label}
-                            </span>
-                          ),
+                              <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-amber-500/85" />
+                              <span>{h.label}</span>
+                            </li>
+                          ))}
+                        </ul>
                       )}
                     </div>
                   )}

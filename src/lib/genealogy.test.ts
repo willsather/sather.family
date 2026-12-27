@@ -556,11 +556,11 @@ describe("chat markdown recursive parser", () => {
         confirmed: confirmedFacts,
         likely: totalFacts - confirmedFacts - needsCheck,
         needs_check: needsCheck,
-        missing: 0,
+        unknown: 0,
       },
       confirmedFacts,
       totalFacts,
-      headline: `${confirmedFacts}/${totalFacts} facts confirmed`,
+      progressLabel: `${confirmedFacts}/${totalFacts} facts confirmed`,
     });
 
     expect(getFactSpectrumColor(makeSummary(0, 5)).fill).toBe("#c4625b");
