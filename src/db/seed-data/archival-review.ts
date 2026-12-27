@@ -139,6 +139,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "koopman",
     confidence: "verified",
+    story:
+      "Nineteenth-century Groningen patriarch and husband of Gerritje Westra. Father of Jan Teunis Slagter (of Oldehove and Grijpskerk), whose 1912 voyage aboard the S.S. Rotterdam carried a thirteen-member Slagter family party from the northern Netherlands to Michigan and northwestern Iowa.",
   },
   {
     id: "gerritje-westra",
@@ -148,6 +150,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "koopman",
     confidence: "verified",
+    story:
+      "Wife of Albert Slagter in northern Groningen and mother of Jan Teunis Slagter. Her descendants bridged the polder villages of Oldehove and Grijpskerk to Michigan's Dutch Belt and the farms of Pipestone County, Minnesota.",
   },
   {
     id: "anne-dijkstra",
@@ -157,6 +161,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "koopman",
     confidence: "verified",
+    story:
+      "Frisian-Groningen borderland resident who married Oudwoude native Pieterke Malda. Father of Lutske Dijkstra (born August 25, 1873 in Waarden, Grijpskerk), whose family later emigrated to the American Midwest with Jan Teunis Slagter.",
   },
   {
     id: "pieterke-malda",
@@ -172,6 +178,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     isLiving: false,
     familySide: "koopman",
     confidence: "verified",
+    story:
+      "Born January 6, 1839 in Oudwoude, Kollumerland, Friesland, just west of the Groningen provincial line. Married Anne Dijkstra and raised daughter Lutske Dijkstra (born 1873 in Waarden, Grijpskerk), linking Friesland's rural parishes to the Slagter and Jasper families of Minnesota.",
   },
   {
     id: "henry-siddle",
@@ -270,6 +278,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     sex: "Male",
     occupation: "Day laborer",
     confidence: "verified",
+    story:
+      "Nineteenth-century Groningen day laborer (*daglooner*) who married Trientje Leutscher. Father of farmhand Jakob Oosterhuis (born in Leegkerk), whose 1909 voyage aboard the S.S. Noordam brought the Oosterhuis family to Hospers, Iowa.",
   },
   {
     ...side,
@@ -278,6 +288,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     lastName: "Leutscher",
     sex: "Female",
     confidence: "verified",
+    story:
+      "Wife of Groningen day laborer Freerk Oosterhuis and mother of Jakob Oosterhuis. Her granddaughter Trientje ('Katie') Oosterhuis carried her given name across the Atlantic to Iowa and Minnesota.",
   },
   {
     ...side,
@@ -287,6 +299,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     sex: "Male",
     occupation: "Day laborer",
     confidence: "verified",
+    story:
+      "Groningen day laborer (*daglooner*) and husband of Tiebegien Huisman. Father of Garmerwolde domestic servant Hendrikje Tamminga, who married Jakob Oosterhuis in Stedum in 1898 before sailing to America in 1909.",
   },
   {
     ...side,
@@ -295,6 +309,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     lastName: "Huisman",
     sex: "Female",
     confidence: "verified",
+    story:
+      "Wife of Groningen day laborer Derk Tamminga and mother of Hendrikje Tamminga (married in Stedum in 1898), connecting the rural villages around Garmerwolde to the Slagter and Jasper line in Minnesota.",
   },
   {
     ...dutch,
@@ -305,7 +321,7 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     sex: "Male",
     confidence: "verified",
     story:
-      "Named in Anne Slagter’s Dutch birth act. His marriage act records written permission from the commanding officer of the Grenadiers and Jagers. He booked passage from Grijpskerk to Grand Rapids for a party of thirteen in 1912.",
+      "Son of Albert Slagter and Gerritje Westra; served in the Dutch Regiment of Grenadiers and Jagers, whose commanding officer granted written permission for his marriage to Lutske Dijkstra. In May 1912 he booked passage from Grijpskerk aboard the S.S. Rotterdam for a party of thirteen bound for Grand Rapids, Michigan, launching the American branch of the Slagter family.",
   },
   {
     ...dutch,
@@ -319,6 +335,8 @@ export const REVIEW_PEOPLE: NewPersonRow[] = [
     birthDateText: "August 25, 1873",
     birthPlace: "Waarden, Grijpskerk, Groningen, Netherlands",
     confidence: "verified",
+    story:
+      "Born August 25, 1873 in Waarden, municipality of Grijpskerk, Groningen to Anne Dijkstra and Pieterke Malda. Married former Grenadiers and Jagers soldier Jan Teunis Slagter and raised their family—including son Andrew ('Anne') Slagter—through the 1912 migration to Michigan and northwestern Iowa.",
     notes:
       "Grijpskerk birth act 84 resolves the 1872 memorial date and the Iowa index spelling Cutske Dykstra.",
   },

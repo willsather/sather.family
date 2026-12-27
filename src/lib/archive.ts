@@ -297,9 +297,12 @@ export async function getFamilyArchive(): Promise<FamilyArchive> {
           (p.story ?? "").startsWith("Documented ancestor in"),
         ) &&
         (
-          existing.people.find((p) => p.id === "joshua-hudson-siddall-sr")
-            ?.story ?? ""
-        ).includes("Ripley");
+          existing.people.find((p) => p.id === "joshua-siddall-sr")?.story ?? ""
+        ).includes("Ripley") &&
+        Boolean(
+          existing.people.find((p) => p.id === "luigi-maracchini-montelago")
+            ?.story,
+        );
       if (
         existing.people.length >= SEED_PEOPLE.length &&
         existing.artifacts.length >= SEED_ARTIFACTS.length &&

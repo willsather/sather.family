@@ -332,9 +332,11 @@ export function ensureMigratedAndSeeded(): Promise<void> {
           (p.story ?? "").startsWith("Documented ancestor in"),
         ) &&
         (
-          peopleRows.find((p) => p.id === "joshua-hudson-siddall-sr")?.story ??
-          ""
-        ).includes("Ripley");
+          peopleRows.find((p) => p.id === "joshua-siddall-sr")?.story ?? ""
+        ).includes("Ripley") &&
+        Boolean(
+          peopleRows.find((p) => p.id === "luigi-maracchini-montelago")?.story,
+        );
       if (
         peopleRows.length < SEED_PEOPLE.length ||
         artRows.length < SEED_ARTIFACTS.length ||

@@ -39,6 +39,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     deathDay: 19,
     deathDateText: "March 19, 1926",
     occupation: "Farmer",
+    story:
+      "Born October 20, 1842 in Montelago, Sassoferrato in the Apennine hills of Marche to Bartolomeo Maracchini and Maria Blasi. Farmed in Sassoferrato alongside his wife Maria Baiocco and raised sons Giuseppe, Alessandro, and Bartolomeo, who emigrated to Minnesota's Mesabi Iron Range in the early 1900s; Luigi lived to age 83, dying March 19, 1926 in Sassoferrato.",
   },
   {
     ...deceased,
@@ -52,6 +54,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     deathMonth: 8,
     deathDay: 20,
     deathDateText: "August 20, 1923",
+    story:
+      "Daughter of Angelo Baiocco and Caterina Franceschini of Sassoferrato, Marche. Married Montelago farmer Luigi Maracchini and raised sons including Giuseppe Maracchini (who joined his brothers in Hibbing, Minnesota via the S.S. Moltke in 1906); died August 20, 1923 in Sassoferrato at age 76.",
     notes:
       "Death act gives age 76; precise birth date not yet checked. Names appear as Maria Baiocco in her death act and Giuseppe's birth act.",
   },
@@ -68,6 +72,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     deathDay: 22,
     deathDateText: "October 22, 1879",
     occupation: "Farmer",
+    story:
+      "Son of Domenico Maracchini and Oliva Vitaletti; nineteenth-century Apennine farmer in Montelago, Sassoferrato, Marche. Married Maria Blasi and fathered Luigi Maracchini (born 1842), living through Italian unification before his death October 22, 1879 in Sassoferrato.",
   },
   {
     ...deceased,
@@ -75,6 +81,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     firstName: "Maria",
     lastName: "Blasi",
     sex: "Female",
+    story:
+      "Wife of Montelago farmer Bartolomeo Maracchini and mother of Luigi Maracchini (born October 20, 1842 in Sassoferrato, Marche). Recorded as deceased by 1871 in Sassoferrato civil records, she anchors the Apennine roots of the Maracchini line.",
     notes:
       "Named in Luigi's birth certificate and death act. The birth certificate describes her as deceased in 1871.",
   },
@@ -85,6 +93,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     lastName: "Baiocco",
     sex: "Male",
     occupation: "Farmer",
+    story:
+      "Nineteenth-century farmer of Sassoferrato, Ancona, in the Marche region of central Italy. Husband of Caterina Franceschini and father of Maria (Baiocco) Maracchini, named in Sassoferrato civil vital records.",
   },
   {
     ...deceased,
@@ -92,6 +102,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     firstName: "Caterina",
     lastName: "Franceschini",
     sex: "Female",
+    story:
+      "Resident of Sassoferrato, Marche, Italy; wife of farmer Angelo Baiocco and mother of Maria (Baiocco) Maracchini, whose children carried the family's Apennine heritage to Minnesota's Iron Range.",
   },
   {
     ...deceased,
@@ -100,6 +112,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     lastName: "Maracchini",
     sex: "Male",
     occupation: "Farmer",
+    story:
+      "Early nineteenth-century farmer of Montelago, Sassoferrato, Marche—the earliest documented patriarch of the Maracchini line in the archive. Husband of Oliva Vitaletti and father of Bartolomeo Maracchini (d. 1879).",
   },
   {
     ...deceased,
@@ -107,6 +121,8 @@ export const MARACCHINI_PEOPLE: NewPersonRow[] = [
     firstName: "Oliva",
     lastName: "Vitaletti",
     sex: "Female",
+    story:
+      "Wife of Montelago farmer Domenico Maracchini and mother of Bartolomeo Maracchini in Sassoferrato, Ancona, Marche—the earliest documented matriarch on the Maracchini branch.",
   },
 ];
 
