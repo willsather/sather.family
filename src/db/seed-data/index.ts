@@ -34,6 +34,12 @@ import {
   KATHRYN_BOOK_UNIONS,
 } from "./kathryn-book";
 import {
+  LINDA_DEPTH_PARENT_CHILD,
+  LINDA_DEPTH_PEOPLE,
+  LINDA_DEPTH_SOURCES,
+  LINDA_DEPTH_UNIONS,
+} from "./linda-depth";
+import {
   LINDA_ARTIFACTS,
   LINDA_PARENT_CHILD,
   LINDA_PEOPLE,
@@ -166,6 +172,20 @@ const reviewedIdentities = new Set([
   "fs-john-calvert-lavender-lrmx-7mk",
   "fs-mary-frances-potts-lhdy-g5f",
   "fs-martha-patsey-humphrey-2w3y-b57",
+  // Tier-1 Established Colonial / Early-Statehood & Datterode Hessen proofs
+  "fs-conrad-ronshausen-l7ps-lvc",
+  "fs-dorothee-juliane-lange-l55j-6nd",
+  "fs-nancy-j-benesh-kvkb-ctc",
+  "fs-capt-thomas-truman-greenfield-lvzp-h17",
+  "fs-priscilla-beckett-kjz3-qbq",
+  "fs-winnefred-speight-turner-kjh9-4d4",
+  "fs-larkin-sylvester-pendley-lhnd-t6w",
+  "fs-william-pickard-tune-lcj4-ql1",
+  "fs-elizabeth-ann-beckum-lcj4-qtp",
+  "fs-samuel-adley-shull-l5p7-ylq",
+  "fs-mary-ellen-jones-9ccm-q6l",
+  "fs-john-calvin-potts-lr4v-phn",
+  "fs-anderson-lavendar-lwfv-pm5",
 ]);
 const asProvisional = <T extends { confidence?: string }>(row: T): T => ({
   ...row,
@@ -234,6 +254,7 @@ export const SEED_PEOPLE = [
   ...SLOVENIA_RUTAR_PEOPLE,
   ...WAVE3_PEOPLE,
   ...KATHRYN_BOOK_PEOPLE,
+  ...LINDA_DEPTH_PEOPLE,
 ].map(withPortraitAvatar);
 
 export const SEED_PARENT_CHILD = [
@@ -279,6 +300,7 @@ export const SEED_PARENT_CHILD = [
   ...SLOVENIA_RUTAR_PARENT_CHILD,
   ...WAVE3_PARENT_CHILD,
   ...KATHRYN_BOOK_PARENT_CHILD,
+  ...LINDA_DEPTH_PARENT_CHILD,
 ];
 export const SEED_UNIONS = [
   ...UNIONS,
@@ -307,6 +329,7 @@ export const SEED_UNIONS = [
   ...SLOVENIA_RUTAR_UNIONS,
   ...WAVE3_UNIONS,
   ...KATHRYN_BOOK_UNIONS,
+  ...LINDA_DEPTH_UNIONS,
 ];
 function withBlobMedia(artifact: SeedArtifact): SeedArtifact {
   if (artifact.blobUrl) return artifact;
@@ -362,4 +385,5 @@ export const SEED_SOURCES = [
   ...REVWAR_SPARKS_SOURCES,
   ...WAVE3_SOURCES,
   ...KATHRYN_BOOK_SOURCES,
+  ...LINDA_DEPTH_SOURCES,
 ];

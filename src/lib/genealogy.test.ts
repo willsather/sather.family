@@ -295,7 +295,7 @@ describe("pedigree heritage breakdown engine", () => {
     expect(byCode.get("NO")?.percentage).toBeCloseTo(50, 6);
     expect(byCode.get("DE")?.percentage).toBeCloseTo(4.6875, 6);
     expect(byCode.get("US_COLONIAL")?.percentage).toBeGreaterThan(40);
-    expect(byCode.get("UNKNOWN")?.percentage).toBeCloseTo(1.7578125, 6);
+    expect(byCode.get("UNKNOWN")?.percentage).toBeCloseTo(2.1484375, 6);
 
     // Pedigree collapse: Andreas Kassenborg & Tone Kragnes appear twice on paternal line
     const kassenborg = byCode
@@ -366,8 +366,8 @@ describe("pedigree heritage breakdown engine", () => {
     expect(byCode.get("DE")?.percentage).toBeCloseTo(11.71875, 6);
     expect(byCode.get("SI")?.percentage).toBeCloseTo(6.25, 6);
     expect(byCode.get("PL")?.percentage).toBeCloseTo(6.25, 6);
-    expect(byCode.get("GB")?.percentage).toBeCloseTo(3.125, 6);
-    expect(byCode.get("UNKNOWN")?.percentage).toBeCloseTo(0.87890625, 6);
+    expect(byCode.get("GB")?.percentage).toBeCloseTo(3.173828125, 6);
+    expect(byCode.get("UNKNOWN")?.percentage).toBeCloseTo(1.07421875, 6);
   });
 
   it("always sums to 100.0% for every person in the archive and formats percentages cleanly", async () => {
