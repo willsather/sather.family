@@ -1107,6 +1107,7 @@
 1 _LIVING N
 1 _SIDE sather
 1 _CONF verified
+1 _VERIF {"death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
 2 DATE ABT 1798
 3 PHRASE c. 1798
@@ -1116,12 +1117,12 @@
 4 LONG E10.7222
 2 _COUNTRY NO
 1 DEAT
-2 DATE 1889
-3 PHRASE 1889
-2 PLAC Brøttum, Ringsaker, Hedmark, Norway
+2 DATE 9 FEB 1889
+3 PHRASE February 9, 1889
+2 PLAC Nordre Sæther, Ringsaker, Hedmark, Norway
 3 MAP
-4 LATI N61.0315
-4 LONG E10.6305
+4 LATI N60.985
+4 LONG E10.715
 2 _COUNTRY NO
 1 OCCU Farmer (Gårdbruker at Nordre Sæther)
 1 OBJE @M30@
@@ -1131,7 +1132,7 @@
 1 _STORY Born around 1798 at the Aastad farm in Ringsaker, Hedmark, Norway.
 2 CONT
 2 CONT Following the death of Ole Pedersen Sæther in 1826, Johannes married his widow Kirsti Monsdatter Lier and took over farming Nordre Sæther — which is why their children Alis, Mathias, and Christian carried both the Aastad and Sæther farm names.
-1 NOTE 1801 Norwegian Census (Farm 0029 Aastad, Ringsaker) lists parents Mons Engebrethsen (age 39) & Anbiør Erichsdatter (age 45) with 4-year-old son Johannes Monsen.
+1 NOTE 1801 Norwegian Census (Farm 0029 Aastad, Ringsaker) lists parents Mons Engebrethsen (age 39) & Anbiør Erichsdatter (age 45) with 4-year-old son Johannes Monsen. Original Ringsaker burial scan pg00000001792264 (p. 310 Men #8, visually verified Dec 2026): Føderaadsmand Enkemand at Sæter nordre, d. 9 Feb 1889, bur. 18 Feb 1889.
 0 @I39@ INDI
 1 EXID mons-engebrethsen-aastad
 2 TYPE https://sather.family/person
@@ -1218,7 +1219,7 @@
 1 _STORY Born at the Lier farm in Ringsaker/Brøttum, Norway (documented in Brøttumsboka p. 56). Married Ole Pedersen Sæther on March 20, 1811 at Ringsaker Church and raised six children at Nordre Sæther.
 2 CONT
 2 CONT After Ole's passing in 1826, she married Johannes Monsen Aastad and bore three more children — including Christian, who carried the Sæther name to America.
-1 NOTE  1787 vs 1792 resolved: older sister Kiersti #1 (bap. Jan 1, 1787) died Aug 1, 1790 age 3y 7m; our Kirsti #2 was baptized May 6, 1792 (pd00000011634122) to Mons Erichsen Lier & Anne Olsdatter.
+1 NOTE  1787 vs 1792 resolved: older sister Kiersti #1 (bap. Jan 1, 1787) died Aug 1, 1790 age 3y 7m; our Kirsti #2 was baptized May 6, 1792 (pd00000011634122) to Mons Erichsen Lier & Anne Olsdatter. Dec 2026 pixel audit: KLOK burial scan pg00000002889713 (p. 469 Women #70) confirms burial 22 Dec 1874 at Nordre Sæter (age 83), but death day reads '29' [Nov?], conflicting with MINI index '12-09' (pg00000001793641 has no linked scan) — exact death day held.
 0 @I42@ INDI
 1 EXID ole-pederson-sather
 2 TYPE https://sather.family/person
@@ -3028,46 +3029,65 @@
 0 @I92@ INDI
 1 EXID hans-sletvold
 2 TYPE https://sather.family/person
-1 NAME Hans /Sletvold/
+1 NAME Hans /Larsen/
 2 GIVN Hans
-2 SURN Sletvold
+2 SURN Larsen
 1 SEX M
 1 _LIVING N
 1 _SIDE juve
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birthPlace":"confirmed","death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
-2 PLAC Ringsaker, Hedmark, Norway
+2 PLAC Sørlien, Brøttum, Ringsaker, Hedmark, Norway
 3 MAP
-4 LATI N60.9016
-4 LONG E10.7222
+4 LATI N61.02
+4 LONG E10.64
 2 _COUNTRY NO
+1 DEAT
+2 DATE 6 JUN 1850
+3 PHRASE June 6, 1850
+2 PLAC Felumshoug, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.02
+4 LONG E10.64
+2 _COUNTRY NO
+1 OCCU Pladseier (smallholder)
 1 OBJE @M170@
-1 _STORY Known in the Ringsaker parish ministerial books as Hans Larsen of Felomshoug and Sletvoldseie in Brøttum, Hedmark, Norway—the same Lake Mjøsa parish shared by the Sather and Bergsengstuen families.
+1 _STORY Born at Sørlien in Brøttum, Ringsaker, Norway to Lars Halvorsen, Hans Larsen married Berte Hansdatter of Nordhougen on October 29, 1835 in Brøttum.
 2 CONT
-2 CONT With his wife Berte Hansdatter, he welcomed daughter Mathea on October 7, 1847, who left Sletvoldseie for America at age 18 on April 14, 1866.
+2 CONT Working as a smallholder (Pladseier) at Felumshoug, where daughter Mathea Hansdatter was born in October 1847, Hans died on June 6, 1850; Berte's 1851 remarriage to Knud Vernsen brought the household onto Sletvolden and Mandengen.
+1 NOTE Original Digitalarkivet scans visually verified Dec 2026: marriage pv00000002126534 (Ringsaker p. 334 #62, 29 Oct 1835, age 30 = b. c. 1805, father Lars Halvorsen) & burial pg00000001783350 (p. 461 #33, d. 6 Jun 1850, bur. 18 Jun 1850, age 55 = b. c. 1795 — birth year conflicted, held). Mother Anne Hansdatter (Nordlienseie) provisional.
 0 @I93@ INDI
 1 EXID berta-hanson-sletvold
 2 TYPE https://sather.family/person
-1 NAME Berta /Sletvold/
-2 GIVN Berta
-2 SURN Sletvold
-1 NAME Berta /Hanson/
-2 TYPE BIRTH
-2 SURN Hanson
+1 NAME Berte /Hansdatter/
+2 GIVN Berte
+2 SURN Hansdatter
+1 _MAIDEN Hansdatter
 1 SEX F
 1 _LIVING N
 1 _SIDE juve
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birthPlace":"confirmed","death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
-2 PLAC Ringsaker, Hedmark, Norway
+2 PLAC Nordhougen, Brøttum, Ringsaker, Hedmark, Norway
 3 MAP
-4 LATI N60.9016
-4 LONG E10.7222
+4 LATI N61.02
+4 LONG E10.64
+2 _COUNTRY NO
+1 DEAT
+2 DATE 30 OCT 1859
+3 PHRASE October 30, 1859
+2 PLAC Sletvolden, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.02
+4 LONG E10.64
 2 _COUNTRY NO
 1 OBJE @M170@
-1 _STORY Known in Ringsaker parish registers as Berte Hansdatter, she married Hans Larsen and raised their family at Felomshoug and Sletvoldseie in Brøttum, Ringsaker, Norway.
+1 _STORY Born at Nordhougen in Brøttum, Ringsaker, Norway to Hans Larsen, Berte Hansdatter married Hans Larsen of Sørlien on October 29, 1835 and raised their family at Felumshoug.
 2 CONT
-2 CONT She was the mother of Mathea Hansdatter (baptized November 14, 1847 at Brøttum), who emigrated to Wisconsin in 1866 and became the mother of Emma (Bergseng) Morken.
+2 CONT Widowed in June 1850, she remarried Knud Vernsen on April 7, 1851 at Sletvolden/Mandengen—giving daughter Mathea the Sletvold farm name—and died in childbirth on October 30, 1859 at age fifty.
+1 NOTE Original Digitalarkivet scans visually verified Dec 2026: 1835 marriage pv00000002126534 (p. 334 #62, age 27), 1851 remarriage pv00000002127464 (p. 294 #23, age 42, father Hans Larsen), & 1859 burial pg00000001785609 (p. 403 Women #59, d. 30 Oct 1859 paa Barselseng, bur. 15 Nov 1859, age 50 1/2). Candidate mother Marit Petersdatter (pd00000009014462) held pending scan download.
 0 @I94@ INDI
 1 EXID hans-bergseng
 2 TYPE https://sather.family/person
@@ -4243,6 +4263,8 @@
 1 OBJE @M314@
 1 OBJE @M319@
 1 OBJE @M320@
+1 OBJE @M399@
+1 OBJE @M400@
 1 _STORY Born around 1760 in Middlesex County, New Jersey to Richard Sparks Sr.. Swore the Revolutionary War Oath of Allegiance and Fidelity in Yohogania County, Virginia (now Allegheny County, PA) on May 25, 1778 alongside Lt. Elijah Hart, and was drafted on August 6, 1782 into the 1st Class of Capt. Joseph Beckett's Company, 5th Battalion, Westmoreland County Militia (ordered to rendezvous Aug 8, 1782; PA Archives 6th Ser., Vol. II, p. 344)—further corroborated by fellow ranger Edward Brant's 1832 pension oath that he served as substitute for Walter Sparks.
 2 CONT
 2 CONT Approved NSSAR Patriot Ancestor through whom great-great-grandson Dr. Sherman Paul Sparks joined the Sons of the American Revolution. Migrated to Broad Run / Floyds Fork in Jefferson County, Kentucky around 1785–1786, raising ten children with Phoebe (including Ezra and War of 1812 veterans Elijah and James).
@@ -5601,7 +5623,7 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
-1 _VERIF {"name":"confirmed","birth":"confirmed"}
+1 _VERIF {"name":"confirmed","birth":"confirmed","death":"likely","deathPlace":"likely"}
 1 BIRT
 2 DATE 1838
 2 PLAC Dubbeldam, Zuid-Holland, Netherlands
@@ -5609,10 +5631,19 @@
 4 LATI N51.7975
 4 LONG E4.6961
 2 _COUNTRY NL
+1 DEAT
+2 DATE 29 AUG 1911
+3 PHRASE August 29, 1911 (provisional match)
+2 PLAC Haarlem, Noord-Holland, Netherlands
+3 MAP
+4 LATI N52.3874
+4 LONG E4.6462
+2 _COUNTRY NL
+1 OBJE @M404@
 1 _STORY Daughter of Dingena van Vuren (1814–1839), Hendrika grew up in Zuid-Holland along the Waal and Oude Maas waterways south of Rotterdam.
 2 CONT
 2 CONT She married Hendrik Visser in Heerjansdam on April 30, 1862 and raised their family in Barendrecht, where they welcomed son Isaac ('Izaäk') Visser in 1868—passing her own given name down to her granddaughter Henrietta (Visser) Jasper in Minnesota.
-1 NOTE  BS Geboorte Dubbeldam Act #49 (rad:178016B4) proves birth Aug 8, 1838 in Dubbeldam; confirmed on 1891 Barendrecht 2nd marriage (srt:3CE28F9D).
+1 NOTE  BS Geboorte Dubbeldam Act #49 (rad:178016B4) proves birth Aug 8, 1838 in Dubbeldam; confirmed on 1891 Barendrecht 2nd marriage (srt:3CE28F9D). Original NHA scans visually verified Dec 2026 (Haarlem 1911 Act #734 nha:FA95E06F & Spaarndam Act #8 nha:E4F21BF8): Hendrika van Vuuren, b. Dubbeldam, wife of Pieter Valster, d. 29 Aug 1911 at 3:00 a.m. at Kamperlaan 4, Haarlem (stated age 75; declarants noted parents unknown). Kept Provisional ('likely') awaiting original scan of 1891 Barendrecht remarriage srt:3CE28F9D to close identity loop.
 0 @I158@ INDI
 1 EXID pleun-lems
 2 TYPE https://sather.family/person
@@ -6580,18 +6611,27 @@
 1 _LIVING N
 1 _SIDE sather
 1 _CONF probable
-1 _VERIF {"name":"confirmed","birth":"confirmed"}
+1 _VERIF {"name":"confirmed","birth":"confirmed","birthPlace":"confirmed","death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
-2 DATE 1820
-2 PLAC Åset, Ringsaker, Hedmark, Norway
+2 DATE 2 JAN 1821
+3 PHRASE January 2, 1821
+2 PLAC Bjerkelien, Brøttum, Ringsaker, Hedmark, Norway
 3 MAP
-4 LATI N60.95
-4 LONG E10.71
+4 LATI N61.015
+4 LONG E10.65
+2 _COUNTRY NO
+1 DEAT
+2 DATE 16 JUN 1913
+3 PHRASE June 16, 1913
+2 PLAC Holo Pleiehjem, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N60.903
+4 LONG E10.725
 2 _COUNTRY NO
 1 _STORY Born around 1820–1821 at Åset in Ringsaker to Amund Nielsen Aaset, Johannes Amundsen married Maria Johannesdatter of Holseteie, Vang on April 3, 1843.
 2 CONT
 2 CONT Working as a husmann across Skrædderstuen, Bjerkelieie (remembered in America as 'Bjerklein'/'Bjørklien'), and Kalvløkken in Brøttum, he and Maria raised daughter Mathea (b. Aug 6, 1845)—who served right on Nordre Sæther in 1865 before emigrating with Christian Sæter in April 1869.
-1 NOTE 1843 Vang marriage (pv00000000423681), 1845 baptism (pd00000009988682), 1859 Bjerkelieie confirmation (pk00000001416810), 1865 Kalvløkken census.
+1 NOTE 1843 Vang marriage (pv00000000423681), 1845 baptism (pd00000009988682), 1859 Bjerkelieie confirmation (pk00000001416810), 1865 Kalvløkken census. Original Digitalarkivet scans visually verified Dec 2026: baptism pd00000008994719 (Ringsaker p. 186 #580, b. 2 Jan 1821, bap. 7 Jan 1821, parents Amund Nilsen & Berte Johnsdatter Bjerkelien), confirmation pk00000001428499 (p. 572 #22, Bjerkelien nu Aaset), & burial pg00000003704253 (p. 569 Men #25, d. 16 Jun 1913, bur. 25 Jun 1913; ink-blotted '1820' vs 1821 baptism).
 0 @I184@ INDI
 1 EXID fs-maria-johnson-kg3h-k9h
 2 TYPE https://sather.family/person
@@ -6927,7 +6967,7 @@
 1 _STORY Born in 1811 in Fyresdal, Telemark, Norway, she married widower Ole Torgrimsen Morken on January 5, 1844 in Fyresdal and raised children including Torgrim Olson Morken (born October 10, 1846 at Morken under Bondal), Thone, Niels, and Saave.
 2 CONT
 2 CONT Departing Telemark on March 26, 1867 with Ole and their children for America, she helped build a new life in Houston County, Minnesota. Outliving Ole by just five months, she died February 25, 1889 and rests beside him at Stone Church Cemetery.
-1 NOTE FamilySearch Tree PID: 273M-SFH. Lead: this tree entry requires claim-by-claim verification.
+1 NOTE FamilySearch Tree PID: 273M-SFH. Lead: this tree entry requires claim-by-claim verification. Original Fyresdal marriage scan pv00000009806259 (p. 199 #1, 5 Jan 1844, Gro Nielsdatter Graves age 32 × widower Ole Torgrimsen) visually verified Dec 2026. Candidate 1811 Skafså parents Niels Amundsen & Tone Gjermundsdatter (pd00000000968003) held pending original scan inspection.
 0 @I195@ INDI
 1 EXID fs-siri-knudsdr-mfml-r51
 2 TYPE https://sather.family/person
@@ -7643,7 +7683,7 @@
 1 _STORY Born in 1802 in Hothfield, Kent, England, she married fellow parishioner William Giles on Christmas Day, December 25, 1826 in her home village.
 2 CONT
 2 CONT Mother of Jane (Giles) Heathfield (1833–1930), she was widowed when William died in 1837 and passed away herself in Hothfield in 1844 at about age forty-two, leaving eleven-year-old Jane—who later married Charles Heathfield and lived to age ninety-seven on the Minnesota prairie.
-1 NOTE FamilySearch Tree PID: GCCG-N82. Lead: this tree entry requires claim-by-claim verification.
+1 NOTE FamilySearch Tree PID: GCCG-N82. Lead: this tree entry requires claim-by-claim verification. Dec 2026 FreeBMD locator: Mary Giles death Q1 1844, West Ashford, Vol. 5, p. 12 (eligible for £3 digital GRO image download on gro.gov.uk).
 0 @I216@ INDI
 1 EXID fs-gerd-harms-de-wall-gq8m-5g6
 2 TYPE https://sather.family/person
@@ -7817,15 +7857,31 @@
 1 _LIVING N
 1 _SIDE sather
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birth":"confirmed","birthPlace":"confirmed","death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
-2 DATE 1834
-3 PHRASE 1834
+2 DATE 18 JUN 1834
+3 PHRASE June 18, 1834
+2 PLAC Velle, Ørsta, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.2015
+4 LONG E6.1318
+2 _COUNTRY NO
+1 DEAT
+2 DATE 18 JAN 1911
+3 PHRASE January 18, 1911
+2 PLAC Velle, Ørsta, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.2015
+4 LONG E6.1318
+2 _COUNTRY NO
+1 BURI
+2 PLAC Vellegårdens gravsted, Ørsta, Møre og Romsdal, Norway
 1 OBJE @M277@
 1 OBJE @M278@
-1 _STORY Born in 1834 in Møre og Romsdal, Norway, he married Oline Severine Larsdatter Hustadnæs in the steep fjord parish of Hjørundfjord in Sunnmøre.
+1 _STORY Born June 18, 1834 (baptized June 29) on the Velle farm in Ørsta, Sunnmøre, Norway to farmers Knud Larsen Velle and Barbro Salmundsdatter.
 2 CONT
-2 CONT Father of Berthe Marie (Velle) Ose—born June 29, 1852 and baptized at Hjørundfjord—who married Rasmus Johannes Ose on July 3, 1881 in Ørsta and sailed five days later from Bergen for Norman County, Minnesota alongside Velle neighbors.
-1 NOTE FamilySearch Tree PID: KHJR-QFL (20 primary sources attached).
+2 CONT Lars and Oline Severine Larsdatter Hustadnæs were the unmarried parents of Berthe Marie (born June 29, 1852, recorded out of wedlock in Hjørundfjord); Lars later married Karine Kolbensdatter in 1854 and lived out his life on Velle, dying January 18, 1911.
+1 NOTE FamilySearch Tree PID: KHJR-QFL (20 primary sources attached). Original Digitalarkivet scans visually verified Dec 2026: baptism pd00000004866525 (Ørsta p. 8 #26, b. 18 Jun 1834, bap. 29 Jun 1834) & burial pg00000004880538 (Ørsta p. 218 Men #4, d. 18 Jan 1911, bur. 23 Jan 1911; cause column blank '—').
 0 @I223@ INDI
 1 EXID fs-oline-severine-larsdr-mx8j-zmr
 2 TYPE https://sather.family/person
@@ -7837,12 +7893,26 @@
 1 SEX F
 1 _LIVING N
 1 _SIDE sather
-1 _CONF probable
+1 _CONF verified
+1 _VERIF {"death":"confirmed","deathPlace":"confirmed","name":"confirmed","birth":"confirmed","birthPlace":"confirmed"}
+1 BIRT
+2 DATE 4 MAY 1817
+3 PHRASE chr. May 4, 1817
+2 PLAC Hustadneset, Hjørundfjord, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.209
+4 LONG E6.479
+2 _COUNTRY NO
+1 DEAT
+2 DATE 26 JUN 1897
+3 PHRASE June 26, 1897
+2 PLAC Hustadvik, Hjørundfjord, Møre og Romsdal, Norway
+2 _COUNTRY NO
 1 OBJE @M277@
-1 _STORY Native of Hustadnæs in Hjørundfjord parish, Sunnmøre, Møre og Romsdal, Norway, where she married Lars Knudsen Velle.
+1 _STORY Baptized May 4, 1817 at Hustadneset in Hjørundfjord, Sunnmøre, Norway to smallholder Lars Einersen and Marta Ottesdatter.
 2 CONT
-2 CONT Mother of Berthe Marie (Velle) Ose (born June 29, 1852, recorded in the Hjørundfjord parish baptism register), whose July 1881 wedding and departure from Bergen brought her family's Sunnmøre heritage to Norman County, Minnesota.
-1 NOTE FamilySearch Tree PID: MX8J-ZMR (2 primary sources attached).
+2 CONT Oline and Lars Knudsen Velle were the unmarried parents of Berthe Marie (born June 29, 1852, whose baptism was sponsored by Oline's brother Bernt Larsen). Recorded as an unmarried cottager (strandsidderske) at Hustadvik, she died June 26, 1897.
+1 NOTE FamilySearch Tree PID: MX8J-ZMR (2 primary sources attached). Original Hjørundfjord baptism scan pd00000014177098 (p. 267 #22, 4 May 1817) & burial scan pg00000002686995 (p. 221 Women #8, d. 26 Jun 1897) visually verified Dec 2026.
 0 @I224@ INDI
 1 EXID fs-giuseppe-neirotti-g4ng-cqp
 2 TYPE https://sather.family/person
@@ -7925,7 +7995,7 @@
 1 _LIVING N
 1 _SIDE sather
 1 _CONF verified
-1 _VERIF {"name":"confirmed","birth":"confirmed"}
+1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed"}
 1 BIRT
 2 DATE 1808
 3 PHRASE before 30 October 1808
@@ -7935,13 +8005,13 @@
 4 LONG E6.1318
 2 _COUNTRY NO
 1 DEAT
-2 DATE 1891
-3 PHRASE about 1891
+2 DATE 8 JUN 1892
+3 PHRASE June 8, 1892
 1 OBJE @M277@
 1 OBJE @M278@
 1 _STORY Born before October 30, 1808 at Hagen in Møre og Romsdal, Norway, he married Berte Maria Davidsdatter Mork on July 7, 1844 in Volda parish and settled on the Ose farmstead in Sunnmøre.
 2 CONT
-2 CONT Father of Rasmus Johannes Ose (born December 27, 1859, Volda/Ørsta MINI baptism), he lived to see Rasmus marry Berthe Marie Velle in Ørsta on July 3, 1881 and sail five days later for Norman County, Minnesota, dying in Norway around 1891 at about age eighty-three.
+2 CONT Father of Rasmus Johannes Ose (born December 27, 1859, Volda/Ørsta MINI baptism), he lived to see Rasmus marry Berthe Marie Velle in Ørsta on July 3, 1881 and sail five days later for Norman County, Minnesota. He died on June 8, 1892; the Ørsta parish register lists his residence as Ose.
 1 NOTE FamilySearch Tree PID: MX6H-KNF (5 primary sources attached). Fixed misplaced Nordmøre coordinates to Hagen, Ørsta (Volda 1519P); bap. Oct 30, 1808 (pd00000007004037).
 0 @I227@ INDI
 1 EXID fs-berte-maria-davidsdatter-mork-mx6w-265
@@ -8082,26 +8152,27 @@
 1 _LIVING N
 1 _SIDE sather
 1 _CONF verified
-1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed"}
+1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed","birthPlace":"confirmed","deathPlace":"confirmed"}
 1 BIRT
-2 DATE 1807
-3 PHRASE 1797
-2 PLAC Nannestad, Akershus, Norway
+2 DATE 10 JAN 1807
+3 PHRASE January 10, 1807
+2 PLAC Knevelsrudstuen, Holter, Nannestad, Akershus, Norway
 3 MAP
-4 LATI N60.2233
-4 LONG E11.0192
+4 LATI N60.205
+4 LONG E11.015
 2 _COUNTRY NO
 1 DEAT
-2 DATE 1880
-2 PLAC Knevelsrudeie, Holter, Nannestad, Akershus, Norway
+2 DATE 14 FEB 1880
+3 PHRASE February 14, 1880
+2 PLAC Nordigen, Nannestad, Akershus, Norway
 3 MAP
-4 LATI N60.135
-4 LONG E11.028
+4 LATI N60.205
+4 LONG E11.015
 2 _COUNTRY NO
 1 OBJE @M274@
 1 OBJE @M275@
 1 _STORY Born in 1806–1807 in Nannestad, Akershus (refuting FamilySearch's unrelated '1797 Enebakk' conflation), Ole Gulbrandsen lived at Erpestad when marrying Kari Gulbrandsdatter on Dec 28, 1829 (age 23), then worked as husmann with land at Knevelsrud/Knevelsrudeie in Holter, Nannestad, dying February 14, 1880.
-1 NOTE REJECTED 1797 Enebakk. Established 1806/07 Nannestad via 1829 marriage (pv00000008878979), 1865 census (pf01038025004064), & 1880 burial (pg00000003550932). Strong provisional parents: Gulbrand Christophersen & Kari Olsdatter (Knævelsrud St:, pd00000001368691). [Refs: 1865 census age 59, b. Nannestad]
+1 NOTE REJECTED 1797 Enebakk. Established 1806/07 Nannestad via 1829 marriage (pv00000008878979), 1865 census (pf01038025004064), & 1880 burial (pg00000003550932). Strong provisional parents: Gulbrand Christophersen & Kari Olsdatter (Knævelsrud St:, pd00000001368691). [Refs: 1865 census age 59, b. Nannestad] Original Digitalarkivet scans visually verified Dec 2026: Holter baptism pd00000001368691 (p. 119, b. 10 Jan 1807, bap. 18 Jan 1807, sole Ole born to a Gulbrand in Nannestad 1806–1808), marriage pv00000008878979 (p. 422 #428, 28 Dec 1829, age 23), & burial pg00000003550932 (p. 225 #4, d. 14 Feb 1880, bur. 21 Feb 1880, residence Nordigen).
 0 @I233@ INDI
 1 EXID fs-kari-gulbrandsdatter-2wmg-4r2
 2 TYPE https://sather.family/person
@@ -8449,6 +8520,7 @@
 1 _LIVING N
 1 _SIDE sparks
 1 _CONF probable
+1 _VERIF {"death":"likely","deathPlace":"likely"}
 1 BIRT
 2 DATE 1837
 3 PHRASE 1837
@@ -8457,10 +8529,19 @@
 4 LATI N32.75
 4 LONG W86.75
 2 _COUNTRY US
+1 DEAT
+2 DATE 15 AUG 1862
+3 PHRASE August 15, 1862 (provisional military match)
+2 PLAC Green Well Springs, East Baton Rouge Parish, Louisiana
+3 MAP
+4 LATI N30.529
+4 LONG W90.988
+2 _COUNTRY US
+1 OBJE @M401@
 1 _STORY Born in 1837 in Alabama, he pushed west into the hill country of northern Mississippi as a young man, marrying Georgia-born Nancy Caroline Godfrey on September 8, 1857 in Pontotoc County.
 2 CONT
 2 CONT Father of William S. Wester (born September 1859 in Mississippi), he launched the Wester branch that moved on to Lamar and Delta Counties in Northeast Texas.
-1 NOTE FamilySearch Tree PID: L6M6-WBX. Lead: this tree entry requires claim-by-claim verification.
+1 NOTE FamilySearch Tree PID: L6M6-WBX. Lead: this tree entry requires claim-by-claim verification. Original NARA RG 109 M269 Roll 346 cards visually verified Dec 2026 (catalog 145411743, imgs 2324–2325): Pvt. James M. Wester, Co. F, 31st MS Inf., enlisted 24 Apr 1862 at Saltillo under Col. J. A. Orr, died 15 Aug 1862 of camp fever at Green Well Springs, LA. Kept Provisional ('likely') as spouse Nancy C. Godfrey is not named in the military jacket.
 0 @I247@ INDI
 1 EXID fs-nancy-caroline-godfrey-l8wd-x8y
 2 TYPE https://sather.family/person
@@ -8484,7 +8565,7 @@
 1 _STORY Born in 1838 in Georgia, she migrated west with her family to northern Mississippi and married Alabama-born James M. Wester on September 8, 1857 in Pontotoc County.
 2 CONT
 2 CONT Mother of William S. Wester (born September 1859 in Mississippi), she was the paternal grandmother of Delta County farmer Robert Corbert Wester.
-1 NOTE FamilySearch Tree PID: L8WD-X8Y. Lead: this tree entry requires claim-by-claim verification.
+1 NOTE FamilySearch Tree PID: L8WD-X8Y. Lead: this tree entry requires claim-by-claim verification. Original 1850 Itawamba Co., MS census scan visually verified Dec 2026 (M432-373, p. 372B, dw. 960/fam. 967): Thomas P. Godfrey (SC), Nancy (35, GA), Nancy C. (12, GA), & younger sister Elizabeth F. (9, GA) — proving the 26 Jul 1864 Pontotoc marriage abstract ('E. F. Godfrey x R. H. Foster') cannot be attributed to Nancy C. without original corroboration.
 0 @I248@ INDI
 1 EXID fs-james-william-toon-kgch-92n
 2 TYPE https://sather.family/person
@@ -10357,7 +10438,7 @@
 1 _STORY Born January 5, 1828 in Washington County, Ohio as the eldest child of John McVay and Mary ('Polly') Cline—granddaughter of the Cline pioneers who built the first cabins in Washington Township, Monroe County in 1804.
 2 CONT
 2 CONT On January 24, 1846 she married Edward Carner Edwards in Washington County and raised ten children, including John Edwards (1866–1952), across five decades of Appalachian Ohio farm life. Outliving Edward by five years, she died in 1907 at age seventy-nine and is buried beside him at Rinard Mills Cemetery.
-1 NOTE FamilySearch Tree PID: KDB2-Z6W. Lead: this tree entry requires claim-by-claim verification.
+1 NOTE FamilySearch Tree PID: KDB2-Z6W. Lead: this tree entry requires claim-by-claim verification. Dec 2026 provisional newspaper lead: Spirit of Democracy (Woodsfield, OH, 6 Jun 1907) reports widow of E. C. Edwards died Wednesday, 22 May 1907 (weekday checks), buried Rinard Mills — confirm via original register/image.
 0 @I298@ INDI
 1 EXID fs-george-washington-hendershot-k673-6dx
 2 TYPE https://sather.family/person
@@ -12055,6 +12136,7 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birth":"confirmed","birthPlace":"confirmed"}
 1 BIRT
 2 DATE 6 JAN 1839
 3 PHRASE January 6, 1839
@@ -12067,6 +12149,7 @@
 1 _STORY Born January 6, 1839 in Oudwoude, Kollumerland, Friesland, just west of the Groningen provincial line.
 2 CONT
 2 CONT Married Anne Dijkstra and raised daughter Lutske Dijkstra (born 1873 in Waarden, Grijpskerk), linking Friesland's rural parishes to the Slagter and Jasper families of Minnesota.
+1 NOTE Original AlleFriezen scans visually verified Dec 2026: Kollumerland c.a. 1839 birth Act #4 (frl:a8aea002, b. 6 Jan 1839 at Oudwoude) & 1870 marriage detail crop (frl:aa063552, Act #51) confirm parents Lipke Malda (clear capital 'L', timmerman) & Trijntje Dijker.
 0 @I355@ INDI
 1 EXID henry-siddle
 2 TYPE https://sather.family/person
@@ -12115,10 +12198,14 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"birth":"confirmed","birthPlace":"confirmed"}
 1 BIRT
 2 DATE 6 MAY 1896
 3 PHRASE May 6, 1896
 2 PLAC Niehove, Oldehove, Groningen, Netherlands
+3 MAP
+4 LATI N53.293
+4 LONG E6.351
 2 _COUNTRY NL
 1 DEAT
 2 DATE 12 OCT 1955
@@ -12134,9 +12221,11 @@
 1 OBJE @M136@
 1 OBJE @M206@
 1 OBJE @M245@
+1 OBJE @M403@
 1 _STORY Jeannette Jasper's father. His 1917 draft card records him farming for his father in Georgetown Township, Ottawa County, Michigan.
 2 CONT
 2 CONT By 1925 he and Katie were raising their daughters in O'Brien County, Iowa. His father booked a family party on the SS Rotterdam in May 1912, consistent with his 1930 census report.
+1 NOTE Original AlleGroningers birth scan gra:572de4ab (Oldehove 1896 Act #38, visually verified Dec 2026) proves Anne Slagter born 6 May 1896 at 5:00 a.m. at Niehove to Jan Teunis Slagter (28, arbeider) & Lutske Dijkstra. US death index: MNHS 1955-MN-012776 (12 Oct 1955, Pipestone Co., MN).
 0 @I357@ INDI
 1 EXID katie-oosterhuis-slagter
 2 TYPE https://sather.family/person
@@ -12151,10 +12240,14 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"birth":"confirmed","birthPlace":"confirmed"}
 1 BIRT
 2 DATE 26 MAR 1899
 3 PHRASE March 26, 1899
 2 PLAC Slochteren, Groningen, Netherlands
+3 MAP
+4 LATI N53.21
+4 LONG E6.803
 2 _COUNTRY NL
 1 OBJE @M111@
 1 OBJE @M112@
@@ -12165,10 +12258,11 @@
 1 OBJE @M136@
 1 OBJE @M206@
 1 OBJE @M245@
+1 OBJE @M402@
 1 _STORY Born Trientje Oosterhuis to Jakob Oosterhuis and Hendrikje Tamminga. The 1925 Iowa census lists her with Andrew and their daughters.
 2 CONT
 2 CONT At age ten she traveled with her parents and younger sister on the Noordam, arriving in New York in May 1909, bound for Hospers, Iowa.
-1 NOTE Slochteren birth act 95 supplies the birthplace, rather than Stedum as in the Iowa marriage index. Minnesota death index 1990-MN-001856 records January 1, 1990, not yet checked against the certificate.
+1 NOTE Slochteren birth act 95 supplies the birthplace, rather than Stedum as in the Iowa marriage index. Minnesota death index 1990-MN-001856 records January 1, 1990, not yet checked against the certificate. Original AlleGroningers birth scan gra:f4ce8581 (Slochteren 1899 Act #95, visually verified Dec 2026) proves Trientje Oosterhuis born 26 Mar 1899 at 7:00 a.m. to Jakob Oosterhuis (29, daglooner) & Hendrikje Tamminga. Index lead for US death: MNHS 1990-MN-001856 (1 Jan 1990, Pipestone Co., MN, mmn TAMINGA) — awaiting original death cert image.
 0 @I358@ INDI
 1 EXID jakob-oosterhuis
 2 TYPE https://sather.family/person
@@ -12179,6 +12273,7 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birthPlace":"confirmed"}
 1 BIRT
 2 PLAC Leegkerk, Groningen, Netherlands
 2 _COUNTRY NL
@@ -12187,7 +12282,9 @@
 1 OBJE @M130@
 1 OBJE @M139@
 1 OBJE @M195@
+1 OBJE @M402@
 1 _STORY Farmhand, age 28, when he married Hendrikje Tamminga in Stedum in 1898. The original Slochteren birth act names him as Katie Oosterhuis's father.
+1 NOTE 1898 marriage scan gra:69503b15 visually verified Dec 2026 (age 28, b. Leegkerk); 1870 birth scan gra:812bdf38 (3 Jan 1870) downloaded, held pending individual pixel inspection.
 0 @I359@ INDI
 1 EXID hendrikje-tamminga
 2 TYPE https://sather.family/person
@@ -12198,6 +12295,7 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birthPlace":"confirmed"}
 1 BIRT
 2 PLAC Garmerwolde, Groningen, Netherlands
 2 _COUNTRY NL
@@ -12206,7 +12304,9 @@
 1 OBJE @M130@
 1 OBJE @M139@
 1 OBJE @M195@
+1 OBJE @M402@
 1 _STORY Domestic servant, age 26, when she married Jakob Oosterhuis in Stedum in 1898. The original Slochteren birth act names her as Katie Oosterhuis's mother.
+1 NOTE 1898 marriage scan gra:69503b15 visually verified Dec 2026 (age 26, b. Garmerwolde, signed 'H Tammenga.'); 1872 birth scan gra:ca66e217 (3 Feb 1872) downloaded, held pending individual pixel inspection.
 0 @I360@ INDI
 1 EXID freerk-oosterhuis
 2 TYPE https://sather.family/person
@@ -12263,10 +12363,20 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"name":"confirmed","death":"confirmed","deathPlace":"confirmed"}
+1 DEAT
+2 DATE 27 FEB 1907
+3 PHRASE February 27, 1907
+2 PLAC Stedum, Groningen, Netherlands
+3 MAP
+4 LATI N53.324
+4 LONG E6.691
+2 _COUNTRY NL
 1 OBJE @M139@
 1 OBJE @M148@
 1 OBJE @M195@
 1 _STORY Wife of Groningen day laborer Derk Tamminga and mother of Hendrikje Tamminga (married in Stedum in 1898), connecting the rural villages around Garmerwolde to the Slagter and Jasper line in Minnesota.
+1 NOTE Original AlleGroningers death scan gra:4e473dda (Stedum 1907 Act #5, visually verified Dec 2026) proves death 27 Feb 1907 at 4:30 p.m. ('den zevenentwintigsten Februari') — correcting the AlleGroningers A2A index error '20 Feb 1907'.
 0 @I364@ INDI
 1 EXID jan-slagter-oldehove
 2 TYPE https://sather.family/person
@@ -12278,15 +12388,24 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birth":"confirmed","birthPlace":"confirmed"}
 1 BIRT
+2 DATE 11 NOV 1867
+3 PHRASE November 11, 1867
+2 PLAC Grootegast, Groningen, Netherlands
+3 MAP
+4 LATI N53.212
+4 LONG E6.271
 2 _COUNTRY NL
 1 OBJE @M125@
 1 OBJE @M126@
 1 OBJE @M129@
 1 OBJE @M195@
+1 OBJE @M403@
 1 _STORY Son of Albert Slagter and Gerritje Westra; served in the Dutch Regiment of Grenadiers and Jagers, whose commanding officer granted written permission for his marriage to Lutske Dijkstra.
 2 CONT
 2 CONT In May 1912 he booked passage from Grijpskerk aboard the S.S. Rotterdam for a party of thirteen bound for Grand Rapids, Michigan, launching the American branch of the Slagter family.
+1 NOTE Original AlleGroningers scans visually verified Dec 2026: Grootegast 1867 birth Act #116a (gra:18066d7b, b. 11 Nov 1867 'te Grootegast' — correcting AlleGroningers index error 'Sebaldeburen' from Act #117 below) & Grijpskerk 1890 marriage Act #27 p. 1 (gra:808a9e99, 9 Aug 1890, with permission from Commanding Officer of Regiment Grenadiers en Jagers). Provisional MI death lead: 8 Jan 1919, Hanley Cem., Ottawa Co., MI.
 0 @I365@ INDI
 1 EXID lutske-dijkstra
 2 TYPE https://sather.family/person
@@ -12297,6 +12416,7 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birth":"confirmed","birthPlace":"confirmed"}
 1 BIRT
 2 DATE 25 AUG 1873
 3 PHRASE August 25, 1873
@@ -12306,10 +12426,11 @@
 1 OBJE @M126@
 1 OBJE @M127@
 1 OBJE @M129@
+1 OBJE @M403@
 1 _STORY Born August 25, 1873 in Waarden, municipality of Grijpskerk, Groningen to Anne Dijkstra and Pieterke Malda.
 2 CONT
 2 CONT Married former Grenadiers and Jagers soldier Jan Teunis Slagter and raised their family—including son Andrew ('Anne') Slagter—through the 1912 migration to Michigan and northwestern Iowa.
-1 NOTE Grijpskerk birth act 84 resolves the 1872 memorial date and the Iowa index spelling Cutske Dykstra.
+1 NOTE Grijpskerk birth act 84 resolves the 1872 memorial date and the Iowa index spelling Cutske Dykstra. Original AlleGroningers birth scan gra:6efdccf1 (Grijpskerk 1873 Act #84, visually verified Dec 2026) proves birth 25 Aug 1873 at 11:00 a.m. at Waarden (gem. Grijpskerk, Groningen) to Anne Dijkstra (24) & Pieterke Malda. Provisional MI death lead: 29 Aug 1950, Hanley Cem., Ottawa Co., MI.
 0 @I366@ INDI
 1 EXID joseph-anthony-maracchini
 2 TYPE https://sather.family/person
@@ -13208,6 +13329,7 @@
 1 _LIVING N
 1 _SIDE juve
 1 _CONF verified
+1 _VERIF {"death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
 2 DATE 25 JAN 1827
 3 PHRASE January 25, 1827
@@ -13217,12 +13339,19 @@
 4 LONG E8.636
 2 _COUNTRY NO
 1 DEAT
+2 DATE 13 AUG 1917
+3 PHRASE August 13, 1917
+2 PLAC Tveito, Rjukan, Dal, Tinn, Telemark, Norway
+3 MAP
+4 LATI N59.878
+4 LONG E8.594
 2 _COUNTRY NO
 1 OBJE @M172@
 1 OBJE @M173@
 1 _STORY Born January 25, 1827 at the mountain farm of Svadde in Dal parish, Tinn, Telemark to Gunnuf Torbjørnsen and Gunhild Østensdatter Ingulfsland.
 2 CONT
 2 CONT She married freeholder John Nielsen Tveten at Dal Church on April 9, 1848 and managed a lively upland farmstead at Tveten, raising nine children—among them daughter Gro (b. February 17, 1849) and teenage son Nils, who crossed the Atlantic together in April 1869 to homestead in Clay County, Minnesota.
+1 NOTE Original Rjukan/Dal burial scan pg00000002014783 (p. 208 Women #15, visually verified Dec 2026): Enke Aaste Tveito (widow of Grb. Jon Tveito), d. 13 Aug 1917, bur. 21 Aug 1917, cause Alderdomssvakhet.
 0 @I426@ INDI
 1 EXID niels-gjermundsen-tveten
 2 TYPE https://sather.family/person
@@ -13319,6 +13448,7 @@
 1 _LIVING N
 1 _SIDE juve
 1 _CONF verified
+1 _VERIF {"death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
 2 DATE 29 DEC 1796
 3 PHRASE December 29, 1796
@@ -13327,11 +13457,19 @@
 4 LATI N61.167
 4 LONG E10.404
 2 _COUNTRY NO
+1 DEAT
+2 DATE 31 JUL 1874
+3 PHRASE July 31, 1874
+2 PLAC Bergsengstuen, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.019
+4 LONG E10.631
+2 _COUNTRY NO
 1 OBJE @M174@
 1 _STORY Born December 29, 1796 in Fåberg near Lillehammer, Simen Jensen crossed the parish border south into Brøttum, Ringsaker to marry freeholder's daughter Eli Nielsdatter of Bergsengstuen at Brøttum Church on November 15, 1821.
 2 CONT
 2 CONT Farming as a selveier (freeholder) at Bergsengstuen, he and Eli raised a large household including son Simen (born March 6, 1844, provisionally matched to Wisconsin homesteader Simon S. Bergseng); the 1865 census records Simen at age 70 still living in retirement on Bergsengstuen.
-1 NOTE Father of Simen Simensen Bergsengstuen (b. March 6, 1844). Link to Wisconsin immigrant Simon S. Bergseng is provisional pending a U.S. marriage, death, or emigration record.
+1 NOTE Father of Simen Simensen Bergsengstuen (b. March 6, 1844). Link to Wisconsin immigrant Simon S. Bergseng is provisional pending a U.S. marriage, death, or emigration record. Original Digitalarkivet scans visually verified Dec 2026: marriage pv00000009305135 (Ringsaker p. 428 #353, 15 Nov 1821) & burials pg00000001792891 (MINI p. 423 #48) / pg00000002888860 (KLOK p. 426 #48, d. 31 Jul 1874, bur. 11 Aug 1874, age 78). Hold 1796/97 Fåberg baptism parents Jens Eriksen & Anne Hansdatter (pd00000001318598) pending linked original scan.
 0 @I431@ INDI
 1 EXID eli-nielsdatter-bergsengstuen
 2 TYPE https://sather.family/person
@@ -13342,18 +13480,28 @@
 1 _LIVING N
 1 _SIDE juve
 1 _CONF verified
+1 _VERIF {"name":"confirmed","birth":"confirmed","birthPlace":"confirmed","death":"confirmed","deathPlace":"confirmed"}
 1 BIRT
-2 DATE ABT 1801
-3 PHRASE c. 1801
+2 DATE 18 OCT 1801
+3 PHRASE chr. October 18, 1801
+2 PLAC Bergsengeie, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.019
+4 LONG E10.631
+2 _COUNTRY NO
+1 DEAT
+2 DATE 12 MAY 1888
+3 PHRASE May 12, 1888
 2 PLAC Bergsengstuen, Brøttum, Ringsaker, Hedmark, Norway
 3 MAP
-4 LATI N61.018
-4 LONG E10.618
+4 LATI N61.019
+4 LONG E10.631
 2 _COUNTRY NO
 1 OBJE @M174@
 1 _STORY Born around 1801 as a freeholder's daughter on the Bergsengstuen farm in Brøttum, Ringsaker—the very same parish along Lake Mjøsa that nurtured the Sather and Sletvold families.
 2 CONT
 2 CONT She married Fåberg native Simen Jensen at Brøttum Church on November 15, 1821 and raised their children at Bergsengstuen, including son Simen (b. March 6, 1844) and son Even, whose family name echoed across western Wisconsin.
+1 NOTE Original Digitalarkivet scans visually verified Dec 2026: baptism pd00000009001466 (Ringsaker p. 26, 18 Oct 1801, parents Niels Johannesen & Marthe Olsdatter Bergseng Ejer) & burial pg00000001795032 (Brøttum p. 170 Women #6, d. 12 May 1888, bur. 25 May 1888).
 0 @I432@ INDI
 1 EXID johann-willms-wiesede
 2 TYPE https://sather.family/person
@@ -13461,6 +13609,7 @@
 1 _STORY Born August 1855 near Ruckersville in Tippah County, Mississippi to Joshua Siddall Jr. and Margaret M. Wilhite, growing up next door to his grandfather Joshua Sr. Joining the post-Reconstruction migration west to the blackland prairies of Northeast Texas, he married Melissa (provisionally Braddock) around 1876 and settled in Lamar County.
 2 CONT
 2 CONT By 1900, three consecutive households in Precinct 2 held Josh and Melissa alongside their farming sons J. D. and newlywed Henry Joshua Siddle.
+1 NOTE Dec 2026 index conflict: Lamar Co. Death Book 1 p. 83 #821 (lamarcountytx.org Rec 199541) abstracts 'J. J. Siddle', age 50, d. 3 Feb 1905 pneumonia near Roxton, vs. family forum 8 Feb 1905 — obtain original county register entry.
 0 @I436@ INDI
 1 EXID melissa-braddock-siddle
 2 TYPE https://sather.family/person
@@ -13897,10 +14046,11 @@
 1 OCCU 1/2 Hübler (smallholder farmer), later Auszügler
 1 OBJE @M251@
 1 OBJE @M253@
-1 _STORY A half-holder smallholder farmer (1/2 Hübler) at house Gorenje Golo 6 in the forested hills of Župnija Golo south of Ljubljana, Valentin Volek married Maria Susman and celebrated the birth and baptism of their daughter Ursula on November 7, 1858.
+1 _STORY A half-holder smallholder farmer (1/2 Hübler) at house Gorenje Golo 6 in the forested hills of Župnija Golo south of Ljubljana, Valentin Volek married Maria Susman in Rakitna on February 13, 1843, and celebrated the birth and baptism of their daughter Ursula on November 7, 1858.
 2 CONT
 2 CONT By the time Ursula married Anton Rutar Sr. on January 28, 1880, Valentin had retired as an Auszügler and proudly served as one of the witnesses at her wedding.
 1 NOTE Established father of Ursula Volek (1858 baptism, 1880 marriage; witnessed 1880 marriage). Provisional Gen 7 ancestor pending NŠAL 1888 baptism confirmation of Anton Jr.
+2 CONT Conflicted: the 1843 Rakitna marriage entry names Marusha Pirz in the mother column, but the indexed 1827 marriage of Primož Volek and Marija Pirc postdates Valentin’s estimated birth. The Golo baptism is needed to distinguish biological parentage from a possible stepmother or an inaccurate reported age.
 0 @I454@ INDI
 1 EXID maria-susman-volek
 2 TYPE https://sather.family/person
@@ -13922,7 +14072,7 @@
 2 _COUNTRY SI
 1 OBJE @M251@
 1 OBJE @M253@
-1 _STORY Maria Susman married smallholder farmer Valentin Volek and made her home at house Gorenje Golo 6 in the upland parish of Golo, Carniola.
+1 _STORY Maria Susman married smallholder farmer Valentin Volek in Rakitna on February 13, 1843, and made her home at house Gorenje Golo 6 in the upland parish of Golo, Carniola.
 2 CONT
 2 CONT Together they welcomed daughter Ursula on November 7, 1858, whose marriage down the hill at Dolenje Golo 1 in January 1880 connected the Volek and Susman families to the Rutar household.
 1 NOTE Established mother of Ursula Volek (1858 baptism, 1880 marriage). Provisional Gen 7 ancestor pending NŠAL 1888 baptism confirmation of Anton Jr.
@@ -13968,7 +14118,7 @@
 1 _STORY Anna Hemmes married Isaäk Visser in the river-island district of Zuid-Holland and raised their son Hendrik Visser near Heerjansdam and Barendrecht.
 2 CONT
 2 CONT Named on Hendrik's April 30, 1862 Heerjansdam marriage act, she was the paternal grandmother of Iowa immigrant Isaac Visser and great-grandmother of Henrietta (Visser) Jasper.
-1 NOTE Established mother of Hendrik Visser (Heerjansdam civil marriage #10, April 30, 1862, OpenArchieven rad:898FA473).
+1 NOTE Established mother of Hendrik Visser (Heerjansdam civil marriage #10, April 30, 1862, OpenArchieven rad:898FA473). Dec 2026 index lead (scans not exposed online): four OpenArchives marriage indexes (rad:11D27902 Heerjansdam 1821 Act #5, srt:920BF4D6, rad:B4BCDE46, rad:11C99B63) indicate true surname 'Anna Slimmes' (Kurrent Sl->H misread as 'Hemmes') and parents Hermanus Visser & Johanna Westerman / Matthijs Slimmes & Maria Schiller — held pending original Dordrecht scans.
 0 @I457@ INDI
 1 EXID hendrik-alberts-jasper
 2 TYPE https://sather.family/person
@@ -18362,6 +18512,253 @@
 2 CONT
 2 CONT May 6, 1792), remarried Anders Jensen Lilleboelstad in 1798, and headed 0101 Lier in 1801.
 1 NOTE pv00000002326013, pd00000011634122, pv00000002329627, pf01058234001801.
+0 @I623@ INDI
+1 EXID si-primoz-volek
+2 TYPE https://sather.family/person
+1 NAME Primož /Volek/
+2 GIVN Primož
+2 SURN Volek
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 _STORY Named as Primus Volek, a half-holder, in son Valentin’s 1843 marriage register entry.
+0 @I624@ INDI
+1 EXID si-jozef-susman
+2 TYPE https://sather.family/person
+1 NAME Jožef /Susman/
+2 GIVN Jožef
+2 SURN Susman
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 _STORY Named as Joseph Susman, a quarter-holder, in daughter Maria’s 1843 marriage register entry.
+0 @I625@ INDI
+1 EXID si-helena-tekavec
+2 TYPE https://sather.family/person
+1 NAME Helena /Tekavec/
+2 GIVN Helena
+2 SURN Tekavec
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 _STORY Named as Helena Tkaviz in daughter Maria’s 1843 marriage register entry.
+0 @I626@ INDI
+1 EXID no-knud-larsen-velle
+2 TYPE https://sather.family/person
+1 NAME Knud /Larsen Velle/
+2 GIVN Knud
+2 SURN Larsen Velle
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Velle, Ørsta, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.2015
+4 LONG E6.1318
+2 _COUNTRY NO
+1 _STORY Farmer (Gaardbruger) at Velle in Ørsta, Sunnmøre, Norway, and father of Lars Knudsen Velle (born June 18, 1834) with Barbro Salmundsdatter.
+1 NOTE Named verbatim as father on original Ørsta baptism scan pd00000004866525 (p. 8 #26, visually verified Dec 2026).
+0 @I627@ INDI
+1 EXID no-barbro-salmundsdatter-velle
+2 TYPE https://sather.family/person
+1 NAME Barbro /Salmundsdatter/
+2 GIVN Barbro
+2 SURN Salmundsdatter
+1 _MAIDEN Salmundsdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Ørsta, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.2015
+4 LONG E6.1318
+2 _COUNTRY NO
+1 _STORY Wife of Velle farmer Knud Larsen and mother of Lars Knudsen Velle (born June 18, 1834 in Ørsta, Sunnmøre, Norway).
+1 NOTE Named verbatim as mother on original Ørsta baptism scan pd00000004866525 (p. 8 #26, visually verified Dec 2026).
+0 @I628@ INDI
+1 EXID no-lars-einersen-hustadnes
+2 TYPE https://sather.family/person
+1 NAME Lars /Einersen/
+2 GIVN Lars
+2 SURN Einersen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Hustadneset, Hjørundfjord, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.209
+4 LONG E6.479
+2 _COUNTRY NO
+1 _STORY Smallholder (Plasmand) at Hustadneset in Hjørundfjord, Sunnmøre, Norway, and father of Oline Severine Larsdatter (baptized May 4, 1817) with Marta Ottesdatter.
+1 NOTE Named verbatim as father on original Hjørundfjord baptism scan pd00000014177098 (p. 267 #22, visually verified Dec 2026).
+0 @I629@ INDI
+1 EXID no-marta-ottesdatter-hustadnes
+2 TYPE https://sather.family/person
+1 NAME Marta /Ottesdatter/
+2 GIVN Marta
+2 SURN Ottesdatter
+1 _MAIDEN Ottesdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Hjørundfjord, Møre og Romsdal, Norway
+3 MAP
+4 LATI N62.209
+4 LONG E6.479
+2 _COUNTRY NO
+1 _STORY Wife of Hustadneset smallholder Lars Einersen and mother of Oline Severine Larsdatter (baptized May 4, 1817 in Hjørundfjord, Sunnmøre, Norway).
+1 NOTE Named verbatim as mother on original Hjørundfjord baptism scan pd00000014177098 (p. 267 #22, visually verified Dec 2026).
+0 @I630@ INDI
+1 EXID no-gulbrand-christophersen-knevelsrud
+2 TYPE https://sather.family/person
+1 NAME Gulbrand /Christophersen/
+2 GIVN Gulbrand
+2 SURN Christophersen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Knevelsrudstuen, Holter, Nannestad, Akershus, Norway
+3 MAP
+4 LATI N60.205
+4 LONG E11.015
+2 _COUNTRY NO
+1 _STORY Cottager at Knevelsrudstuen in Holter parish, Nannestad, Akershus, Norway, and father of Ole Gulbrandsen (born January 10, 1807) with Kari Olsdatter.
+1 NOTE Named verbatim on original Holter baptism scan pd00000001368691 (p. 119, visually verified Dec 2026); exhaustive 1805–1808 Nannestad disambiguation confirms sole matching Ole.
+0 @I631@ INDI
+1 EXID no-kari-olsdatter-knevelsrud
+2 TYPE https://sather.family/person
+1 NAME Kari /Olsdatter/
+2 GIVN Kari
+2 SURN Olsdatter
+1 _MAIDEN Olsdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Holter, Nannestad, Akershus, Norway
+3 MAP
+4 LATI N60.205
+4 LONG E11.015
+2 _COUNTRY NO
+1 _STORY Wife of Gulbrand Christophersen at Knevelsrudstuen in Holter parish, Nannestad, Akershus, Norway, and mother of Ole Gulbrandsen (born January 10, 1807).
+1 NOTE Named verbatim on original Holter baptism scan pd00000001368691 (p. 119, visually verified Dec 2026).
+0 @I632@ INDI
+1 EXID no-niels-johannesen-bergseng
+2 TYPE https://sather.family/person
+1 NAME Niels /Johannesen/
+2 GIVN Niels
+2 SURN Johannesen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Bergsengeie, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.019
+4 LONG E10.631
+2 _COUNTRY NO
+1 _STORY Cottager at Bergsengeie in Brøttum, Ringsaker, Hedmark, Norway, and father of Eli Nielsdatter (baptized October 18, 1801) with Marthe Olsdatter.
+1 NOTE Named verbatim on original Ringsaker baptism scan pd00000009001466 (p. 26, visually verified Dec 2026).
+0 @I633@ INDI
+1 EXID no-marthe-olsdatter-bergseng
+2 TYPE https://sather.family/person
+1 NAME Marthe /Olsdatter/
+2 GIVN Marthe
+2 SURN Olsdatter
+1 _MAIDEN Olsdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Bergsengeie, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.019
+4 LONG E10.631
+2 _COUNTRY NO
+1 _STORY Wife of Niels Johannesen at Bergsengeie in Brøttum, Ringsaker, Hedmark, Norway, and mother of Eli Nielsdatter (baptized October 18, 1801).
+1 NOTE Named verbatim on original Ringsaker baptism scan pd00000009001466 (p. 26, visually verified Dec 2026).
+0 @I634@ INDI
+1 EXID no-lars-halvorsen-sletvold
+2 TYPE https://sather.family/person
+1 NAME Lars /Halvorsen/
+2 GIVN Lars
+2 SURN Halvorsen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.02
+4 LONG E10.64
+2 _COUNTRY NO
+1 _STORY Father of Hans Larsen of Sørlien and Felumshoug in Brøttum, Ringsaker, Hedmark, Norway.
+1 NOTE Named verbatim as groom's father on original Ringsaker marriage scan pv00000002126534 (p. 334 #62, 29 Oct 1835, visually verified Dec 2026).
+0 @I635@ INDI
+1 EXID no-hans-larsen-nordhougen
+2 TYPE https://sather.family/person
+1 NAME Hans /Larsen/
+2 GIVN Hans
+2 SURN Larsen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Nordhougen, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.02
+4 LONG E10.64
+2 _COUNTRY NO
+1 _STORY Resident of Nordhougen in Brøttum, Ringsaker, Hedmark, Norway, and father of Berte Hansdatter.
+1 NOTE Named verbatim as bride's father on both original Ringsaker marriage scans pv00000002126534 (1835) & pv00000002127464 (1851), visually verified Dec 2026.
+0 @I636@ INDI
+1 EXID no-berte-johnsdatter-bjerkelien
+2 TYPE https://sather.family/person
+1 NAME Berte /Johnsdatter/
+2 GIVN Berte
+2 SURN Johnsdatter
+1 _MAIDEN Johnsdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 _VERIF {"name":"confirmed"}
+1 BIRT
+2 PLAC Bjerkelien, Brøttum, Ringsaker, Hedmark, Norway
+3 MAP
+4 LATI N61.015
+4 LONG E10.65
+2 _COUNTRY NO
+1 _STORY Wife of Amund Nielsen at Bjerkelien and later Åset in Brøttum, Ringsaker, Hedmark, Norway, and mother of Johannes Amundsen (born January 2, 1821).
+1 NOTE Named verbatim as mother on both original Ringsaker baptism scan pd00000008994719 (1821) & confirmation scan pk00000001428499 (1836), visually verified Dec 2026.
 0 @F1@ FAM
 1 EXID union-will-allison
 2 TYPE https://sather.family/union
@@ -18890,7 +19287,10 @@
 1 _STATUS married
 1 _CONF verified
 1 MARR
-2 PLAC Ringsaker, Hedmark, Norway
+2 DATE 29 OCT 1835
+2 PLAC Brøttum, Ringsaker, Hedmark, Norway
+1 DIV
+2 _END_YEAR 1850
 1 CHIL @I91@
 2 _REL biological
 2 _CONF verified
@@ -19597,11 +19997,11 @@
 1 _P1 @I194@
 1 _P2 @I193@
 1 _STATUS married
-1 _CONF probable
+1 _CONF verified
 1 MARR
-2 DATE 1844
+2 DATE 5 JAN 1844
 3 PHRASE 5 January 1844
-2 PLAC Fyresdal, Telemark, Norway
+2 PLAC Fyresdal (Moland), Telemark, Norway
 1 CHIL @I88@
 2 _REL biological
 2 _CONF probable
@@ -19796,9 +20196,9 @@
 1 WIFE @I223@
 1 _P1 @I222@
 1 _P2 @I223@
-1 _STATUS married
+1 _STATUS unmarried
 1 _CONF verified
-1 MARR
+1 NOTE Hjørundfjord parish register, 1852, p. 22, no. 20, records Birte Maria as born out of wedlock to Lars Knudsen and Oline Severine Larsdatter. Oline is also recorded as unmarried in her 1897 burial entry.
 1 CHIL @I180@
 2 _REL biological
 2 _CONF verified
@@ -19841,7 +20241,7 @@
 1 _STATUS married
 1 _CONF verified
 1 MARR
-2 DATE 1829
+2 DATE 28 DEC 1829
 3 PHRASE 28 December 1829
 2 PLAC Nannestad, Akershus, Norway
 1 CHIL @I186@
@@ -20789,6 +21189,7 @@
 2 DATE 9 AUG 1890
 3 PHRASE August 9, 1890
 2 PLAC Grijpskerk, Groningen, Netherlands
+1 NOTE Original scan gra:808a9e99 (Grijpskerk 1890 Act #27 p. 1, visually verified Dec 2026); includes military permission from Regiment Grenadiers en Jagers.
 1 CHIL @I356@
 2 _REL biological
 2 _CONF verified
@@ -20818,6 +21219,7 @@
 2 DATE 18 MAY 1898
 3 PHRASE May 18, 1898
 2 PLAC Stedum, Groningen, Netherlands
+1 NOTE Original AlleGroningers scan gra:69503b15 (Stedum 1898 Act #7, visually verified Dec 2026); bride signed 'H Tammenga.', brother Freerk Oosterhuis (30, Schildwolde) witnessed.
 1 CHIL @I357@
 2 _REL biological
 2 _CONF verified
@@ -21078,7 +21480,7 @@
 1 MARR
 2 DATE 15 NOV 1821
 3 PHRASE November 15, 1821
-2 PLAC Brøttum Church, Ringsaker, Hedmark, Norway
+2 PLAC Brøttum, Ringsaker, Hedmark, Norway
 1 CHIL @I90@
 2 _REL biological
 2 _CONF probable
@@ -21244,6 +21646,9 @@
 1 _STATUS married
 1 _CONF verified
 1 MARR
+2 DATE 13 FEB 1843
+2 PLAC Rakitna, Carniola, Austrian Empire (now Slovenia)
+1 NOTE Rakitna parish register 02004, folio 30, digital page 32, entry 4.
 1 CHIL @I450@
 2 _REL biological
 2 _CONF verified
@@ -22108,24 +22513,99 @@
 2 _REL biological
 2 _CONF verified
 0 @F228@ FAM
+1 EXID union-no-knud-larsen-barbro-velle
+2 TYPE https://sather.family/union
+1 HUSB @I626@
+1 WIFE @I627@
+1 _P1 @I626@
+1 _P2 @I627@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Ørsta, Møre og Romsdal, Norway
+1 NOTE Parents of legitimate son Lars Knudsen Velle (pd00000004866525).
+1 CHIL @I222@
+2 _REL biological
+2 _CONF verified
+0 @F229@ FAM
+1 EXID union-no-lars-einersen-marta-hustadnes
+2 TYPE https://sather.family/union
+1 HUSB @I628@
+1 WIFE @I629@
+1 _P1 @I628@
+1 _P2 @I629@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Hjørundfjord, Møre og Romsdal, Norway
+1 NOTE Parents of legitimate daughter Oline Severine (pd00000014177098).
+1 CHIL @I223@
+2 _REL biological
+2 _CONF verified
+0 @F230@ FAM
+1 EXID union-no-gulbrand-christophersen-kari-knevelsrud
+2 TYPE https://sather.family/union
+1 HUSB @I630@
+1 WIFE @I631@
+1 _P1 @I630@
+1 _P2 @I631@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Holter, Nannestad, Akershus, Norway
+1 NOTE Parents of Ole Gulbrandsen (pd00000001368691).
+1 CHIL @I232@
+2 _REL biological
+2 _CONF verified
+0 @F231@ FAM
+1 EXID union-no-niels-johannesen-marthe-bergseng
+2 TYPE https://sather.family/union
+1 HUSB @I632@
+1 WIFE @I633@
+1 _P1 @I632@
+1 _P2 @I633@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Ringsaker, Hedmark, Norway
+1 NOTE Parents of Eli Nielsdatter (pd00000009001466).
+1 CHIL @I431@
+2 _REL biological
+2 _CONF verified
+0 @F232@ FAM
+1 EXID union-no-amund-nielsen-berte-bjerkelien
+2 TYPE https://sather.family/union
+1 HUSB @I620@
+1 WIFE @I636@
+1 _P1 @I620@
+1 _P2 @I636@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Ringsaker, Hedmark, Norway
+1 NOTE Parents of Johannes Amundsen (pd00000008994719 & pk00000001428499).
+1 CHIL @I183@
+2 _REL biological
+2 _CONF verified
+0 @F233@ FAM
 1 HUSB @I213@
 1 _STATUS single_parent
 1 CHIL @I175@
 2 _REL biological
 2 _CONF probable
-0 @F229@ FAM
+0 @F234@ FAM
 1 WIFE @I108@
 1 _STATUS single_parent
 1 CHIL @I107@
 2 _REL biological
 2 _CONF probable
-0 @F230@ FAM
+0 @F235@ FAM
 1 HUSB @I172@
 1 _STATUS single_parent
 1 CHIL @I107@
 2 _REL biological
 2 _CONF probable
-0 @F231@ FAM
+0 @F236@ FAM
 1 HUSB @I125@
 1 _STATUS single_parent
 1 CHIL @I122@
@@ -22146,379 +22626,379 @@
 1 CHIL @I555@
 2 _REL biological
 2 _CONF verified
-0 @F232@ FAM
+0 @F237@ FAM
 1 WIFE @I195@
 1 _STATUS single_parent
 1 CHIL @I82@
 2 _REL biological
 2 _CONF probable
-0 @F233@ FAM
+0 @F238@ FAM
 1 HUSB @I202@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF probable
-0 @F234@ FAM
+0 @F239@ FAM
 1 WIFE @I203@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF verified
-0 @F235@ FAM
+0 @F240@ FAM
 1 WIFE @I212@
 1 _STATUS single_parent
 1 CHIL @I148@
 2 _REL biological
 2 _CONF probable
-0 @F236@ FAM
+0 @F241@ FAM
 1 WIFE @I275@
 1 _STATUS single_parent
 1 CHIL @I157@
 2 _REL biological
 2 _CONF verified
-0 @F237@ FAM
+0 @F242@ FAM
 1 HUSB @I304@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF probable
-0 @F238@ FAM
+0 @F243@ FAM
 1 WIFE @I305@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF verified
-0 @F239@ FAM
+0 @F244@ FAM
 1 HUSB @I338@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF verified
-0 @F240@ FAM
+0 @F245@ FAM
 1 WIFE @I339@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF probable
-0 @F241@ FAM
+0 @F246@ FAM
 1 HUSB @I343@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F242@ FAM
+0 @F247@ FAM
 1 WIFE @I344@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F243@ FAM
+0 @F248@ FAM
 1 HUSB @I345@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F244@ FAM
+0 @F249@ FAM
 1 WIFE @I346@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F245@ FAM
+0 @F250@ FAM
 1 HUSB @I347@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F246@ FAM
+0 @F251@ FAM
 1 WIFE @I348@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F247@ FAM
+0 @F252@ FAM
 1 HUSB @I383@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F248@ FAM
+0 @F253@ FAM
 1 WIFE @I384@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F249@ FAM
+0 @F254@ FAM
 1 HUSB @I385@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F250@ FAM
+0 @F255@ FAM
 1 WIFE @I386@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F251@ FAM
+0 @F256@ FAM
 1 HUSB @I387@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F252@ FAM
+0 @F257@ FAM
 1 WIFE @I388@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F253@ FAM
+0 @F258@ FAM
 1 HUSB @I389@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F254@ FAM
+0 @F259@ FAM
 1 WIFE @I390@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F255@ FAM
+0 @F260@ FAM
 1 HUSB @I391@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F256@ FAM
+0 @F261@ FAM
 1 WIFE @I392@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F257@ FAM
+0 @F262@ FAM
 1 HUSB @I393@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F258@ FAM
+0 @F263@ FAM
 1 WIFE @I394@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F259@ FAM
+0 @F264@ FAM
 1 HUSB @I395@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F260@ FAM
+0 @F265@ FAM
 1 WIFE @I396@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F261@ FAM
+0 @F266@ FAM
 1 HUSB @I397@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F262@ FAM
+0 @F267@ FAM
 1 WIFE @I398@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F263@ FAM
+0 @F268@ FAM
 1 HUSB @I399@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F264@ FAM
+0 @F269@ FAM
 1 WIFE @I400@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F265@ FAM
+0 @F270@ FAM
 1 HUSB @I401@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F266@ FAM
+0 @F271@ FAM
 1 WIFE @I402@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F267@ FAM
+0 @F272@ FAM
 1 HUSB @I403@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F268@ FAM
+0 @F273@ FAM
 1 WIFE @I404@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F269@ FAM
+0 @F274@ FAM
 1 HUSB @I405@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F270@ FAM
+0 @F275@ FAM
 1 WIFE @I406@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F271@ FAM
+0 @F276@ FAM
 1 HUSB @I407@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F272@ FAM
+0 @F277@ FAM
 1 WIFE @I408@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F273@ FAM
+0 @F278@ FAM
 1 HUSB @I409@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F274@ FAM
+0 @F279@ FAM
 1 WIFE @I410@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F275@ FAM
+0 @F280@ FAM
 1 HUSB @I411@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F276@ FAM
+0 @F281@ FAM
 1 WIFE @I412@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F277@ FAM
+0 @F282@ FAM
 1 HUSB @I413@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F278@ FAM
+0 @F283@ FAM
 1 WIFE @I414@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F279@ FAM
+0 @F284@ FAM
 1 HUSB @I415@
 1 _STATUS single_parent
 1 CHIL @I177@
 2 _REL biological
 2 _CONF verified
-0 @F280@ FAM
+0 @F285@ FAM
 1 WIFE @I416@
 1 _STATUS single_parent
 1 CHIL @I177@
 2 _REL biological
 2 _CONF verified
-0 @F281@ FAM
+0 @F286@ FAM
 1 HUSB @I417@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F282@ FAM
+0 @F287@ FAM
 1 WIFE @I418@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F283@ FAM
+0 @F288@ FAM
 1 HUSB @I419@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F284@ FAM
+0 @F289@ FAM
 1 WIFE @I420@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F285@ FAM
+0 @F290@ FAM
 1 HUSB @I421@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F286@ FAM
+0 @F291@ FAM
 1 WIFE @I422@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F287@ FAM
+0 @F292@ FAM
 1 HUSB @I434@
 1 _STATUS single_parent
 1 CHIL @I432@
 2 _REL biological
 2 _CONF probable
-0 @F288@ FAM
+0 @F293@ FAM
 1 HUSB @I445@
 1 _STATUS single_parent
 1 CHIL @I443@
 2 _REL biological
 2 _CONF verified
-0 @F289@ FAM
+0 @F294@ FAM
 1 HUSB @I448@
 1 _STATUS single_parent
 1 CHIL @I277@
 2 _REL biological
 2 _CONF verified
-0 @F290@ FAM
+0 @F295@ FAM
 1 WIFE @I285@
 1 _STATUS single_parent
 1 CHIL @I496@
 2 _REL biological
 2 _CONF verified
-0 @F291@ FAM
+0 @F296@ FAM
 1 HUSB @I499@
 1 _STATUS single_parent
 1 CHIL @I340@
 2 _REL biological
 2 _CONF verified
-0 @F292@ FAM
+0 @F297@ FAM
 1 HUSB @I521@
 1 _STATUS single_parent
 1 CHIL @I520@
 2 _REL biological
 2 _CONF verified
-0 @F293@ FAM
+0 @F298@ FAM
 1 HUSB @I524@
 1 _STATUS single_parent
 1 CHIL @I523@
 2 _REL biological
 2 _CONF verified
-0 @F294@ FAM
+0 @F299@ FAM
 1 HUSB @I294@
 1 _STATUS single_parent
 1 CHIL @I565@
@@ -22530,28 +23010,52 @@
 1 CHIL @I567@
 2 _REL biological
 2 _CONF verified
-0 @F295@ FAM
+0 @F300@ FAM
 1 HUSB @I602@
 1 _STATUS single_parent
 1 CHIL @I600@
 2 _REL biological
 2 _CONF verified
-0 @F296@ FAM
+0 @F301@ FAM
 1 HUSB @I619@
 1 _STATUS single_parent
 1 CHIL @I617@
 2 _REL biological
 2 _CONF verified
-0 @F297@ FAM
-1 HUSB @I620@
-1 _STATUS single_parent
-1 CHIL @I183@
-2 _REL biological
-2 _CONF verified
-0 @F298@ FAM
+0 @F302@ FAM
 1 HUSB @I621@
 1 _STATUS single_parent
 1 CHIL @I184@
+2 _REL biological
+2 _CONF verified
+0 @F303@ FAM
+1 HUSB @I623@
+1 _STATUS single_parent
+1 CHIL @I453@
+2 _REL biological
+2 _CONF verified
+0 @F304@ FAM
+1 HUSB @I624@
+1 _STATUS single_parent
+1 CHIL @I454@
+2 _REL biological
+2 _CONF verified
+0 @F305@ FAM
+1 WIFE @I625@
+1 _STATUS single_parent
+1 CHIL @I454@
+2 _REL biological
+2 _CONF verified
+0 @F306@ FAM
+1 HUSB @I634@
+1 _STATUS single_parent
+1 CHIL @I92@
+2 _REL biological
+2 _CONF verified
+0 @F307@ FAM
+1 HUSB @I635@
+1 _STATUS single_parent
+1 CHIL @I93@
 2 _REL biological
 2 _CONF verified
 0 @M1@ OBJE
@@ -30138,6 +30642,106 @@
 1 _TRANS Caption: 'Discharged'.
 1 _ANAL Studio group photograph of Thomas Gurod ('Tom') Greenfield and fellow veterans in civilian suits upon discharge from World War I service.
 1 _PERSON @I475@
+0 @M399@ OBJE
+1 EXID art-walter-sparks-oath-1778
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/walter-sparks-oath-1778.jpg
+2 FORM image/jpeg
+3 MEDI
+2 TITL Walter Sparks — Yohogania County Revolutionary War Oath of Allegiance (May 25, 1778)
+1 _TYPE
+1 _YEAR 1778
+1 _DATE_TEXT May 25, 1778
+1 _PLAC Yohogania County, Virginia (now Allegheny County, Pennsylvania)
+1 _REPO Annals of the Carnegie Museum, Vol. II (1903), p. 221 — Internet Archive
+1 _URL https://archive.org/details/annalsofcarnegie02carn/page/220/mode/2up
+1 _TRANS Elijah Hart Took the oath of Lieutenant of the Militia for this County in open Court. Elijah Hart and Walter Sparks came into Court and took the oath of Allegiance and Fidelity.
+1 _ANAL Primary Revolutionary War patriotic-service proof for Gen 9 ancestor Walter Sparks (c. 1760–1827), placing him in Yohogania County on May 25, 1778.
+1 _PERSON @I122@
+0 @M400@ OBJE
+1 EXID art-walter-sparks-beckett-1782
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/walter-sparks-beckett-1782.jpg
+2 FORM image/jpeg
+3 MEDI
+2 TITL Walter Sparks — Capt. Joseph Beckett's Westmoreland County Militia Roll (August 6, 1782)
+1 _TYPE
+1 _YEAR 1782
+1 _DATE_TEXT August 6, 1782
+1 _PLAC Westmoreland County, Pennsylvania
+1 _REPO Pennsylvania Archives, 6th Series, Vol. II (1906), p. 344 — Internet Archive
+1 _URL https://archive.org/details/pennsylvaniaarch0002thom/page/344/mode/1up
+1 _TRANS A RETURN OF THE CLASSES DRAFTED AND ORDERED TO RANDIVOUSE THE 8TH AUGUST 1782 OUT OF JOSEPH BECKETTS COMPINEY. (c.) ... 1 Class. ... Walter Sparks. ... Given under my hand this 6th August 1782. JOSEPH BECKETT. Capt. To Col. Edwd. Cook.
+1 _ANAL Establishes Walter Sparks's August 1782 draft class under Capt. Joseph Beckett (correcting earlier secondary attributions to Capt. John Wall); note Edward Brant's 1832 pension oath independently attests to serving as substitute for Walter Sparks.
+1 _PERSON @I122@
+0 @M401@ OBJE
+1 EXID art-james-m-wester-cw-cards-1862
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/james-m-wester-cw-cards-1862.jpg
+2 FORM image/jpeg
+3 MEDI
+2 TITL Pvt. James M. Wester — Co. F, 31st Mississippi Infantry Muster & Casualty Cards (1862)
+1 _TYPE
+1 _YEAR 1862
+1 _DATE_TEXT April 24 – August 15, 1862
+1 _PLAC Saltillo, Mississippi / Green Well Springs, Louisiana
+1 _REPO NARA RG 109, M269 Roll 346 (Compiled Confederate Service Records, MS)
+1 _URL https://catalog.archives.gov/id/145411743
+1 _TRANS James M. Wester, Pvt., Co. F, 31 Reg't Mississippi Vols. Enlisted Apl 24, 1862 at Saltillo by Col. J. A. Orr for 3 yrs or war. Remarks: Died 15 Aug. Camp fever. | Register of Officers and Soldiers who died: J. M. Wester, Co. F, 31 Miss. Regt.; When deceased: 15 Aug, 1862; Where and from what cause: Green Well Springs La., Camp fever (Confed. Arch. Chap. 10, File No. 7, page 272).
+1 _ANAL Establishes the August 15, 1862 camp-fever death of Pvt. James M. Wester of the 31st Mississippi Infantry (recruited in the Pontotoc/Saltillo corridor); kept Provisional as Nancy C. Godfrey's husband pending widow or estate corroboration.
+1 _PERSON @I246@
+0 @M402@ OBJE
+1 EXID art-nl-katie-oosterhuis-1899-birth
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/nl-katie-oosterhuis-1899-birth.jpg
+2 FORM image/jpeg
+3 MEDI
+2 TITL Trientje ('Katie') Oosterhuis — Slochteren Civil Birth Act #95 (March 26, 1899)
+1 _TYPE
+1 _YEAR 1899
+1 _DATE_TEXT March 26, 1899
+1 _PLAC Slochteren, Groningen, Netherlands
+1 _REPO AlleGroningers — Geboorteregister Slochteren 1899, folio 25, Act #95
+1 _URL https://www.openarchieven.nl/gra:f4ce8581-cb64-a76c-7c8b-fa266a44910b/en
+1 _TRANS Act No. 95 (filed 27 March 1899, Slochteren): Jakob Oosterhuis, age 29, daglooner, residing at Slochteren, declares the birth on 26 March 1899 at 7:00 a.m. of a female child named Trientje, born to him and his wife Hendrikje Tamminga.
+1 _ANAL Visually verified primary Dutch civil act establishing Trientje Oosterhuis's exact birth date, time, village, and parents (with Act #96 directly below showing probable kinsman Willem Tamminga, age 41, watermolenaar, signing 'W Tammenga.').
+1 _PERSON @I357@
+1 _PERSON @I358@
+1 _PERSON @I359@
+0 @M403@ OBJE
+1 EXID art-nl-andrew-slagter-1896-birth
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/nl-andrew-slagter-1896-birth.jpg
+2 FORM image/jpeg
+3 MEDI
+2 TITL Anne ('Andrew') Slagter — Oldehove Civil Birth Act #38 (May 6, 1896)
+1 _TYPE
+1 _YEAR 1896
+1 _DATE_TEXT May 6, 1896
+1 _PLAC Niehove, Oldehove, Groningen, Netherlands
+1 _REPO AlleGroningers — Geboorteregister Oldehove 1896, Act #38
+1 _URL https://www.openarchieven.nl/gra:572de4ab-ce9f-5475-9af1-8e246bb49252/en
+1 _TRANS Act No. 38 (filed 6 May 1896, Oldehove): Jan Teunis Slagter, age 28, arbeider, residing at Niehove, declares the birth on 6 May 1896 at 5:00 a.m. at Niehove of a male child named Anne, born to him and his wife Lutske Dijkstra.
+1 _ANAL Visually verified primary Dutch civil birth act proving exact birth time, village, and parents of Anne ('Andrew') Slagter.
+1 _PERSON @I356@
+1 _PERSON @I364@
+1 _PERSON @I365@
+0 @M404@ OBJE
+1 EXID art-nl-hendrika-van-vuuren-1911-death
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/nl-hendrika-van-vuuren-1911-death.jpg
+2 FORM image/jpeg
+3 MEDI
+2 TITL Hendrika van Vuuren (Mrs. Pieter Valster) — Haarlem Civil Death Act #734 (August 29, 1911)
+1 _TYPE
+1 _YEAR 1911
+1 _DATE_TEXT August 29, 1911
+1 _PLAC Haarlem, Noord-Holland, Netherlands
+1 _REPO Noord-Hollands Archief — Overlijdensregister Haarlem 1911, fol. 129, Act #734
+1 _URL https://www.openarchieven.nl/nha:FA95E06F-1FF3-4260-BB05-DB3F62852DE7/en
+1 _TRANS Act No. 734 (filed 30 August 1911, Haarlem): Hendrika van Vuuren, stated age 75, born at Dubbeldam, residing at Spaarndam, wife of Pieter Valster, died on 29 August 1911 at 3:00 a.m. (voormiddags) at Kamperlaan 4, Haarlem. 'Verdere opgaven zijn den aangevers onbekend.'
+1 _ANAL Visually verified from stitched Noord-Hollands Archief Zoomify tiles; explicit clause noting further details unknown to the declarants explains omitted parents and the 2-year age overstatement relative to the 1838 Dubbeldam birth.
+1 _PERSON @I157@
 0 @S1@ SOUR
 1 EXID src-ringsaker-1811
 2 TYPE https://sather.family/source
@@ -32504,5 +33108,65 @@
 1 TITL Primary Archival Unblock Dossiers (Digitalarkivet Norway, OpenArchives NL, US Censuses & NUMIDENT)
 1 _REPO Digitalarkivet / OpenArchives (rad, srt, frl) / NARA / SSA NUMIDENT
 1 TEXT Verified Dec 2026 primary-register extractions covering Ørsta/Volda, Nannestad, Fåberg, Østre Toten, Ringsaker, Dordrecht/Rotterdam/AlleFriezen civil acts, 1850–1870 Pontotoc/Tippah/Pleasants US censuses, and OGF F3908 refutation of Sophie Lienemann.
+1 _VERIFIED Y
+0 @S262@ SOUR
+1 EXID src-da-birte-maria-1852
+2 TYPE https://sather.family/source
+1 TITL Baptism of Birte Maria, Hjørundfjord, 1852
+1 _REPO National Archives of Norway (Trondheim), via Digitalarkivet
+1 TEXT Hjørundfjord parish register 1847–1868 (1522P), p. 22, no. 20. Digitized original inspected December 2026.
+1 WWW https://goto.digitalarkivet.no/kb20050727040929
+1 _VERIFIED Y
+1 _PERSON @I180@
+0 @S263@ SOUR
+1 EXID src-da-oline-severine-1897
+2 TYPE https://sather.family/source
+1 TITL Burial entry of Severine Larsdatter, Hjørundfjord, 1897
+1 _REPO National Archives of Norway (Trondheim), via Digitalarkivet
+1 TEXT Hjørundfjord parish register 1886–1910 (1522P), p. 221, women no. 8. Digitized original inspected December 2026.
+1 WWW https://goto.digitalarkivet.no/kb10051107120187
+1 _VERIFIED Y
+1 _PERSON @I223@
+0 @S264@ SOUR
+1 EXID src-da-anders-kolbensen-1892
+2 TYPE https://sather.family/source
+1 TITL Burial entry of Anders Kolbensen Ose, Ørsta, 1892
+1 _REPO National Archives of Norway (Trondheim), via Digitalarkivet
+1 TEXT Ørsta parish register 1883–1904 (1520Q), p. 266, men no. 8; Digitalarkivet entry pg00000005154625 assigns the entry to 1892. Digitized original inspected December 2026.
+1 WWW https://goto.digitalarkivet.no/kb20070328630473
+1 _VERIFIED Y
+1 _PERSON @I226@
+0 @S265@ SOUR
+1 EXID src-si-rakitna-1843-volek-susman
+2 TYPE https://sather.family/source
+1 TITL Marriage of Valentin Volek and Maria Susman, 13 February 1843
+1 _REPO Nadškofijski arhiv Ljubljana, via Matricula Online
+1 TEXT Rakitna parish marriage register 02004, folio 30, digital page 32, entry 4; digitized original inspected December 2026. Groom of Gorenje Golo 6; bride of Rakitna 29.
+1 WWW https://data.matricula-online.eu/en/slovenia/ljubljana/rakitna/02004/?pg=32
+1 _VERIFIED Y
+1 _PERSON @I453@
+0 @S266@ SOUR
+1 EXID src-da-norway-pixel-verified-2026-12
+2 TYPE https://sather.family/source
+1 TITL Digitalarkivet Original Church-Register Scans — Ørsta, Hjørundfjord, Nannestad, Ringsaker/Brøttum, Tinn & Fyresdal (19 Scans Visually Verified Dec 2026)
+1 _REPO National Archives of Norway (Digitalarkivet IIIF)
+1 TEXT Direct visual inspection of 19 Digitalarkivet ministerial/klokkerbok scans: pd00000004866525 & pg00000004880538 (Lars Knudsen Velle), pd00000014177098 (Oline Severine), pd00000001368691 / pv00000008878979 / pg00000003550932 (Ole Gulbrandsen), pv00000009305135 / pg00000001792891 / pd00000009001466 / pg00000001795032 (Simen Jensen & Eli Nielsdatter), pv00000002126534 / pg00000001783350 / pv00000002127464 / pg00000001785609 (Hans Larsen & Berte Hansdatter), pd00000008994719 / pk00000001428499 / pg00000003704253 (Johannes Amundsen), pg00000002014783 (Aaste Tveito), pg00000001792264 (Johannes Monsen Aastad), pv00000009806259 (Gro Nielsdatter).
+1 WWW https://www.digitalarkivet.no/en/
+1 _VERIFIED Y
+0 @S267@ SOUR
+1 EXID src-nl-civil-scans-2026-12
+2 TYPE https://sather.family/source
+1 TITL Dutch Civil Registration Original Scans — AlleGroningers, AlleFriezen & Noord-Hollands Archief (11 Acts Visually Verified Dec 2026)
+1 _REPO AlleGroningers / AlleFriezen (Tresoar) / Noord-Hollands Archief
+1 TEXT Direct visual inspection of original handwritten civil acts: gra:f4ce8581 (Slochteren 1899 #95), gra:572de4ab (Oldehove 1896 #38), gra:18066d7b (Grootegast 1867 #116a — Grootegast, not Sebaldeburen), gra:808a9e99 (Grijpskerk 1890 #27 p.1), gra:6efdccf1 (Grijpskerk 1873 #84), gra:69503b15 (Stedum 1898 #7), gra:4e473dda (Stedum 1907 #5 — 27 Feb 1907, correcting index 20 Feb), frl:a8aea002 (Kollumerland 1839 #4 — Lipke Malda & Trijntje Dijker), frl:aa063552 (1870 #51 crop), nha:FA95E06F (Haarlem 1911 #734) & nha:E4F21BF8 (Spaarndam 1911 #8).
+1 WWW https://www.openarchieven.nl/
+1 _VERIFIED Y
+0 @S268@ SOUR
+1 EXID src-us-nara-ia-danmunz-2026-12
+2 TYPE https://sather.family/source
+1 TITL NARA M269 Roll 346 (James M. Wester), 1850 Itawamba Census (M432-373) & Internet Archive Walter Sparks RevWar Volumes
+1 _REPO NARA / Internet Archive (routed via danmunz/genealogy-sources-by-country.json)
+1 TEXT NARA RG 109 M269 Roll 346 catalog 145411743 imgs 2324–2325 (Pvt. James M. Wester, d. 15 Aug 1862); 1850 Itawamba Co. MS M432-373 p. 372B (Godfrey household); Crumrine Annals Vol. II p. 221 (1778 Oath) & PA Archives 6th Ser. Vol. II p. 344 (1782 Beckett Roll). Source directory acknowledgments: Tracery-Genealogy/genealogy-toolkit, mattprusak/autoresearch-genealogy, sliday/genealogy-research, anihakutin/genealogy-research-skill, ItIsCuthNotCup/genealogy-agent-skills.
+1 WWW https://catalog.archives.gov/id/145411743
 1 _VERIFIED Y
 0 TRLR

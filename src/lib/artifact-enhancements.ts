@@ -983,6 +983,63 @@ const ARTIFACT_ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
       },
     ],
   },
+  "art-walter-sparks-oath-1778": {
+    highlights: [
+      {
+        x: 13.0,
+        y: 84.0,
+        w: 72.0,
+        h: 5.0,
+        label:
+          "May 25, 1778: 'Elijah Hart and Walter Sparks came into Court and took the oath of Allegiance and Fidelity.'",
+      },
+    ],
+  },
+  "art-walter-sparks-beckett-1782": {
+    highlights: [
+      {
+        x: 10.0,
+        y: 77.2,
+        w: 22.0,
+        h: 2.8,
+        label: "1 Class: Walter Sparks",
+      },
+      {
+        x: 12.0,
+        y: 86.2,
+        w: 72.0,
+        h: 5.0,
+        label:
+          "Signed August 6, 1782 by Capt. Joseph Beckett to Col. Edwd. Cook",
+      },
+    ],
+  },
+  "art-james-m-wester-cw-cards-1862": {
+    highlights: [
+      {
+        x: 5.0,
+        y: 11.0,
+        w: 42.0,
+        h: 8.5,
+        label: "James M. Wester, Pvt., Co. F, 31 Reg't Mississippi Vols.",
+      },
+      {
+        x: 5.0,
+        y: 59.0,
+        w: 42.0,
+        h: 6.5,
+        label: "Remarks: 'Died 15 Aug. Camp fever'",
+      },
+      {
+        x: 53.0,
+        y: 39.2,
+        w: 43.0,
+        h: 10.5,
+        label:
+          "Casualty Register: Deceased 15 Aug 1862, Green Well Springs, La., Camp fever",
+      },
+    ],
+  },
 };
 
 export function getArtifactEnhancement(
