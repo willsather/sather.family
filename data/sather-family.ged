@@ -483,7 +483,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Lysne Lutheran Church Cemetery, Hawley, Clay County, Minnesota
-1 OCCU U.S. Army Sgt. & Business Executive
+1 OCCU U.S. Army Sgt. (1957–1958) & Business Executive
 1 OBJE @M28@
 1 _STORY Eldest child of Carl and Bernice Sather. Served as a Sergeant in the U.S. Army (1957–1958) and later led Sather & Sather Enterprises, Inc. in Arizona and Northfield, Minnesota.
 2 CONT
@@ -543,7 +543,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Black Hills National Cemetery, Sturgis, South Dakota
-1 OCCU U.S. Navy Veteran, Construction & Feed Sales
+1 OCCU Korean War U.S. Navy Veteran · Construction & Feed Sales
 1 OBJE @M28@
 1 _STORY Born in Keene Township and served in the U.S. Navy during the Korean War (1952–1954). Married Beatrice Syverson in Twin Valley in December 1952 (67 years of marriage).
 2 CONT
@@ -780,7 +780,7 @@
 3 PHRASE March 22, 1989
 2 PLAC Rice County, Minnesota
 2 _COUNTRY US
-1 OCCU U.S. Army Veteran (WWII)
+1 OCCU WWII U.S. Army Veteran (1942–1945)
 1 _STORY Born November 18, 1909 in Keene Township, Clay County, Minnesota to Matthias and Otillia (Berg) Sather, and younger brother of Carl John Sather. Entering the U.S. Army on May 6, 1942 during World War II, Melvin served more than three and a half years until his honorable release on November 20, 1945.
 2 CONT
 2 CONT In later life he resided in southern Minnesota, passing away in Rice County on March 22, 1989 at age 79.
@@ -805,7 +805,7 @@
 3 PHRASE January 11, 2002
 2 PLAC Northfield, Rice County, Minnesota
 2 _COUNTRY US
-1 OCCU U.S. Army Veteran (WWII)
+1 OCCU WWII U.S. Army Veteran (1942–1946)
 1 _STORY Born February 7, 1914 in Keene Township, Clay County, Minnesota, the youngest of five children of Matthias and Otillia (Berg) Sather. Enlisting in the U.S. Army on January 15, 1942—just weeks after Pearl Harbor—Harold served four full years through World War II until February 5, 1946.
 2 CONT
 2 CONT Like his brothers Carl and Melvin, he spent his later years in Northfield, Rice County, Minnesota, where he passed away January 11, 2002 at age 87.
@@ -2001,7 +2001,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Concordia Cemetery (Sect 2, Ln 21, Lot 7), Clay County, Minnesota
-1 OCCU U.S. Military Veteran
+1 OCCU WWII U.S. Army Veteran (Pvt.)
 1 OBJE
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/arthur-james-juve.jpg
 3 FORM image/jpeg
@@ -2009,6 +2009,19 @@
 1 _STORY Born May 7, 1924 in Fargo, North Dakota—just months after the family's January 1924 loss—Arthur James ('James') Juve was the youngest son of Alden Oberlin Juve and Edna Elenora (Boen) Juve and younger brother of Century Farm operator Gordon Kenneth Juve.
 2 CONT
 2 CONT Honored on Concordia Lutheran Church's World War II veterans roll, he made his home in the Red River Valley near Felton, Clay County, where he passed away September 24, 1991 and rests beside his parents at Concordia Cemetery.
+1 NOTE NARA WWII Army Enlistment (Serial #37804453, Grade: Private, entered July 24, 1945).
+1 EVEN Enlisted in the U.S. Army (World War II)
+2 _ID ev-mil-arthur-juve-wwii
+2 TYPE military
+2 DATE 24 JUL 1945
+3 PHRASE July 24, 1945
+2 PLAC Minnesota, United States
+3 MAP
+4 LATI N46.8772
+4 LONG W96.7898
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Entered active U.S. Army service as a Private for the duration of the war (NARA Serial #37804453).
 0 @I64@ INDI
 1 EXID john-o-juve
 2 TYPE https://sather.family/person
@@ -2827,7 +2840,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Concordia Cemetery (Sect 8, Ln B2, Lot 7), Clay County, Minnesota
-1 OCCU U.S. Military Veteran
+1 OCCU WWII U.S. Military Veteran
 1 _STORY Born in October 1914 as the eldest child of Martin Adolf Morken and Emma (Bergseng) Morken, and older brother of Alvin and Mildred (Morken) Juve. Honored as a World War II veteran on Concordia Lutheran Church's cemetery veterans roll, Sid returned to Clay County where the 1950 census captures him at age 36 working as a railroad loader while living with his parents at 225 14th Street North in Moorhead.
 2 CONT
 2 CONT He passed away in July 1996 at age 81 and rests at Concordia Cemetery.
@@ -3285,7 +3298,7 @@
 4 LATI N32.9312
 4 LONG W96.4597
 2 _COUNTRY US
-1 OCCU Family Medicine Physician (D.O.)
+1 OCCU U.S. Air Force Veteran · Family Medicine Physician (D.O.)
 1 OBJE
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/pendley-scrapbook/art-ps-randy-sparks-corvette-portrait.jpg
 3 FORM image/jpeg
@@ -3328,6 +3341,18 @@
 4 LONG W96.4597
 2 _SORT 0
 2 NOTE Profiled by Steve Harrell in Hubbard (March/April 1985, pp. 23–24) as the physician who owned Rockwall's first Corvette in 1963, photographed with his 1957 Corvette and 1981 Ferrari 308.
+1 EVEN U.S. Air Force Medical Service — Scott Air Force Base Hospital
+2 _ID ev-mil-randal-sparks-usaf
+2 TYPE military
+2 DATE 1973
+3 PHRASE 1973–1974
+2 PLAC Scott Air Force Base, Illinois, United States
+3 MAP
+4 LATI N38.5452
+4 LONG W89.8503
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Served in the U.S. Air Force Medical Corps after earning his D.O. from Kirksville College of Osteopathic Medicine (1973), completing his transitional internship at Scott Air Force Base Hospital before joining Sparks Clinic in Rockwall.
 0 @I102@ INDI
 1 EXID linda-ann-sparks
 2 TYPE https://sather.family/person
@@ -7142,6 +7167,7 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Neoga, Cumberland, Illinois, United States of America
+1 OCCU Black Hawk War Mounted Ranger & Frontier Farmer
 1 OBJE
 2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/archive/portraits/fs-riley-keller-l5kl-6r6.jpg
 3 FORM image/jpeg
@@ -7151,6 +7177,18 @@
 2 CONT
 2 CONT He died July 25, 1885 at age seventy-three and rests in Drummond Cemetery near Mt. Zion Baptist Church.
 1 NOTE FamilySearch Tree PID: L5KL-6R6. Lead: this tree entry requires claim-by-claim verification. Both 1880 Neoga Twp., Cumberland Co., IL census (DW 100) and loose Sparks pedigree chart (IMG_0857) state father b. Germany, mother b. NC; 1832–1833 Black Hawk War service corroborated via 1893/1895 War Dept. pension records.
+1 EVEN Volunteered as a Mounted Ranger (Black Hawk War)
+2 _ID ev-mil-riley-keller-1832
+2 TYPE military
+2 DATE 1832
+3 PHRASE 1832–1833
+2 PLAC Charlestown, Clark County, Indiana, United States
+3 MAP
+4 LATI N38.4531
+4 LONG W85.6702
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Volunteered at Charlestown, Indiana as a Mounted Ranger during the Black Hawk War (1832–1833), later corroborated by War Department pension records.
 0 @I201@ INDI
 1 EXID fs-harriet-m-miller-l5kl-2mq
 2 TYPE https://sather.family/person
@@ -11521,6 +11559,7 @@
 4 LATI N35.53417
 4 LONG W87.20694
 2 _COUNTRY US
+1 OCCU Civil War Soldier (Co. D, 3rd TN Infantry, CSA)
 1 OBJE @M336@
 1 _STORY Born around 1834–1835 near Mount Pleasant, Maury County, Tennessee to Joshua Tune and Rhoda Pickard, William Pickard Tune married Elizabeth Ann Beckum c. 1856 and raised six children beginning with Abe Looney Tune. Fighting in Company D, 3rd (Clack's) Tennessee Infantry ('Bigby Greys', CSA), he was shot through and through at Chickamauga.
 2 CONT
@@ -11536,6 +11575,18 @@
 4 LONG W87.2067
 2 _SORT 0
 2 NOTE Wounded in the left arm during a Mount Pleasant confrontation with Capt. Fletcher Barnes; before dying after late amputation, William summoned Barnes to absolve him.
+1 EVEN Served in Co. D, 3rd (Clack's) Tennessee Infantry ('Bigby Greys')
+2 _ID ev-mil-william-tune-cw
+2 TYPE military
+2 DATE SEP 1863
+3 PHRASE 1861–1865
+2 PLAC Maury County, Tennessee, United States
+3 MAP
+4 LATI N35.5342
+4 LONG W87.2067
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Fought in Company D, 3rd (Clack's) Tennessee Infantry ('Bigby Greys', CSA) during the Civil War and was shot through and through at the Battle of Chickamauga.
 0 @I331@ INDI
 1 EXID fs-elizabeth-ann-beckum-lcj4-qtp
 2 TYPE https://sather.family/person
@@ -11605,11 +11656,24 @@
 4 LATI N32.5264
 4 LONG W96.8861
 2 _COUNTRY US
+1 OCCU Civil War Soldier (Co. F, 6th TN Infantry, CSA) & Farmer
 1 OBJE @M367@
 1 _STORY Born in November 1842 in Middle Tennessee to Samuel G. Shull and Margaret Millie Craig of Maury and Lewis Counties (confirmed by his 1920 Texas death certificate #31707). Around 1862–1863 he married Maury County native Mary Ellen Jones, and together they raised daughter Annie B. (Shull) Tune before joining the post-Civil War wave of Middle Tennessee families who settled the fertile blackland prairies around Ovilla and Waxahachie in Ellis County, Texas.
 2 CONT
 2 CONT Outliving Mary Ellen by three years, he died October 22, 1920 at age seventy-seven and rests in Ovilla Cemetery.
 1 NOTE FamilySearch Tree PID: L5P7-YLQ (13 primary sources attached). Ovilla/Shiloh stone (IMG_0934): 'S. A. SHULL / NOV. 1, 1843 / OCT. 22, 1920'; CSA Co. F, 6th TN Inf.
+1 EVEN Served in Co. F, 6th Tennessee Infantry (Civil War)
+2 _ID ev-mil-samuel-shull-cw
+2 TYPE military
+2 DATE 1862
+3 PHRASE Civil War
+2 PLAC Tennessee, United States
+3 MAP
+4 LATI N35.6151
+4 LONG W87.0353
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Served in Company F, 6th Tennessee Infantry (CSA) during the Civil War before relocating to Ovilla and Waxahachie, Ellis County, Texas.
 0 @I333@ INDI
 1 EXID fs-mary-ellen-jones-9ccm-q6l
 2 TYPE https://sather.family/person
@@ -11743,10 +11807,23 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Jackson College Cemetery, Maury, Tennessee, United States of America
+1 OCCU U.S. Congressman · War of 1812 Captain & Planter
 1 _STORY Born in 1770 in Virginia (traditionally Loudoun County) to Robert Sandford and Susannah Kerenhappuch Turner, grandson of Revolutionary War heroine Kerenhappuch Norman Turner. Married his first cousin Winnefred Speight Turner and settled at Spring Hill, Maury County, Tennessee in 1809, serving as Justice of the Peace, County Court Chairman, War of 1812 Captain, cotton-gin operator, and Presbyterian elder.
 2 CONT
 2 CONT Elected as a Jackson Republican to the 18th U.S. Congress (March 4, 1823 – March 3, 1825)—succeeded in Tennessee's 6th District by future President James K. Polk—he donated 11¾ acres just two weeks before his death on December 13, 1830 to found the Manual Labor Academy (later Jackson College), where he rests beneath a box tomb.
 1 NOTE FamilySearch Tree PID: KZCV-ZRQ. Lead: this tree entry requires claim-by-claim verification.
+1 EVEN Served as Captain in the War of 1812
+2 _ID ev-mil-james-sandford-1812
+2 TYPE military
+2 DATE 1812
+3 PHRASE 1812–1815
+2 PLAC Spring Hill, Maury County, Tennessee, United States
+3 MAP
+4 LATI N35.7512
+4 LONG W86.93
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Served as a War of 1812 Captain from Maury County, Tennessee prior to his election to the 18th U.S. Congress (1823–1825).
 0 @I337@ INDI
 1 EXID fs-winnefred-speight-turner-kjh9-4d4
 2 TYPE https://sather.family/person
@@ -12521,11 +12598,24 @@
 1 _LIVING N
 1 _SIDE koopman
 1 _CONF verified
+1 OCCU 2nd Division, Frisian Civic Guard (Schutterij)
 1 OBJE @M146@
 1 OBJE @M151@
 1 _STORY Son of Brand Luitjens Dijkstra and Anke Luitjens Bakker, Luitjen Brands Dijkstra lived in the coastal terp-and-dike farmland of Oostdongeradeel in northeastern Friesland. Serving in the 2nd Division of the Frisian Civic Guard (schutterij) during the uneasy years after the 1830 Belgian Revolution, he obtained written marriage consent from his commanding officer before marrying Trijntje Tjerks Stelma on May 3, 1836.
 2 CONT
 2 CONT Their son Anne Dijkstra later married Pieterke Malda in Kollumerland c.a. in 1870.
+1 EVEN Served in 2nd Division, Frisian Civic Guard (Schutterij)
+2 _ID ev-mil-luitjen-dijkstra-1836
+2 TYPE military
+2 DATE 3 MAY 1836
+3 PHRASE 1830s
+2 PLAC Oostdongeradeel, Friesland, Netherlands
+3 MAP
+4 LATI N53.36
+4 LONG E6.1
+2 _COUNTRY NL
+2 _SORT 0
+2 NOTE Served in the 2nd Division of the Frisian Civic Guard following the 1830 Belgian Revolution; his commanding officer granted written military consent for his May 3, 1836 marriage.
 0 @I372@ INDI
 1 EXID trijntje-tjerks-stelma
 2 TYPE https://sather.family/person
@@ -15546,11 +15636,23 @@
 3 PHRASE December 10, 1733
 2 PLAC Trent Hall, St. Mary's County, Maryland
 2 _COUNTRY US
-1 OCCU Member of Maryland Lower House · Planter (Trent Hall)
+1 OCCU Colonel, Maryland Colonial Militia · Member of Lower House · Planter
 1 _STORY Born in 1682 in Calvert County, Maryland as the eldest son of Col. Thomas Greenfield and Martha Truman, he inherited over 2,300 acres including the historic 2,354-acre Patuxent River plantation 'Trent Hall' in St. Mary's County. A second-generation colonial burgess, he represented St. Mary's County in the Maryland Lower House across multiple terms (1708–1731), served as county justice (1708–1733), Sheriff (1721), and militia colonel by 1723.
 2 CONT
 2 CONT Married first Susannah Cheseldyne (mother of Gerrard Truman Greenfield) and later Anne Smith Wilkinson; died December 10, 1733 and rests beneath an inscribed tomb at Trent Hall.
 1 NOTE Established via Archives of Maryland Vol. 426 p. 375 and Maryland Wills Liber 20 f. 892 (proved Mar 11, 1733/34, naming son Gerard Truman Greenfield).
+1 EVEN Commissioned Colonel, Maryland Colonial Militia
+2 _ID ev-mil-thomas-greenfield-1723
+2 TYPE military
+2 DATE 1723
+3 PHRASE by 1723
+2 PLAC St. Mary's County, Maryland
+3 MAP
+4 LATI N38.471
+4 LONG W76.678
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Served as Militia Colonel for St. Mary's County by 1723 alongside his terms as county justice, Sheriff (1721), and Burgess in the Maryland Lower House.
 0 @I504@ INDI
 1 EXID ld-susannah-cheseldyne
 2 TYPE https://sather.family/person
@@ -17049,8 +17151,21 @@
 1 _SIDE sparks
 1 _CONF verified
 1 _VERIF {"name":"confirmed"}
+1 OCCU U.S. Military Veteran (Stationed in Germany)
 1 _STORY Husband of Dolaine Pendley (married April 1951). Stationed in Germany with the U.S. military until 1956, he and Dolaine raised their family in Pleasant Grove (east Dallas) and Arlington, Texas, where Lena Greenfield Pendley lived with them after daughter Twylla was born in 1954.
 1 NOTE Finding Our Roots (2020), pp. 4, 49, 76.
+1 EVEN Stationed in Germany with the U.S. Military
+2 _ID ev-mil-lindy-wood-germany
+2 TYPE military
+2 DATE 1954
+3 PHRASE until 1956
+2 PLAC Germany
+3 MAP
+4 LATI N51.1657
+4 LONG E10.4515
+2 _COUNTRY DE
+2 _SORT 0
+2 NOTE Served on active U.S. military duty stationed in Germany until 1956 before settling with Dolaine Pendley in Dallas and Arlington, Texas.
 0 @I562@ INDI
 1 EXID ps-twylla-wood-jaynes
 2 TYPE https://sather.family/person
@@ -30647,9 +30762,9 @@
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/walter-sparks-oath-1778.jpg
 2 FORM image/jpeg
-3 MEDI
+3 MEDI photo
 2 TITL Walter Sparks — Yohogania County Revolutionary War Oath of Allegiance (May 25, 1778)
-1 _TYPE
+1 _TYPE photo
 1 _YEAR 1778
 1 _DATE_TEXT May 25, 1778
 1 _PLAC Yohogania County, Virginia (now Allegheny County, Pennsylvania)
@@ -30663,9 +30778,9 @@
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/walter-sparks-beckett-1782.jpg
 2 FORM image/jpeg
-3 MEDI
+3 MEDI photo
 2 TITL Walter Sparks — Capt. Joseph Beckett's Westmoreland County Militia Roll (August 6, 1782)
-1 _TYPE
+1 _TYPE photo
 1 _YEAR 1782
 1 _DATE_TEXT August 6, 1782
 1 _PLAC Westmoreland County, Pennsylvania
@@ -30679,9 +30794,9 @@
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/james-m-wester-cw-cards-1862.jpg
 2 FORM image/jpeg
-3 MEDI
+3 MEDI photo
 2 TITL Pvt. James M. Wester — Co. F, 31st Mississippi Infantry Muster & Casualty Cards (1862)
-1 _TYPE
+1 _TYPE photo
 1 _YEAR 1862
 1 _DATE_TEXT April 24 – August 15, 1862
 1 _PLAC Saltillo, Mississippi / Green Well Springs, Louisiana
@@ -30695,9 +30810,9 @@
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/nl-katie-oosterhuis-1899-birth.jpg
 2 FORM image/jpeg
-3 MEDI
+3 MEDI photo
 2 TITL Trientje ('Katie') Oosterhuis — Slochteren Civil Birth Act #95 (March 26, 1899)
-1 _TYPE
+1 _TYPE photo
 1 _YEAR 1899
 1 _DATE_TEXT March 26, 1899
 1 _PLAC Slochteren, Groningen, Netherlands
@@ -30713,9 +30828,9 @@
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/nl-andrew-slagter-1896-birth.jpg
 2 FORM image/jpeg
-3 MEDI
+3 MEDI photo
 2 TITL Anne ('Andrew') Slagter — Oldehove Civil Birth Act #38 (May 6, 1896)
-1 _TYPE
+1 _TYPE photo
 1 _YEAR 1896
 1 _DATE_TEXT May 6, 1896
 1 _PLAC Niehove, Oldehove, Groningen, Netherlands
@@ -30731,9 +30846,9 @@
 2 TYPE https://sather.family/artifact
 1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/nl-hendrika-van-vuuren-1911-death.jpg
 2 FORM image/jpeg
-3 MEDI
+3 MEDI photo
 2 TITL Hendrika van Vuuren (Mrs. Pieter Valster) — Haarlem Civil Death Act #734 (August 29, 1911)
-1 _TYPE
+1 _TYPE photo
 1 _YEAR 1911
 1 _DATE_TEXT August 29, 1911
 1 _PLAC Haarlem, Noord-Holland, Netherlands

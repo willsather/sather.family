@@ -193,7 +193,7 @@ export function PersonPill({
                   ? "translateY(-100%)"
                   : "translateY(0)",
             }}
-            className="pointer-events-none fixed z-[140] rounded-2xl border border-ink/12 bg-[#FAF8F4]/98 p-3.5 text-left shadow-[0_14px_38px_-10px_rgba(31,29,26,0.24)] backdrop-blur-md"
+            className="pointer-events-none fixed z-[140] rounded-2xl border border-ink/12 bg-[#FAF8F4] p-3.5 text-left shadow-[0_14px_38px_-10px_rgba(31,29,26,0.22)]"
           >
             {/* header: portrait + name + occupation/service directly under name */}
             <div className="flex items-center gap-2.5">
@@ -240,21 +240,18 @@ export function PersonPill({
 
             {/* vital facts */}
             {hasVitalDetails && (
-              <div className="mt-2.5 space-y-1.5 border-ink/8 border-t pt-2.5 text-[11.5px] leading-snug">
+              <div className="mt-2.5 space-y-2 border-ink/8 border-t pt-2.5 text-[11.5px] leading-snug">
                 {(birthLine || shortBirthPlace) && (
                   <div className="flex items-start gap-2">
-                    <span className="w-9 shrink-0 font-medium text-[10px] text-ink-subtle uppercase tracking-wide">
+                    <span className="w-9 shrink-0 pt-[1px] font-medium text-[10px] text-ink-subtle uppercase tracking-wide">
                       Born
                     </span>
-                    <div className="min-w-0 flex-1 text-ink/90">
+                    <div className="min-w-0 flex-1 space-y-0.5 text-ink/90">
                       {birthLine && (
-                        <span className="tabular-nums">{birthLine}</span>
-                      )}
-                      {birthLine && shortBirthPlace && (
-                        <span className="mx-1 text-ink-subtle">·</span>
+                        <div className="tabular-nums">{birthLine}</div>
                       )}
                       {shortBirthPlace && (
-                        <span className="inline-flex items-center gap-1 align-baseline text-ink-muted">
+                        <div className="inline-flex items-center gap-1.5 text-ink-muted">
                           <CountryFlag
                             code={inferCountryCode(
                               person.birthPlace,
@@ -263,7 +260,7 @@ export function PersonPill({
                             size={10}
                           />
                           <span>{shortBirthPlace}</span>
-                        </span>
+                        </div>
                       )}
                     </div>
                   </div>
@@ -271,24 +268,21 @@ export function PersonPill({
 
                 {!person.isLiving && (deathLine || shortDeathPlace) && (
                   <div className="flex items-start gap-2">
-                    <span className="w-9 shrink-0 font-medium text-[10px] text-ink-subtle uppercase tracking-wide">
+                    <span className="w-9 shrink-0 pt-[1px] font-medium text-[10px] text-ink-subtle uppercase tracking-wide">
                       Died
                     </span>
-                    <div className="min-w-0 flex-1 text-ink/90">
+                    <div className="min-w-0 flex-1 space-y-0.5 text-ink/90">
                       {deathLine && (
-                        <span className="tabular-nums">{deathLine}</span>
-                      )}
-                      {deathLine && shortDeathPlace && (
-                        <span className="mx-1 text-ink-subtle">·</span>
+                        <div className="tabular-nums">{deathLine}</div>
                       )}
                       {shortDeathPlace && (
-                        <span className="inline-flex items-center gap-1 align-baseline text-ink-muted">
+                        <div className="inline-flex items-center gap-1.5 text-ink-muted">
                           <CountryFlag
                             code={inferCountryCode(person.deathPlace)}
                             size={10}
                           />
                           <span>{shortDeathPlace}</span>
-                        </span>
+                        </div>
                       )}
                     </div>
                   </div>

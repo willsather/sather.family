@@ -46,11 +46,7 @@ import { CountryFlag } from "./country-flag";
 import { MilitaryBadge } from "./military-badge";
 import { PersonPill } from "./person-pill";
 import { StoryText } from "./story-text";
-import {
-  FactProgressBadge,
-  VerificationBreakdown,
-  VerificationDot,
-} from "./verification-ui";
+import { VerificationBreakdown, VerificationDot } from "./verification-ui";
 
 interface PersonDrawerProps {
   archive: FamilyArchive;
@@ -527,6 +523,11 @@ export function PersonDrawer({
               <p className="mt-1 text-ink-muted text-xs tabular-nums">
                 {relInfo.primaryLabel} · {formatLifespan(person)}
               </p>
+              {person.occupation && (
+                <p className="mt-1 text-ink/75 text-xs leading-snug">
+                  {person.occupation}
+                </p>
+              )}
             </div>
           </div>
 
@@ -742,78 +743,6 @@ export function PersonDrawer({
               {/* STORY TAB */}
               {tab === "story" && (
                 <div className="mt-5 space-y-6">
-                  {/* family paths pill (matching "3 family paths to Tyler >") */}
-                  {relInfo.paths.length > 0 && rootPerson && (
-                    <div>
-                      <button
-                        type="button"
-                        onClick={() => setPathsExpanded((v) => !v)}
-                        className="flex w-full items-center justify-between rounded-2xl bg-parchment-200/70 px-4 py-3 text-left font-medium text-ink text-xs transition-colors hover:bg-parchment-200"
-                      >
-                        <span className="inline-flex items-center gap-2">
-                          <GitBranch className="size-3.5 text-ink-muted" />
-                          {relInfo.paths.length === 1
-                            ? `1 family path to ${rootPerson.firstName}`
-                            : `${relInfo.paths.length} family paths to ${rootPerson.firstName}`}
-                        </span>
-                        <ChevronRight
-                          className={`size-4 text-ink-muted transition-transform ${
-                            pathsExpanded ? "rotate-90" : ""
-                          }`}
-                        />
-                      </button>
-
-                      {pathsExpanded && (
-                        <div className="mt-2 space-y-2 rounded-2xl border border-ink/8 bg-parchment-100 p-3">
-                          {relInfo.paths.map((fp, i) => (
-                            <div
-                              key={fp.personIds.join("-")}
-                              className="text-xs"
-                            >
-                              <div className="mb-1 font-medium text-[11px] text-ink-muted">
-                                Path {i + 1} · {fp.label}
-                              </div>
-                              <div className="flex flex-wrap items-center gap-1">
-                                {fp.personIds.map((pid, idx) => {
-                                  const node = index.byId.get(pid);
-                                  if (!node) return null;
-                                  return (
-                                    <span
-                                      key={`${fp.personIds.join("-")}-${pid}`}
-                                      className="inline-flex items-center gap-1"
-                                    >
-                                      <PersonPill
-                                        personId={pid}
-                                        person={node}
-                                        size="sm"
-                                        onSelectPerson={onSelectPerson}
-                                      />
-                                      {idx < fp.personIds.length - 1 && (
-                                        <span className="text-ink-subtle">
-                                          →
-                                        </span>
-                                      )}
-                                    </span>
-                                  );
-                                })}
-                              </div>
-                            </div>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  )}
-
-                  {/* unified fact-by-fact verification breakdown */}
-                  {verification && (
-                    <VerificationBreakdown
-                      key={person.id}
-                      summary={verification}
-                      onSelectPerson={onSelectPerson}
-                      onConfirmFact={handleConfirmFact}
-                    />
-                  )}
-
                   {/* clean borderless heritage strip for anyone with parents in the tree */}
                   {heritage && heritage.entries.length > 0 && (
                     <div className="border-ink/8 border-b pb-4">
@@ -874,59 +803,43 @@ export function PersonDrawer({
                     </div>
                   )}
 
-                  {/* servicemember / military service callout */}
+                  {/* clean borderless military service strip matching Heritage */}
                   {militaryProfile && (
-                    <div className="rounded-2xl border border-ink/10 bg-parchment-100/80 px-3.5 py-3">
-                      <div className="flex items-start gap-3">
-                        <div className="mt-0.5 shrink-0">
+                    <div className="border-ink/8 border-b pb-4">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-medium text-ink text-xs">
+                          Military service
+                        </span>
+                        {militaryProfile.years && (
+                          <span className="font-mono text-[11px] text-ink-muted tabular-nums">
+                            {militaryProfile.years}
+                          </span>
+                        )}
+                      </div>
+                      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-ink-muted text-xs">
+                        <span className="inline-flex items-center gap-1.5 text-ink">
                           <MilitaryBadge
                             branch={militaryProfile.branchCode}
-                            size={18}
+                            size={11}
                           />
-                        </div>
-                        <div className="min-w-0 flex-1">
-                          <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                            <span className="font-medium text-ink text-xs">
-                              {militaryProfile.branchLabel}
-                            </span>
-                            {militaryProfile.conflict && (
-                              <span className="rounded-full bg-white px-2 py-0.5 font-medium text-[10.5px] text-ink-muted ring-1 ring-ink/10">
-                                {militaryProfile.conflict}
-                              </span>
-                            )}
-                            {militaryProfile.years && (
-                              <span className="font-mono text-[10.5px] text-ink-subtle tabular-nums">
-                                {militaryProfile.years}
-                              </span>
-                            )}
-                          </div>
-                          {(militaryProfile.rank || militaryProfile.unit) && (
-                            <div className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11.5px] text-ink-muted leading-snug">
-                              {militaryProfile.rank && (
-                                <span className="font-medium text-ink/85">
-                                  {militaryProfile.rank}
-                                </span>
-                              )}
-                              {militaryProfile.rank && militaryProfile.unit && (
-                                <span className="text-ink-subtle">·</span>
-                              )}
-                              {militaryProfile.unit && (
-                                <span>{militaryProfile.unit}</span>
-                              )}
-                            </div>
-                          )}
-                        </div>
+                          <span>{militaryProfile.branchLabel}</span>
+                        </span>
+                        {militaryProfile.conflict && (
+                          <span>{militaryProfile.conflict}</span>
+                        )}
+                        {militaryProfile.rank && (
+                          <span className="text-ink/85">
+                            {militaryProfile.rank}
+                          </span>
+                        )}
+                        {militaryProfile.unit && (
+                          <span>{militaryProfile.unit}</span>
+                        )}
                       </div>
                     </div>
                   )}
 
                   {/* narrative biography */}
-                  {person.occupation && (
-                    <div className="font-medium text-ink-muted text-xs">
-                      {person.occupation}
-                    </div>
-                  )}
-
                   {person.story ? (
                     <StoryText
                       story={person.story}
@@ -1403,6 +1316,68 @@ export function PersonDrawer({
                       )
                     }
                   />
+
+                  {/* family paths to root person */}
+                  {relInfo.paths.length > 0 && rootPerson && (
+                    <div className="border-ink/8 border-t pt-4">
+                      <button
+                        type="button"
+                        onClick={() => setPathsExpanded((v) => !v)}
+                        className="flex w-full items-center justify-between rounded-2xl bg-parchment-200/70 px-4 py-3 text-left font-medium text-ink text-xs transition-colors hover:bg-parchment-200"
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          <GitBranch className="size-3.5 text-ink-muted" />
+                          {relInfo.paths.length === 1
+                            ? `1 family path to ${rootPerson.firstName}`
+                            : `${relInfo.paths.length} family paths to ${rootPerson.firstName}`}
+                        </span>
+                        <ChevronRight
+                          className={`size-4 text-ink-muted transition-transform ${
+                            pathsExpanded ? "rotate-90" : ""
+                          }`}
+                        />
+                      </button>
+
+                      {pathsExpanded && (
+                        <div className="mt-2 space-y-2 rounded-2xl border border-ink/8 bg-parchment-100 p-3">
+                          {relInfo.paths.map((fp, i) => (
+                            <div
+                              key={fp.personIds.join("-")}
+                              className="text-xs"
+                            >
+                              <div className="mb-1 font-medium text-[11px] text-ink-muted">
+                                Path {i + 1} · {fp.label}
+                              </div>
+                              <div className="flex flex-wrap items-center gap-1">
+                                {fp.personIds.map((pid, idx) => {
+                                  const node = index.byId.get(pid);
+                                  if (!node) return null;
+                                  return (
+                                    <span
+                                      key={`${fp.personIds.join("-")}-${pid}`}
+                                      className="inline-flex items-center gap-1"
+                                    >
+                                      <PersonPill
+                                        personId={pid}
+                                        person={node}
+                                        size="sm"
+                                        onSelectPerson={onSelectPerson}
+                                      />
+                                      {idx < fp.personIds.length - 1 && (
+                                        <span className="text-ink-subtle">
+                                          →
+                                        </span>
+                                      )}
+                                    </span>
+                                  );
+                                })}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
               )}
 
@@ -1456,14 +1431,14 @@ export function PersonDrawer({
               {/* NOTES TAB */}
               {tab === "notes" && (
                 <div className="mt-5 space-y-4">
-                  <div className="flex items-center justify-between rounded-2xl border border-ink/8 bg-parchment-100 p-4">
-                    <div className="font-medium text-ink-muted text-xs">
-                      Fact verification
-                    </div>
-                    {verification && (
-                      <FactProgressBadge summary={verification} />
-                    )}
-                  </div>
+                  {verification && (
+                    <VerificationBreakdown
+                      key={person.id}
+                      summary={verification}
+                      onSelectPerson={onSelectPerson}
+                      onConfirmFact={handleConfirmFact}
+                    />
+                  )}
                   {person.notes ? (
                     <div className="text-pretty rounded-2xl border border-ink/8 bg-parchment-100 p-4 text-ink/90 text-sm leading-relaxed">
                       {person.notes}

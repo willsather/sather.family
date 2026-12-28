@@ -681,7 +681,30 @@ describe("chat markdown recursive parser", () => {
     expect(dora?.branchCode).toBe("us-navy");
     expect(dora?.conflict).toBe("World War II");
 
-    // Non-veteran spouse should not be flagged as a servicemember
+    const randy = extractMilitaryProfile(
+      mustGet("randal-paul-sparks"),
+      evsOf("randal-paul-sparks"),
+    );
+    expect(randy?.branchCode).toBe("us-air-force");
+
+    const williamKoopman = extractMilitaryProfile(
+      mustGet("william-henry-koopman"),
+      evsOf("william-henry-koopman"),
+      archive.artifacts.filter((a) =>
+        a.personIds.includes("william-henry-koopman"),
+      ),
+    );
+    expect(williamKoopman?.branchCode).toBe("us-army");
+    expect(williamKoopman?.conflict).toBe("World War I");
+
+    // Draft-card-only registrant and non-veteran spouse should NOT be flagged as servicemembers
+    const carlSather = extractMilitaryProfile(
+      mustGet("carl-sather"),
+      evsOf("carl-sather"),
+      archive.artifacts.filter((a) => a.personIds.includes("carl-sather")),
+    );
+    expect(carlSather).toBeNull();
+
     const luticia = extractMilitaryProfile(
       mustGet("fs-luticia-lutitia-lavendar-k2qq-y8b"),
       evsOf("fs-luticia-lutitia-lavendar-k2qq-y8b"),
