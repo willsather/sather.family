@@ -208,15 +208,33 @@ export function classifySiblings(
       if (cBio.has(pid)) sharedBio += 1;
     }
 
+    // Children adopted by the same parents are siblings (not step-siblings)
+    const adoptedParents = new Set(
+      allParents
+        .filter((p) => getParentChildType(index, p.id, personId) === "adopted")
+        .map((p) => p.id),
+    );
+    const cAdopted = new Set(
+      cParents
+        .filter((p) => getParentChildType(index, p.id, cand.id) === "adopted")
+        .map((p) => p.id),
+    );
+    let sharedAdopted = 0;
+    for (const pid of adoptedParents) {
+      if (cAdopted.has(pid)) sharedAdopted += 1;
+    }
+
     let kind: SiblingKind;
-    if (sharedBio >= 2) {
+    if (sharedBio >= 2 || sharedAdopted >= 2) {
       kind = "full";
-    } else if (sharedBio === 1) {
+    } else if (sharedBio === 1 || sharedAdopted === 1) {
       // Check if either person has a second biological parent that differs, OR a step-parent link
       const hasOtherBio =
         Array.from(bioParents).some((id) => !cBio.has(id)) ||
         Array.from(cBio).some((id) => !bioParents.has(id));
-      const hasStepLink = nonBioParents.size > 0 || cNonBio.size > 0;
+      const hasStepLink =
+        Array.from(nonBioParents).some((id) => !adoptedParents.has(id)) ||
+        Array.from(cNonBio).some((id) => !cAdopted.has(id));
       kind = hasOtherBio || hasStepLink ? "half" : "full";
     } else {
       kind = "step";

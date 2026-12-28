@@ -792,5 +792,19 @@ describe("chat markdown recursive parser", () => {
         (p) => p.id === "joseph-peter-panichi",
       ),
     ).toBe(true);
+
+    // Adopted children of Peter & Ruby Panichi
+    const { getParentChildType } = await import("./genealogy");
+    expect(
+      getParentChildType(index, "peter-vincent-panichi", "paul-panichi"),
+    ).toBe("adopted");
+    expect(
+      getParentChildType(index, "ruby-maras-panichi", "mary-beth-panichi"),
+    ).toBe("adopted");
+    expect(
+      classifySiblings(index, "paul-panichi").find(
+        (s) => s.person.id === "mary-beth-panichi",
+      )?.kind,
+    ).toBe("full");
   });
 });
