@@ -711,6 +711,29 @@ describe("chat markdown recursive parser", () => {
     );
     expect(luticia).toBeNull();
 
+    // Rosa Cecilia Panichi's 4 children including Joe (biological to Rose, step to Alipio) & Clara Bugliosi
+    const roseKids = archive.parentChild
+      .filter((r) => r.parentId === "rose-panichi")
+      .map((r) => r.childId);
+    expect(roseKids).toEqual(
+      expect.arrayContaining([
+        "joseph-peter-panichi",
+        "clara-amelia-panichi-bugliosi",
+        "peter-vincent-panichi",
+        "roseann-panichi-rutar",
+      ]),
+    );
+    const joeAlipio = archive.parentChild.find(
+      (r) =>
+        r.parentId === "alipio-panichi" && r.childId === "joseph-peter-panichi",
+    );
+    expect(joeAlipio?.relationshipType).toBe("step");
+    const joeMil = extractMilitaryProfile(
+      mustGet("joseph-peter-panichi"),
+      evsOf("joseph-peter-panichi"),
+    );
+    expect(joeMil?.conflict).toBe("World War II");
+
     const split = splitEventCitations(
       "Drafted in the 1st Class of Capt. Joseph Beckett's Company (PA Archives 6th Ser., Vol. II, p. 344). Fellow ranger Edward Brant testified.",
     );

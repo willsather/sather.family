@@ -1040,6 +1040,18 @@ const ARTIFACT_ENHANCEMENTS: Record<string, ArtifactEnhancement> = {
       },
     ],
   },
+  "art-c1930-panichi-alipio-hibbing": {
+    highlights: [
+      {
+        x: 0.4,
+        y: 13.8,
+        w: 98.8,
+        h: 14.0,
+        label:
+          "Family 73: Alipio (37, m. 34, WWI Vet), Rose C. (25, m. 21), Joseph P. (6, b. NM), Clara A. (3 9/12, MN), Peter J. (2 5/12, MN)",
+      },
+    ],
+  },
 };
 
 export function getArtifactEnhancement(

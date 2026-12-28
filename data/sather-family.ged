@@ -5987,9 +5987,11 @@
 1 OBJE @M75@
 1 OBJE @M99@
 1 OBJE @M267@
+1 OBJE @M405@
 1 _STORY Born November 1, 1927 in Hibbing to Alipio and Rose (Maracchini) Panichi, Pete enlisted in the U.S. Navy at just 16 during World War II and served in the South Pacific, fighting at the Battle of Okinawa. After returning home to bartend at his father's Monarch Bar—where the 1950 census captures him at 1833 8th Ave East—he married Ruby Maras in 1953, raised two children (Paul and Mary Beth), and co-owned Panichi Drive-In Liquors with his brother Joe.
 2 CONT
 2 CONT Known around Hibbing for his ready smile, he played hockey goalie, softball, and league bowling, belonged to the VFW and American Legion, and lived to age 93 before burial at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: G4KM-6VQ. Verified via 1930/1940/1950 Hibbing Censuses and Oct 21, 2021 Dougherty Funeral Home obituary (Maple Hill Cemetery, Hibbing). Married Ruby P. Maras (1930–2006) in 1953; father of Paul and Mary Beth Panichi.
 0 @I166@ INDI
 1 EXID alipio-panichi
 2 TYPE https://sather.family/person
@@ -6037,11 +6039,13 @@
 1 OBJE @M236@
 1 OBJE @M267@
 1 OBJE @M268@
+1 OBJE @M405@
 1 _STORY Born December 11, 1893 in Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy to Pietro Panichi (1864–1931) and Erminia Donini (FamilySearch PID GW49-PJ1). Made his first U.S. arrival on May 4, 1909 aboard S.S.
 2 CONT
 2 CONT La Gascogne from Le Havre (heading to Hibbing to join Vincenzo Panichi), served in the U.S. Army during World War I (discharged February 5, 1919; 1938 Rex manifest reports Deming, NM naturalization June 24, 1918), and settled on Minnesota's Mesabi Iron Range at 1833 8th Ave East in Hibbing, operating The Monarch Bar with wife Rosa Cecelia Maracchini.
 2 CONT
 2 CONT Died June 24, 1966; buried at Maple Hill Cemetery (Pontem ID 10449, FG #20022002).
+1 NOTE FamilySearch PID: GW49-PJ1. MNHS Death 1966-MN-015743; WWI Bonus WW1B-5470 (Allowed); 1930 Hibbing Census (Image 485, Family 73) records age 37, married at 34 (1925), Proprietor of Pool & Billiards, WWI Veteran. Raised Rosa's eldest son Joseph Peter (b. 1923, Dawson, NM) alongside biological children Clara, Peter, and Roseann.
 1 EVEN Arrived in New York aboard S.S. La Gascogne
 2 _ID ev-panichi-hibbing
 2 TYPE immigration
@@ -6102,10 +6106,11 @@
 1 OBJE @M237@
 1 OBJE @M267@
 1 OBJE @M268@
-1 _STORY Born August 28, 1904 in St. Louis County (Hibbing), Minnesota, to Giuseppe Maracchini and Clara Neirotti. Married Alipio Panichi on December 7, 1925 in St. Louis County (MOMS 171-142), raising Clara, Peter, Joseph, and Roseann.
+1 OBJE @M405@
+1 _STORY Born August 28, 1904 in Hibbing, St. Louis County, Minnesota, to Italian immigrants Giuseppe Maracchini and Clara Neirotti. Raised in Hibbing and later in the coal-mining camp of Dawson, New Mexico—where her mother died in 1919 and her father perished in the February 8, 1923 Stag Cañon Mine #1 explosion—Rosa gave birth to her eldest son Joseph Peter in Dawson on June 24, 1923 before returning home to Hibbing.
 2 CONT
-2 CONT Died February 15, 2003 and buried beside Alipio at Maple Hill Cemetery (Pontem ID 10447, FG #20022014).
-1 NOTE Birth year resolved to 1904 by MNHS Birth Certificate 1904-25037 (superseding 1905 on the 1938 Rex manifest and Social Security index). [Refs: MNHS Birth Cert. 1904-25037]
+2 CONT On December 7, 1925 she married WWI veteran Alipio Panichi in St. Louis County (MOMS 171-142). Alipio raised Joe alongside their three children born in Hibbing—Clara Amelia (1926–2018), Peter Vincent (1927–2021), and Roseann Pierina (b. 1936)—at 1833 8th Ave East while operating The Monarch Bar. Rosa lived to age 98, passing away February 15, 2003 and resting beside Alipio at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GZ8F-LQJ. Birth year resolved to 1904 by MNHS Birth Certificate 1904-25037 (superseding 1905 on the 1938 Rex manifest and Social Security index). Eldest son Joseph Peter (b. June 24, 1923, Dawson, NM) was born 2½ years before her Dec 7, 1925 marriage to Alipio Panichi; family history holds Joe was Rosa's son prior to Alipio and raised by Alipio under the Panichi name. [Refs: MNHS Birth Cert. 1904-25037; MOMS 171-142; 1930/1940/1950 U.S. Censuses]
 0 @I168@ INDI
 1 EXID fs-gerhardt-koopman-lv7f-syz
 2 TYPE https://sather.family/person
@@ -18874,6 +18879,155 @@
 2 _COUNTRY NO
 1 _STORY Wife of Amund Nielsen at Bjerkelien and later Åset in Brøttum, Ringsaker, Hedmark, Norway, and mother of Johannes Amundsen (born January 2, 1821).
 1 NOTE Named verbatim as mother on both original Ringsaker baptism scan pd00000008994719 (1821) & confirmation scan pk00000001428499 (1836), visually verified Dec 2026.
+0 @I637@ INDI
+1 EXID joseph-peter-panichi
+2 TYPE https://sather.family/person
+1 NAME Joseph Peter /Panichi/
+2 GIVN Joseph
+2 _MIDN Peter
+2 SURN Panichi
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 _VERIF {"birth":"confirmed","death":"confirmed","parents":"confirmed","unions":"confirmed"}
+1 BIRT
+2 DATE 24 JUN 1923
+3 PHRASE June 24, 1923
+2 PLAC Dawson, Colfax County, New Mexico, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 16 AUG 1993
+3 PHRASE August 16, 1993
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 OCCU WWII U.S. Military Veteran · Co-Owner, Panichi Drive-In Liquors
+1 OBJE @M99@
+1 OBJE @M268@
+1 OBJE @M405@
+1 _STORY Born June 24, 1923 in Dawson, Colfax County, New Mexico to Rosa Cecelia Maracchini—just four and a half months after his maternal grandfather Giuseppe Maracchini died in the February 8, 1923 Dawson Mine #1 explosion, and two and a half years before Rosa married Alipio Panichi in Minnesota.
+2 CONT
+2 CONT Raised in Hibbing as the eldest son in Alipio and Rosa's household alongside half-siblings Clara, Peter, and Roseann, Joe grew up carrying the Panichi surname. After serving as a World War II veteran (confirmed on his 1950 Stuntz Township census), he married Nebraska-born Mary Ann Kirchmeier, raised son Joseph Peter Panichi Jr., tended bar at the family tavern, and co-owned Panichi Drive-In Liquors in Hibbing with his brother Pete. He passed away August 16, 1993 in St. Louis County and rests at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GW4S-3ZG (11 sources). PARENTAGE NOTE: Born June 24, 1923 in Dawson, NM—2½ years before Rosa Maracchini married Alipio Panichi (Dec 7, 1925, MOMS 171-142). Family history confirms Joe was Rosa's biological son and not Alipio's, though Alipio raised him as his own son (enumerated as 'Son' on 1930 & 1940 Hibbing censuses; Joe listed Alipio Panichi & Rose Maracchini on his April 1942 SS-5 NUMIDENT; 1993 MN Death Index records mother's maiden name 'Marcchini'). Joe's 1923 New Mexico birth certificate became public under NM's 100-year rule in June 2023 and can be ordered from NM DOH Vital Records to confirm his biological father. Buried Maple Hill Cemetery (FG #20022033).
+1 EVEN Served in World War II (U.S. Military)
+2 _ID ev-mil-joe-panichi-wwii
+2 TYPE military
+2 DATE 30 JUN 1942
+3 PHRASE World War II
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+3 MAP
+4 LATI N47.4272
+4 LONG W92.9377
+2 _COUNTRY US
+2 _SORT 0
+2 NOTE Registered for the WWII draft on June 30, 1942 in Hibbing (born June 24, 1923, Dawson, NM) and recorded as a World War II veteran on the 1950 U.S. Census (ED 69-173, Sheet 74).
+0 @I638@ INDI
+1 EXID mary-ann-kirchmeier-panichi
+2 TYPE https://sather.family/person
+1 NAME Mary Ann /Panichi/
+2 GIVN Mary
+2 _MIDN Ann
+2 SURN Panichi
+1 NAME Mary Ann /Kirchmeier/
+2 TYPE BIRTH
+2 SURN Kirchmeier
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 _VERIF {"birth":"confirmed","death":"confirmed","unions":"confirmed"}
+1 BIRT
+2 DATE 13 JAN 1919
+3 PHRASE January 13, 1919
+2 PLAC Hartington, Cedar County, Nebraska, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 26 JAN 1992
+3 PHRASE January 26, 1992
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 OCCU Tavern Waitress & Homemaker
+1 OBJE @M268@
+1 _STORY Born January 13, 1919 in Hartington, Cedar County, Nebraska to John William Kirchmeier and Magdalena ('Lena') Meyer. Married WWII veteran Joseph Peter Panichi and settled on Highway 169 in Stuntz Township / Hibbing, Minnesota, where the 1950 U.S. Census captures them working together at the tavern with young son Joseph Peter Panichi Jr. Passed away January 26, 1992 in Hibbing.
+1 NOTE FamilySearch PID: PWJS-FQZ. Birth & death confirmed by SSA NUMIDENT (SSN 504-09-6905, Hartington, NE; parents John W. Kirchmeier & Magdalena Meyer; Zip 55746), 1950 Stuntz Twp. Census (ED 69-173 Sheet 74), and MN Birth Index for son Joseph Peter Panichi Jr. (ark:/61903/1:1:VCFZ-QK4).
+0 @I639@ INDI
+1 EXID clara-amelia-panichi-bugliosi
+2 TYPE https://sather.family/person
+1 NAME Clara Amelia /Bugliosi/
+2 GIVN Clara
+2 _MIDN Amelia
+2 SURN Bugliosi
+1 NAME Clara Amelia /Panichi/
+2 TYPE BIRTH
+2 SURN Panichi
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 _VERIF {"birth":"confirmed","death":"confirmed","parents":"confirmed","unions":"confirmed"}
+1 BIRT
+2 DATE 9 JUL 1926
+3 PHRASE July 9, 1926
+2 PLAC Boeing Location, Hibbing, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 22 SEP 2018
+3 PHRASE September 22, 2018
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 OCCU Huffer Drug Staff & Homemaker
+1 OBJE @M99@
+1 OBJE @M405@
+1 _STORY Born at home in Boeing Location, Hibbing, Minnesota on July 9, 1926 to Alipio Panichi and Rosa Cecelia Maracchini; older sister of Peter Vincent Panichi and Roseann Pierina (Panichi) Rutar, and younger half-sister of Joseph Peter Panichi. Raised in North Hibbing and near Frank Hibbing Park, she graduated from Hibbing High School and worked at Huffer Drug.
+2 CONT
+2 CONT On May 28, 1949 she married Rano Vincent Bugliosi at Immaculate Conception Catholic Church in Hibbing, raising three children—David Joseph (b. 1950), Jerald ('Jerry') Joseph (b. 1952), and Susan Claire Schleppegrell (b. 1956). A devoted parishioner of Blessed Sacrament Catholic Church, curler, ceramic artist, and member of her high school 'Club 13' circle, she lived to age 92 and rests beside Rano at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GW49-B8N (11 sources). Verified via 1930 & 1940 Hibbing Censuses, MN Birth Index for children David (1950-MN-011024), Jerald (1952-MN-064736), and Susan (1956-MN-030137), Dougherty Funeral Home obituary (Sept 22, 2018), and Maple Hill Cemetery (FG #193347001). Note: automated obituary index mangled 'Boeing Location' (Hibbing) into 'Location, Tucker, West Virginia'; original obituary & 1930/1940 censuses prove Hibbing, MN.
+0 @I640@ INDI
+1 EXID rano-vincent-bugliosi
+2 TYPE https://sather.family/person
+1 NAME Rano Vincent /Bugliosi/
+2 GIVN Rano
+2 _MIDN Vincent
+2 SURN Bugliosi
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 _VERIF {"birth":"confirmed","death":"confirmed","unions":"confirmed"}
+1 BIRT
+2 DATE 21 FEB 1921
+3 PHRASE February 21, 1921
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 17 DEC 2004
+3 PHRASE December 17, 2004
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 _STORY Born February 21, 1921 in Hibbing, Minnesota to Italian immigrants Frank and Mary (Passeri) Bugliosi of Costacciaro, Italy (brother of Ramon, Richard, Norma Flynn, and Dahlia Diachok). Married Clara Amelia Panichi on May 28, 1949 at Immaculate Conception Catholic Church in Hibbing and raised three children: David Joseph, Jerald ('Jerry') Joseph, and Susan Claire. Died December 17, 2004 and buried at Maple Hill Cemetery in Hibbing.
+1 NOTE FamilySearch PID: GW49-F64 (18 sources). Corroborated by MN Birth Index for children (1950-MN-011024, 1952-MN-064736, 1956-MN-030137), brother Ramon Bugliosi's 2013 obituary, and wife Clara Bugliosi's 2018 obituary.
+0 @I641@ INDI
+1 EXID ruby-maras-panichi
+2 TYPE https://sather.family/person
+1 NAME Ruby P. /Panichi/
+2 GIVN Ruby
+2 _MIDN P.
+2 SURN Panichi
+1 NAME Ruby P. /Maras/
+2 TYPE BIRTH
+2 SURN Maras
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 _VERIF {"birth":"confirmed","death":"confirmed","unions":"confirmed"}
+1 BIRT
+2 DATE 30 JAN 1930
+3 PHRASE January 30, 1930
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 14 MAR 2006
+3 PHRASE March 14, 2006
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 _STORY Born January 30, 1930 in Hibbing, Minnesota to Nick and Mary (Ratkovich) Maras. Married WWII Navy veteran Peter Vincent Panichi in 1953, raising two children (Paul and Mary Beth Panichi) in Hibbing before passing away March 14, 2006.
+1 NOTE FamilySearch PID: GHHN-476 (12 sources). Corroborated by sister Rose (Maras) Bjork's 2012 obituary and husband Peter Vincent Panichi's Oct 21, 2021 Dougherty Funeral Home obituary.
 0 @F1@ FAM
 1 EXID union-will-allison
 2 TYPE https://sather.family/union
@@ -19625,6 +19779,9 @@
 2 _REL biological
 2 _CONF verified
 1 CHIL @I165@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I639@
 2 _REL biological
 2 _CONF verified
 0 @F37@ FAM
@@ -22703,24 +22860,73 @@
 2 _REL biological
 2 _CONF verified
 0 @F233@ FAM
+1 EXID union-joe-maryann-panichi
+2 TYPE https://sather.family/union
+1 HUSB @I637@
+1 WIFE @I638@
+1 _P1 @I637@
+1 _P2 @I638@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Minnesota, United States
+1 DIV
+2 _END_YEAR 1992
+2 _END_DATE_TEXT January 26, 1992
+1 NOTE Confirmed by 1950 Stuntz Twp. U.S. Census (ED 69-173 Sheet 74) and Minnesota Birth Index for son Joseph Peter Panichi Jr.
+0 @F234@ FAM
+1 EXID union-rano-clara-bugliosi
+2 TYPE https://sather.family/union
+1 HUSB @I640@
+1 WIFE @I639@
+1 _P1 @I640@
+1 _P2 @I639@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 28 MAY 1949
+3 PHRASE May 28, 1949
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 DIV
+2 _END_YEAR 2004
+2 _END_DATE_TEXT December 17, 2004
+1 NOTE Married May 28, 1949 at Immaculate Conception Catholic Church, Hibbing (Minnesota civil marriage index & Sept 2018 Dougherty Funeral Home obituary).
+0 @F235@ FAM
+1 EXID union-peter-ruby-panichi
+2 TYPE https://sather.family/union
+1 HUSB @I165@
+1 WIFE @I641@
+1 _P1 @I165@
+1 _P2 @I641@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1953
+3 PHRASE 1953
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 DIV
+2 _END_YEAR 2006
+2 _END_DATE_TEXT March 14, 2006
+1 NOTE Confirmed by Peter Vincent Panichi's 2021 Dougherty Funeral Home obituary.
+0 @F236@ FAM
 1 HUSB @I213@
 1 _STATUS single_parent
 1 CHIL @I175@
 2 _REL biological
 2 _CONF probable
-0 @F234@ FAM
+0 @F237@ FAM
 1 WIFE @I108@
 1 _STATUS single_parent
 1 CHIL @I107@
 2 _REL biological
 2 _CONF probable
-0 @F235@ FAM
+0 @F238@ FAM
 1 HUSB @I172@
 1 _STATUS single_parent
 1 CHIL @I107@
 2 _REL biological
 2 _CONF probable
-0 @F236@ FAM
+0 @F239@ FAM
 1 HUSB @I125@
 1 _STATUS single_parent
 1 CHIL @I122@
@@ -22741,379 +22947,379 @@
 1 CHIL @I555@
 2 _REL biological
 2 _CONF verified
-0 @F237@ FAM
+0 @F240@ FAM
 1 WIFE @I195@
 1 _STATUS single_parent
 1 CHIL @I82@
 2 _REL biological
 2 _CONF probable
-0 @F238@ FAM
+0 @F241@ FAM
 1 HUSB @I202@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF probable
-0 @F239@ FAM
+0 @F242@ FAM
 1 WIFE @I203@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF verified
-0 @F240@ FAM
+0 @F243@ FAM
 1 WIFE @I212@
 1 _STATUS single_parent
 1 CHIL @I148@
 2 _REL biological
 2 _CONF probable
-0 @F241@ FAM
+0 @F244@ FAM
 1 WIFE @I275@
 1 _STATUS single_parent
 1 CHIL @I157@
 2 _REL biological
 2 _CONF verified
-0 @F242@ FAM
+0 @F245@ FAM
 1 HUSB @I304@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF probable
-0 @F243@ FAM
+0 @F246@ FAM
 1 WIFE @I305@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF verified
-0 @F244@ FAM
+0 @F247@ FAM
 1 HUSB @I338@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF verified
-0 @F245@ FAM
+0 @F248@ FAM
 1 WIFE @I339@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF probable
-0 @F246@ FAM
+0 @F249@ FAM
 1 HUSB @I343@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F247@ FAM
+0 @F250@ FAM
 1 WIFE @I344@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F248@ FAM
+0 @F251@ FAM
 1 HUSB @I345@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F249@ FAM
+0 @F252@ FAM
 1 WIFE @I346@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F250@ FAM
+0 @F253@ FAM
 1 HUSB @I347@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F251@ FAM
+0 @F254@ FAM
 1 WIFE @I348@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F252@ FAM
+0 @F255@ FAM
 1 HUSB @I383@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F253@ FAM
+0 @F256@ FAM
 1 WIFE @I384@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F254@ FAM
+0 @F257@ FAM
 1 HUSB @I385@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F255@ FAM
+0 @F258@ FAM
 1 WIFE @I386@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F256@ FAM
+0 @F259@ FAM
 1 HUSB @I387@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F257@ FAM
+0 @F260@ FAM
 1 WIFE @I388@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F258@ FAM
+0 @F261@ FAM
 1 HUSB @I389@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F259@ FAM
+0 @F262@ FAM
 1 WIFE @I390@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F260@ FAM
+0 @F263@ FAM
 1 HUSB @I391@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F261@ FAM
+0 @F264@ FAM
 1 WIFE @I392@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F262@ FAM
+0 @F265@ FAM
 1 HUSB @I393@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F263@ FAM
+0 @F266@ FAM
 1 WIFE @I394@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F264@ FAM
+0 @F267@ FAM
 1 HUSB @I395@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F265@ FAM
+0 @F268@ FAM
 1 WIFE @I396@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F266@ FAM
+0 @F269@ FAM
 1 HUSB @I397@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F267@ FAM
+0 @F270@ FAM
 1 WIFE @I398@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F268@ FAM
+0 @F271@ FAM
 1 HUSB @I399@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F269@ FAM
+0 @F272@ FAM
 1 WIFE @I400@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F270@ FAM
+0 @F273@ FAM
 1 HUSB @I401@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F271@ FAM
+0 @F274@ FAM
 1 WIFE @I402@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F272@ FAM
+0 @F275@ FAM
 1 HUSB @I403@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F273@ FAM
+0 @F276@ FAM
 1 WIFE @I404@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F274@ FAM
+0 @F277@ FAM
 1 HUSB @I405@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F275@ FAM
+0 @F278@ FAM
 1 WIFE @I406@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F276@ FAM
+0 @F279@ FAM
 1 HUSB @I407@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F277@ FAM
+0 @F280@ FAM
 1 WIFE @I408@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F278@ FAM
+0 @F281@ FAM
 1 HUSB @I409@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F279@ FAM
+0 @F282@ FAM
 1 WIFE @I410@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F280@ FAM
+0 @F283@ FAM
 1 HUSB @I411@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F281@ FAM
+0 @F284@ FAM
 1 WIFE @I412@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F282@ FAM
+0 @F285@ FAM
 1 HUSB @I413@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F283@ FAM
+0 @F286@ FAM
 1 WIFE @I414@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F284@ FAM
+0 @F287@ FAM
 1 HUSB @I415@
 1 _STATUS single_parent
 1 CHIL @I177@
 2 _REL biological
 2 _CONF verified
-0 @F285@ FAM
+0 @F288@ FAM
 1 WIFE @I416@
 1 _STATUS single_parent
 1 CHIL @I177@
 2 _REL biological
 2 _CONF verified
-0 @F286@ FAM
+0 @F289@ FAM
 1 HUSB @I417@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F287@ FAM
+0 @F290@ FAM
 1 WIFE @I418@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F288@ FAM
+0 @F291@ FAM
 1 HUSB @I419@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F289@ FAM
+0 @F292@ FAM
 1 WIFE @I420@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F290@ FAM
+0 @F293@ FAM
 1 HUSB @I421@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F291@ FAM
+0 @F294@ FAM
 1 WIFE @I422@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F292@ FAM
+0 @F295@ FAM
 1 HUSB @I434@
 1 _STATUS single_parent
 1 CHIL @I432@
 2 _REL biological
 2 _CONF probable
-0 @F293@ FAM
+0 @F296@ FAM
 1 HUSB @I445@
 1 _STATUS single_parent
 1 CHIL @I443@
 2 _REL biological
 2 _CONF verified
-0 @F294@ FAM
+0 @F297@ FAM
 1 HUSB @I448@
 1 _STATUS single_parent
 1 CHIL @I277@
 2 _REL biological
 2 _CONF verified
-0 @F295@ FAM
+0 @F298@ FAM
 1 WIFE @I285@
 1 _STATUS single_parent
 1 CHIL @I496@
 2 _REL biological
 2 _CONF verified
-0 @F296@ FAM
+0 @F299@ FAM
 1 HUSB @I499@
 1 _STATUS single_parent
 1 CHIL @I340@
 2 _REL biological
 2 _CONF verified
-0 @F297@ FAM
+0 @F300@ FAM
 1 HUSB @I521@
 1 _STATUS single_parent
 1 CHIL @I520@
 2 _REL biological
 2 _CONF verified
-0 @F298@ FAM
+0 @F301@ FAM
 1 HUSB @I524@
 1 _STATUS single_parent
 1 CHIL @I523@
 2 _REL biological
 2 _CONF verified
-0 @F299@ FAM
+0 @F302@ FAM
 1 HUSB @I294@
 1 _STATUS single_parent
 1 CHIL @I565@
@@ -23125,53 +23331,65 @@
 1 CHIL @I567@
 2 _REL biological
 2 _CONF verified
-0 @F300@ FAM
+0 @F303@ FAM
 1 HUSB @I602@
 1 _STATUS single_parent
 1 CHIL @I600@
 2 _REL biological
 2 _CONF verified
-0 @F301@ FAM
+0 @F304@ FAM
 1 HUSB @I619@
 1 _STATUS single_parent
 1 CHIL @I617@
 2 _REL biological
 2 _CONF verified
-0 @F302@ FAM
+0 @F305@ FAM
 1 HUSB @I621@
 1 _STATUS single_parent
 1 CHIL @I184@
 2 _REL biological
 2 _CONF verified
-0 @F303@ FAM
+0 @F306@ FAM
 1 HUSB @I623@
 1 _STATUS single_parent
 1 CHIL @I453@
 2 _REL biological
 2 _CONF verified
-0 @F304@ FAM
+0 @F307@ FAM
 1 HUSB @I624@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F305@ FAM
+0 @F308@ FAM
 1 WIFE @I625@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F306@ FAM
+0 @F309@ FAM
 1 HUSB @I634@
 1 _STATUS single_parent
 1 CHIL @I92@
 2 _REL biological
 2 _CONF verified
-0 @F307@ FAM
+0 @F310@ FAM
 1 HUSB @I635@
 1 _STATUS single_parent
 1 CHIL @I93@
 2 _REL biological
+2 _CONF verified
+0 @F311@ FAM
+1 WIFE @I167@
+1 _STATUS single_parent
+1 CHIL @I637@
+2 _REL biological
+2 _CONF verified
+0 @F312@ FAM
+1 HUSB @I166@
+1 _STATUS single_parent
+1 CHIL @I637@
+2 _REL step
 2 _CONF verified
 0 @M1@ OBJE
 1 EXID art-christian-mathea-portrait
@@ -25090,6 +25308,8 @@
 1 _PERSON @I167@
 1 _PERSON @I164@
 1 _PERSON @I165@
+1 _PERSON @I637@
+1 _PERSON @I639@
 0 @M100@ OBJE
 1 EXID art-fs-anton-rutar-ellis-1907
 2 TYPE https://sather.family/artifact
@@ -28281,6 +28501,8 @@
 1 _PERSON @I166@
 1 _PERSON @I167@
 1 _PERSON @I164@
+1 _PERSON @I637@
+1 _PERSON @I638@
 0 @M269@ OBJE
 1 EXID art-nl-1863-sybe-devries-akke-wiersma-marr
 2 TYPE https://sather.family/artifact
@@ -30857,6 +31079,26 @@
 1 _TRANS Act No. 734 (filed 30 August 1911, Haarlem): Hendrika van Vuuren, stated age 75, born at Dubbeldam, residing at Spaarndam, wife of Pieter Valster, died on 29 August 1911 at 3:00 a.m. (voormiddags) at Kamperlaan 4, Haarlem. 'Verdere opgaven zijn den aangevers onbekend.'
 1 _ANAL Visually verified from stitched Noord-Hollands Archief Zoomify tiles; explicit clause noting further details unknown to the declarants explains omitted parents and the 2-year age overstatement relative to the 1838 Dubbeldam birth.
 1 _PERSON @I157@
+0 @M405@ OBJE
+1 EXID art-c1930-panichi-alipio-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/artifacts/danmunz-gist/c1930-panichi-alipio-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1930 U.S. Federal Census — Alipio & Rose Panichi Household (Hibbing, MN)
+1 _TYPE census
+1 _YEAR 1930
+1 _DATE_TEXT April 1930
+1 _PLAC Hibbing, St. Louis County, Minnesota, United States
+1 _URL https://www.familysearch.org/ark:/61903/3:1:33SQ-GRHN-LHV?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AX3DV-3H9
+1 NOTE Original handwritten 1930 census page (Hibbing, St. Louis County, MN, Dwelling 120, Family 73) recording Alipio Panichi (37, Italy, m. at 34, Proprietor — Pool & Billiards, WWI Veteran), wife Rose C. (25, MN, m. at 21), Joseph P. (6, born New Mexico), Clara A. (3 9/12, MN), and Peter J. (2 5/12, MN).
+1 _TRANS Dwelling 120, Family 73: Panichi, Alibio (Head, O $1500, M W 37, M at 34, Italy/Italy/Italy, Italian, Imm. 1910 Na, Proprietor — Pool & Billiards, Vet = Yes WW); Rose C. (Wife-H, F W 25, M at 21, Minnesota/Italy/Italy); Joseph P. (Son, M W 6, New Mexico/Italy/Minnesota); Clara A. (Daughter, F W 3 9/12, Minnesota/Italy/Minnesota); Peter J. (Son, M W 2 5/12, Minnesota/Italy/Minnesota).
+1 _ANAL Confirms Alipio & Rose's 1925 marriage age (34 & 21) and shows eldest son Joseph P. (age 6, born June 24, 1923 in Dawson, NM) was born 2½ years before their Dec 7, 1925 marriage—corroborating family history while showing Alipio raised Joe in the household alongside Clara and Peter.
+1 _PERSON @I166@
+1 _PERSON @I167@
+1 _PERSON @I637@
+1 _PERSON @I639@
+1 _PERSON @I165@
 0 @S1@ SOUR
 1 EXID src-ringsaker-1811
 2 TYPE https://sather.family/source
@@ -33284,4 +33526,33 @@
 1 TEXT NARA RG 109 M269 Roll 346 catalog 145411743 imgs 2324–2325 (Pvt. James M. Wester, d. 15 Aug 1862); 1850 Itawamba Co. MS M432-373 p. 372B (Godfrey household); Crumrine Annals Vol. II p. 221 (1778 Oath) & PA Archives 6th Ser. Vol. II p. 344 (1782 Beckett Roll). Source directory acknowledgments: Tracery-Genealogy/genealogy-toolkit, mattprusak/autoresearch-genealogy, sliday/genealogy-research, anihakutin/genealogy-research-skill, ItIsCuthNotCup/genealogy-agent-skills.
 1 WWW https://catalog.archives.gov/id/145411743
 1 _VERIFIED Y
+0 @S269@ SOUR
+1 EXID src-c1930-panichi-hibbing
+2 TYPE https://sather.family/source
+1 TITL 1930 U.S. Federal Census — Alipio & Rose Panichi (Hibbing, St. Louis Co., MN)
+1 _REPO NARA / FamilySearch
+1 TEXT 1930 U.S. Census, Hibbing Village, St. Louis County, Minnesota, Dwelling 120, Family 73, Image 485 of 1,103 (ark:/61903/3:1:33SQ-GRHN-LHV). Visually inspected Dec 2026.
+1 WWW https://www.familysearch.org/ark:/61903/3:1:33SQ-GRHN-LHV
+1 _VERIFIED Y
+1 _PERSON @I167@
+1 _ART @M405@
+0 @S270@ SOUR
+1 EXID src-clara-bugliosi-obit-2018
+2 TYPE https://sather.family/source
+1 TITL Clara A. (Panichi) Bugliosi Obituary (Sept 22, 2018) & MN Birth Indexes
+1 _REPO Dougherty Funeral Home (Hibbing, MN) / MN Dept. of Health
+1 TEXT Dougherty Funeral Home obituary for Clara A. Bugliosi (July 9, 1926, Boeing Location, Hibbing – Sept 22, 2018; m. Rano Bugliosi May 28, 1949; children David, Jerry, Susan); MN Birth Index 1950-MN-011024, 1952-MN-064736, 1956-MN-030137; Find a Grave #193347001.
+1 WWW https://www.doughertyofhibbing.com/obituaries/clara-bugliosi
+1 _VERIFIED Y
+1 _PERSON @I639@
+0 @S271@ SOUR
+1 EXID src-joe-panichi-records
+2 TYPE https://sather.family/source
+1 TITL Joseph Peter Panichi — 1942 WWII Draft Card, SSA NUMIDENT & 1993 MN Death Index
+1 _REPO NARA / SSA / Minnesota Historical Society (via FamilySearch)
+1 TEXT Joe Peter Panichi (GW4S-3ZG): WWII Draft Card (June 30, 1942, Hibbing, b. June 24, 1923, Dawson, NM); SSA NUMIDENT (Apr 1942); MN Death Index (Aug 16, 1993, St. Louis Co., m.m.n. Marcchini); Maple Hill Cemetery FG #20022033; 1950 Stuntz Twp. Census (ED 69-173 Sheet 74).
+1 WWW https://www.familysearch.org/en/tree/person/details/GW4S-3ZG
+1 _VERIFIED Y
+1 _PERSON @I637@
+1 _ART @M268@
 0 TRLR
