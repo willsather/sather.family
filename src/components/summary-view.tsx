@@ -25,7 +25,7 @@ import type { FamilyArchive } from "@/lib/types";
 
 import { CountryFlag } from "./country-flag";
 import { HeritageTable } from "./heritage-table";
-import { QuickFamilyCheck } from "./summary/quick-family-check";
+import { MilitaryOverview } from "./summary/military-overview";
 
 interface SummaryViewProps {
   archive: FamilyArchive;
@@ -38,7 +38,6 @@ export function SummaryView({
   archive,
   index,
   onSelectPerson,
-  onRefreshArchive,
 }: SummaryViewProps) {
   const willCoverage = useMemo(
     () => getGenerationCompleteness(index, "william-sather", 6),
@@ -299,12 +298,11 @@ export function SummaryView({
           </div>
         </section>
 
-        {/* QUICK FAMILY CHECK */}
-        <QuickFamilyCheck
+        {/* MILITARY SERVICE OVERVIEW */}
+        <MilitaryOverview
           archive={archive}
           index={index}
           onSelectPerson={onSelectPerson}
-          onRefreshArchive={onRefreshArchive}
         />
 
         {/* KPI CARDS */}

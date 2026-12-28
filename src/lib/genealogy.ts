@@ -120,6 +120,7 @@ export interface ArchiveIndex {
   parentsOf: Map<string, Person[]>;
   childrenOf: Map<string, Person[]>;
   parentChildConfidence: Map<string, string>;
+  parentChildType: Map<string, string>;
   unionsOf: Map<string, Array<{ union: UnionLink; spouse: Person }>>;
   eventsOf: Map<string, LifeEvent[]>;
 }
@@ -132,6 +133,119 @@ export function getParentChildConfidence(
   return index.parentChildConfidence.get(`${parentId}->${childId}`);
 }
 
+export function getParentChildType(
+  index: ArchiveIndex,
+  parentId: string,
+  childId: string,
+): string {
+  return index.parentChildType.get(`${parentId}->${childId}`) ?? "biological";
+}
+
+export type SiblingKind = "full" | "half" | "step";
+
+export interface ClassifiedSibling {
+  person: Person;
+  kind: SiblingKind;
+  label: string | null;
+}
+
+/**
+ * Classifies all full siblings, half-siblings, and step-siblings for a person.
+ * - Full: shares both biological parents (or shares the sole recorded biological parent with no conflicting parent)
+ * - Half: shares 1 biological parent while at least one sibling has a different biological parent (or step-parent link)
+ * - Step: shares 0 biological parents, connected via a step-parent link or a marriage between their parents
+ */
+export function classifySiblings(
+  index: ArchiveIndex,
+  personId: string,
+): ClassifiedSibling[] {
+  const allParents = index.parentsOf.get(personId) ?? [];
+  const bioParents = new Set(
+    allParents
+      .filter((p) => getParentChildType(index, p.id, personId) === "biological")
+      .map((p) => p.id),
+  );
+  const nonBioParents = new Set(
+    allParents
+      .filter((p) => getParentChildType(index, p.id, personId) !== "biological")
+      .map((p) => p.id),
+  );
+
+  // Gather candidate siblings from all parents + spouses of biological parents
+  const candidates = new Map<string, Person>();
+  for (const p of allParents) {
+    for (const c of index.childrenOf.get(p.id) ?? []) {
+      if (c.id !== personId) candidates.set(c.id, c);
+    }
+    for (const { union, spouse } of index.unionsOf.get(p.id) ?? []) {
+      if (union.status === "unmarried") continue;
+      for (const c of index.childrenOf.get(spouse.id) ?? []) {
+        if (c.id !== personId) candidates.set(c.id, c);
+      }
+    }
+  }
+
+  const results: ClassifiedSibling[] = [];
+  for (const cand of candidates.values()) {
+    const cParents = index.parentsOf.get(cand.id) ?? [];
+    const cBio = new Set(
+      cParents
+        .filter(
+          (p) => getParentChildType(index, p.id, cand.id) === "biological",
+        )
+        .map((p) => p.id),
+    );
+    const cNonBio = new Set(
+      cParents
+        .filter(
+          (p) => getParentChildType(index, p.id, cand.id) !== "biological",
+        )
+        .map((p) => p.id),
+    );
+
+    let sharedBio = 0;
+    for (const pid of bioParents) {
+      if (cBio.has(pid)) sharedBio += 1;
+    }
+
+    let kind: SiblingKind;
+    if (sharedBio >= 2) {
+      kind = "full";
+    } else if (sharedBio === 1) {
+      // Check if either person has a second biological parent that differs, OR a step-parent link
+      const hasOtherBio =
+        Array.from(bioParents).some((id) => !cBio.has(id)) ||
+        Array.from(cBio).some((id) => !bioParents.has(id));
+      const hasStepLink = nonBioParents.size > 0 || cNonBio.size > 0;
+      kind = hasOtherBio || hasStepLink ? "half" : "full";
+    } else {
+      kind = "step";
+    }
+
+    const sexNoun =
+      cand.sex === "Male"
+        ? "brother"
+        : cand.sex === "Female"
+          ? "sister"
+          : "sibling";
+    const label =
+      kind === "half"
+        ? `Half-${sexNoun}`
+        : kind === "step"
+          ? `Step-${sexNoun}`
+          : null;
+
+    results.push({ person: cand, kind, label });
+  }
+
+  const order: Record<SiblingKind, number> = { full: 0, half: 1, step: 2 };
+  results.sort((a, b) => {
+    if (order[a.kind] !== order[b.kind]) return order[a.kind] - order[b.kind];
+    return (a.person.birthYear ?? 9999) - (b.person.birthYear ?? 9999);
+  });
+  return results;
+}
+
 export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
   const byId = new Map<string, Person>();
   for (const p of archive.people) {
@@ -141,6 +255,7 @@ export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
   const parentsOf = new Map<string, Person[]>();
   const childrenOf = new Map<string, Person[]>();
   const parentChildConfidence = new Map<string, string>();
+  const parentChildType = new Map<string, string>();
 
   for (const rel of archive.parentChild) {
     const parent = byId.get(rel.parentId);
@@ -149,6 +264,10 @@ export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
     parentChildConfidence.set(
       `${parent.id}->${child.id}`,
       rel.confidence ?? "verified",
+    );
+    parentChildType.set(
+      `${parent.id}->${child.id}`,
+      rel.relationshipType ?? "biological",
     );
 
     const pList = parentsOf.get(child.id) ?? [];
@@ -207,6 +326,7 @@ export function buildArchiveIndex(archive: FamilyArchive): ArchiveIndex {
     parentsOf,
     childrenOf,
     parentChildConfidence,
+    parentChildType,
     unionsOf,
     eventsOf,
   };

@@ -17,12 +17,14 @@ import { useMemo, useState } from "react";
 import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import {
   type ArchiveIndex,
+  classifySiblings,
   findRelationshipPaths,
   formatDisplayName,
   formatFullName,
   formatLifespan,
   getInitials,
   getParentChildConfidence,
+  getParentChildType,
   getVerificationTier,
 } from "@/lib/genealogy";
 import {
@@ -271,16 +273,18 @@ export function PersonDrawer({
     if (!person) return null;
     return computePersonVerification(archive, index, person);
   }, [archive, index, person]);
-  const siblings = useMemo(() => {
+  const classifiedSiblings = useMemo(() => {
     if (!person) return [];
-    const seen = new Map<string, Person>();
-    for (const p of parents) {
-      for (const c of index.childrenOf.get(p.id) ?? []) {
-        if (c.id !== person.id) seen.set(c.id, c);
-      }
-    }
-    return Array.from(seen.values());
-  }, [person, parents, index]);
+    return classifySiblings(index, person.id);
+  }, [person, index]);
+  const siblings = useMemo(
+    () => classifiedSiblings.map((s) => s.person),
+    [classifiedSiblings],
+  );
+  const siblingLabelById = useMemo(
+    () => new Map(classifiedSiblings.map((s) => [s.person.id, s.label])),
+    [classifiedSiblings],
+  );
 
   if (!person) return null;
 
@@ -1222,6 +1226,18 @@ export function PersonDrawer({
                         getParentChildConfidence(index, p.id, person.id),
                       )
                     }
+                    badgeFor={(p) => {
+                      const rel = getParentChildType(index, p.id, person.id);
+                      if (rel === "step") {
+                        return p.sex === "Male"
+                          ? "Step-father"
+                          : p.sex === "Female"
+                            ? "Step-mother"
+                            : "Step-parent";
+                      }
+                      if (rel === "adopted") return "Adoptive";
+                      return null;
+                    }}
                   />
                   {spouses.length > 0 && (
                     <div>
@@ -1303,6 +1319,7 @@ export function PersonDrawer({
                     emptyText="No siblings recorded."
                     onSelect={onSelectPerson}
                     statusFor={(p) => getVerificationTier(p)}
+                    badgeFor={(p) => siblingLabelById.get(p.id) ?? null}
                   />
                   <FamilySection
                     title="Children"
@@ -1315,6 +1332,18 @@ export function PersonDrawer({
                         getParentChildConfidence(index, person.id, p.id),
                       )
                     }
+                    badgeFor={(p) => {
+                      const rel = getParentChildType(index, person.id, p.id);
+                      if (rel === "step") {
+                        return p.sex === "Male"
+                          ? "Step-son"
+                          : p.sex === "Female"
+                            ? "Step-daughter"
+                            : "Step-child";
+                      }
+                      if (rel === "adopted") return "Adopted";
+                      return null;
+                    }}
                   />
 
                   {/* family paths to root person */}
@@ -1465,12 +1494,14 @@ function FamilySection({
   emptyText,
   onSelect,
   statusFor,
+  badgeFor,
 }: {
   title: string;
   people: Person[];
   emptyText: string;
   onSelect: (id: string) => void;
   statusFor?: (person: Person) => FactStatus;
+  badgeFor?: (person: Person) => string | null;
 }) {
   return (
     <div>
@@ -1483,6 +1514,7 @@ function FamilySection({
         <div className="space-y-1.5">
           {people.map((p) => {
             const st = statusFor ? statusFor(p) : null;
+            const badge = badgeFor ? badgeFor(p) : null;
             return (
               <button
                 key={p.id}
@@ -1509,8 +1541,13 @@ function FamilySection({
                       </span>
                       {st && <VerificationDot status={st} size="xs" />}
                     </div>
-                    <div className="text-[11px] text-ink-muted tabular-nums">
-                      {formatLifespan(p)}
+                    <div className="flex flex-wrap items-center gap-x-1.5 text-[11px] text-ink-muted tabular-nums">
+                      <span>{formatLifespan(p)}</span>
+                      {badge && (
+                        <span className="rounded-full bg-white px-1.5 py-0.25 font-medium text-[10px] text-ink-muted ring-1 ring-ink/10">
+                          {badge}
+                        </span>
+                      )}
                     </div>
                   </div>
                 </div>
