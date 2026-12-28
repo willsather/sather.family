@@ -24,18 +24,11 @@ import { ChatView } from "./chat-view";
 import { FanChart } from "./fan-chart";
 import { PedigreeView } from "./pedigree-view";
 import { PersonDrawer } from "./person-drawer";
-import { PlacesView } from "./places-view";
 import { SearchDialog } from "./search-dialog";
 import { SummaryView } from "./summary-view";
 import { TimelineView } from "./timeline-view";
 
-type ActiveView =
-  | "tree"
-  | "artifacts"
-  | "timeline"
-  | "places"
-  | "summary"
-  | "chat";
+type ActiveView = "tree" | "artifacts" | "timeline" | "summary" | "chat";
 type TreeMode = "fan" | "pedigree";
 
 const ROOT_PERSON_ID = "william-sather";
@@ -45,7 +38,6 @@ const VIEW_ROUTES: ReadonlyArray<readonly [ActiveView, string, string]> = [
   ["tree", "Tree", "/"],
   ["artifacts", "Artifacts", "/artifacts"],
   ["timeline", "Timeline", "/timeline"],
-  ["places", "Places", "/places"],
   ["summary", "Summary", "/summary"],
   ["chat", "Ask", "/ask"],
 ];
@@ -55,7 +47,6 @@ function pathnameToView(pathname: string): ActiveView {
     return "artifacts";
   }
   if (pathname.startsWith("/timeline")) return "timeline";
-  if (pathname.startsWith("/places")) return "places";
   if (pathname.startsWith("/summary")) return "summary";
   if (pathname.startsWith("/ask") || pathname.startsWith("/chat"))
     return "chat";
@@ -364,10 +355,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             peopleById={index.byId}
             onSelectPerson={setSelectedPersonId}
           />
-        )}
-
-        {activeView === "places" && (
-          <PlacesView archive={archive} onSelectPerson={setSelectedPersonId} />
         )}
 
         {activeView === "summary" && (

@@ -1,6 +1,6 @@
 "use client";
 
-import { FileText, Search } from "lucide-react";
+import { Search } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useMemo, useState } from "react";
@@ -10,11 +10,8 @@ import {
   getArtifactFilterFromPathname,
   matchesArtifactFilter,
 } from "@/lib/artifact-filters";
-import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import { formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
-
-import { CountryFlag } from "./country-flag";
 
 interface ArtifactsViewProps {
   artifacts: Artifact[];
@@ -34,9 +31,15 @@ export function ArtifactsView({
   );
   const [query, setQuery] = useState("");
 
+  // Strictly visual gallery: only artifacts backed by a real scanned image/photo
+  const visualArtifacts = useMemo(
+    () => artifacts.filter((a) => Boolean(a.blobUrl)),
+    [artifacts],
+  );
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return artifacts
+    return visualArtifacts
       .filter((a) => matchesArtifactFilter(a.artifactType, activeFilter))
       .filter((a) => {
         if (!q) return true;
@@ -56,7 +59,7 @@ export function ArtifactsView({
         );
       })
       .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
-  }, [artifacts, activeFilter, query, peopleById]);
+  }, [visualArtifacts, activeFilter, query, peopleById]);
 
   const countsBySlug = useMemo(() => {
     const counts = new Map<string, number>();
@@ -64,13 +67,14 @@ export function ArtifactsView({
       counts.set(
         f.slug,
         f.slug === "all"
-          ? artifacts.length
-          : artifacts.filter((a) => matchesArtifactFilter(a.artifactType, f))
-              .length,
+          ? visualArtifacts.length
+          : visualArtifacts.filter((a) =>
+              matchesArtifactFilter(a.artifactType, f),
+            ).length,
       );
     }
     return counts;
-  }, [artifacts]);
+  }, [visualArtifacts]);
 
   return (
     <div className="h-full w-full overflow-y-auto overscroll-contain bg-parchment-100 px-4 pt-20 pb-28 sm:px-8 sm:pt-24">
@@ -81,8 +85,8 @@ export function ArtifactsView({
               Artifacts
             </h1>
             <p className="mt-1 text-ink-muted text-sm tabular-nums">
-              Showing {filtered.length} of {artifacts.length} photographs, vital
-              records, censuses, draft cards, and manifests.
+              Showing {filtered.length} of {visualArtifacts.length} scanned
+              photographs, vital records, censuses, draft cards, and manifests.
             </p>
           </div>
           <div className="relative w-full sm:w-72">
@@ -143,53 +147,24 @@ export function ArtifactsView({
                   onClick={() => onSelectArtifact(art)}
                   className="group hover:-translate-y-0.5 block w-full text-left transition-transform duration-150"
                 >
-                  {art.blobUrl ? (
-                    <div className="overflow-hidden rounded-xl border border-ink/10 bg-white p-1.5 shadow-sm transition-shadow group-hover:shadow-md">
-                      <img
-                        src={art.blobUrl}
-                        alt={art.title}
-                        loading="lazy"
-                        decoding="async"
-                        className="max-h-72 min-h-[160px] w-full rounded-lg bg-parchment-200 object-cover object-top"
-                      />
-                      <div className="px-2 pt-2.5 pb-1.5">
-                        <div className="font-serif text-ink text-sm leading-snug">
-                          {art.title}
-                        </div>
-                        <div className="mt-1 flex items-center justify-between text-[11px] text-ink-muted tabular-nums">
-                          <span>{art.dateText ?? art.year ?? ""}</span>
-                          <span>{art.personIds.length} linked</span>
-                        </div>
-                      </div>
-                    </div>
-                  ) : (
-                    <div className="rounded-xl border border-ink/10 bg-[#FCFBF6] p-4 shadow-sm transition-shadow group-hover:shadow-md">
-                      <div className="flex items-center justify-between text-[11px] text-ink-muted">
-                        <span className="inline-flex items-center gap-1 capitalize">
-                          <FileText className="size-3" />
-                          {art.artifactType.replace(/_/g, " ")}
-                        </span>
-                        <span className="tabular-nums">{art.year ?? ""}</span>
-                      </div>
-                      <h3 className="mt-2 font-serif text-base text-ink leading-snug">
+                  <div className="overflow-hidden rounded-xl border border-ink/10 bg-white p-1.5 shadow-sm transition-shadow group-hover:shadow-md">
+                    <img
+                      src={art.blobUrl ?? ""}
+                      alt={art.title}
+                      loading="lazy"
+                      decoding="async"
+                      className="max-h-72 min-h-[160px] w-full rounded-lg bg-parchment-200 object-cover object-top"
+                    />
+                    <div className="px-2 pt-2.5 pb-1.5">
+                      <div className="font-serif text-ink text-sm leading-snug">
                         {art.title}
-                      </h3>
-                      {art.place && (
-                        <p className="mt-1 inline-flex items-center gap-1.5 text-[11px] text-ink-muted">
-                          <CountryFlag
-                            code={inferCountryCode(art.place)}
-                            size={10}
-                          />
-                          {formatShortPlace(art.place)}
-                        </p>
-                      )}
-                      {art.transcription && (
-                        <p className="mt-3 line-clamp-4 font-serif text-ink/80 text-xs italic leading-relaxed">
-                          &ldquo;{art.transcription}&rdquo;
-                        </p>
-                      )}
+                      </div>
+                      <div className="mt-1 flex items-center justify-between text-[11px] text-ink-muted tabular-nums">
+                        <span>{art.dateText ?? art.year ?? ""}</span>
+                        <span>{art.personIds.length} linked</span>
+                      </div>
                     </div>
-                  )}
+                  </div>
                 </button>
               </div>
             ))}

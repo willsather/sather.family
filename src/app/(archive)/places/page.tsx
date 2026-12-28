@@ -1,9 +1,5 @@
-import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "Places — Sather Family Tree",
-};
-
-export default function PlacesPage() {
-  return null;
+export default function PlacesRedirectPage() {
+  redirect("/summary");
 }
