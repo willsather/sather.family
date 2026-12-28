@@ -77,7 +77,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   const searchParams = useSearchParams();
   const router = useRouter();
   const activeView = pathnameToView(pathname);
-  const [archive, setArchive] = useState<FamilyArchive>(initialArchive);
+  const archive = initialArchive;
   const index = useMemo(() => buildArchiveIndex(archive), [archive]);
 
   const routePersonId = extractRouteId(pathname, "/people/");
@@ -238,14 +238,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     };
   }, [anyOverlayOpen, selectedPerson]);
 
-  const refreshArchive = useCallback(async () => {
-    const res = await fetch("/api/archive", { cache: "no-store" });
-    if (res.ok) {
-      const fresh = (await res.json()) as FamilyArchive;
-      setArchive(fresh);
-    }
-  }, []);
-
   // global keyboard shortcuts (cmd+k for search)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -383,7 +375,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
             archive={archive}
             index={index}
             onSelectPerson={setSelectedPersonId}
-            onRefreshArchive={refreshArchive}
           />
         )}
 
@@ -737,7 +728,6 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         onSelectPerson={setSelectedPersonId}
         onShowInTree={handleShowInTree}
         onSelectArtifact={setSelectedArtifact}
-        onRefreshArchive={refreshArchive}
       />
 
       {/* ARTIFACT LIGHTBOX WITH PARSED TEXT, TRANSLATION & ANALYSIS */}

@@ -1,6 +1,6 @@
 import { formatShortPlace } from "./countries";
 import { splitEventCitations } from "./military";
-import type { Artifact, Person } from "./types";
+import type { Artifact, Person, SourceCitation } from "./types";
 
 const PURE_CITATION_PATTERNS: RegExp[] = [
   /^MOMS\b/i,
@@ -51,6 +51,84 @@ export function classifyEventNote(rawNote: string | null | undefined): {
   }
 
   return { prose, citations };
+}
+
+/**
+ * Resolves a clickable official archive URL for a dry citation string when no
+ * scanned local Artifact exists yet (e.g. MOMS index-only marriage cert, VA BIRLS,
+ * Digitalarkivet, MNHS, Antenati, AlleGroningers, Texas DSHS, Matricula).
+ */
+export function resolveCitationUrl(
+  citation: string,
+  personSources: SourceCitation[],
+): string | null {
+  // 1. Check for a specific Digitalarkivet record ID like pv00000001962907 / pd... / pk...
+  const daMatch = citation.match(/\b(p[vdkf]\d{12,})\b/i);
+  if (daMatch?.[1]) {
+    const id = daMatch[1];
+    const kind = id.startsWith("pv")
+      ? "327"
+      : id.startsWith("pd")
+        ? "255"
+        : id.startsWith("pk")
+          ? "279"
+          : "255";
+    return `https://www.digitalarkivet.no/view/${kind}/${id}`;
+  }
+
+  // 2. Match against the person's own verified SourceRecords with URLs (e.g. Antenati / OpenArchieven / GenLookups)
+  const lower = citation.toLowerCase();
+  for (const src of personSources) {
+    if (!src.url) continue;
+    const srcHay =
+      `${src.title} ${src.repository ?? ""} ${src.citation ?? ""}`.toLowerCase();
+    // Match by certificate/act/file number token (5+ digits or #digits)
+    const numMatch = citation.match(/\b(?:#?\d{5,}|act\s+\d+|file\s+#?\d+)\b/i);
+    if (numMatch && srcHay.includes(numMatch[0].toLowerCase())) {
+      return src.url;
+    }
+    if (
+      (lower.includes("cagli") &&
+        srcHay.includes("cagli") &&
+        lower.includes("act")) ||
+      (lower.includes("grijpskerk") && srcHay.includes("grijpskerk")) ||
+      (lower.includes("stedum") && srcHay.includes("stedum")) ||
+      (lower.includes("pipestone") && srcHay.includes("pipestone")) ||
+      (lower.includes("texas dshs") && srcHay.includes("texas"))
+    ) {
+      return src.url;
+    }
+  }
+
+  // 3. Official public archive portals for index-only citations
+  if (/\b(?:MOMS|Minnesota Official Marriage System)\b/i.test(citation)) {
+    return "https://moms.mn.gov/Search";
+  }
+  if (/\b(?:VA\s+BIRLS|BIRLS)\b/i.test(citation)) {
+    return "https://www.birls.org/#search";
+  }
+  if (/\bMNHS\b/i.test(citation)) {
+    return "https://www.mnhs.org/people";
+  }
+  if (/\b(?:AlleGroningers|gra:[0-9a-f]+|OpenArchieven)\b/i.test(citation)) {
+    return "https://www.openarchieven.nl/";
+  }
+  if (/\b(?:Antenati|Cagli civil|Torino Civil)\b/i.test(citation)) {
+    return "https://antenati.cultura.gov.it/";
+  }
+  if (/\b(?:Texas DSHS)\b/i.test(citation)) {
+    return "https://www.dshs.texas.gov/vital-statistics";
+  }
+  if (/\b(?:Rakitna parish|Golo parish|Matricula)\b/i.test(citation)) {
+    return "https://data.matricula-online.eu/";
+  }
+  if (/\bDigitalarkivet\b/i.test(citation)) {
+    return "https://www.digitalarkivet.no/en/";
+  }
+  if (/\bNARA\b/i.test(citation)) {
+    return "https://aad.archives.gov/aad/";
+  }
+  return null;
 }
 
 /**

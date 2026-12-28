@@ -31,7 +31,6 @@ interface SummaryViewProps {
   archive: FamilyArchive;
   index: ArchiveIndex;
   onSelectPerson: (personId: string) => void;
-  onRefreshArchive?: () => Promise<void>;
 }
 
 export function SummaryView({

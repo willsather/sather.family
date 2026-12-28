@@ -864,9 +864,8 @@ describe("chat markdown recursive parser", () => {
 
     // Life events formatting & artifact-linking regression tests
     const { formatBurialPlace } = await import("./countries");
-    const { classifyEventNote, matchArtifactsForEvent } = await import(
-      "./event-artifacts"
-    );
+    const { classifyEventNote, matchArtifactsForEvent, resolveCitationUrl } =
+      await import("./event-artifacts");
     expect(
       formatBurialPlace(
         "Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota",
@@ -883,6 +882,15 @@ describe("chat markdown recursive parser", () => {
     );
     expect(momCite.prose).toBeNull();
     expect(momCite.citations[0]).toContain("37000085");
+    expect(resolveCitationUrl(momCite.citations[0], [])).toBe(
+      "https://moms.mn.gov/Search",
+    );
+    expect(
+      resolveCitationUrl(
+        "Active duty service documented in U.S. VA BIRLS records",
+        [],
+      ),
+    ).toBe("https://www.birls.org/#search");
 
     const doraPerson = mustGet("fs-dora-eugene-edwards-gx29-h73");
     const doraArts = archive.artifacts.filter((a) =>
