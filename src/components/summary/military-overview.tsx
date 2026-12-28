@@ -194,8 +194,8 @@ export function MilitaryOverview({
   if (servicemembers.length === 0) return null;
 
   return (
-    <section>
-      <div className="flex flex-wrap items-center justify-between gap-3">
+    <section className="rounded-3xl border border-ink/10 bg-white p-5 shadow-sm sm:p-7">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h2 className="font-serif text-2xl text-ink">Military service</h2>
           <p className="mt-0.5 text-ink-muted text-xs">
@@ -204,14 +204,14 @@ export function MilitaryOverview({
           </p>
         </div>
 
-        <div className="inline-flex rounded-full border border-ink/10 bg-parchment-200/70 p-0.5 text-xs">
+        <div className="inline-flex self-start rounded-full border border-ink/12 bg-parchment-100 p-0.5 text-xs sm:self-auto">
           <button
             type="button"
             onClick={() => {
               setGroupBy("branch");
               setExpandedKey(null);
             }}
-            className={`rounded-full px-3 py-1 font-medium transition-colors ${
+            className={`rounded-full px-3 py-1.5 font-medium transition-colors ${
               groupBy === "branch"
                 ? "bg-white text-ink shadow-xs"
                 : "text-ink-muted hover:text-ink"
@@ -225,7 +225,7 @@ export function MilitaryOverview({
               setGroupBy("conflict");
               setExpandedKey(null);
             }}
-            className={`rounded-full px-3 py-1 font-medium transition-colors ${
+            className={`rounded-full px-3 py-1.5 font-medium transition-colors ${
               groupBy === "conflict"
                 ? "bg-white text-ink shadow-xs"
                 : "text-ink-muted hover:text-ink"

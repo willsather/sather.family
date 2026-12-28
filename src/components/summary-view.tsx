@@ -12,11 +12,7 @@ import {
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { getCountryLabel } from "@/lib/countries";
-import {
-  type ArchiveIndex,
-  formatDisplayName,
-  getGenerationCompleteness,
-} from "@/lib/genealogy";
+import { type ArchiveIndex, formatDisplayName } from "@/lib/genealogy";
 import {
   computeCombinedHeritage,
   computeHeritageBreakdown,
@@ -39,15 +35,6 @@ export function SummaryView({
   index,
   onSelectPerson,
 }: SummaryViewProps) {
-  const willCoverage = useMemo(
-    () => getGenerationCompleteness(index, "william-sather", 6),
-    [index],
-  );
-  const allisonCoverage = useMemo(
-    () => getGenerationCompleteness(index, "allison-sather", 6),
-    [index],
-  );
-
   // BFS distance from Will Sather so the Heritage dropdown is sorted closest -> farthest
   const distanceFromWill = useMemo(() => {
     const dist = new Map<string, number>();
@@ -189,9 +176,36 @@ export function SummaryView({
             Archive Summary
           </h1>
           <p className="mt-1 text-ink-muted text-sm">
-            Heritage breakdown, fact-level family verification, and archive
-            coverage.
+            Heritage, military service, origins, and archive highlights.
           </p>
+        </div>
+
+        {/* KPI CARDS */}
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <StatCard
+            icon={<Users className="size-4" />}
+            label="People"
+            value={String(archive.people.length)}
+            sub={`${archive.parentChild.filter((r) => r.confidence === "verified").length} confirmed links`}
+          />
+          <StatCard
+            icon={<FileText className="size-4" />}
+            label="Artifacts & Docs"
+            value={String(archive.artifacts.length)}
+            sub={`${archive.artifacts.filter((a) => a.blobUrl).length} original scans`}
+          />
+          <StatCard
+            icon={<BookOpen className="size-4" />}
+            label="Primary Sources"
+            value={String(archive.sources.length)}
+            sub="Parish, census, VA & obits"
+          />
+          <StatCard
+            icon={<Globe className="size-4" />}
+            label="Time Span"
+            value={`c. ${earliestYear} – 2026`}
+            sub={`${countries.length} countries of origin`}
+          />
         </div>
 
         {/* HERITAGE */}
@@ -305,48 +319,6 @@ export function SummaryView({
           onSelectPerson={onSelectPerson}
         />
 
-        {/* KPI CARDS */}
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <StatCard
-            icon={<Users className="size-4" />}
-            label="People"
-            value={String(archive.people.length)}
-            sub={`${archive.parentChild.filter((r) => r.confidence === "verified").length} confirmed links`}
-          />
-          <StatCard
-            icon={<FileText className="size-4" />}
-            label="Artifacts & Docs"
-            value={String(archive.artifacts.length)}
-            sub={`${archive.artifacts.filter((a) => a.blobUrl).length} original scans`}
-          />
-          <StatCard
-            icon={<BookOpen className="size-4" />}
-            label="Primary Sources"
-            value={String(archive.sources.length)}
-            sub="Parish, census, VA & obits"
-          />
-          <StatCard
-            icon={<Globe className="size-4" />}
-            label="Time Span"
-            value={`c. ${earliestYear} – 2026`}
-            sub={`${countries.length} countries of origin`}
-          />
-        </div>
-
-        {/* GENERATION COMPLETENESS */}
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-          <CoverageCard
-            title="William Michael Sather — Ancestry Coverage"
-            subtitle="Paternal (Sather, Garden, Juve, Morken, Boen) & Maternal (Sparks)"
-            rows={willCoverage}
-          />
-          <CoverageCard
-            title="Allison (Koopman) Sather — Ancestry Coverage"
-            subtitle="Paternal (Koopman, Jasper) & Maternal (Rutar, Panichi)"
-            rows={allisonCoverage}
-          />
-        </div>
-
         {/* ORIGINS & SURNAMES */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           <section className="rounded-3xl border border-ink/8 bg-white p-6 shadow-sm">
@@ -421,52 +393,5 @@ function StatCard({
       </div>
       <div className="mt-0.5 text-[11px] text-ink-subtle">{sub}</div>
     </div>
-  );
-}
-
-function CoverageCard({
-  title,
-  subtitle,
-  rows,
-}: {
-  title: string;
-  subtitle: string;
-  rows: Array<{
-    generation: number;
-    label: string;
-    expected: number;
-    found: number;
-    uniquePeople: number;
-  }>;
-}) {
-  return (
-    <section className="rounded-3xl border border-ink/8 bg-white p-6 shadow-sm">
-      <h2 className="font-serif text-ink text-xl">{title}</h2>
-      <p className="mt-0.5 text-ink-muted text-xs">{subtitle}</p>
-      <div className="mt-5 space-y-3">
-        {rows.map((r) => {
-          const pct = Math.min(100, Math.round((r.found / r.expected) * 100));
-          return (
-            <div key={r.generation}>
-              <div className="flex items-baseline justify-between text-xs">
-                <span className="font-medium text-ink">{r.label}</span>
-                <span className="text-ink-muted tabular-nums">
-                  {r.found} / {r.expected} slots
-                  {r.uniquePeople < r.found
-                    ? ` (${r.uniquePeople} unique — pedigree overlap)`
-                    : ""}
-                </span>
-              </div>
-              <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-parchment-200">
-                <div
-                  className="h-full rounded-full bg-ink/75"
-                  style={{ width: `${pct}%` }}
-                />
-              </div>
-            </div>
-          );
-        })}
-      </div>
-    </section>
   );
 }
