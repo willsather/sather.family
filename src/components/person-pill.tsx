@@ -1,6 +1,5 @@
 "use client";
 
-import { Briefcase } from "lucide-react";
 import {
   type ReactNode,
   useCallback,
@@ -10,24 +9,30 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 
-import {
-  formatDisplayName,
-  formatLifespan,
-  getInitials,
-} from "@/lib/genealogy";
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
+import { formatDisplayName, getInitials } from "@/lib/genealogy";
+import { extractMilitaryProfile } from "@/lib/military";
 import type { Person } from "@/lib/types";
 
-import { BranchBadge } from "./branch-badge";
-import { CountryFlag, inferCountryCode } from "./country-flag";
+import { CountryFlag } from "./country-flag";
+import { MilitaryBadge } from "./military-badge";
 
 export interface PersonPillProps {
-  personId: string;
-  label?: string;
+  /** Person ID to navigate to on click */
+  personId?: string;
+  /** Person record for name fallback & hover card details */
   person?: Person;
+  /** Custom text inside the pill (defaults to person's display name) */
+  label?: string;
+  /** Optional prefix inside pill, e.g. "Spouse:" / "Sibling:" / "Child:" */
   prefix?: string;
+  /** Leading element (e.g. a verification dot) */
   leading?: ReactNode;
+  /** Trailing element */
   trailing?: ReactNode;
+  /** Visual scale: "md" for inline body / drawers, "sm" for compact cards */
   size?: "sm" | "md";
+  /** Stop click event propagation when rendered inside a clickable card */
   stopPropagation?: boolean;
   className?: string;
   onSelectPerson: (personId: string) => void;
@@ -40,12 +45,22 @@ interface TooltipCoords {
 }
 
 const TOOLTIP_WIDTH = 280;
-const VIEWPORT_MARGIN = 12;
+const EDGE_MARGIN = 12;
+
+function formatEventDate(
+  dateText: string | null | undefined,
+  year: number | null | undefined,
+  approx: boolean | undefined,
+): string | null {
+  if (dateText?.trim()) return dateText.trim();
+  if (year) return approx ? `c. ${year}` : String(year);
+  return null;
+}
 
 export function PersonPill({
   personId,
-  label,
   person,
+  label,
   prefix,
   leading,
   trailing,
@@ -54,24 +69,24 @@ export function PersonPill({
   className = "",
   onSelectPerson,
 }: PersonPillProps) {
-  const buttonRef = useRef<HTMLButtonElement | null>(null);
-  const timerRef = useRef<number | null>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const showTimerRef = useRef<number | null>(null);
   const [coords, setCoords] = useState<TooltipCoords | null>(null);
 
-  const targetId = person?.id ?? personId;
-  const displayName = person ? formatDisplayName(person) : (label ?? personId);
+  const targetId = person?.id ?? personId ?? "";
+  const displayName = label ?? (person ? formatDisplayName(person) : targetId);
 
-  const clearTimer = useCallback(() => {
-    if (timerRef.current !== null) {
-      window.clearTimeout(timerRef.current);
-      timerRef.current = null;
+  const clearShowTimer = useCallback(() => {
+    if (showTimerRef.current !== null) {
+      window.clearTimeout(showTimerRef.current);
+      showTimerRef.current = null;
     }
   }, []);
 
   const hideTooltip = useCallback(() => {
-    clearTimer();
+    clearShowTimer();
     setCoords(null);
-  }, [clearTimer]);
+  }, [clearShowTimer]);
 
   const computeAndShow = useCallback(() => {
     if (!person || !buttonRef.current) return;
@@ -79,27 +94,22 @@ export function PersonPill({
     const vw = window.innerWidth;
     const centerX = rect.left + rect.width / 2;
     const left = Math.max(
-      VIEWPORT_MARGIN,
-      Math.min(
-        centerX - TOOLTIP_WIDTH / 2,
-        vw - TOOLTIP_WIDTH - VIEWPORT_MARGIN,
-      ),
+      EDGE_MARGIN,
+      Math.min(vw - TOOLTIP_WIDTH - EDGE_MARGIN, centerX - TOOLTIP_WIDTH / 2),
     );
-    const preferTop = rect.top > 195;
-    setCoords({
-      left,
-      top: preferTop ? rect.top - 8 : rect.bottom + 8,
-      placement: preferTop ? "top" : "bottom",
-    });
+    const spaceAbove = rect.top;
+    const placement: "top" | "bottom" = spaceAbove > 180 ? "top" : "bottom";
+    const top = placement === "top" ? rect.top - 8 : rect.bottom + 8;
+    setCoords({ left, top, placement });
   }, [person]);
 
   const scheduleShow = useCallback(() => {
     if (!person) return;
-    clearTimer();
-    timerRef.current = window.setTimeout(() => {
+    clearShowTimer();
+    showTimerRef.current = window.setTimeout(() => {
       computeAndShow();
-    }, 110);
-  }, [person, clearTimer, computeAndShow]);
+    }, 150);
+  }, [person, clearShowTimer, computeAndShow]);
 
   useEffect(() => {
     if (!coords) return;
@@ -112,29 +122,36 @@ export function PersonPill({
     };
   }, [coords]);
 
-  useEffect(() => () => clearTimer(), [clearTimer]);
+  useEffect(() => () => clearShowTimer(), [clearShowTimer]);
 
   const sizeClasses =
     size === "sm"
       ? "gap-1 px-2 py-0.5 text-[11.5px]"
-      : "mx-0.5 gap-1.5 px-2.5 py-0.5 text-[13px]";
+      : "gap-1.5 px-2.5 py-[2px] text-[12.5px]";
 
-  const lifespan = person ? formatLifespan(person) : "";
   const birthLine = person
-    ? (person.birthDateText ??
-      (person.birthYear ? String(person.birthYear) : ""))
-    : "";
+    ? formatEventDate(
+        person.birthDateText,
+        person.birthYear,
+        person.birthDateApprox,
+      )
+    : null;
   const deathLine = person
-    ? (person.deathDateText ??
-      (person.deathYear ? String(person.deathYear) : ""))
-    : "";
+    ? formatEventDate(
+        person.deathDateText,
+        person.deathYear,
+        person.deathDateApprox,
+      )
+    : null;
+  const shortBirthPlace = person ? formatShortPlace(person.birthPlace) : "";
+  const shortDeathPlace = person ? formatShortPlace(person.deathPlace) : "";
+  const military = person ? extractMilitaryProfile(person, []) : null;
+
   const hasVitalDetails = Boolean(
     person &&
       (birthLine ||
-        person.birthPlace ||
-        deathLine ||
-        person.deathPlace ||
-        person.occupation),
+        shortBirthPlace ||
+        (!person.isLiving && (deathLine || shortDeathPlace))),
   );
 
   return (
@@ -178,7 +195,7 @@ export function PersonPill({
             }}
             className="pointer-events-none fixed z-[140] rounded-2xl border border-ink/12 bg-[#FAF8F4]/98 p-3.5 text-left shadow-[0_14px_38px_-10px_rgba(31,29,26,0.24)] backdrop-blur-md"
           >
-            {/* header: portrait + name + branch/lifespan */}
+            {/* header: portrait + name + occupation/service directly under name */}
             <div className="flex items-center gap-2.5">
               <div className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-ink/10 bg-parchment-200 font-serif text-ink-muted text-sm italic">
                 {person.avatarUrl ? (
@@ -200,21 +217,31 @@ export function PersonPill({
                     née {person.maidenName}
                   </div>
                 )}
-                <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                  <BranchBadge side={person.familySide} />
-                  {lifespan && (
-                    <span className="font-sans text-[11px] text-ink-muted tabular-nums">
-                      {lifespan}
+                {(person.occupation || military) && (
+                  <div className="mt-0.5 flex items-center gap-1.5 text-[11px] text-ink-muted leading-snug">
+                    {military && (
+                      <MilitaryBadge branch={military.branchCode} size={10} />
+                    )}
+                    <span className="line-clamp-2">
+                      {person.occupation ??
+                        [military?.branchLabel, military?.conflict]
+                          .filter(Boolean)
+                          .join(" · ")}
                     </span>
-                  )}
-                </div>
+                  </div>
+                )}
+                {person.isLiving && !hasVitalDetails && (
+                  <div className="mt-0.5 font-sans text-[11px] text-ink-muted">
+                    Living
+                  </div>
+                )}
               </div>
             </div>
 
             {/* vital facts */}
             {hasVitalDetails && (
               <div className="mt-2.5 space-y-1.5 border-ink/8 border-t pt-2.5 text-[11.5px] leading-snug">
-                {(birthLine || person.birthPlace) && (
+                {(birthLine || shortBirthPlace) && (
                   <div className="flex items-start gap-2">
                     <span className="w-9 shrink-0 font-medium text-[10px] text-ink-subtle uppercase tracking-wide">
                       Born
@@ -223,10 +250,10 @@ export function PersonPill({
                       {birthLine && (
                         <span className="tabular-nums">{birthLine}</span>
                       )}
-                      {birthLine && person.birthPlace && (
+                      {birthLine && shortBirthPlace && (
                         <span className="mx-1 text-ink-subtle">·</span>
                       )}
-                      {person.birthPlace && (
+                      {shortBirthPlace && (
                         <span className="inline-flex items-center gap-1 align-baseline text-ink-muted">
                           <CountryFlag
                             code={inferCountryCode(
@@ -235,14 +262,14 @@ export function PersonPill({
                             )}
                             size={10}
                           />
-                          <span>{person.birthPlace}</span>
+                          <span>{shortBirthPlace}</span>
                         </span>
                       )}
                     </div>
                   </div>
                 )}
 
-                {!person.isLiving && (deathLine || person.deathPlace) && (
+                {!person.isLiving && (deathLine || shortDeathPlace) && (
                   <div className="flex items-start gap-2">
                     <span className="w-9 shrink-0 font-medium text-[10px] text-ink-subtle uppercase tracking-wide">
                       Died
@@ -251,29 +278,19 @@ export function PersonPill({
                       {deathLine && (
                         <span className="tabular-nums">{deathLine}</span>
                       )}
-                      {deathLine && person.deathPlace && (
+                      {deathLine && shortDeathPlace && (
                         <span className="mx-1 text-ink-subtle">·</span>
                       )}
-                      {person.deathPlace && (
+                      {shortDeathPlace && (
                         <span className="inline-flex items-center gap-1 align-baseline text-ink-muted">
                           <CountryFlag
-                            code={inferCountryCode(
-                              person.deathPlace,
-                              person.deathCountry,
-                            )}
+                            code={inferCountryCode(person.deathPlace)}
                             size={10}
                           />
-                          <span>{person.deathPlace}</span>
+                          <span>{shortDeathPlace}</span>
                         </span>
                       )}
                     </div>
-                  </div>
-                )}
-
-                {person.occupation && (
-                  <div className="flex items-center gap-1.5 pt-0.5 text-[11px] text-ink-muted">
-                    <Briefcase className="size-3 shrink-0 text-ink-subtle" />
-                    <span className="truncate">{person.occupation}</span>
                   </div>
                 )}
               </div>

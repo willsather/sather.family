@@ -28,6 +28,7 @@ import {
   useState,
 } from "react";
 
+import { formatShortPlace } from "@/lib/countries";
 import {
   type ArchiveIndex,
   formatDisplayName,
@@ -779,7 +780,9 @@ function AssistantTurnView({
                       {art.title}
                     </div>
                     <div className="truncate text-[11px] text-ink-muted">
-                      {[art.year, art.place].filter(Boolean).join(" · ")}
+                      {[art.year, formatShortPlace(art.place)]
+                        .filter(Boolean)
+                        .join(" · ")}
                     </div>
                   </div>
                 </button>

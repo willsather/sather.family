@@ -15,7 +15,6 @@ import {
 } from "@/lib/genealogy";
 import type { FamilyArchive, Person } from "@/lib/types";
 
-import { BranchBadge } from "./branch-badge";
 import { CountryFlag } from "./country-flag";
 
 interface PlacesViewProps {
@@ -706,7 +705,6 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
                           {formatLifespan(person)}
                         </div>
                       </div>
-                      <BranchBadge side={person.familySide} />
                     </button>
                   ))}
                 </div>

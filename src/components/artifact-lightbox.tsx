@@ -15,9 +15,10 @@ import {
 import { useEffect, useState } from "react";
 
 import { getArtifactEnhancement } from "@/lib/artifact-enhancements";
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import type { Artifact, Person } from "@/lib/types";
 
-import { CountryFlag, inferCountryCode } from "./country-flag";
+import { CountryFlag } from "./country-flag";
 import { PersonPill } from "./person-pill";
 
 interface ArtifactLightboxProps {
@@ -318,7 +319,7 @@ export function ArtifactLightbox({
                     code={inferCountryCode(artifact.place)}
                     size={11}
                   />
-                  {artifact.place}
+                  {formatShortPlace(artifact.place)}
                 </span>
               )}
             </div>

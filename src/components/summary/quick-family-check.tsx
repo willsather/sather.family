@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import {
   type ArchiveIndex,
   formatDisplayName,
@@ -26,8 +27,7 @@ import {
   submitFactConfirmation,
 } from "@/lib/verification";
 
-import { BranchBadge } from "../branch-badge";
-import { CountryFlag, inferCountryCode } from "../country-flag";
+import { CountryFlag } from "../country-flag";
 import { FactProgressBadge, VerificationBreakdown } from "../verification-ui";
 
 interface ReviewItem {
@@ -600,7 +600,6 @@ export function QuickFamilyCheck({
                         ? `Gen ${currentCard.generation}`
                         : "Extended"}
                     </span>
-                    <BranchBadge side={currentCard.person.familySide} />
                     {currentVerification && (
                       <FactProgressBadge summary={currentVerification} />
                     )}
@@ -860,7 +859,9 @@ export function QuickFamilyCheck({
                             )}
                             size={10}
                           />
-                          <span className="truncate">{p.birthPlace}</span>
+                          <span className="truncate">
+                            {formatShortPlace(p.birthPlace)}
+                          </span>
                         </>
                       )}
                     </span>

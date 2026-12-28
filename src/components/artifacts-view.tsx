@@ -10,10 +10,11 @@ import {
   getArtifactFilterFromPathname,
   matchesArtifactFilter,
 } from "@/lib/artifact-filters";
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import { formatDisplayName } from "@/lib/genealogy";
 import type { Artifact, Person } from "@/lib/types";
 
-import { CountryFlag, inferCountryCode } from "./country-flag";
+import { CountryFlag } from "./country-flag";
 import { PersonPill } from "./person-pill";
 
 interface ArtifactsViewProps {
@@ -212,7 +213,7 @@ export function ArtifactsView({
                               code={inferCountryCode(art.place)}
                               size={10}
                             />
-                            {art.place}
+                            {formatShortPlace(art.place)}
                           </span>
                         )}
                       </div>

@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { useMemo, useState } from "react";
 
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import {
   type ArchiveIndex,
   findRelationshipPaths,
@@ -28,6 +29,11 @@ import {
   computeHeritageBreakdown,
   formatHeritagePercent,
 } from "@/lib/heritage";
+import {
+  extractMilitaryProfile,
+  inferEventMilitaryBranch,
+  splitEventCitations,
+} from "@/lib/military";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 import {
   computePersonVerification,
@@ -36,7 +42,8 @@ import {
   submitFactConfirmation,
 } from "@/lib/verification";
 
-import { CountryFlag, inferCountryCode } from "./country-flag";
+import { CountryFlag } from "./country-flag";
+import { MilitaryBadge } from "./military-badge";
 import { PersonPill } from "./person-pill";
 import { StoryText } from "./story-text";
 import {
@@ -125,10 +132,20 @@ export function PersonDrawer({
     );
   }, [archive.sources, person, personArtifacts]);
 
+  const militaryProfile = useMemo(() => {
+    if (!person) return null;
+    return extractMilitaryProfile(
+      person,
+      index.eventsOf.get(person.id) ?? [],
+      personArtifacts,
+    );
+  }, [person, index.eventsOf, personArtifacts]);
+
   const personEvents = useMemo(() => {
     if (!person) return [];
     const list: Array<{
       id: string;
+      eventType?: string;
       year: number | null;
       dateText: string;
       title: string;
@@ -142,6 +159,7 @@ export function PersonDrawer({
     if (person.birthDateText || person.birthYear || person.birthPlace) {
       list.push({
         id: "synthetic-birth",
+        eventType: "birth",
         year: person.birthYear,
         dateText:
           person.birthDateText ??
@@ -157,6 +175,7 @@ export function PersonDrawer({
       if (ev.eventType === "birth" && list.length > 0) continue;
       list.push({
         id: ev.id,
+        eventType: ev.eventType,
         year: ev.year,
         dateText: ev.dateText ?? (ev.year ? String(ev.year) : ""),
         title: ev.title,
@@ -855,6 +874,52 @@ export function PersonDrawer({
                     </div>
                   )}
 
+                  {/* servicemember / military service callout */}
+                  {militaryProfile && (
+                    <div className="rounded-2xl border border-ink/10 bg-parchment-100/80 px-3.5 py-3">
+                      <div className="flex items-start gap-3">
+                        <div className="mt-0.5 shrink-0">
+                          <MilitaryBadge
+                            branch={militaryProfile.branchCode}
+                            size={18}
+                          />
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                            <span className="font-medium text-ink text-xs">
+                              {militaryProfile.branchLabel}
+                            </span>
+                            {militaryProfile.conflict && (
+                              <span className="rounded-full bg-white px-2 py-0.5 font-medium text-[10.5px] text-ink-muted ring-1 ring-ink/10">
+                                {militaryProfile.conflict}
+                              </span>
+                            )}
+                            {militaryProfile.years && (
+                              <span className="font-mono text-[10.5px] text-ink-subtle tabular-nums">
+                                {militaryProfile.years}
+                              </span>
+                            )}
+                          </div>
+                          {(militaryProfile.rank || militaryProfile.unit) && (
+                            <div className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11.5px] text-ink-muted leading-snug">
+                              {militaryProfile.rank && (
+                                <span className="font-medium text-ink/85">
+                                  {militaryProfile.rank}
+                                </span>
+                              )}
+                              {militaryProfile.rank && militaryProfile.unit && (
+                                <span className="text-ink-subtle">·</span>
+                              )}
+                              {militaryProfile.unit && (
+                                <span>{militaryProfile.unit}</span>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
                   {/* narrative biography */}
                   {person.occupation && (
                     <div className="font-medium text-ink-muted text-xs">
@@ -1099,8 +1164,18 @@ export function PersonDrawer({
                                   />
                                 </span>
                               ) : (
-                                <span className="font-medium text-ink text-xs">
-                                  {ev.title}
+                                <span className="inline-flex flex-wrap items-center gap-1.5 font-medium text-ink text-xs">
+                                  {ev.eventType === "military" && (
+                                    <MilitaryBadge
+                                      branch={inferEventMilitaryBranch(
+                                        ev.title,
+                                        ev.description,
+                                        militaryProfile?.branchCode,
+                                      )}
+                                      size={11}
+                                    />
+                                  )}
+                                  <span>{ev.title}</span>
                                 </span>
                               )}
                               {unionMatch && !isEditingThisUnion && (
@@ -1168,8 +1243,11 @@ export function PersonDrawer({
                               </form>
                             ) : (
                               <>
-                                <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-[11px] text-ink-muted tabular-nums">
+                                <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-ink-muted tabular-nums">
                                   {ev.dateText && <span>{ev.dateText}</span>}
+                                  {ev.dateText && ev.place && (
+                                    <span className="text-ink-subtle">·</span>
+                                  )}
                                   {ev.place && (
                                     <span className="inline-flex items-center gap-1.5">
                                       <CountryFlag
@@ -1179,15 +1257,34 @@ export function PersonDrawer({
                                         )}
                                         size={10}
                                       />
-                                      {ev.place}
+                                      {formatShortPlace(ev.place)}
                                     </span>
                                   )}
                                 </div>
-                                {ev.description && (
-                                  <p className="mt-1 text-pretty text-ink/75 text-xs leading-relaxed">
-                                    {ev.description}
-                                  </p>
-                                )}
+                                {ev.description &&
+                                  (() => {
+                                    const { prose, citations } =
+                                      splitEventCitations(ev.description);
+                                    return (
+                                      <div className="mt-2 rounded-xl border border-ink/8 bg-parchment-100/60 px-3 py-2">
+                                        {prose && (
+                                          <StoryText
+                                            story={prose}
+                                            currentPerson={person}
+                                            index={index}
+                                            onSelectPerson={onSelectPerson}
+                                            className="space-y-1.5"
+                                            paragraphClassName="text-pretty text-ink/80 text-xs leading-relaxed"
+                                          />
+                                        )}
+                                        {citations.length > 0 && (
+                                          <div className="mt-1.5 border-ink/8 border-t pt-1 font-mono text-[10px] text-ink-subtle leading-snug">
+                                            {citations.join(" · ")}
+                                          </div>
+                                        )}
+                                      </div>
+                                    );
+                                  })()}
                               </>
                             )}
                           </div>

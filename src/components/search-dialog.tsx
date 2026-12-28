@@ -3,11 +3,11 @@
 import { FileText, Search, User, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import { formatDisplayName, formatLifespan } from "@/lib/genealogy";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 
-import { BranchBadge } from "./branch-badge";
-import { CountryFlag, inferCountryCode } from "./country-flag";
+import { CountryFlag } from "./country-flag";
 
 interface SearchDialogProps {
   open: boolean;
@@ -148,14 +148,13 @@ export function SearchDialog({
                               size={10}
                             />
                             <span className="truncate">
-                              {p.birthPlace.split(",")[0]}
+                              {formatShortPlace(p.birthPlace)}
                             </span>
                           </span>
                         )}
                       </div>
                     </div>
                   </div>
-                  <BranchBadge side={p.familySide} />
                 </button>
               ))}
             </div>

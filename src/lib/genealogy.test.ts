@@ -622,4 +622,76 @@ describe("chat markdown recursive parser", () => {
     expect(inferCountryCode("Zwischenbergen, Aurich, Hannover")).toBe("DE");
     expect(inferCountryCode(null, "IT")).toBe("IT");
   });
+
+  it("formats concise places without showing both city and county", async () => {
+    const { formatShortPlace } = await import("./countries");
+    expect(
+      formatShortPlace("Sumpter Township, Cumberland County, Illinois"),
+    ).toBe("Sumpter Township, Illinois");
+    expect(formatShortPlace("Jefferson County, Kentucky")).toBe(
+      "Jefferson County, Kentucky",
+    );
+    expect(formatShortPlace("Illinois, United States")).toBe("Illinois");
+    expect(
+      formatShortPlace("Dallas, Dallas County, Texas, United States"),
+    ).toBe("Dallas, Texas");
+    expect(formatShortPlace("Bedford, Tarrant, Texas, United States")).toBe(
+      "Bedford, Texas",
+    );
+    expect(formatShortPlace("Bowie, Montague, TX")).toBe("Bowie, Texas");
+    expect(formatShortPlace("Velle, Ørsta, Møre og Romsdal, Norway")).toBe(
+      "Velle, Norway",
+    );
+  });
+
+  it("extracts military profiles accurately without commander-rank or spouse false positives", async () => {
+    const { extractMilitaryProfile, splitEventCitations } = await import(
+      "./military"
+    );
+    const archive = await getFamilyArchive();
+    const byId = new Map(archive.people.map((p) => [p.id, p]));
+    const evsOf = (id: string) =>
+      archive.lifeEvents.filter((e) => e.personId === id);
+
+    const mustGet = (id: string) => {
+      const p = byId.get(id);
+      if (!p) throw new Error(`Missing test person: ${id}`);
+      return p;
+    };
+
+    const walter = extractMilitaryProfile(
+      mustGet("walter-sparks"),
+      evsOf("walter-sparks"),
+    );
+    expect(walter?.branchCode).toBe("continental-militia");
+    expect(walter?.conflict).toBe("Revolutionary War");
+    expect(walter?.rank).toBe("1st Class Militiaman");
+
+    const bateman = extractMilitaryProfile(
+      mustGet("bateman-r-sparks"),
+      evsOf("bateman-r-sparks"),
+    );
+    expect(bateman?.branchCode).toBe("union-army");
+    expect(bateman?.conflict).toBe("Civil War");
+
+    const dora = extractMilitaryProfile(
+      mustGet("fs-dora-eugene-edwards-gx29-h73"),
+      evsOf("fs-dora-eugene-edwards-gx29-h73"),
+    );
+    expect(dora?.branchCode).toBe("us-navy");
+    expect(dora?.conflict).toBe("World War II");
+
+    // Non-veteran spouse should not be flagged as a servicemember
+    const luticia = extractMilitaryProfile(
+      mustGet("fs-luticia-lutitia-lavendar-k2qq-y8b"),
+      evsOf("fs-luticia-lutitia-lavendar-k2qq-y8b"),
+    );
+    expect(luticia).toBeNull();
+
+    const split = splitEventCitations(
+      "Drafted in the 1st Class of Capt. Joseph Beckett's Company (PA Archives 6th Ser., Vol. II, p. 344). Fellow ranger Edward Brant testified.",
+    );
+    expect(split.citations).toEqual(["PA Archives 6th Ser., Vol. II, p. 344"]);
+    expect(split.prose).not.toContain("PA Archives");
+  });
 });

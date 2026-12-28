@@ -143,3 +143,248 @@ export function inferCountryCode(
   }
   return "US";
 }
+
+const US_STATE_ABBR_TO_NAME: Record<string, string> = {
+  AL: "Alabama",
+  AK: "Alaska",
+  AZ: "Arizona",
+  AR: "Arkansas",
+  CA: "California",
+  CO: "Colorado",
+  CT: "Connecticut",
+  DE: "Delaware",
+  FL: "Florida",
+  GA: "Georgia",
+  HI: "Hawaii",
+  ID: "Idaho",
+  IL: "Illinois",
+  IN: "Indiana",
+  IA: "Iowa",
+  KS: "Kansas",
+  KY: "Kentucky",
+  LA: "Louisiana",
+  ME: "Maine",
+  MD: "Maryland",
+  MA: "Massachusetts",
+  MI: "Michigan",
+  MN: "Minnesota",
+  MS: "Mississippi",
+  MO: "Missouri",
+  MT: "Montana",
+  NE: "Nebraska",
+  NV: "Nevada",
+  NH: "New Hampshire",
+  NJ: "New Jersey",
+  NM: "New Mexico",
+  NY: "New York",
+  NC: "North Carolina",
+  ND: "North Dakota",
+  OH: "Ohio",
+  OK: "Oklahoma",
+  OR: "Oregon",
+  PA: "Pennsylvania",
+  RI: "Rhode Island",
+  SC: "South Carolina",
+  SD: "South Dakota",
+  TN: "Tennessee",
+  TX: "Texas",
+  UT: "Utah",
+  VT: "Vermont",
+  VA: "Virginia",
+  WA: "Washington",
+  WV: "West Virginia",
+  WI: "Wisconsin",
+  WY: "Wyoming",
+  DC: "Washington, D.C.",
+};
+
+const US_STATE_NAME_SET = new Set(
+  Object.values(US_STATE_ABBR_TO_NAME).map((s) => s.toLowerCase()),
+);
+
+function normalizeUsStateToken(token: string): string | null {
+  const cleaned = token
+    .replace(/\s*\([^)]*\)\s*/g, "")
+    .replace(/\.$/, "")
+    .trim();
+  const upper = cleaned.toUpperCase();
+  if (US_STATE_ABBR_TO_NAME[upper]) return US_STATE_ABBR_TO_NAME[upper];
+  if (US_STATE_NAME_SET.has(cleaned.toLowerCase())) {
+    return (
+      Object.values(US_STATE_ABBR_TO_NAME).find(
+        (s) => s.toLowerCase() === cleaned.toLowerCase(),
+      ) ?? cleaned
+    );
+  }
+  return null;
+}
+
+function normalizeCountryToken(token: string): string | null {
+  const lower = token.toLowerCase().trim();
+  if (
+    /^(united states|usa|u\.s\.a\.|u\.s\.|british colonial america)$/.test(
+      lower,
+    )
+  ) {
+    return "United States";
+  }
+  if (/^(norway|norge)$/.test(lower)) return "Norway";
+  if (/^(netherlands|nederland|holland)$/.test(lower)) return "Netherlands";
+  if (/^(germany|deutschland|preußen|preussen|prussia|hannover)$/.test(lower)) {
+    return "Germany";
+  }
+  if (/^(italy|italia)$/.test(lower)) return "Italy";
+  if (/^(england|scotland|wales)$/.test(lower)) {
+    return token.trim().replace(/^./, (c) => c.toUpperCase());
+  }
+  if (/^(united kingdom|great britain|uk)$/.test(lower)) {
+    return "United Kingdom";
+  }
+  if (/slovenia/.test(lower)) return "Slovenia";
+  if (/^(poland|polska)$/.test(lower)) return "Poland";
+  if (/^(sweden|sverige)$/.test(lower)) return "Sweden";
+  if (/^(denmark|danmark)$/.test(lower)) return "Denmark";
+  if (/^(ireland)$/.test(lower)) return "Ireland";
+  if (/^(canada)$/.test(lower)) return "Canada";
+  if (/^(france)$/.test(lower)) return "France";
+  if (/^(austria)$/.test(lower)) return "Austria";
+  if (/^(switzerland)$/.test(lower)) return "Switzerland";
+  if (/^(belgium)$/.test(lower)) return "Belgium";
+  if (/^(croatia)$/.test(lower)) return "Croatia";
+  return null;
+}
+
+function cleanPlacePart(raw: string): string {
+  return raw
+    .replace(
+      /\s*\((?:probable|likely|provisional|now [^)]+|formerly [^)]+|born [^)]+|or [^)]+)\)\s*/gi,
+      " ",
+    )
+    .replace(/^of\s+/i, "")
+    .replace(/\s+#\d+\b/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function isStreetAddress(part: string): boolean {
+  return /^\d+\s+/.test(part);
+}
+
+function isCountyLike(part: string): boolean {
+  return (
+    /\b(county|parish|co\.|twp\.?)\b/i.test(part) && !/\btownship\b/i.test(part)
+  );
+}
+
+function formatSinglePlace(raw: string): string {
+  // Handle parenthetical modern clarifications like "Yohogania County, Virginia (now Allegheny County, PA)"
+  const stripped = raw
+    .replace(/\s*\(now [^)]+\)/gi, "")
+    .replace(/\s*\(probable\)/gi, "")
+    .replace(/\s*\(provisional[^)]*\)/gi, "")
+    .trim();
+
+  const rawParts = stripped
+    .split(",")
+    .map(cleanPlacePart)
+    .filter((p) => p.length > 0);
+
+  if (rawParts.length === 0) return raw.trim();
+  if (rawParts.length === 1) {
+    return (
+      normalizeUsStateToken(rawParts[0]) ??
+      normalizeCountryToken(rawParts[0]) ??
+      rawParts[0]
+    );
+  }
+
+  // Detect US location
+  const lastCountry = normalizeCountryToken(rawParts[rawParts.length - 1]);
+  const working =
+    lastCountry === "United States" ? rawParts.slice(0, -1) : [...rawParts];
+
+  if (working.length === 0) return "United States";
+
+  const stateName = normalizeUsStateToken(working[working.length - 1]);
+  if (stateName) {
+    const beforeState = working.slice(0, -1).filter((p) => !isStreetAddress(p));
+    if (beforeState.length === 0) {
+      return stateName;
+    }
+    if (beforeState.length === 1) {
+      return `${beforeState[0]}, ${stateName}`;
+    }
+    // Both locality (city/town/township/institution) and county exist -> omit county!
+    const nonCounty = beforeState.filter(
+      (p) => !/\b(county|parish|co\.)\b/i.test(p),
+    );
+    // If the first part is a cemetery/church/hospital and the second is a city, prefer the city
+    const venueRx =
+      /\b(cemetery|church|hospital|memorial|funeral|station|fort|camp)\b/i;
+    let locality = nonCounty[0] ?? beforeState[0];
+    if (nonCounty.length >= 2 && venueRx.test(nonCounty[0])) {
+      locality = nonCounty[1];
+    }
+    // Avoid duplicating state name or bare county when locality equals county
+    if (locality.toLowerCase() === stateName.toLowerCase()) {
+      return stateName;
+    }
+    // If 2+ non-county parts remain (e.g. ["Bedford", "Tarrant"] where "Tarrant" is bare county),
+    // always keep the first (the city/town) and drop the county.
+    return `${locality}, ${stateName}`;
+  }
+
+  // Non-US location: simplify to "Town, Country" (or "Country" if only country)
+  const country = normalizeCountryToken(rawParts[rawParts.length - 1]);
+  if (country) {
+    let body = rawParts.slice(0, -1).filter((p) => !isStreetAddress(p));
+    // Collapse "Kent, England, United Kingdom" -> "Kent, England"
+    if (
+      country === "United Kingdom" &&
+      body.length >= 1 &&
+      /^(england|scotland|wales)$/i.test(body[body.length - 1])
+    ) {
+      const nation = body[body.length - 1];
+      const rest = body.slice(0, -1);
+      if (rest.length === 0) return nation;
+      return `${rest[0]}, ${nation}`;
+    }
+    // Remove duplicate country tokens (e.g., "Hannover, Preußen, Deutschland")
+    body = body.filter(
+      (p) => normalizeCountryToken(p)?.toLowerCase() !== country.toLowerCase(),
+    );
+    if (body.length === 0) return country;
+    // Drop redundant county/district/province between town and country
+    const nonCounty = body.filter((p) => !isCountyLike(p));
+    const locality = nonCounty[0] ?? body[0];
+    if (locality.toLowerCase() === country.toLowerCase()) return country;
+    return `${locality}, ${country}`;
+  }
+
+  // Fallback for non-standard 3+ segment strings: keep first and last
+  if (rawParts.length >= 3) {
+    return `${rawParts[0]}, ${rawParts[rawParts.length - 1]}`;
+  }
+  return rawParts.join(", ");
+}
+
+/**
+ * Condenses verbose archival place strings for UI display:
+ * - U.S.: `City, State` OR `County, State` OR `State` (never both city and county).
+ * - International: `Town, Country` OR `Country`.
+ * Raw full place strings remain untouched in GEDCOM / Postgres / edit forms.
+ */
+export function formatShortPlace(place: string | null | undefined): string {
+  if (!place) return "";
+  const trimmed = place.trim();
+  if (!trimmed) return "";
+
+  if (trimmed.includes("→")) {
+    return trimmed
+      .split("→")
+      .map((seg) => formatSinglePlace(seg.trim()))
+      .filter(Boolean)
+      .join(" → ");
+  }
+  return formatSinglePlace(trimmed);
+}

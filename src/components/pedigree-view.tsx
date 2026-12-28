@@ -2,6 +2,7 @@
 
 import { useMemo } from "react";
 
+import { formatShortPlace } from "@/lib/countries";
 import {
   type ArchiveIndex,
   formatDisplayName,
@@ -211,7 +212,7 @@ export function PedigreeView({
                         </div>
                         {person.birthPlace && (
                           <div className="truncate text-[11px] text-ink-subtle">
-                            {person.birthPlace}
+                            {formatShortPlace(person.birthPlace)}
                           </div>
                         )}
                       </div>

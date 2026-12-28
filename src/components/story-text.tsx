@@ -13,6 +13,8 @@ interface StoryTextProps {
   currentPerson: Person;
   index: ArchiveIndex;
   onSelectPerson: (personId: string) => void;
+  className?: string;
+  paragraphClassName?: string;
 }
 
 interface Candidate {
@@ -284,6 +286,8 @@ export function StoryText({
   currentPerson,
   index,
   onSelectPerson,
+  className = "space-y-3",
+  paragraphClassName = "text-pretty text-ink/90 text-sm leading-relaxed",
 }: StoryTextProps) {
   const { regex, aliasToPerson } = useMemo(() => {
     const neighborhood = collectFamilyNeighborhood(currentPerson, index);
@@ -365,7 +369,7 @@ export function StoryText({
   const mentionedIds = new Set<string>();
 
   return (
-    <div className="space-y-3">
+    <div className={className}>
       {paragraphs.map((para, pIdx) => {
         // Support explicit [[personId|Label]] or [[personId]] tokens first, then auto-match names in plain segments
         const tokenRe = /\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/gi;
@@ -420,7 +424,7 @@ export function StoryText({
         return (
           <p
             key={`para-${pIdx}-${para.slice(0, 16)}`}
-            className="text-pretty text-ink/90 text-sm leading-relaxed"
+            className={paragraphClassName}
           >
             {parts}
           </p>

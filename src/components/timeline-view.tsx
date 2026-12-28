@@ -2,11 +2,13 @@
 
 import { useMemo, useState } from "react";
 
+import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import { formatDisplayName } from "@/lib/genealogy";
+import { inferEventMilitaryBranch, splitEventCitations } from "@/lib/military";
 import type { FamilyArchive, Person } from "@/lib/types";
 
-import { BranchBadge } from "./branch-badge";
-import { CountryFlag, inferCountryCode } from "./country-flag";
+import { CountryFlag } from "./country-flag";
+import { MilitaryBadge } from "./military-badge";
 
 interface TimelineViewProps {
   archive: FamilyArchive;
@@ -198,52 +200,71 @@ export function TimelineView({
               </div>
 
               <div className="space-y-3 border-ink/12 border-l pl-6">
-                {items.map((item) => (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => onSelectPerson(item.person.id)}
-                    className="group relative block w-full rounded-2xl border border-ink/8 bg-white p-4 text-left shadow-sm transition-colors hover:border-ink/25"
-                  >
-                    <span className="-left-[29px] absolute top-5 size-2.5 rounded-full border-2 border-parchment-100 bg-ink/40 transition-colors group-hover:bg-ink" />
-                    <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <span className="font-medium font-mono text-ink-muted text-xs tabular-nums">
-                        {item.dateText}
-                      </span>
-                      <span className="rounded-full bg-parchment-200 px-2.5 py-0.5 font-medium text-[10px] text-ink-muted capitalize">
-                        {item.eventType}
-                      </span>
-                    </div>
-                    <h3 className="mt-1 font-serif text-ink text-lg">
-                      {item.title}
-                    </h3>
-                    <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-ink-muted text-xs">
-                      <span className="font-medium text-ink/80">
-                        {formatDisplayName(item.person)}
-                      </span>
-                      <BranchBadge side={item.person.familySide} />
-                      {item.place && (
-                        <span className="inline-flex items-center gap-1.5">
-                          <CountryFlag
-                            code={inferCountryCode(
-                              item.place,
-                              item.eventType === "birth"
-                                ? item.person.birthCountry
-                                : undefined,
-                            )}
-                            size={10}
-                          />
-                          {item.place}
+                {items.map((item) => {
+                  const shortPlace = formatShortPlace(item.place);
+                  const descParts = item.description
+                    ? splitEventCitations(item.description)
+                    : null;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => onSelectPerson(item.person.id)}
+                      className="group relative block w-full rounded-2xl border border-ink/8 bg-white p-4 text-left shadow-sm transition-colors hover:border-ink/25"
+                    >
+                      <span className="-left-[29px] absolute top-5 size-2.5 rounded-full border-2 border-parchment-100 bg-ink/40 transition-colors group-hover:bg-ink" />
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <span className="font-medium font-mono text-ink-muted text-xs tabular-nums">
+                          {item.dateText}
                         </span>
+                        <span className="inline-flex items-center gap-1.5 rounded-full bg-parchment-200 px-2.5 py-0.5 font-medium text-[10px] text-ink-muted capitalize">
+                          {item.eventType === "military" && (
+                            <MilitaryBadge
+                              branch={inferEventMilitaryBranch(
+                                item.title,
+                                item.description,
+                              )}
+                              size={9}
+                            />
+                          )}
+                          {item.eventType}
+                        </span>
+                      </div>
+                      <h3 className="mt-1 font-serif text-ink text-lg">
+                        {item.title}
+                      </h3>
+                      <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-ink-muted text-xs">
+                        <span className="font-medium text-ink/80">
+                          {formatDisplayName(item.person)}
+                        </span>
+                        {shortPlace && (
+                          <span className="inline-flex items-center gap-1.5">
+                            <CountryFlag
+                              code={inferCountryCode(
+                                item.place,
+                                item.eventType === "birth"
+                                  ? item.person.birthCountry
+                                  : undefined,
+                              )}
+                              size={10}
+                            />
+                            {shortPlace}
+                          </span>
+                        )}
+                      </div>
+                      {descParts?.prose && (
+                        <p className="mt-2 text-pretty text-ink/75 text-xs leading-relaxed">
+                          {descParts.prose}
+                        </p>
                       )}
-                    </div>
-                    {item.description && (
-                      <p className="mt-2 text-pretty text-ink/75 text-xs leading-relaxed">
-                        {item.description}
-                      </p>
-                    )}
-                  </button>
-                ))}
+                      {descParts && descParts.citations.length > 0 && (
+                        <div className="mt-1.5 font-mono text-[10.5px] text-ink-subtle">
+                          {descParts.citations.join(" · ")}
+                        </div>
+                      )}
+                    </button>
+                  );
+                })}
               </div>
             </section>
           ))}
