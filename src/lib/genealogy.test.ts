@@ -776,5 +776,21 @@ describe("chat markdown recursive parser", () => {
     expect(
       roseannSibs.find((s) => s.person.id === "joseph-peter-panichi"),
     ).toMatchObject({ kind: "half", label: "Half-brother" });
+
+    // Tokenized & fuzzy search regression tests
+    const { searchPeopleArchive } = await import("./search");
+    const peterPanHits = searchPeopleArchive(archive.people, "peter pan", 10);
+    expect(peterPanHits[0]?.id).toBe("peter-vincent-panichi");
+    expect(searchPeopleArchive(archive.people, "pete panichi", 10)[0]?.id).toBe(
+      "peter-vincent-panichi",
+    );
+    expect(
+      searchPeopleArchive(archive.people, "peter pannichi", 10)[0]?.id,
+    ).toBe("peter-vincent-panichi");
+    expect(
+      searchPeopleArchive(archive.people, "joe pan", 10).some(
+        (p) => p.id === "joseph-peter-panichi",
+      ),
+    ).toBe(true);
   });
 });

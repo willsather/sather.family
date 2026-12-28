@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 import { formatShortPlace, inferCountryCode } from "@/lib/countries";
 import { formatDisplayName, formatLifespan } from "@/lib/genealogy";
+import { searchArtifactsArchive, searchPeopleArchive } from "@/lib/search";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 
 import { CountryFlag } from "./country-flag";
@@ -40,38 +41,26 @@ export function SearchDialog({
     return () => window.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
-  const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const matchedPeople: Person[] = archive.people
-      .filter((p) => {
-        if (!q) return true;
-        return (
-          `${p.firstName} ${p.middleName ?? ""} ${p.lastName} ${p.maidenName ?? ""} ${p.nickname ?? ""}`
-            .toLowerCase()
-            .includes(q) ||
-          (p.birthPlace ?? "").toLowerCase().includes(q) ||
-          (p.occupation ?? "").toLowerCase().includes(q) ||
-          (p.story ?? "").toLowerCase().includes(q)
-        );
-      })
-      .slice(0, 8);
+  const peopleById = useMemo(
+    () => new Map(archive.people.map((p) => [p.id, p])),
+    [archive.people],
+  );
 
-    const matchedArtifacts: Artifact[] = archive.artifacts
-      .filter((a) => {
-        if (!q) return false;
-        return (
-          a.title.toLowerCase().includes(q) ||
-          (a.description ?? "").toLowerCase().includes(q) ||
-          (a.place ?? "").toLowerCase().includes(q) ||
-          (a.transcription ?? "").toLowerCase().includes(q) ||
-          (a.translation ?? "").toLowerCase().includes(q) ||
-          (a.analysis ?? "").toLowerCase().includes(q)
-        );
-      })
-      .slice(0, 5);
+  const results = useMemo(() => {
+    const matchedPeople: Person[] = searchPeopleArchive(
+      archive.people,
+      query,
+      10,
+    );
+    const matchedArtifacts: Artifact[] = searchArtifactsArchive(
+      archive.artifacts,
+      peopleById,
+      query,
+      6,
+    );
 
     return { matchedPeople, matchedArtifacts };
-  }, [archive, query]);
+  }, [archive, peopleById, query]);
 
   if (!open) return null;
 
