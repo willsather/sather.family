@@ -156,7 +156,7 @@ export function TimelineView({
         <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="text-balance font-serif text-3xl text-ink">
-              Family Timeline
+              Timeline
             </h1>
             <p className="mt-1 text-ink-muted text-sm">
               Three centuries of documented milestones across Norway, Europe,

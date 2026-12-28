@@ -30,10 +30,10 @@ interface FanChartProps {
   maxGenerations: number;
   colorMode: "lineage" | "confidence" | "verification";
   selectedPersonId: string | null;
+  highlightedPersonId?: string | null;
   zoom: number;
   onZoomChange: (zoom: number) => void;
   onSelectPerson: (personId: string) => void;
-  onSwitchRoot?: (personId: string) => void;
 }
 
 export function FanChart({
@@ -44,6 +44,7 @@ export function FanChart({
   maxGenerations,
   colorMode,
   selectedPersonId,
+  highlightedPersonId,
   zoom,
   onZoomChange,
   onSelectPerson,
@@ -113,6 +114,38 @@ export function FanChart({
     const h = el.clientHeight;
     setPan({ x: 0, y: Math.round(h * 0.06) });
   }, []);
+
+  // smoothly center & zoom onto a highlighted ancestor when "Show in tree" is triggered
+  useEffect(() => {
+    if (!highlightedPersonId) return;
+    if (
+      highlightedPersonId === rootId ||
+      highlightedPersonId === combinedSpouseId
+    ) {
+      onZoomChange(0.85);
+      setPan({ x: 0, y: 40 });
+      return;
+    }
+    const targetWedge = wedges.find((w) => w.person.id === highlightedPersonId);
+    if (!targetWedge) return;
+    const midAngle = (targetWedge.startAngle + targetWedge.endAngle) / 2;
+    const midRadius = (targetWedge.innerRadius + targetWedge.outerRadius) / 2;
+    const pos = polarToCartesian(midRadius, midAngle);
+    const targetZoom =
+      targetWedge.generation >= 6
+        ? 1.15
+        : targetWedge.generation >= 4
+          ? 0.92
+          : 0.78;
+    onZoomChange(targetZoom);
+    // SVG origin sits at (50%, 62%); shift pan so pos lands near viewport center
+    const el = containerRef.current;
+    const offsetY = el ? -Math.round(el.clientHeight * 0.08) : -40;
+    setPan({
+      x: Math.round(-pos.x * targetZoom),
+      y: Math.round(-pos.y * targetZoom + offsetY),
+    });
+  }, [highlightedPersonId, wedges, rootId, combinedSpouseId, onZoomChange]);
 
   const handleWheel = useCallback(
     (e: React.WheelEvent<HTMLDivElement>) => {
@@ -307,7 +340,14 @@ export function FanChart({
           {wedges.map((w) => {
             const isHovered = hoveredWedge?.key === w.key;
             const isSelected = selectedPersonId === w.person.id;
-            const isDimmed = isVerificationMode && spotlightUnknown;
+            const isHighlighted = highlightedPersonId === w.person.id;
+            const isSpotlightDimmed =
+              Boolean(highlightedPersonId) &&
+              !isHighlighted &&
+              !isHovered &&
+              wedges.some((x) => x.person.id === highlightedPersonId);
+            const isDimmed =
+              (isVerificationMode && spotlightUnknown) || isSpotlightDimmed;
             const pathD = describeArcWedge(
               w.innerRadius,
               w.outerRadius,
@@ -319,17 +359,23 @@ export function FanChart({
               : undefined;
             const fill =
               isVerificationMode && spectrum
-                ? isSelected || isHovered
+                ? isSelected || isHighlighted || isHovered
                   ? spectrum.hoverFill
                   : spectrum.fill
-                : getWedgeFill(w.quadrant, w.generation, isHovered, isSelected);
-            const stroke = isSelected
-              ? "#1C1B18"
-              : isHovered
-                ? "rgba(28,27,24,0.72)"
-                : isVerificationMode && spectrum
-                  ? spectrum.stroke
-                  : "#FAF9F5";
+                : getWedgeFill(
+                    w.quadrant,
+                    w.generation,
+                    isHovered,
+                    isSelected || isHighlighted,
+                  );
+            const stroke =
+              isSelected || isHighlighted
+                ? "#1C1B18"
+                : isHovered
+                  ? "rgba(28,27,24,0.72)"
+                  : isVerificationMode && spectrum
+                    ? spectrum.stroke
+                    : "#FAF9F5";
             const isProbable = w.verificationTier !== "confirmed";
 
             return (
@@ -341,7 +387,9 @@ export function FanChart({
                 aria-label={`${formatDisplayName(w.person)}, ${formatLifespan(w.person)}${
                   spectrum ? `, ${spectrum.label}` : ""
                 }`}
-                style={{ opacity: isDimmed ? 0.22 : 1 }}
+                style={{
+                  opacity: isDimmed ? (isSpotlightDimmed ? 0.34 : 0.22) : 1,
+                }}
                 onMouseEnter={() => {
                   setHoveredEmpty(null);
                   setHoveredWedge(w);
@@ -363,11 +411,20 @@ export function FanChart({
                   d={pathD}
                   fill={fill}
                   stroke={stroke}
-                  strokeWidth={isSelected ? 2 : isHovered ? 1.5 : 1.15}
+                  strokeWidth={
+                    isHighlighted
+                      ? 3.2
+                      : isSelected
+                        ? 2
+                        : isHovered
+                          ? 1.5
+                          : 1.15
+                  }
                   strokeDasharray={
                     !isVerificationMode &&
                     isProbable &&
                     !isSelected &&
+                    !isHighlighted &&
                     !isHovered
                       ? "4 3"
                       : undefined
@@ -553,8 +610,6 @@ function WedgeLabel({ wedge, zoom }: { wedge: FanWedge; zoom: number }) {
   if (useRadial) {
     // point outward along the ray, keeping left-side text right-side up
     rotation = midAngle < 0 ? midAngle + 90 : midAngle - 90;
-  } else if (midAngle > 90 || midAngle < -90) {
-    rotation = midAngle + 180;
   }
 
   if (!useRadial) {

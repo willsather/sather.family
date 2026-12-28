@@ -620,7 +620,7 @@ export function PlacesView({ archive, onSelectPerson }: PlacesViewProps) {
         <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h1 className="font-serif text-3xl text-ink tracking-tight">
-              Ancestral Places
+              Places
             </h1>
             <p className="mt-1 text-ink-muted text-sm">
               Zoom in to move from countries to states &amp; regions to

@@ -1,6 +1,6 @@
 "use client";
 
-import { FileText, Search, User, X } from "lucide-react";
+import { ArrowRight, FileText, Search, User, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { formatShortPlace, inferCountryCode } from "@/lib/countries";
@@ -15,6 +15,7 @@ interface SearchDialogProps {
   onClose: () => void;
   onSelectPerson: (personId: string) => void;
   onSelectArtifact: (artifact: Artifact) => void;
+  onAsk?: (query: string) => void;
 }
 
 export function SearchDialog({
@@ -23,6 +24,7 @@ export function SearchDialog({
   onClose,
   onSelectPerson,
   onSelectArtifact,
+  onAsk,
 }: SearchDialogProps) {
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement | null>(null);
@@ -94,6 +96,20 @@ export function SearchDialog({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (
+                e.key === "Enter" &&
+                query.trim().length > 0 &&
+                results.matchedPeople.length === 0 &&
+                results.matchedArtifacts.length === 0 &&
+                onAsk
+              ) {
+                e.preventDefault();
+                const q = query.trim();
+                onClose();
+                onAsk(q);
+              }
+            }}
             placeholder="Search ancestors, places, documents, or transcriptions..."
             className="w-full bg-transparent text-ink text-sm outline-none placeholder:text-ink-subtle"
           />
@@ -194,8 +210,26 @@ export function SearchDialog({
 
           {results.matchedPeople.length === 0 &&
             results.matchedArtifacts.length === 0 && (
-              <div className="py-10 text-center text-ink-muted text-sm">
-                No people or documents match &ldquo;{query}&rdquo;.
+              <div className="px-3 py-8 text-center">
+                <p className="text-ink-muted text-sm">
+                  No people or documents match &ldquo;{query.trim()}&rdquo;.
+                </p>
+                {onAsk && query.trim().length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const q = query.trim();
+                      onClose();
+                      onAsk(q);
+                    }}
+                    className="mt-4 inline-flex max-w-full items-center gap-2 rounded-full border border-ink/15 bg-white px-4 py-2 font-medium text-ink text-xs shadow-xs transition-colors hover:border-ink/35 hover:bg-parchment-50"
+                  >
+                    <span className="truncate">
+                      Ask &ldquo;{query.trim()}&rdquo;
+                    </span>
+                    <ArrowRight className="size-3.5 shrink-0 text-ink-muted" />
+                  </button>
+                )}
               </div>
             )}
         </div>

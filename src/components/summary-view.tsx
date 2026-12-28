@@ -21,7 +21,11 @@ import type { FamilyArchive } from "@/lib/types";
 
 import { CountryFlag } from "./country-flag";
 import { HeritageTable } from "./heritage-table";
+import { MigrationOverview } from "./summary/migration-overview";
+import { MilestonesOverview } from "./summary/milestones-overview";
 import { MilitaryOverview } from "./summary/military-overview";
+import { OccupationsOverview } from "./summary/occupations-overview";
+import { OnThisMonth } from "./summary/on-this-month";
 
 interface SummaryViewProps {
   archive: FamilyArchive;
@@ -172,9 +176,7 @@ export function SummaryView({
     <div className="h-full w-full overflow-y-auto overscroll-contain bg-parchment-100 px-4 pt-20 pb-28 sm:px-8 sm:pt-24">
       <div className="mx-auto max-w-5xl space-y-8">
         <div>
-          <h1 className="text-balance font-serif text-3xl text-ink">
-            Archive Summary
-          </h1>
+          <h1 className="text-balance font-serif text-3xl text-ink">Summary</h1>
           <p className="mt-1 text-ink-muted text-sm">
             Heritage, military service, origins, and archive highlights.
           </p>
@@ -314,6 +316,33 @@ export function SummaryView({
 
         {/* MILITARY SERVICE OVERVIEW */}
         <MilitaryOverview
+          archive={archive}
+          index={index}
+          onSelectPerson={onSelectPerson}
+        />
+
+        {/* MIGRATION WAVES */}
+        <MigrationOverview
+          archive={archive}
+          index={index}
+          onSelectPerson={onSelectPerson}
+        />
+
+        {/* LONGEVITY & FAMILY MILESTONES */}
+        <MilestonesOverview
+          archive={archive}
+          index={index}
+          onSelectPerson={onSelectPerson}
+        />
+
+        {/* OCCUPATIONS & TRADES */}
+        <OccupationsOverview
+          archive={archive}
+          onSelectPerson={onSelectPerson}
+        />
+
+        {/* ON THIS MONTH */}
+        <OnThisMonth
           archive={archive}
           index={index}
           onSelectPerson={onSelectPerson}

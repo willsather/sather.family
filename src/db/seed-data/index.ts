@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import {
@@ -19,10 +19,25 @@ export const SEED_GEDCOM_PATH = path.join(
   "sather-family.ged",
 );
 
-const rawGedcom = readFileSync(SEED_GEDCOM_PATH, "utf8");
-const parsed = parseGedcomToArchive(rawGedcom);
+export const SEED_GEDCOM_AVAILABLE = existsSync(SEED_GEDCOM_PATH);
 
-export const SEED_GEDCOM_HASH = computeGedcomHash(rawGedcom);
+const rawGedcom = SEED_GEDCOM_AVAILABLE
+  ? readFileSync(SEED_GEDCOM_PATH, "utf8")
+  : "";
+const parsed = SEED_GEDCOM_AVAILABLE
+  ? parseGedcomToArchive(rawGedcom)
+  : {
+      people: [],
+      parentChild: [],
+      unions: [],
+      lifeEvents: [],
+      artifacts: [],
+      sources: [],
+    };
+
+export const SEED_GEDCOM_HASH = SEED_GEDCOM_AVAILABLE
+  ? computeGedcomHash(rawGedcom)
+  : "";
 export const SEED_PEOPLE: NewPersonRow[] = parsed.people.map((p) => ({
   ...p,
   sex: p.sex ?? "Unknown",

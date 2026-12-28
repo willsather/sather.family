@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import path from "node:path";
 import { and, eq, inArray, sql } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
@@ -45,6 +46,7 @@ import {
 } from "./schema";
 import {
   SEED_ARTIFACTS,
+  SEED_GEDCOM_AVAILABLE,
   SEED_GEDCOM_HASH,
   SEED_LIFE_EVENTS,
   SEED_PARENT_CHILD,
@@ -308,9 +310,13 @@ export function ensureMigratedAndSeeded(): Promise<void> {
   if (!bootstrapPromise) {
     bootstrapPromise = (async () => {
       const db = getDb();
-      await migrate(db, {
-        migrationsFolder: path.join(process.cwd(), "drizzle"),
-      });
+      const migrationsFolder = path.join(process.cwd(), "drizzle");
+      if (existsSync(migrationsFolder)) {
+        await migrate(db, { migrationsFolder });
+      }
+      if (!SEED_GEDCOM_AVAILABLE) {
+        return;
+      }
       const [metaRow] = await db
         .select({ value: archiveMeta.value })
         .from(archiveMeta)

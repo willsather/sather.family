@@ -17,6 +17,7 @@ import {
   Square,
   User,
 } from "lucide-react";
+import { useRouter, useSearchParams } from "next/navigation";
 import {
   type FormEvent,
   Fragment,
@@ -156,6 +157,9 @@ export function ChatView({
   const [draft, setDraft] = useState("");
   const scrollEndRef = useRef<HTMLDivElement | null>(null);
   const inputRef = useRef<HTMLInputElement | null>(null);
+  const searchParams = useSearchParams();
+  const router = useRouter();
+  const handledQueryRef = useRef<string | null>(null);
 
   const artifactsById = useMemo(
     () => new Map(archive.artifacts.map((a) => [a.id, a])),
@@ -237,6 +241,15 @@ export function ChatView({
     [agent, isResuming],
   );
 
+  const initialQueryParam = searchParams.get("q");
+  useEffect(() => {
+    const q = initialQueryParam?.trim();
+    if (!q || isResuming || handledQueryRef.current === q) return;
+    handledQueryRef.current = q;
+    router.replace("/ask", { scroll: false });
+    void submitPrompt(q);
+  }, [initialQueryParam, isResuming, router, submitPrompt]);
+
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     void submitPrompt(draft);
@@ -265,9 +278,7 @@ export function ChatView({
         <div className="mx-auto flex w-full max-w-3xl flex-col gap-6">
           {/* Clean header (no clutter subtitle) */}
           <div className="flex items-end justify-between gap-3 border-ink/8 border-b pb-4">
-            <h1 className="font-serif text-2xl text-ink sm:text-3xl">
-              Ask the Family Archive
-            </h1>
+            <h1 className="font-serif text-2xl text-ink sm:text-3xl">Ask</h1>
             {agent.messages.length > 0 && (
               <button
                 type="button"

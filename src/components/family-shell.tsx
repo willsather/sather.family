@@ -9,6 +9,7 @@ import {
   Network,
   Plus,
   Search,
+  X,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -36,7 +37,9 @@ type ActiveView =
   | "summary"
   | "chat";
 type TreeMode = "fan" | "pedigree";
-type RootPreset = "sather" | "custom";
+
+const ROOT_PERSON_ID = "william-sather";
+const COMBINED_SPOUSE_ID = "allison-sather";
 
 const VIEW_ROUTES: ReadonlyArray<readonly [ActiveView, string, string]> = [
   ["tree", "Tree", "/"],
@@ -75,24 +78,18 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
   const router = useRouter();
   const activeView = pathnameToView(pathname);
   const [archive, setArchive] = useState<FamilyArchive>(initialArchive);
-  const [artifactsMode, setArtifactsMode] = useState<"gallery" | "index">(
-    "gallery",
-  );
   const index = useMemo(() => buildArchiveIndex(archive), [archive]);
 
   const routePersonId = extractRouteId(pathname, "/people/");
   const routeArtifactId = extractRouteId(pathname, "/artifact/");
   const selectedPersonId = searchParams.get("person") ?? routePersonId;
   const selectedArtifactId = searchParams.get("artifact") ?? routeArtifactId;
+  const highlightedPersonId = searchParams.get("highlight");
   const treeColorMode: "lineage" | "confidence" =
     searchParams.get("view") === "verification" ? "confidence" : "lineage";
   const treeMode: TreeMode =
     searchParams.get("chart") === "pedigree" ? "pedigree" : "fan";
-  const urlRootId = searchParams.get("root");
-  const rootPreset: RootPreset =
-    urlRootId && index.byId.has(urlRootId) ? "custom" : "sather";
-  const rootId =
-    rootPreset === "custom" && urlRootId ? urlRootId : "william-sather";
+  const rootId = ROOT_PERSON_ID;
 
   const updateUrlParams = useCallback(
     (
@@ -288,47 +285,40 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
     }
   };
 
-  const selectPreset = (preset: RootPreset, customId?: string) => {
-    if (preset === "sather") {
-      setMaxGenerations(maxAvailableGenerations);
-      updateUrlParams((params) => {
-        params.delete("root");
-      });
-    } else if (customId) {
-      updateUrlParams((params) => {
-        params.set("root", customId);
-      });
-    }
-    setRootMenuOpen(false);
-  };
-
   const handleShowInTree = (personId: string) => {
-    const isDefaultCouple =
-      personId === "william-sather" || personId === "allison-sather";
-    if (isDefaultCouple) {
-      setMaxGenerations(maxAvailableGenerations);
-    }
+    setMaxGenerations(maxAvailableGenerations);
     updateUrlParams(
       (params) => {
-        params.set("person", personId);
-        if (isDefaultCouple) {
-          params.delete("root");
-        } else {
-          params.set("root", personId);
-        }
+        params.delete("person");
+        params.delete("root");
+        params.set("highlight", personId);
       },
       { push: true, targetPath: "/" },
     );
   };
 
+  const clearHighlight = useCallback(() => {
+    updateUrlParams((params) => {
+      params.delete("highlight");
+    });
+  }, [updateUrlParams]);
+
+  const handleAskFromSearch = useCallback(
+    (query: string) => {
+      const trimmed = query.trim();
+      if (!trimmed) return;
+      router.push(`/ask?q=${encodeURIComponent(trimmed)}`);
+    },
+    [router],
+  );
+
   const setClampedFanZoom = (val: number) => {
     setFanZoom(Math.min(2.6, Math.max(0.28, Number(val.toFixed(2)))));
   };
 
-  const rootLabel =
-    rootPreset === "sather"
-      ? "Sather"
-      : `${index.byId.get(rootId)?.firstName ?? "Sather"}`;
+  const highlightedPerson = highlightedPersonId
+    ? (index.byId.get(highlightedPersonId) ?? null)
+    : null;
 
   return (
     <div className="relative h-dvh w-full overflow-hidden bg-parchment-100">
@@ -348,12 +338,11 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               archive={archive}
               index={index}
               rootId={rootId}
-              combinedSpouseId={
-                rootPreset === "sather" ? "allison-sather" : null
-              }
+              combinedSpouseId={COMBINED_SPOUSE_ID}
               maxGenerations={maxGenerations}
               colorMode={treeColorMode}
               selectedPersonId={selectedPersonId}
+              highlightedPersonId={highlightedPersonId}
               zoom={fanZoom}
               onZoomChange={setFanZoom}
               onSelectPerson={setSelectedPersonId}
@@ -364,7 +353,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               rootId={rootId}
               maxGenerations={maxGenerations}
               colorMode={treeColorMode}
-              selectedPersonId={selectedPersonId}
+              selectedPersonId={selectedPersonId ?? highlightedPersonId}
               onSelectPerson={setSelectedPersonId}
             />
           ))}
@@ -373,10 +362,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
           <ArtifactsView
             artifacts={archive.artifacts}
             peopleById={index.byId}
-            mode={artifactsMode}
-            onModeChange={setArtifactsMode}
             onSelectArtifact={setSelectedArtifact}
-            onSelectPerson={setSelectedPersonId}
           />
         )}
 
@@ -425,7 +411,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
               className="archival-pill flex items-center gap-1.5 rounded-full px-3.5 py-2 text-ink transition-colors hover:bg-white sm:gap-2 sm:px-4"
             >
               <span className="font-serif text-base italic leading-none sm:text-lg">
-                {rootLabel}
+                Sather
               </span>
               <ChevronDown className="size-3.5 text-ink-muted" />
             </button>
@@ -440,85 +426,57 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
                 className="archival-card absolute top-full left-0 mt-2 w-64 overflow-hidden rounded-2xl p-1.5"
               >
                 <div className="px-3 py-1.5 font-medium text-[10px] text-ink-subtle uppercase">
-                  Family Tree
+                  Sather Family
                 </div>
                 <button
                   type="button"
-                  onClick={() => selectPreset("sather")}
-                  className={`flex w-full flex-col rounded-xl px-3 py-2 text-left transition-colors ${
-                    rootPreset === "sather"
-                      ? "bg-parchment-200 text-ink"
-                      : "hover:bg-parchment-100"
-                  }`}
+                  onClick={() => {
+                    setSelectedPersonId("william-sather");
+                    setRootMenuOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-ink text-xs hover:bg-parchment-100"
                 >
-                  <span className="font-serif text-ink text-sm">
-                    Sather Family
-                  </span>
-                  <span className="text-[11px] text-ink-muted">
-                    Will &amp; Allison — full combined lineages
-                  </span>
+                  <span>Open Will&apos;s profile</span>
                 </button>
-                <div className="mt-1 border-ink/8 border-t pt-1">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSelectedPersonId("william-sather");
-                      setRootMenuOpen(false);
-                    }}
-                    className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
-                  >
-                    <span>Open Will&apos;s profile</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSelectedPersonId("allison-sather");
-                      setRootMenuOpen(false);
-                    }}
-                    className="flex w-full items-center justify-between rounded-xl px-3 py-1.5 text-left text-ink-muted text-xs hover:bg-parchment-100 hover:text-ink"
-                  >
-                    <span>Open Allison&apos;s profile</span>
-                  </button>
-                </div>
-                {(() => {
-                  const focused =
-                    rootPreset === "custom" ? index.byId.get(rootId) : null;
-                  return focused ? (
-                    <div className="mt-1 border-ink/8 border-t px-3 py-2 text-[11px] text-ink-muted">
-                      Focused on{" "}
-                      <strong className="font-serif text-ink">
-                        {formatDisplayName(focused)}
-                      </strong>
-                    </div>
-                  ) : null;
-                })()}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedPersonId("allison-sather");
+                    setRootMenuOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-ink text-xs hover:bg-parchment-100"
+                >
+                  <span>Open Allison&apos;s profile</span>
+                </button>
               </div>
             )}
           </div>
 
-          {/* TOP CENTER (DESKTOP): CONTEXTUAL ARTIFACTS GALLERY / INDEX SWITCH */}
-          {activeView === "artifacts" && (
-            <div className="pointer-events-auto hidden md:block">
-              <div className="archival-pill flex items-center gap-1 rounded-full p-1">
-                {(
-                  [
-                    ["gallery", "Gallery"],
-                    ["index", "Index"],
-                  ] as const
-                ).map(([k, label]) => (
-                  <button
-                    key={k}
-                    type="button"
-                    onClick={() => setArtifactsMode(k)}
-                    className={`rounded-full px-4 py-1.5 font-medium text-xs transition-colors ${
-                      artifactsMode === k
-                        ? "bg-parchment-200 text-ink"
-                        : "text-ink-muted hover:text-ink"
-                    }`}
-                  >
-                    {label}
-                  </button>
-                ))}
+          {/* TOP CENTER: ACTIVE TREE HIGHLIGHT PILL */}
+          {activeView === "tree" && highlightedPerson && !selectedPerson && (
+            <div className="pointer-events-auto">
+              <div className="archival-pill flex items-center gap-2 rounded-full py-1.5 pr-1.5 pl-3.5 text-ink text-xs">
+                <span className="truncate">
+                  Highlighting{" "}
+                  <strong className="font-serif">
+                    {formatDisplayName(highlightedPerson)}
+                  </strong>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setSelectedPersonId(highlightedPerson.id)}
+                  className="rounded-full bg-parchment-200 px-2.5 py-0.5 font-medium text-[11px] text-ink transition-colors hover:bg-parchment-300"
+                >
+                  Profile
+                </button>
+                <button
+                  type="button"
+                  onClick={clearHighlight}
+                  aria-label="Clear tree highlight"
+                  className="flex size-6 items-center justify-center rounded-full text-ink-muted hover:bg-parchment-200 hover:text-ink"
+                >
+                  <X className="size-3.5" />
+                </button>
               </div>
             </div>
           )}
@@ -797,6 +755,7 @@ export function FamilyShell({ initialArchive }: FamilyShellProps) {
         onClose={() => setSearchOpen(false)}
         onSelectPerson={setSelectedPersonId}
         onSelectArtifact={setSelectedArtifact}
+        onAsk={handleAskFromSearch}
       />
     </div>
   );
