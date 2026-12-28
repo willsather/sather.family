@@ -336,7 +336,9 @@ export function getOrderedParents(
   index: ArchiveIndex,
   personId: string,
 ): [Person | null, Person | null] {
-  const parents = index.parentsOf.get(personId) ?? [];
+  const parents = (index.parentsOf.get(personId) ?? []).filter(
+    (p) => getParentChildType(index, p.id, personId) === "biological",
+  );
   if (parents.length === 0) return [null, null];
   if (parents.length === 1) {
     return parents[0].sex === "Female"
@@ -696,7 +698,9 @@ export function findRelationshipPaths(
       });
       return;
     }
-    const parents = index.parentsOf.get(currId) ?? [];
+    const parents = (index.parentsOf.get(currId) ?? []).filter(
+      (p) => getParentChildType(index, p.id, currId) === "biological",
+    );
     for (const p of parents) {
       if (path.includes(p.id)) continue;
       const stepLabel =
@@ -745,7 +749,10 @@ export function findRelationshipPaths(
         spousePaths.push({ personIds: [...path], label, steps: [...steps] });
         return;
       }
-      for (const p of index.parentsOf.get(currId) ?? []) {
+      for (const p of (index.parentsOf.get(currId) ?? []).filter(
+        (parent) =>
+          getParentChildType(index, parent.id, currId) === "biological",
+      )) {
         if (path.includes(p.id)) continue;
         dfsSpouse(
           p.id,

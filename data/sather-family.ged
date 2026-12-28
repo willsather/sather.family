@@ -681,11 +681,11 @@
 1 BIRT
 2 DATE 14 JAN 1876
 3 PHRASE January 14, 1876
-2 PLAC Minnesota
+2 PLAC Nannestad, Akershus, Norway
 3 MAP
 4 LATI N47.068
 4 LONG W96.26
-2 _COUNTRY US
+2 _COUNTRY NO
 1 DEAT
 2 DATE 22 FEB 1956
 3 PHRASE February 22, 1956
@@ -705,7 +705,7 @@
 1 _STORY Born January 14, 1876 in Minnesota and lovingly known as 'Tilla,' Otillia Berg married Matthias ('Math') Sather and built a warm, enduring farm household in Keene Township, Clay County. Together they raised five children—Alma, Carl John, Mabel, Melvin, and Harold—weathered the heartbreak of losing fifteen-year-old Mabel in December 1918, and watched two sons serve in World War II.
 2 CONT
 2 CONT After nearly sixty years beside Matthias, she passed away February 22, 1956—just two months after him—and rests at Keene Lutheran Cemetery.
-1 NOTE Parents not yet verified in primary records. Lead to check: Jens Berg (1830–1914) and Anne Berg (1829–1916) buried in the same Keene Lutheran Cemetery.
+1 NOTE Baptized Dina Otilie on April 13, 1876 in Nannestad, Akershus, Norway (b. January 14, 1876; Digitalarkivet pd00000028035511, parents Jens Kristian Augustinusen & Anne Olsdatter). Emigrated age 7 aboard S.S. Angelo on April 20, 1883.
 0 @I25@ INDI
 1 EXID alma-sather
 2 TYPE https://sather.family/person
@@ -1955,28 +1955,28 @@
 0 @I62@ INDI
 1 EXID john-peder-juve
 2 TYPE https://sather.family/person
-1 NAME John Peder /Juve/
+1 NAME John Andreas Peder /Juve/
 2 GIVN John
-2 _MIDN Peder
+2 _MIDN Andreas Peder
 2 SURN Juve
 1 SEX M
 1 _LIVING N
 1 _SIDE juve
 1 _CONF verified
 1 BIRT
-2 DATE FEB 1910
-3 PHRASE February 1910
+2 DATE 21 NOV 1910
+3 PHRASE November 21, 1910
 2 _COUNTRY US
 1 DEAT
-2 DATE JAN 1924
-3 PHRASE January 1924
+2 DATE 23 JAN 1924
+3 PHRASE January 23, 1924
 2 _COUNTRY US
 1 BURI
 2 PLAC Concordia Cemetery (Sect 2, Ln 21, Lot 10), Clay County, Minnesota
 1 _STORY Eldest son of Alden Oberlin Juve and Edna Elenora (Boen) Juve, carrying the names of both his grandfathers—John O. Juve and Peder Olsen Bøen.
 2 CONT
 2 CONT Born in February 1910 on the Red River Valley family farm and older brother to Gordon Kenneth Juve, he passed away tragically young in January 1924 and rests beside his parents in Section 2 of Concordia Cemetery.
-1 NOTE Concordia Cemetery register records 'John Andrew Juve (Jan 23–28, 1924)' in lot 10; confirm whether distinct infant or same child.
+1 NOTE Baptized John Andreas Peder Juve (b. Nov 21, 1910; bap. Jan 7, 1911, Concordia Lutheran Church 1911 #1); died Jan 23, 1924 age 13 (Concordia Burials 1924 #1; Sec 2 Ln 21 Lot 10).
 0 @I63@ INDI
 1 EXID arthur-james-juve
 2 TYPE https://sather.family/person
@@ -2754,8 +2754,8 @@
 1 _SIDE juve
 1 _CONF verified
 1 BIRT
-2 DATE APR 1885
-3 PHRASE April 1885
+2 DATE 8 APR 1885
+3 PHRASE April 8, 1885
 2 PLAC Morken Township, Clay County, Minnesota
 3 MAP
 4 LATI N46.9631
@@ -2831,8 +2831,8 @@
 1 _SIDE juve
 1 _CONF verified
 1 BIRT
-2 DATE OCT 1914
-3 PHRASE October 1914
+2 DATE 27 OCT 1914
+3 PHRASE October 27, 1914
 2 _COUNTRY US
 1 DEAT
 2 DATE JUL 1996
@@ -2860,8 +2860,9 @@
 3 PHRASE December 1916
 2 _COUNTRY US
 1 DEAT
-2 DATE AUG 1985
-3 PHRASE August 1985
+2 DATE 21 AUG 1985
+3 PHRASE August 21, 1985
+2 PLAC Fergus Falls, Otter Tail County, Minnesota, United States
 2 _COUNTRY US
 1 _STORY Born in December 1916 to Martin Adolf Morken and Emma (Bergseng) Morken, Alvin grew up between Grygla and the family's Morken Township homestead in Clay County alongside siblings Sidney and Mildred (Morken) Juve.
 2 CONT
@@ -6474,6 +6475,8 @@
 1 _SIDE rutar
 1 _CONF verified
 1 BIRT
+2 DATE 6 OCT 1884
+3 PHRASE October 6, 1884
 2 PLAC Italy
 2 _COUNTRY IT
 1 DEAT
@@ -7350,16 +7353,16 @@
 1 _CONF probable
 1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed"}
 1 BIRT
-2 DATE 1883
-3 PHRASE 24 March 1883
+2 DATE 25 MAR 1883
+3 PHRASE March 25, 1883
 2 PLAC Bowie, Montague, TX
 3 MAP
 4 LATI N33.5589
 4 LONG W97.8483
 1 DEAT
-2 DATE 1971
-3 PHRASE 9 March 1971
-2 PLAC Dallas, Texas, United States
+2 DATE 9 MAR 1971
+3 PHRASE March 9, 1971
+2 PLAC Dallas, Dallas County, Texas, United States
 3 MAP
 4 LATI N32.76667
 4 LONG W96.78333
@@ -10282,8 +10285,8 @@
 1 _CONF verified
 1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed"}
 1 BIRT
-2 DATE 1830
-3 PHRASE 17 September 1830
+2 DATE 17 SEP 1831
+3 PHRASE September 17, 1831
 2 PLAC Greenfield Bend, Maury, Tennessee, United States
 3 MAP
 4 LATI N35.6828
@@ -15331,13 +15334,25 @@
 1 _CONF verified
 1 _VERIF {"name":"confirmed"}
 1 BIRT
-2 DATE ABT 1929
-3 PHRASE c. 1929
+2 DATE 10 NOV 1932
+3 PHRASE November 10, 1932
+2 PLAC St. Marys, Pleasants County, West Virginia, United States
 2 _COUNTRY US
+1 DEAT
+2 DATE 20 NOV 2020
+3 PHRASE November 20, 2020
+1 OCCU U.S. Air Force Veteran
 1 _STORY Born around 1929 as the eldest son of Charles Edward Dearth and Golda Pearl Gill of Pleasants County, West Virginia, making him the eldest maternal half-brother of Dora Eugene Edwards.
 2 CONT
 2 CONT After his father's early death in 1942 and his mother's later marriage to WWII veteran Fred R. Francis, Charles grew up in the Ohio River valley before settling in Dayton, Ohio with his wife Carolyn, where he was living at the time of his stepfather's 1980 obituary.
-1 NOTE Established via Fred R. Francis's Oct 2, 1980 Pleasants County Leader obituary and Linda Sparks's handwritten Ohio/WV family notes.
+1 NOTE 1950 St. Marys, WV Census (ED 37-7, Sh. 8, Line 21, age 17); VA BIRLS File #23363806 (Nov 10, 1932 – Nov 20, 2020, U.S. Air Force); Fred Francis 1980 obit (Dayton, OH).
+1 EVEN U.S. Air Force Service
+2 _ID ev-mil-charles-r-dearth-usaf
+2 TYPE military
+2 DATE 1952
+3 PHRASE Cold War Era
+2 PLAC United States
+2 NOTE Verified U.S. Air Force veteran in VA BIRLS Death File #23363806 (born Nov 10, 1932, died Nov 20, 2020); resided Dayton, OH near Wright-Patterson AFB in 1980.
 0 @I493@ INDI
 1 EXID ld-mary-louise-dearth-lyne
 2 TYPE https://sather.family/person
@@ -15373,10 +15388,12 @@
 0 @I494@ INDI
 1 EXID ld-jean-dearth-clovis
 2 TYPE https://sather.family/person
-1 NAME Jean /Clovis/
-2 GIVN Jean
+1 NAME Emma Jean /Clovis/
+2 GIVN Emma
+2 _MIDN Jean
 2 SURN Clovis
-1 NAME Jean /Dearth/
+2 NICK Jean
+1 NAME Emma Jean /Dearth/
 2 TYPE BIRTH
 2 SURN Dearth
 1 SEX F
@@ -15385,19 +15402,26 @@
 1 _CONF verified
 1 _VERIF {"name":"confirmed"}
 1 BIRT
-2 PLAC Pleasants County, West Virginia, United States
+2 DATE 28 NOV 1944
+3 PHRASE November 28, 1944
+2 PLAC St. Marys, Pleasants County, West Virginia, United States
 2 _COUNTRY US
+1 DEAT
+2 DATE 30 NOV 2025
+3 PHRASE November 30, 2025
+2 PLAC Harrisville, Ritchie County, West Virginia, United States
 1 _STORY Born in Pleasants County, West Virginia to Charles Edward Dearth and Golda Pearl Gill, she grew up in the Ohio River valley as a maternal half-sister of Dora Eugene Edwards alongside siblings Charles R., Mary Louise, Carolyn, and David Neal.
 2 CONT
 2 CONT She married James ('Jim') Clovis and made her home in St. Marys, West Virginia, remaining a close link to the family's Ohio–West Virginia relatives preserved in Linda Sparks's notes.
-1 NOTE Established via Fred R. Francis's Oct 2, 1980 obituary, St. Marys Oracle (July 1, 1982), and Linda Sparks's notes.
+1 NOTE 1950 St. Marys, WV Census (ED 37-7, Sh. 8, Line 23, age 5) and Nov 30, 2025 obituary. Born 2y 7m after Charles Edward Dearth's Apr 1, 1942 death, so biological father link to Charles E. Dearth removed pending birth record.
 0 @I495@ INDI
 1 EXID ld-carolyn-dearth-houser
 2 TYPE https://sather.family/person
-1 NAME Carolyn /Houser/
+1 NAME Carolyn R. /Houser/
 2 GIVN Carolyn
+2 _MIDN R.
 2 SURN Houser
-1 NAME Carolyn /Dearth/
+1 NAME Carolyn R. /Dearth/
 2 TYPE BIRTH
 2 SURN Dearth
 1 SEX F
@@ -15406,12 +15430,16 @@
 1 _CONF verified
 1 _VERIF {"name":"confirmed"}
 1 BIRT
-2 PLAC Pleasants County, West Virginia, United States
+2 DATE ABT 1938
+3 PHRASE c. 1937–1938
+2 PLAC West Virginia, United States
 2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before November 30, 2025
 1 _STORY Born in Pleasants County, West Virginia to Charles Edward Dearth and Golda Pearl Gill, she grew up along the Ohio River as a maternal half-sister of Dora Eugene Edwards. She married into the Houser family and carried her branch west to Bend, Oregon—where she was recorded as 'Mrs. Carolyn Houser of Bend, Ore.' in stepfather Fred R.
 2 CONT
 2 CONT Francis's October 2, 1980 Pleasants County Leader obituary and remembered in Linda Sparks's family notes.
-1 NOTE Established via Fred R. Francis's Oct 2, 1980 obituary ('Mrs. Carolyn Houser of Bend, Ore.') and Linda Sparks's notes.
+1 NOTE 1950 St. Marys, WV Census (ED 37-7, Sh. 8, Line 22, age 12); Fred Francis 1980 obit (Bend, OR); predeceased sister Emma Jean Clovis as Carolyn Todd.
 0 @I496@ INDI
 1 EXID ld-david-neal-dearth
 2 TYPE https://sather.family/person
@@ -16667,8 +16695,9 @@
 0 @I542@ INDI
 1 EXID sp-loy-thomas
 2 TYPE https://sather.family/person
-1 NAME Loy /Thomas/
+1 NAME Loy Jefferson /Thomas/
 2 GIVN Loy
+2 _MIDN Jefferson
 2 SURN Thomas
 1 SEX M
 1 _LIVING N
@@ -16700,6 +16729,10 @@
 3 PHRASE July 4, 1937
 2 PLAC Texas, United States
 2 _COUNTRY US
+1 DEAT
+2 DATE 25 NOV 2004
+3 PHRASE November 25, 2004
+2 PLAC Louisville, Jefferson County, Kentucky, United States
 1 _STORY Daughter of Loy Thomas and Ethel Carrie Siddle, born July 4, 1937, and maternal half-sister of Billie June (Wester) Sparks. Married Jay Bruce Carder on December 31, 1953 and raised five children across Rockwall, Texas and Pewee Valley / Louisville, Kentucky.
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Goodwin–Siddle–Wester family record.
 0 @I544@ INDI
@@ -16794,6 +16827,10 @@
 3 PHRASE August 25, 1904
 2 PLAC Texas, United States
 2 _COUNTRY US
+1 DEAT
+2 DATE 16 OCT 1987
+3 PHRASE October 16, 1987
+2 PLAC Wills Point, Van Zandt County, Texas, United States
 1 OBJE @M323@
 1 _STORY Daughter of Henry Joshua Siddle and Bessie Goodwin, born August 25, 1904, and younger sister of Ethel Carrie Siddle. Married Oscar Eddy on December 27, 1918 in Texas.
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
@@ -16817,6 +16854,10 @@
 3 PHRASE May 4, 1907
 2 PLAC Texas, United States
 2 _COUNTRY US
+1 DEAT
+2 DATE 20 MAY 1995
+3 PHRASE May 20, 1995
+2 PLAC Fort Worth, Tarrant County, Texas, United States
 1 OBJE @M323@
 1 _STORY Youngest child of Henry Joshua Siddle and Bessie Goodwin, born May 4, 1907 (less than two years before her father's death), and sister of Ethel Carrie Siddle. Married Horace McBride on June 30, 1935 (mother of Martha Jane, b. March 12, 1941).
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
@@ -17041,14 +17082,16 @@
 1 _CONF verified
 1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed"}
 1 BIRT
-2 DATE 1913
+2 DATE 30 JAN 1913
+3 PHRASE January 30, 1913
 2 PLAC Arkansas, United States
 3 MAP
 4 LATI N34.7465
 4 LONG W92.2896
 2 _COUNTRY US
 1 DEAT
-2 DATE 1984
+2 DATE 2 JUN 1984
+3 PHRASE June 2, 1984
 2 PLAC Dallas, Dallas County, Texas, United States
 3 MAP
 4 LATI N32.7767
@@ -19028,6 +19071,3066 @@
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
 1 _STORY Born January 30, 1930 in Hibbing, Minnesota to Nick and Mary (Ratkovich) Maras. Married WWII Navy veteran Peter Vincent Panichi in 1953, raising two children (Paul and Mary Beth Panichi) in Hibbing before passing away March 14, 2006.
 1 NOTE FamilySearch PID: GHHN-476 (12 sources). Corroborated by sister Rose (Maras) Bjork's 2012 obituary and husband Peter Vincent Panichi's Oct 21, 2021 Dougherty Funeral Home obituary.
+0 @I642@ INDI
+1 EXID sib-ole-christian-bjerke
+2 TYPE https://sather.family/person
+1 NAME Ole Christian /Bjerke/
+2 GIVN Ole
+2 _MIDN Christian
+2 SURN Bjerke
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 29 JAN 1853
+3 PHRASE January 29, 1853
+2 PLAC Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 DATE 18 MAR 1941
+3 PHRASE March 18, 1941
+2 PLAC Nannestad, Akershus, Norway
+1 NOTE Bap. Feb 27, 1853, Nannestad p. 37 #21 (Digitalarkivet pd00000023484590). Remained in Norway; m. Christine Jensdatter Dec 28, 1878.
+0 @I643@ INDI
+1 EXID sib-anne-marie-berg-eik
+2 TYPE https://sather.family/person
+1 NAME Anne Marie /Eik/
+2 GIVN Anne
+2 _MIDN Marie
+2 SURN Eik
+1 NAME Anne Marie /Berg/
+2 TYPE BIRTH
+2 SURN Berg
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 24 AUG 1855
+3 PHRASE August 24, 1855
+2 PLAC Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 DATE 6 APR 1933
+3 PHRASE April 6, 1933
+2 PLAC Fargo, Cass County, North Dakota, United States
+1 NOTE Bap. Oct 7, 1855, Nannestad p. 62 #113 (Digitalarkivet pd00000023485808). Married Jens Kristoffersen Eik Jun 8, 1883; bur. Keene Lutheran Cemetery, Clay Co., MN.
+0 @I644@ INDI
+1 EXID sib-johanne-jensdatter-saether
+2 TYPE https://sather.family/person
+1 NAME Johanne /Sæther/
+2 GIVN Johanne
+2 SURN Sæther
+1 NAME Johanne /Jensdatter/
+2 TYPE BIRTH
+2 SURN Jensdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 24 FEB 1858
+3 PHRASE February 24, 1858
+2 PLAC Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 _DATE_TEXT Before 1900
+2 PLAC Norway
+1 NOTE Bap. Mar 14, 1858, Nannestad p. 79 #29 (Digitalarkivet pd00000023486942). Married Bernt Bergersen Sæther Nov 14, 1880, Vor Frelsers kirke, Kristiania.
+0 @I645@ INDI
+1 EXID sib-hermann-jensen-berg
+2 TYPE https://sather.family/person
+1 NAME Hermann Jensen /Berg/
+2 GIVN Hermann
+2 _MIDN Jensen
+2 SURN Berg
+2 NICK Herman
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 4 MAR 1861
+3 PHRASE March 4, 1861
+2 PLAC Grinda, Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 DATE 15 JUN 1941
+3 PHRASE June 15, 1941
+2 PLAC Brandsvold Township, Polk County, Minnesota, United States
+1 NOTE Bap. Apr 28, 1861, Nannestad p. 10 #59 (Digitalarkivet pd00000021251602). Emigrated 1881; m. Marie Gulbrandsdatter Nordby Dec 1886; bur. Froen Cemetery.
+0 @I646@ INDI
+1 EXID sib-gustav-jensen-berg
+2 TYPE https://sather.family/person
+1 NAME Gustav Jensen /Berg/
+2 GIVN Gustav
+2 _MIDN Jensen
+2 SURN Berg
+2 NICK Gust
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 13 DEC 1863
+3 PHRASE December 13, 1863
+2 PLAC Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 DATE 31 MAY 1941
+3 PHRASE May 31, 1941
+2 PLAC Leon Township, Clearwater County, Minnesota, United States
+1 NOTE Emigrated 1882; m. Anne Gulbrandsdatter Nordby 1889; bur. Froen Cemetery, Polk Co., MN (Bjerke 2013).
+0 @I647@ INDI
+1 EXID sib-dorthea-jensdatter-berg
+2 TYPE https://sather.family/person
+1 NAME Dorthea /Jensdatter/
+2 GIVN Dorthea
+2 SURN Jensdatter
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 18 MAR 1867
+3 PHRASE March 18, 1867
+2 PLAC Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 DATE 16 APR 1868
+3 PHRASE April 16, 1868
+2 PLAC Nannestad, Akershus, Norway
+1 NOTE Bap. Jun 30, 1867, Nannestad p. 43 #59 (Digitalarkivet pd00000021254315); died in infancy of measles (Bjerke 2013).
+0 @I648@ INDI
+1 EXID sib-thea-alette-berg-nelson
+2 TYPE https://sather.family/person
+1 NAME Thea Alette /Nelson/
+2 GIVN Thea
+2 _MIDN Alette
+2 SURN Nelson
+2 NICK Bertha
+1 NAME Thea Alette /Berg/
+2 TYPE BIRTH
+2 SURN Berg
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 5 MAY 1869
+3 PHRASE May 5, 1869
+2 PLAC Grinda, Nannestad, Akershus, Norway
+2 _COUNTRY NO
+1 DEAT
+2 DATE 30 JUN 1956
+3 PHRASE June 30, 1956
+2 PLAC Seattle, King County, Washington, United States
+1 NOTE Bap. Jun 27, 1869, Nannestad p. 52 #68 (Digitalarkivet pd00000021255110). Known in U.S. as Bertha B. (Berg) Nelson; bur. Evergreen Garden Mausoleum, Seattle.
+0 @I649@ INDI
+1 EXID sib-christian-lauritz-garden
+2 TYPE https://sather.family/person
+1 NAME Christian Lauritz /Garden/
+2 GIVN Christian
+2 _MIDN Lauritz
+2 SURN Garden
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 24 NOV 1883
+3 PHRASE November 24, 1883
+2 PLAC Waukon Township, Norman County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 13 APR 1965
+3 PHRASE April 13, 1965
+2 PLAC Waukon Township, Norman County, Minnesota, United States
+1 OCCU Farmer
+1 NOTE 1885/1940/1950 Waukon Twp censuses; Norman Co. Death Index Book 5 p. 358 (S/N 2490); bur. Ness Lutheran Cemetery.
+0 @I650@ INDI
+1 EXID sib-roseus-garden
+2 TYPE https://sather.family/person
+1 NAME Roseus /Garden/
+2 GIVN Roseus
+2 SURN Garden
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 17 MAR 1888
+3 PHRASE March 17, 1888
+2 PLAC Waukon Township, Norman County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 24 SEP 1954
+3 PHRASE September 24, 1954
+2 PLAC Norman County, Minnesota, United States
+1 OCCU Farmer
+1 NOTE 1940/1950 Waukon Twp censuses; Norman Co. Death Index Book 5 p. 157 (S/N 1082).
+0 @I651@ INDI
+1 EXID sib-andrew-ose
+2 TYPE https://sather.family/person
+1 NAME Andrew /Ose/
+2 GIVN Andrew
+2 SURN Ose
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 25 JUL 1882
+3 PHRASE July 25, 1882
+2 PLAC Strand Township, Norman County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 28 JUN 1945
+3 PHRASE June 28, 1945
+2 PLAC Norman County, Minnesota, United States
+1 NOTE 1885 Strand Twp MN census; SSA NUMIDENT names Rasmus A. Ose & Birte Welle; m. Margarethe Lee Jan 24, 1912; bur. Ness Lutheran Cemetery.
+0 @I652@ INDI
+1 EXID sib-louis-b-ose
+2 TYPE https://sather.family/person
+1 NAME Louis B. /Ose/
+2 GIVN Louis
+2 _MIDN B.
+2 SURN Ose
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1884
+3 PHRASE c. 1884
+2 PLAC Strand Township, Norman County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1924
+3 PHRASE 1924
+2 PLAC Norman County, Minnesota, United States
+1 NOTE Age 9/12 in May 1885 Strand Twp MN census; m. Marie Olson Jul 3, 1918; Norman Co. Deaths Vol. 1 p. 287.
+0 @I653@ INDI
+1 EXID sib-albert-rasmus-ose
+2 TYPE https://sather.family/person
+1 NAME Albert Rasmus /Ose/
+2 GIVN Albert
+2 _MIDN Rasmus
+2 SURN Ose
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 13 OCT 1893
+3 PHRASE October 13, 1893
+2 PLAC Norman County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 10 JUN 1984
+3 PHRASE June 10, 1984
+2 PLAC Polk County, Minnesota, United States
+1 NOTE MN Death Index (MMN Valle); m. Amanda Hillstad; res. Bejou, MN.
+0 @I654@ INDI
+1 EXID sib-olga-ose-hillestad
+2 TYPE https://sather.family/person
+1 NAME Olga /Hillestad/
+2 GIVN Olga
+2 SURN Hillestad
+1 NAME Olga /Ose/
+2 TYPE BIRTH
+2 SURN Ose
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 24 AUG 1896
+3 PHRASE August 24, 1896
+2 PLAC Gary, Norman County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 19 JUL 1980
+3 PHRASE July 19, 1980
+2 PLAC Polk County, Minnesota, United States
+1 NOTE SSA NUMIDENT names Rasmus Ose & Berta Welle; m. Oscar T. Hillestad Feb 5, 1919; bur. Faaberg Lutheran Cemetery, Rindal, MN.
+0 @I655@ INDI
+1 EXID sp-ole-christen-bergland
+2 TYPE https://sather.family/person
+1 NAME Ole Christen /Bergland/
+2 GIVN Ole
+2 _MIDN Christen
+2 SURN Bergland
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 1855
+3 PHRASE 1855
+2 PLAC Burke, Dane County, Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 13 DEC 1917
+3 PHRASE December 13, 1917
+2 PLAC Clay County, Minnesota, United States
+1 OCCU Farmer
+1 NOTE Married (1) Anne Gurine Juve Jan 1, 1879 (Concordia 1879 #1) and (2) her sister-in-law Anna Karine (Kassenborg) Juve Nov 27, 1897 (Concordia 1897 #3). Bur. Concordia Cemetery Sec 2 Ln 14 Lot 3.
+0 @I656@ INDI
+1 EXID sib-anne-gurine-juve-bergland
+2 TYPE https://sather.family/person
+1 NAME Anne Gurine /Bergland/
+2 GIVN Anne
+2 _MIDN Gurine
+2 SURN Bergland
+1 NAME Anne Gurine /Juve/
+2 TYPE BIRTH
+2 SURN Juve
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 1859
+3 PHRASE 1859
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1894
+3 PHRASE 1894
+2 PLAC Clay County, Minnesota, United States
+1 NOTE Sister of John O. Juve; first wife of Ole Christen Bergland (m. Jan 1, 1879, Concordia Lutheran Church 1879 #1). Her six children became both step-siblings and paternal first cousins to Alden Oberlin Juve when Ole married John's widow Anna Karine in 1897.
+0 @I657@ INDI
+1 EXID sib-allard-eugene-bergland
+2 TYPE https://sather.family/person
+1 NAME Allard Eugene /Bergland/
+2 GIVN Allard
+2 _MIDN Eugene
+2 SURN Bergland
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 6 MAY 1899
+3 PHRASE May 6, 1899
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE MAY 1987
+3 PHRASE May 1987
+2 PLAC Moorhead, Clay County, Minnesota, United States
+1 OCCU Treasurer, F-M Hotel Corporation
+1 NOTE Maternal half-brother of Alden Oberlin Juve. Bap. Jun 11, 1899 (Concordia 1899 #12); bur. Concordia Cemetery Sec 2 Ln 15 Lot 4.
+0 @I658@ INDI
+1 EXID sib-william-truman-bergland
+2 TYPE https://sather.family/person
+1 NAME William Truman /Bergland/
+2 GIVN William
+2 _MIDN Truman
+2 SURN Bergland
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 12 MAY 1905
+3 PHRASE May 12, 1905
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 22 OCT 1984
+3 PHRASE October 22, 1984
+2 PLAC Hennepin County, Minnesota, United States
+1 NOTE Maternal half-brother of Alden Oberlin Juve. Bap. Jul 11, 1905 (Concordia 1905 #9); MN Death Index (MMN Kassenborg); bur. Concordia Cemetery Sec 8 C3 Lot 4.
+0 @I659@ INDI
+1 EXID sib-clarence-e-bergland
+2 TYPE https://sather.family/person
+1 NAME Clarence E. /Bergland/
+2 GIVN Clarence
+2 _MIDN E.
+2 SURN Bergland
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1880
+3 PHRASE c. 1880
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE Step-brother and paternal first cousin of Alden Oberlin Juve (Ole C. Bergland 1904 bio; res. Columbus, MT in 1918).
+0 @I660@ INDI
+1 EXID sib-gina-o-bergland
+2 TYPE https://sather.family/person
+1 NAME Gina O. /Bergland/
+2 GIVN Gina
+2 _MIDN O.
+2 SURN Bergland
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 1882
+3 PHRASE 1882
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1950
+3 PHRASE 1950
+2 PLAC Minnesota, United States
+1 NOTE Step-sister and paternal first cousin of Alden Oberlin Juve. Bur. Concordia Cemetery Sec 2 Ln 14 Lot 4.
+0 @I661@ INDI
+1 EXID sib-judith-amalia-bergland-huser
+2 TYPE https://sather.family/person
+1 NAME Judith Amalia /Huser/
+2 GIVN Judith
+2 _MIDN Amalia
+2 SURN Huser
+1 NAME Judith Amalia /Bergland/
+2 TYPE BIRTH
+2 SURN Bergland
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 1884
+3 PHRASE 1884
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1967
+3 PHRASE 1967
+2 PLAC Minnesota, United States
+1 NOTE Step-sister and paternal first cousin of Alden Oberlin Juve. Conf. 1898 Concordia; m. (1) John Orville Osmundson, (2) Lars Huser; bur. Concordia Cemetery Sec 2 Ln 15 Lot 2.
+0 @I662@ INDI
+1 EXID sib-milton-oberlin-bergland
+2 TYPE https://sather.family/person
+1 NAME Milton Oberlin /Bergland/
+2 GIVN Milton
+2 _MIDN Oberlin
+2 SURN Bergland
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1887
+3 PHRASE c. 1887
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE Step-brother and paternal first cousin of Alden Oberlin Juve. Conf. 1901 Concordia age 14; 1904 bio.
+0 @I663@ INDI
+1 EXID sib-elsie-johanna-bergland-davis
+2 TYPE https://sather.family/person
+1 NAME Elsie Johanna /Davis/
+2 GIVN Elsie
+2 _MIDN Johanna
+2 SURN Davis
+1 NAME Elsie Johanna /Bergland/
+2 TYPE BIRTH
+2 SURN Bergland
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 1889
+3 PHRASE 1889
+2 PLAC Crookston, Polk County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1987
+3 PHRASE 1987
+2 PLAC Minnesota, United States
+1 NOTE Step-sister and paternal first cousin of Alden Oberlin Juve (witness at his Feb 10, 1910 wedding). Conf. 1904; bur. Concordia Cemetery Sec 2 Ln 14 Lot 1.
+0 @I664@ INDI
+1 EXID sib-rudolph-benjamin-bergland
+2 TYPE https://sather.family/person
+1 NAME Rudolph Benjamin /Bergland/
+2 GIVN Rudolph
+2 _MIDN Benjamin
+2 SURN Bergland
+2 NICK Rudy
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 28 JUN 1893
+3 PHRASE June 28, 1893
+2 PLAC Crookston, Polk County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE SEP 1954
+3 PHRASE September 1954
+2 PLAC Fargo, Cass County, North Dakota, United States
+1 OCCU Mayor of Moorhead (1941–1947)
+1 NOTE Step-brother and paternal first cousin of Alden Oberlin Juve. Served as Mayor of Moorhead, MN (1941–1947) and co-founded the F-M Hotel; SSA NUMIDENT claim Sep 22, 1954.
+0 @I665@ INDI
+1 EXID sib-ole-pedersen-boen
+2 TYPE https://sather.family/person
+1 NAME Ole Pedersen /Boen/
+2 GIVN Ole
+2 _MIDN Pedersen
+2 SURN Boen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1868
+3 PHRASE c. 1868
+2 PLAC Dal, Tinn, Telemark, Norway
+2 _COUNTRY NO
+1 DEAT
+2 _DATE_TEXT Before September 1884
+1 NOTE Listed age 3/4 yr on April 1869 Tinn out-migration (Digitalarkivet pu00000000187975) and Bark Rjukan manifest; parents reused name Ole for Sep 1884 twin.
+0 @I666@ INDI
+1 EXID sib-john-albert-boen
+2 TYPE https://sather.family/person
+1 NAME John Albert /Boen/
+2 GIVN John
+2 _MIDN Albert
+2 SURN Boen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 9 APR 1881
+3 PHRASE April 9, 1881
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before September 1884
+1 NOTE Bap. Jun 5, 1881, Concordia Lutheran Church pp. 39–40; parents reused name John for Sep 1884 twin.
+0 @I667@ INDI
+1 EXID sib-anne-isabel-boen-kragnes
+2 TYPE https://sather.family/person
+1 NAME Anne Isabel /Kragnes/
+2 GIVN Anne
+2 _MIDN Isabel
+2 SURN Kragnes
+2 NICK Annie
+1 NAME Anne Isabel /Boen/
+2 TYPE BIRTH
+2 SURN Boen
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 6 AUG 1882
+3 PHRASE August 6, 1882
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1972
+3 PHRASE 1972
+2 PLAC Minnesota, United States
+1 NOTE Bap. Oct 28, 1882, Concordia pp. 47–48; m. Oliver Martin Kragnes 1906; bur. Concordia Cemetery Sec 3 Ln 3 Lot 7.
+0 @I668@ INDI
+1 EXID sib-john-almer-boen
+2 TYPE https://sather.family/person
+1 NAME John Almer /Boen/
+2 GIVN John
+2 _MIDN Almer
+2 SURN Boen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 7 SEP 1884
+3 PHRASE September 7, 1884
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 3 APR 1895
+3 PHRASE April 3, 1895
+2 PLAC Clay County, Minnesota, United States
+1 NOTE Twin of Ole Albert Boen; bap. Apr 3, 1885 (Concordia 1885 #7); d. age 10, bur. Concordia Cemetery Sec 1 Ln 3 Lot 9.
+0 @I669@ INDI
+1 EXID sib-ole-albert-boen
+2 TYPE https://sather.family/person
+1 NAME Ole Albert /Boen/
+2 GIVN Ole
+2 _MIDN Albert
+2 SURN Boen
+2 NICK Albert
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 7 SEP 1884
+3 PHRASE September 7, 1884
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After July 1930
+1 NOTE Twin of John Almer Boen; bap. Apr 3, 1885 (Concordia 1885 #8); witness at Edna & Alden's 1910 wedding; survived father in Jul 1930.
+0 @I670@ INDI
+1 EXID sib-edwin-bernhard-boen
+2 TYPE https://sather.family/person
+1 NAME Edwin Bernhard /Boen/
+2 GIVN Edwin
+2 _MIDN Bernhard
+2 SURN Boen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 16 FEB 1886
+3 PHRASE February 16, 1886
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After July 1930
+1 NOTE Bap. Jun 13, 1886 (Concordia 1886 #12); conf. 1903; survived father in Jul 1930.
+0 @I671@ INDI
+1 EXID sib-emil-falk-boen
+2 TYPE https://sather.family/person
+1 NAME Emil Falk /Boen/
+2 GIVN Emil
+2 _MIDN Falk
+2 SURN Boen
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 9 FEB 1892
+3 PHRASE February 9, 1892
+2 PLAC Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE FEB 1980
+3 PHRASE February 1980
+2 PLAC Moorhead, Clay County, Minnesota, United States
+1 NOTE Bap. Apr 24, 1892 (Concordia 1892 #4); m. Signe Theodora Kosen Jul 14, 1923; SSA DMF.
+0 @I672@ INDI
+1 EXID sib-andrew-olaus-morken
+2 TYPE https://sather.family/person
+1 NAME Andrew Olaus /Morken/
+2 GIVN Andrew
+2 _MIDN Olaus
+2 SURN Morken
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 16 DEC 1877
+3 PHRASE December 16, 1877
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 13 FEB 1965
+3 PHRASE February 13, 1965
+2 PLAC Marshall County, Minnesota, United States
+1 OCCU Farmer
+1 NOTE Bap. 1878 Concordia; m. Bergine Bergseng (sister of Martin's wife Emma); MN Death Index (MMN Kassenborg).
+0 @I673@ INDI
+1 EXID sib-gilbert-theodor-morken
+2 TYPE https://sather.family/person
+1 NAME Gilbert Theodor /Morken/
+2 GIVN Gilbert
+2 _MIDN Theodor
+2 SURN Morken
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 25 SEP 1879
+3 PHRASE September 25, 1879
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 OCCU Lumberman
+1 NOTE Bap. Nov 2, 1879 Concordia; conf. 1894; worked in lumber camp at Rose Lake, ID in 1918 bio.
+0 @I674@ INDI
+1 EXID sib-salve-alexander-morken
+2 TYPE https://sather.family/person
+1 NAME Salve Alexander /Morken/
+2 GIVN Salve
+2 _MIDN Alexander
+2 SURN Morken
+2 NICK Alex
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 13 JAN 1882
+3 PHRASE January 13, 1882
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 OCCU Farmer
+1 NOTE Bap. Feb 12, 1882 Concordia; m. Julia Espeland Jul 14, 1910 (Concordia 1910 #4); 1940 Morken Twp census.
+0 @I675@ INDI
+1 EXID sib-john-abelbert-morken
+2 TYPE https://sather.family/person
+1 NAME John Abelbert /Morken/
+2 GIVN John
+2 _MIDN Abelbert
+2 SURN Morken
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 5 FEB 1888
+3 PHRASE February 5, 1888
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 11 FEB 1938
+3 PHRASE February 11, 1938
+2 PLAC New Orleans, Orleans Parish, Louisiana, United States
+1 OCCU Commercial traveler
+1 NOTE Bap. Mar 30, 1888 Concordia; World War I veteran; bur. Concordia Cemetery Sec 1 Ln 8 Lot 8 (Vet: Yes).
+1 EVEN U.S. Military Service (World War I)
+2 _ID ev-mil-john-abelbert-morken-wwi
+2 TYPE military
+2 DATE 1918
+3 PHRASE World War I
+2 PLAC Clay County, Minnesota, United States
+2 NOTE Confirmed veteran in Concordia Lutheran Cemetery Register of Graves (Sec 1 Ln 8 Lot 8, Vet: Yes).
+0 @I676@ INDI
+1 EXID sib-thilde-ogenia-morken
+2 TYPE https://sather.family/person
+1 NAME Thilde Ogenia /Morken/
+2 GIVN Thilde
+2 _MIDN Ogenia
+2 SURN Morken
+2 NICK Tilda
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 29 JUN 1890
+3 PHRASE June 29, 1890
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1974
+3 PHRASE 1974
+2 PLAC Minnesota, United States
+1 NOTE Bap. Aug 24, 1890 Concordia; 1940 Morken Twp census; bur. Concordia Cemetery Sec 1 Ln 8 Lot 7.
+0 @I677@ INDI
+1 EXID sib-thrine-amalia-morken
+2 TYPE https://sather.family/person
+1 NAME Thrine Amalia /Morken/
+2 GIVN Thrine
+2 _MIDN Amalia
+2 SURN Morken
+2 NICK Trina
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 20 NOV 1892
+3 PHRASE November 20, 1892
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1984
+3 PHRASE 1984
+2 PLAC Minnesota, United States
+1 NOTE Bap. Dec 4, 1892 Concordia; 1940 Morken Twp census; bur. Concordia Cemetery Sec 1 Ln 8 Lot 4.
+0 @I678@ INDI
+1 EXID sib-obert-melvin-morken
+2 TYPE https://sather.family/person
+1 NAME Obert Melvin /Morken/
+2 GIVN Obert
+2 _MIDN Melvin
+2 SURN Morken
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 6 OCT 1895
+3 PHRASE October 6, 1895
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1975
+3 PHRASE 1975
+2 PLAC Minnesota, United States
+1 OCCU Farmer
+1 NOTE Bap. Oct 28, 1895 Concordia; World War I veteran; 1940 Morken Twp census; bur. Concordia Cemetery Sec 1 Ln 8 Lot 6 (Vet: Yes).
+1 EVEN U.S. Military Service (World War I)
+2 _ID ev-mil-obert-melvin-morken-wwi
+2 TYPE military
+2 DATE 1918
+3 PHRASE World War I
+2 PLAC Clay County, Minnesota, United States
+2 NOTE Confirmed veteran in Concordia Lutheran Cemetery Register of Graves (Sec 1 Ln 8 Lot 6, Vet: Yes).
+0 @I679@ INDI
+1 EXID sib-henry-lawrence-morken
+2 TYPE https://sather.family/person
+1 NAME Henry Lawrence /Morken/
+2 GIVN Henry
+2 _MIDN Lawrence
+2 SURN Morken
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 27 MAR 1898
+3 PHRASE March 27, 1898
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 12 MAR 1982
+3 PHRASE March 12, 1982
+2 PLAC Minnesota, United States
+1 NOTE Bap. Apr 24, 1898 Concordia; bur. Concordia Cemetery Sec 1 Ln 8 Lot 5.
+0 @I680@ INDI
+1 EXID sib-otto-tidemann-morken
+2 TYPE https://sather.family/person
+1 NAME Otto Tidemann /Morken/
+2 GIVN Otto
+2 _MIDN Tidemann
+2 SURN Morken
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 26 SEP 1900
+3 PHRASE September 26, 1900
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE OCT 1900
+3 PHRASE October 1900
+2 PLAC Morken Township, Clay County, Minnesota, United States
+1 NOTE Bap. Oct 23, 1900 Concordia ('dead'); bur. Concordia Cemetery Sec 1 Ln 9 Lot 5.
+0 @I681@ INDI
+1 EXID sib-sophia-maline-morken
+2 TYPE https://sather.family/person
+1 NAME Sophia Maline /Morken/
+2 GIVN Sophia
+2 _MIDN Maline
+2 SURN Morken
+2 NICK Sophie
+1 SEX F
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 31 JUL 1902
+3 PHRASE July 31, 1902
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE Bap. Sep 7, 1902 Concordia; conf. 1916; living with mother in 1918 bio.
+0 @I682@ INDI
+1 EXID sib-william-otto-morken
+2 TYPE https://sather.family/person
+1 NAME William Otto /Morken/
+2 GIVN William
+2 _MIDN Otto
+2 SURN Morken
+2 NICK Villiam
+1 SEX M
+1 _LIVING N
+1 _SIDE sather
+1 _CONF verified
+1 BIRT
+2 DATE 29 JAN 1906
+3 PHRASE January 29, 1906
+2 PLAC Morken Township, Clay County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 3 SEP 1908
+3 PHRASE September 3, 1908
+2 PLAC Morken Township, Clay County, Minnesota, United States
+1 NOTE Bap. Feb 25, 1906 Concordia; d. age 2 one month before father Torgrim; bur. Concordia Cemetery Sec 1 Ln 9 Lot 6.
+0 @I683@ INDI
+1 EXID sp-helen-mildred-sparks
+2 TYPE https://sather.family/person
+1 NAME Helen Mildred /Sparks/
+2 GIVN Helen
+2 _MIDN Mildred
+2 SURN Sparks
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 NOTE First wife of Dr. Sherman Paul Sparks; explicitly named as 'Mrs. Helen Mildred Sparks — Wife' on Dr. Sherman's signed Oct 16, 1940 WWII Draft Card (Mt. Olive, Macoupin Co., IL). Maiden surname unverified.
+0 @I684@ INDI
+1 EXID sib-james-e-sparks
+2 TYPE https://sather.family/person
+1 NAME James E. /Sparks/
+2 GIVN James
+2 _MIDN E.
+2 SURN Sparks
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1933
+3 PHRASE c. 1932–1933
+2 PLAC Illinois, United States
+2 _COUNTRY US
+1 NOTE Paternal half-brother of Randal Paul Sparks and Robert Dale Sparks. Enumerated age 17, born Illinois, in Dr. Sherman's Apr 3, 1950 Rockwall, TX census household; named among Dr. Sherman's four sons in the Apr 18, 2002 U.S. Congressional Record (Vol. 148, E569).
+0 @I685@ INDI
+1 EXID sib-david-p-sparks
+2 TYPE https://sather.family/person
+1 NAME David P. /Sparks/
+2 GIVN David
+2 _MIDN P.
+2 SURN Sparks
+1 SEX M
+1 _LIVING Y
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1966
+3 PHRASE c. June 1966
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 NOTE Paternal half-brother of Randal Paul Sparks and Robert Dale Sparks (born ~7 years after Billie June Wester's 1959 death, from Dr. Sherman's third marriage). Birth triangulated to Jun–Jul 1966 via TX DSHS Rockwall Co. licenses (#102750, #050368, #103504); named in the 2002 U.S. Congressional Record (Vol. 148, E569) and Dr. Robert Sparks's Feb 2022 obituary.
+0 @I686@ INDI
+1 EXID sib-irene-christene-toon
+2 TYPE https://sather.family/person
+1 NAME Irene Christene /Toon/
+2 GIVN Irene
+2 _MIDN Christene
+2 SURN Toon
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 1 APR 1911
+3 PHRASE April 1, 1911
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 25 SEP 1913
+3 PHRASE September 25, 1913
+2 PLAC Texas, United States
+1 NOTE Maternal half-sister of Carrie Ethel Siddle (Aunt Betty's vital register; Grove Hill FG #60299428).
+0 @I687@ INDI
+1 EXID sib-weldon-marvin-toon
+2 TYPE https://sather.family/person
+1 NAME Weldon Marvin /Toon/
+2 GIVN Weldon
+2 _MIDN Marvin
+2 SURN Toon
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 6 JAN 1913
+3 PHRASE January 6, 1913
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE MAR 1982
+3 PHRASE March 1982
+2 PLAC Albuquerque, Bernalillo County, New Mexico, United States
+1 NOTE Maternal half-brother of Carrie Ethel Siddle (misprinted 'William Toon, Albuquerque' in Carrie's 1973 obituary). Married Leola T. Aug 17, 1940; bur. Mar 29, 1982, Sandia Memory Gardens, Albuquerque.
+0 @I688@ INDI
+1 EXID sib-myrtle-mozelle-toon-stockton
+2 TYPE https://sather.family/person
+1 NAME Myrtle Mozelle /Stockton/
+2 GIVN Myrtle
+2 _MIDN Mozelle
+2 SURN Stockton
+1 NAME Myrtle Mozelle /Toon/
+2 TYPE BIRTH
+2 SURN Toon
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 16 NOV 1914
+3 PHRASE November 16, 1914
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1993
+3 PHRASE 1993
+2 PLAC Dallas, Dallas County, Texas, United States
+1 NOTE Maternal half-sister of Carrie Ethel Siddle. Married Weldon Stockton Sep 1, 1934 (Aunt Betty's vital register; Carrie's 1973 obit).
+0 @I689@ INDI
+1 EXID sib-gladys-faye-toon-moses
+2 TYPE https://sather.family/person
+1 NAME Gladys Faye /Moses/
+2 GIVN Gladys
+2 _MIDN Faye
+2 SURN Moses
+1 NAME Gladys Faye /Toon/
+2 TYPE BIRTH
+2 SURN Toon
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 14 MAY 1917
+3 PHRASE May 14, 1917
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 2006
+3 PHRASE 2006
+2 PLAC Texas, United States
+1 NOTE Maternal half-sister of Carrie Ethel Siddle. Married Ocie Moses Nov 10, 1945 (Aunt Betty's vital register; Carrie's 1973 obit).
+0 @I690@ INDI
+1 EXID sib-hazel-bill-toon-myers
+2 TYPE https://sather.family/person
+1 NAME Hazel Bill /Myers/
+2 GIVN Hazel
+2 _MIDN Bill
+2 SURN Myers
+2 NICK Burr
+1 NAME Hazel Bill /Toon/
+2 TYPE BIRTH
+2 SURN Toon
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 14 DEC 1918
+3 PHRASE December 14, 1918
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 12 MAY 1981
+3 PHRASE May 12, 1981
+2 PLAC Texas, United States
+1 NOTE Maternal half-sister of Carrie Ethel Siddle. Married Leroy Myers Jul 22, 1939 (Aunt Betty's vital register; Carrie's 1973 obit).
+0 @I691@ INDI
+1 EXID sib-cora-wester-foster
+2 TYPE https://sather.family/person
+1 NAME Cora /Foster/
+2 GIVN Cora
+2 SURN Foster
+1 NAME Cora /Wester/
+2 TYPE BIRTH
+2 SURN Wester
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Between 1944 and 1957
+2 PLAC Delta County, Texas, United States
+1 NOTE Married L. E. Foster Sep 7, 1913, Delta Co., TX (Book 7 p. 108). Named in Lula Wester's May 12, 1944 Cooper Review obit; predeceased brother Robert by Aug 1957.
+0 @I692@ INDI
+1 EXID sib-ruby-e-wester-pickens
+2 TYPE https://sather.family/person
+1 NAME Ruby E. /Pickens/
+2 GIVN Ruby
+2 _MIDN E.
+2 SURN Pickens
+1 NAME Ruby E. /Wester/
+2 TYPE BIRTH
+2 SURN Wester
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After January 1973
+2 PLAC Texas, United States
+1 NOTE Married Claud C. Pickens; informant on mother Lula's 1944 TX Death Cert #22452; named in 1944 & 1957 Cooper Review obituaries.
+0 @I693@ INDI
+1 EXID sib-gertrude-wester-johnson
+2 TYPE https://sather.family/person
+1 NAME Gertrude /Johnson/
+2 GIVN Gertrude
+2 SURN Johnson
+1 NAME Gertrude /Wester/
+2 TYPE BIRTH
+2 SURN Wester
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE JAN 1979
+3 PHRASE January 1979
+2 PLAC Cooper, Delta County, Texas, United States
+1 NOTE Married Jack L. Johnson Jan 9, 1925, Delta Co., TX (Book 9 p. 174). Named in 1944 & 1957 obits; Cooper Review funeral notice Jan 11, 1979.
+0 @I694@ INDI
+1 EXID sib-john-earl-wester
+2 TYPE https://sather.family/person
+1 NAME John Earl /Wester/
+2 GIVN John
+2 _MIDN Earl
+2 SURN Wester
+2 NICK Earl
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1904
+3 PHRASE c. 1904
+2 PLAC Texas, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After August 1957
+1 OCCU U.S. Army Sergeant (WWII)
+1 NOTE 1940 Cooper, Delta Co., TX census (age 36); Sgt. John E. Wester stationed in Northern Ireland in May 1944 (Lula's Cooper Review obit); res. Yoakum, TX in Aug 1957.
+1 EVEN U.S. Army Sergeant (World War II — Northern Ireland)
+2 _ID ev-mil-john-earl-wester-wwii
+2 TYPE military
+2 DATE 1944
+3 PHRASE May 1944
+2 PLAC Northern Ireland
+2 NOTE Lula Wester's May 12, 1944 Cooper Review obituary identifies son Sgt. John E. Wester as serving in the U.S. Army stationed in Northern Ireland.
+0 @I695@ INDI
+1 EXID sp-frances-ophelia-potts-greenfield
+2 TYPE https://sather.family/person
+1 NAME Frances Ophelia /Greenfield/
+2 GIVN Frances
+2 _MIDN Ophelia
+2 SURN Greenfield
+1 NAME Frances Ophelia /Potts/
+2 TYPE BIRTH
+2 SURN Potts
+1 SEX F
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 1847
+3 PHRASE 1847
+2 PLAC Tennessee, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1888
+3 PHRASE 1888
+2 PLAC Maury County, Tennessee, United States
+1 NOTE First wife of Dr. James Thomas Sanford Greenfield (m. Aug 26, 1884, Maury Co., TN). Photographed headstone beside Dr. Greenfield in Greenfield (Thomas Trueman) Cemetery reads 'Frances Ophelia Potts, 1847 - 1888, wife of J. T. S. Greenfield.'
+0 @I696@ INDI
+1 EXID sib-james-turner-greenfield
+2 TYPE https://sather.family/person
+1 NAME James T. S. /Greenfield/
+2 GIVN James
+2 _MIDN T. S.
+2 SURN Greenfield
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 _DATE_TEXT Before 1887
+2 PLAC Maury County, Tennessee, United States
+2 _COUNTRY US
+1 NOTE Paternal half-brother of Lena Greenfield Pendley; explicitly named in Goodspeed's History of Maury County, Tennessee (1887, p. 924) alongside sisters Jane H. Y. and Zilpha.
+0 @I697@ INDI
+1 EXID sib-clarence-edwards
+2 TYPE https://sather.family/person
+1 NAME Clarence /Edwards/
+2 GIVN Clarence
+2 SURN Edwards
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1894
+3 PHRASE c. 1894
+2 PLAC Ohio, United States
+2 _COUNTRY US
+1 NOTE Full brother of Edward Forrest Edwards; corroborated by Kathryn Pendley Edwards's 1968/1977 notes ('Clarence Edwards (Mary)') and the 1940 Ludlow Twp, Washington Co., OH census.
+0 @I698@ INDI
+1 EXID sib-lawrence-oliver-gill
+2 TYPE https://sather.family/person
+1 NAME Lawrence Oliver /Gill/
+2 GIVN Lawrence
+2 _MIDN Oliver
+2 SURN Gill
+2 NICK Larry
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1914
+3 PHRASE c. 1914
+2 PLAC Ohio, United States
+2 _COUNTRY US
+1 NOTE Full brother of Goldie Pearl Gill ('Uncle Larry' in Kathryn Edwards's notes). Verified in 1920 Ludlow Twp (T625 Sh. 6B) and 1930 Grandview Twp (T626 Roll 1887 ED 13 Sh. 11A, age 16), Washington Co., OH censuses. Distinct from Lawrence Marcine Gill of Lakewood, OH.
+0 @I699@ INDI
+1 EXID sib-charles-alexander-keller
+2 TYPE https://sather.family/person
+1 NAME Charles Alexander /Keller/
+2 GIVN Charles
+2 _MIDN Alexander
+2 SURN Keller
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1873
+3 PHRASE c. 1873
+2 PLAC Illinois, United States
+2 _COUNTRY US
+1 NOTE Full brother of Nancy Jane (Keller) Sparks; m. Clara ('Clarie') Elliott (1920 Toledo Democrat obituary of Josiah Elliott).
+0 @I700@ INDI
+1 EXID sib-riley-m-keller
+2 TYPE https://sather.family/person
+1 NAME Riley M. /Keller/
+2 GIVN Riley
+2 _MIDN M.
+2 SURN Keller
+1 SEX M
+1 _LIVING N
+1 _SIDE sparks
+1 _CONF verified
+1 BIRT
+2 DATE 18 JUL 1885
+3 PHRASE July 18, 1885
+2 PLAC Cumberland County, Illinois, United States
+2 _COUNTRY US
+1 NOTE Full brother of Nancy Jane (Keller) Sparks; Cumberland Co., IL Birth Register names parents Jacob Keller & Martha Bean; m. Salena Mae Goodman Jul 27, 1920, Clay Co., IN.
+0 @I701@ INDI
+1 EXID sib-orvin-william-koopman
+2 TYPE https://sather.family/person
+1 NAME Orvin William /Koopman/
+2 GIVN Orvin
+2 _MIDN William
+2 SURN Koopman
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 27 JUN 1918
+3 PHRASE June 27, 1918
+2 PLAC Altona Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 7 MAR 1975
+3 PHRASE March 7, 1975
+2 PLAC Grant County, Kentucky, United States
+1 NOTE MNHS Birth 1918-25273 (MMN Luschen); Dr. Brown Ledger #42-18; 1930/1940 censuses; m. Margarette Rusie.
+0 @I702@ INDI
+1 EXID sib-arloeen-mae-koopman-gugel
+2 TYPE https://sather.family/person
+1 NAME Arloeen Mae /Gugel/
+2 GIVN Arloeen
+2 _MIDN Mae
+2 SURN Gugel
+1 NAME Arloeen Mae /Koopman/
+2 TYPE BIRTH
+2 SURN Koopman
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 10 AUG 1922
+3 PHRASE August 10, 1922
+2 PLAC Altona Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 18 MAR 1997
+3 PHRASE March 18, 1997
+2 PLAC Henning, Otter Tail County, Minnesota, United States
+1 NOTE MNHS Birth 1922-25568 (MMN Luschen); Dr. Brown Ledger #40-22; m. George Frederick Gugel; SSA NUMIDENT.
+0 @I703@ INDI
+1 EXID sib-marileen-jane-koopman-westly
+2 TYPE https://sather.family/person
+1 NAME Marileen Jane /Westly/
+2 GIVN Marileen
+2 _MIDN Jane
+2 SURN Westly
+1 NAME Marileen Jane /Koopman/
+2 TYPE BIRTH
+2 SURN Koopman
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 28 DEC 1924
+3 PHRASE December 28, 1924
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 10 JUN 1992
+3 PHRASE June 10, 1992
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE MNHS Birth 1924-24301 & Death 1992-MN-016013 (MMN Luschen); m. Hiram Conrad Westly; bur. Old Woodlawn Blk E Lot 32 Sp 2.
+0 @I704@ INDI
+1 EXID sib-henrietta-darleen-koopman
+2 TYPE https://sather.family/person
+1 NAME Henrietta Darleen /Koopman/
+2 GIVN Henrietta
+2 _MIDN Darleen
+2 SURN Koopman
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 23 MAR 1928
+3 PHRASE March 23, 1928
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before January 2019
+1 NOTE MNHS Birth 1928-22484 (MMN Luschen); 1930/1940 censuses; Pipestone HS Class of 1946; predeceased brother Donald (Jan 2019 obit).
+0 @I705@ INDI
+1 EXID sib-richard-gerhard-koopman
+2 TYPE https://sather.family/person
+1 NAME Richard Gerhard /Koopman/
+2 GIVN Richard
+2 _MIDN Gerhard
+2 SURN Koopman
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 25 DEC 1929
+3 PHRASE December 25, 1929
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 27 MAY 1937
+3 PHRASE May 27, 1937
+2 PLAC Lincoln County, Minnesota, United States
+1 NOTE MNHS Birth 1929-20851 & Death 1937-MN-007607 (age 7); bur. Old Woodlawn Blk E Lot 32 Sp 5.
+0 @I706@ INDI
+1 EXID sib-wayne-henry-koopman
+2 TYPE https://sather.family/person
+1 NAME Wayne Henry /Koopman/
+2 GIVN Wayne
+2 _MIDN Henry
+2 SURN Koopman
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 15 OCT 1932
+3 PHRASE October 15, 1932
+2 PLAC Verdi, Lincoln County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 16 AUG 2002
+3 PHRASE August 16, 2002
+2 PLAC Thomasville, North Carolina, United States
+1 NOTE MNHS Birth 1932-13802 (MMN Luschen); 1940/1950 Pipestone censuses (ED 59-20 Sh. 10); SSA NUMIDENT.
+0 @I707@ INDI
+1 EXID sib-lyle-kenneth-koopman
+2 TYPE https://sather.family/person
+1 NAME Lyle Kenneth /Koopman/
+2 GIVN Lyle
+2 _MIDN Kenneth
+2 SURN Koopman
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 10 APR 1934
+3 PHRASE April 10, 1934
+2 PLAC Verdi, Lincoln County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE NOV 1978
+3 PHRASE November 1978
+1 NOTE MNHS Birth 1934-13910 (MMN Luschen); 1940/1950 Pipestone censuses (ED 59-20 Sh. 10); SSA DMF.
+0 @I708@ INDI
+1 EXID sib-raymond-koopman
+2 TYPE https://sather.family/person
+1 NAME Raymond /Koopman/
+2 GIVN Raymond
+2 SURN Koopman
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1936
+3 PHRASE c. 1936–1937
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before January 2019
+1 NOTE 1940 Pipestone census (age 3) & 1950 Pipestone census (ED 59-20 Sh. 10, age 14); predeceased brother Donald (Jan 2019 obit).
+0 @I709@ INDI
+1 EXID sib-donald-dean-koopman
+2 TYPE https://sather.family/person
+1 NAME Donald Dean /Koopman/
+2 GIVN Donald
+2 _MIDN Dean
+2 SURN Koopman
+2 NICK Chico
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 30 DEC 1944
+3 PHRASE December 30, 1944
+2 PLAC Pipestone, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1 JAN 2019
+3 PHRASE January 1, 2019
+2 PLAC Alexandria, Douglas County, Minnesota, United States
+1 NOTE 1950 Pipestone census (ED 59-20 Sh. 10, age 5); Pipestone County Star obituary Jan 15, 2019 (m. Karen Feda-Rud Nov 25, 1989).
+0 @I710@ INDI
+1 EXID sib-donna-j-jasper-carlson
+2 TYPE https://sather.family/person
+1 NAME Donna J. /Carlson/
+2 GIVN Donna
+2 _MIDN J.
+2 SURN Carlson
+1 NAME Donna J. /Jasper/
+2 TYPE BIRTH
+2 SURN Jasper
+1 SEX F
+1 _LIVING Y
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1944
+3 PHRASE c. 1943–1944
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE 1950 Pipestone Co. census (ED 59-7 Sh. 5, age 6); m. Kent Carlson; Audrey Koopman (2022) & Steve Jasper (2026) obituaries.
+0 @I711@ INDI
+1 EXID sib-dennis-dean-jasper
+2 TYPE https://sather.family/person
+1 NAME Dennis Dean /Jasper/
+2 GIVN Dennis
+2 _MIDN Dean
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 4 FEB 1951
+3 PHRASE February 4, 1951
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 31 AUG 1998
+3 PHRASE August 31, 1998
+2 PLAC Rock County, Minnesota, United States
+1 NOTE MNHS Death 1998-MN-024409 (MMN Slagter); Audrey (2022) & Steve (2026) obituaries.
+0 @I712@ INDI
+1 EXID sib-barbara-jasper-nissen
+2 TYPE https://sather.family/person
+1 NAME Barbara /Nissen/
+2 GIVN Barbara
+2 SURN Nissen
+2 NICK Barb
+1 NAME Barbara /Jasper/
+2 TYPE BIRTH
+2 SURN Jasper
+1 SEX F
+1 _LIVING Y
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE Born after April 1950; m. Steve Nissen; Audrey Koopman (2022) & Steve Jasper (2026) obituaries.
+0 @I713@ INDI
+1 EXID sib-david-lee-jasper
+2 TYPE https://sather.family/person
+1 NAME David Lee /Jasper/
+2 GIVN David
+2 _MIDN Lee
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 30 NOV 1954
+3 PHRASE November 30, 1954
+2 PLAC Tyler, Lincoln County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 16 MAY 1989
+3 PHRASE May 16, 1989
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE MNHS Death 1989-MN-013189 (MMN Slagter); SSA NUMIDENT; Steve Jasper (2026) obituary.
+0 @I714@ INDI
+1 EXID sib-esther-lucille-jasper
+2 TYPE https://sather.family/person
+1 NAME Esther Lucille /Jasper/
+2 GIVN Esther
+2 _MIDN Lucille
+2 SURN Jasper
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 3 FEB 1925
+3 PHRASE February 3, 1925
+2 PLAC Elmer Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before January 2026
+1 NOTE MNHS Birth 1925-23374 (MMN Visser); Dr. DeBoer Ledger #25-7; 1940 Burke Twp census; predeceased brother Harold (Jan 2026 obit).
+0 @I715@ INDI
+1 EXID sib-bernard-jasper
+2 TYPE https://sather.family/person
+1 NAME Bernard /Jasper/
+2 GIVN Bernard
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 31 OCT 1926
+3 PHRASE October 31, 1926
+2 PLAC Elmer Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 17 DEC 1996
+3 PHRASE December 17, 1996
+2 PLAC Woodstock, Pipestone County, Minnesota, United States
+1 NOTE Twin of Bernice; MNHS Birth 1926-23114 (MMN Visser); Dr. DeBoer #26-75; m. Emma Marie Veldhuizen Jul 15, 1948; bur. Woodstock Cemetery.
+0 @I716@ INDI
+1 EXID sib-bernice-jasper-heard
+2 TYPE https://sather.family/person
+1 NAME Bernice /Heard/
+2 GIVN Bernice
+2 SURN Heard
+1 NAME Bernice /Jasper/
+2 TYPE BIRTH
+2 SURN Jasper
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 31 OCT 1926
+3 PHRASE October 31, 1926
+2 PLAC Elmer Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 27 JUL 1996
+3 PHRASE July 27, 1996
+2 PLAC Woodstock, Pipestone County, Minnesota, United States
+1 NOTE Twin of Bernard; MNHS Birth 1926-23115 (MMN Visser); Dr. DeBoer #26-76; SSA NUMIDENT; bur. Woodstock Cemetery.
+0 @I717@ INDI
+1 EXID sib-harold-james-jasper
+2 TYPE https://sather.family/person
+1 NAME Harold James /Jasper/
+2 GIVN Harold
+2 _MIDN James
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 23 FEB 1932
+3 PHRASE February 23, 1932
+2 PLAC Elmer Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 12 JAN 2026
+3 PHRASE January 12, 2026
+2 PLAC Edgerton, Pipestone County, Minnesota, United States
+1 OCCU Farmer · U.S. Army Veteran (Korean War)
+1 NOTE MNHS Birth 1932-21161 (MMN Visser); Dr. DeBoer #32-07; U.S. Army Korean War veteran (1952–1954); m. Gertrude 1953; Edgerton Burial Assoc. obit Jan 2026.
+1 EVEN U.S. Army Service (Korean War, 1952–1954)
+2 _ID ev-mil-harold-james-jasper-korea
+2 TYPE military
+2 DATE 1952
+3 PHRASE 1952 – 1954
+2 PLAC United States
+2 NOTE Served in the U.S. Army during the Korean War (1952–1954; Edgerton Burial Association obituary, Jan 2026).
+0 @I718@ INDI
+1 EXID sib-leroy-dale-jasper
+2 TYPE https://sather.family/person
+1 NAME LeRoy Dale /Jasper/
+2 GIVN LeRoy
+2 _MIDN Dale
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 7 MAY 1936
+3 PHRASE May 7, 1936
+2 PLAC Edgerton, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 29 APR 1991
+3 PHRASE April 29, 1991
+2 PLAC Rock County, Minnesota, United States
+1 NOTE MNHS Death 1991-MN-013621 (MMN Visser); 1940/1950 Burke Twp censuses (ED 59-3 Sh. 2); bur. Woodstock Cemetery.
+0 @I719@ INDI
+1 EXID sib-henrietta-louise-slagter-zeinstra
+2 TYPE https://sather.family/person
+1 NAME Henrietta Louise /Zeinstra/
+2 GIVN Henrietta
+2 _MIDN Louise
+2 SURN Zeinstra
+1 NAME Henrietta Louise /Slagter/
+2 TYPE BIRTH
+2 SURN Slagter
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1923
+3 PHRASE c. 1923
+2 PLAC Iowa, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 10 JUN 2002
+3 PHRASE June 10, 2002
+2 PLAC Pipestone, Pipestone County, Minnesota, United States
+1 NOTE 1925 O'Brien Co., IA state census; m. Floyd Zeinstra Jan 29, 1943, Pipestone, MN; 1950 Pipestone census ED 59-4; Floyd Zeinstra obit (Jul 2004).
+0 @I720@ INDI
+1 EXID sib-ella-mae-koopman-miller
+2 TYPE https://sather.family/person
+1 NAME Ella Mae /Miller/
+2 GIVN Ella
+2 _MIDN Mae
+2 SURN Miller
+1 NAME Ella Mae /Koopman/
+2 TYPE BIRTH
+2 SURN Koopman
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 2 JAN 1891
+3 PHRASE January 2, 1891
+2 PLAC Grange Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 18 OCT 1967
+3 PHRASE October 18, 1967
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE 1895 Grange Twp & 1905 Underwood Twp censuses; MNHS Death 1967-MN-025733 (MMN Heathfield); m. Joseph Henry Miller.
+0 @I721@ INDI
+1 EXID sib-lydia-l-koopman
+2 TYPE https://sather.family/person
+1 NAME Lydia L. /Koopman/
+2 GIVN Lydia
+2 _MIDN L.
+2 SURN Koopman
+2 NICK Lyda
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT MAR 1892
+3 PHRASE c. March 1892
+2 PLAC Grange Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 14 MAY 1909
+3 PHRASE May 14, 1909
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE 1895/1905 MN censuses; MNHS Death 1909-MN-009144 (age ~17); bur. Old Woodlawn Blk B Lot 176 Sp 3.
+0 @I722@ INDI
+1 EXID sib-charles-gerhard-koopman
+2 TYPE https://sather.family/person
+1 NAME Charles Gerhard /Koopman/
+2 GIVN Charles
+2 _MIDN Gerhard
+2 SURN Koopman
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE SEP 1896
+3 PHRASE September 1896
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 18 JUL 1938
+3 PHRASE July 18, 1938
+2 PLAC Lincoln County, Minnesota, United States
+1 NOTE 1900 Lyon Co. & 1905 Redwood Co. censuses; MNHS Death 1938-MN-007485; m. Tillie Nooteboom.
+0 @I723@ INDI
+1 EXID sib-meta-b-koopman
+2 TYPE https://sather.family/person
+1 NAME Meta B. /Koopman/
+2 GIVN Meta
+2 _MIDN B.
+2 SURN Koopman
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE AUG 1899
+3 PHRASE August 1899
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE 1900 Lyon Co. census & 1905 Underwood Twp, Redwood Co. census (1905-mnsc_150-0566-20).
+0 @I724@ INDI
+1 EXID sib-henry-luschen
+2 TYPE https://sather.family/person
+1 NAME Henry /Luschen/
+2 GIVN Henry
+2 SURN Luschen
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1907
+3 PHRASE c. 1905–1909
+2 PLAC Plymouth County, Iowa, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After June 1938
+1 NOTE Named in Maria (Feb 1926) and Gerhard (Jun 1938) Le Mars Sentinel obituaries.
+0 @I725@ INDI
+1 EXID sib-walter-raymond-luschen
+2 TYPE https://sather.family/person
+1 NAME Walter Raymond /Luschen/
+2 GIVN Walter
+2 _MIDN Raymond
+2 SURN Luschen
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 5 DEC 1911
+3 PHRASE December 5, 1911
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After June 1938
+1 NOTE MNHS Birth 1911-20447 (MMN Bohlken); 1926 & 1938 Le Mars Sentinel obituaries.
+0 @I726@ INDI
+1 EXID sib-clifford-gerhardt-luschen
+2 TYPE https://sather.family/person
+1 NAME Clifford Gerhardt /Luschen/
+2 GIVN Clifford
+2 _MIDN Gerhardt
+2 SURN Luschen
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 20 JUN 1918
+3 PHRASE June 20, 1918
+2 PLAC Altona Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 29 APR 1957
+3 PHRASE April 29, 1957
+2 PLAC Brown County, Minnesota, United States
+1 NOTE MNHS Birth 1918-25272 & Death 1957-MN-001667 (MMN Bohlken); Dr. Brown Ledger #36-18; m. Evangeline Pottratz Jul 22, 1940.
+0 @I727@ INDI
+1 EXID sib-elaine-mary-luschen
+2 TYPE https://sather.family/person
+1 NAME Elaine Mary /Luschen/
+2 GIVN Elaine
+2 _MIDN Mary
+2 SURN Luschen
+2 NICK Aileen
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 17 DEC 1919
+3 PHRASE December 17, 1919
+2 PLAC Altona Township, Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After June 1938
+1 NOTE MNHS Birth 1919-23513 (MMN Bohlken); Dr. Brown Ledger #61-19; 1926 & 1938 Le Mars Sentinel obituaries.
+0 @I728@ INDI
+1 EXID sib-julia-e-heathfield-danneker
+2 TYPE https://sather.family/person
+1 NAME Julia E. /Danneker/
+2 GIVN Julia
+2 _MIDN E.
+2 SURN Danneker
+1 NAME Julia E. /Heathfield/
+2 TYPE BIRTH
+2 SURN Heathfield
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 28 NOV 1854
+3 PHRASE November 28, 1854
+2 PLAC New York, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 16 NOV 1928
+3 PHRASE November 16, 1928
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE m. John E. Danneker Dec 2, 1880 (Pipestone Book A p. 14); MNHS Death 1928-MN-011954; bur. Old Woodlawn A-187-4.
+0 @I729@ INDI
+1 EXID sib-elizabeth-heathfield
+2 TYPE https://sather.family/person
+1 NAME Elizabeth /Heathfield/
+2 GIVN Elizabeth
+2 SURN Heathfield
+2 NICK Libbie
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1858
+3 PHRASE c. 1858
+2 PLAC New York, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After 1889
+1 NOTE 1889 Memorial Record of Southwestern Minnesota biography of Charles Heathfield.
+0 @I730@ INDI
+1 EXID sib-laura-heathfield-cheetam
+2 TYPE https://sather.family/person
+1 NAME Laura /Cheetam/
+2 GIVN Laura
+2 SURN Cheetam
+1 NAME Laura /Heathfield/
+2 TYPE BIRTH
+2 SURN Heathfield
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1860
+3 PHRASE c. 1860
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT After 1889
+1 NOTE 1880 Pipestone census; m. E. J. Cheetam Sep 20, 1882 (Pipestone Book A p. 39); 1889 biography.
+0 @I731@ INDI
+1 EXID sib-william-giles-heathfield
+2 TYPE https://sather.family/person
+1 NAME William Giles /Heathfield/
+2 GIVN William
+2 _MIDN Giles
+2 SURN Heathfield
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1861
+3 PHRASE c. 1861–1862
+2 PLAC New York, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 16 OCT 1951
+3 PHRASE October 16, 1951
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE 1885/1895/1905 MN censuses; m. Maude E. Fetzer Nov 24, 1892 (Book B p. 57); MNHS Death 1951-MN-012422; bur. Old Woodlawn C-90-4.
+0 @I732@ INDI
+1 EXID sib-charles-lincoln-heathfield
+2 TYPE https://sather.family/person
+1 NAME Charles Lincoln /Heathfield/
+2 GIVN Charles
+2 _MIDN Lincoln
+2 SURN Heathfield
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE APR 1865
+3 PHRASE April 1865
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 14 MAY 1947
+3 PHRASE May 14, 1947
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE 1885/1895 MN censuses; m. Sarah Claude Fetzer Nov 28, 1894 (Book B p. 124); bur. Old Woodlawn A-20-4.
+0 @I733@ INDI
+1 EXID sib-albert-elmer-heathfield
+2 TYPE https://sather.family/person
+1 NAME Albert Elmer /Heathfield/
+2 GIVN Albert
+2 _MIDN Elmer
+2 SURN Heathfield
+2 NICK Al
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1868
+3 PHRASE c. 1868
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 NOTE 1880/1885/1895 MN censuses ('Al'/'Albert'/'J. A.'); named 'Elmer' in 1889 Charles Heathfield biography.
+0 @I734@ INDI
+1 EXID sib-leila-heathfield-aldrich
+2 TYPE https://sather.family/person
+1 NAME Leila /Aldrich/
+2 GIVN Leila
+2 SURN Aldrich
+2 NICK Lilla
+1 NAME Leila /Heathfield/
+2 TYPE BIRTH
+2 SURN Heathfield
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1872
+3 PHRASE c. 1872–1873
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 3 SEP 1936
+3 PHRASE September 3, 1936
+2 PLAC Pipestone County, Minnesota, United States
+1 NOTE 1885/1895 MN censuses; m. Wesley Aldrich; MNHS Death 1936-MN-012894; bur. Old Woodlawn C-3-2.
+0 @I735@ INDI
+1 EXID sib-nelson-e-heathfield
+2 TYPE https://sather.family/person
+1 NAME Nelson E. /Heathfield/
+2 GIVN Nelson
+2 _MIDN E.
+2 SURN Heathfield
+2 NICK Nels
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 16 AUG 1874
+3 PHRASE August 16, 1874
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 7 MAY 1959
+3 PHRASE May 7, 1959
+2 PLAC Hennepin County, Minnesota, United States
+1 NOTE 1885/1895/1905 MN censuses; m. Emma Stella Fortney; MNHS Death 1959-MN-023374.
+0 @I736@ INDI
+1 EXID sp-johanna-m-freriks-jasper
+2 TYPE https://sather.family/person
+1 NAME Johanna M. /Jasper/
+2 GIVN Johanna
+2 _MIDN M.
+2 SURN Jasper
+1 NAME Johanna M. /Freriks/
+2 TYPE BIRTH
+2 SURN Freriks
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1883
+3 PHRASE c. 1883
+2 PLAC Wisconsin, United States
+2 _COUNTRY US
+1 NOTE Second wife of Meike ('Mike') Jasper (m. by ~1901). Proven via 1905 Osborne Twp, Pipestone Co. census, MNHS births (MMN Freriks), and son Howard Sidney Jasper buried directly beside Mike Jasper in Hillside Cemetery, Edgerton, Blk 1 Lot 8.
+0 @I737@ INDI
+1 EXID sib-mary-i-jasper
+2 TYPE https://sather.family/person
+1 NAME Mary I. /Jasper/
+2 GIVN Mary
+2 _MIDN I.
+2 SURN Jasper
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1901
+3 PHRASE c. 1901
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE Paternal half-sister of James Jasper; 1905 Osborne Twp, Pipestone Co. census (1905-mnsc_142-0336-5, age 4).
+0 @I738@ INDI
+1 EXID sib-richard-raymond-jasper
+2 TYPE https://sather.family/person
+1 NAME Richard Raymond /Jasper/
+2 GIVN Richard
+2 _MIDN Raymond
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 3 JUN 1902
+3 PHRASE June 3, 1902
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE Paternal half-brother of James Jasper; MNHS Birth DC-52344 (MMN Frinks/Freriks); 1905 Osborne Twp census.
+0 @I739@ INDI
+1 EXID sib-tootsie-jasper
+2 TYPE https://sather.family/person
+1 NAME Tootsie /Jasper/
+2 GIVN Tootsie
+2 SURN Jasper
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1904
+3 PHRASE c. 1904
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 NOTE Paternal half-sister of James Jasper; enumerated as 'Tootsie' (age 1) in 1905 Osborne Twp census (1905-mnsc_142-0336-7).
+0 @I740@ INDI
+1 EXID sib-j-alvin-jasper
+2 TYPE https://sather.family/person
+1 NAME J. Alvin /Jasper/
+2 GIVN J.
+2 _MIDN Alvin
+2 SURN Jasper
+2 NICK Johnny
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 21 OCT 1904
+3 PHRASE October 21, 1904
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE Paternal half-brother of James Jasper; MNHS Birth 1904-20156; 1905 Osborne Twp census (age 7 mos).
+0 @I741@ INDI
+1 EXID sib-howard-sidney-jasper
+2 TYPE https://sather.family/person
+1 NAME Howard Sidney /Jasper/
+2 GIVN Howard
+2 _MIDN Sidney
+2 SURN Jasper
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 15 SEP 1906
+3 PHRASE September 15, 1906
+2 PLAC Pipestone County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 2 MAY 1909
+3 PHRASE May 2, 1909
+2 PLAC Rock County, Minnesota, United States
+1 NOTE Paternal half-brother of James Jasper; MNHS Birth 1906-19351 & Death 1909-MN-010554; bur. Hillside Cemetery, Edgerton, Blk 1 Lot 8 beside father Mike.
+0 @I742@ INDI
+1 EXID sib-helen-jasper
+2 TYPE https://sather.family/person
+1 NAME Helen /Jasper/
+2 GIVN Helen
+2 SURN Jasper
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 9 OCT 1908
+3 PHRASE October 9, 1908
+2 PLAC Rock County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE Paternal half-sister of James Jasper; MNHS Birth 1908-22802 (MMN Freriks).
+0 @I743@ INDI
+1 EXID sib-henry-isaac-visser
+2 TYPE https://sather.family/person
+1 NAME Henry Isaac /Visser/
+2 GIVN Henry
+2 _MIDN Isaac
+2 SURN Visser
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 21 MAY 1894
+3 PHRASE May 21, 1894
+2 PLAC Barendrecht, Zuid-Holland, Netherlands
+2 _COUNTRY NL
+1 DEAT
+2 DATE 5 MAR 1972
+3 PHRASE March 5, 1972
+2 PLAC Manhattan, Gallatin County, Montana, United States
+1 NOTE m. Maggeltje ('Maggie') Visser 1924 MT (12 children); 1930–1950 Gallatin Co. censuses; children's obituaries.
+0 @I744@ INDI
+1 EXID sib-pleun-visser
+2 TYPE https://sather.family/person
+1 NAME Pleun /Visser/
+2 GIVN Pleun
+2 SURN Visser
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 1897
+3 PHRASE 1897
+2 PLAC Netherlands
+2 _COUNTRY NL
+1 DEAT
+2 DATE JUN 1936
+3 PHRASE June 1936
+2 PLAC Maurice, Sioux County, Iowa, United States
+1 NOTE m. Dora Haarsma Feb 4, 1920; Find a Grave #76696104 / #76696121.
+0 @I745@ INDI
+1 EXID sib-dena-visser-aardema
+2 TYPE https://sather.family/person
+1 NAME Dena /Aardema/
+2 GIVN Dena
+2 SURN Aardema
+1 NAME Dena /Visser/
+2 TYPE BIRTH
+2 SURN Visser
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 1908
+3 PHRASE 1908
+2 PLAC Iowa, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1947
+3 PHRASE 1947
+2 PLAC Iowa, United States
+1 NOTE Bur. Hillside Cemetery, Doon, Lyon Co., IA (Find a Grave #76696104 / #76696121).
+0 @I746@ INDI
+1 EXID sib-hilda-pauline-visser-willemstein
+2 TYPE https://sather.family/person
+1 NAME Hilda Pauline /Willemstein/
+2 GIVN Hilda
+2 _MIDN Pauline
+2 SURN Willemstein
+1 NAME Hilda Pauline /Visser/
+2 TYPE BIRTH
+2 SURN Visser
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 1911
+3 PHRASE 1911
+2 PLAC Iowa, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1952
+3 PHRASE 1952
+2 PLAC Iowa, United States
+1 NOTE m. Gerritt Willemstein; bur. Hillside Cemetery, Doon, Lyon Co., IA (Find a Grave #76696104 / #76696121).
+0 @I747@ INDI
+1 EXID sib-pieterke-slagter
+2 TYPE https://sather.family/person
+1 NAME Pieterke /Slagter/
+2 GIVN Pieterke
+2 SURN Slagter
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 3 MAR 1892
+3 PHRASE March 3, 1892
+2 PLAC Grijpskerk, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Grijpskerk 1892 #22; predeceased sister Johanna (Mar 2012).
+0 @I748@ INDI
+1 EXID sib-albert-slagter
+2 TYPE https://sather.family/person
+1 NAME Albert /Slagter/
+2 GIVN Albert
+2 SURN Slagter
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 23 JUL 1893
+3 PHRASE July 23, 1893
+2 PLAC Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 DEAT
+2 DATE 3 JAN 1966
+3 PHRASE January 3, 1966
+2 PLAC Michigan, United States
+1 NOTE AlleGroningers Birth Act Oldehove 1893 #34; m. Gertie Visser 1914; bur. Hanley Cemetery, Georgetown Twp., Ottawa Co., MI, Lot 159 Gr 1.
+0 @I749@ INDI
+1 EXID sib-grietje-slagter
+2 TYPE https://sather.family/person
+1 NAME Grietje /Slagter/
+2 GIVN Grietje
+2 SURN Slagter
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 14 DEC 1894
+3 PHRASE December 14, 1894
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Oldehove 1894 #85; predeceased sister Johanna (Mar 2012).
+0 @I750@ INDI
+1 EXID sib-johannes-joe-slagter
+2 TYPE https://sather.family/person
+1 NAME Johannes /Slagter/
+2 GIVN Johannes
+2 SURN Slagter
+2 NICK Joe
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 18 JAN 1898
+3 PHRASE January 18, 1898
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 OCCU Railroad worker
+1 NOTE AlleGroningers Birth Act Oldehove 1898 #4; 1920 Georgetown Twp., Ottawa Co., MI census (p. 7B Fam #134).
+0 @I751@ INDI
+1 EXID sib-lutzen-louis-slagter
+2 TYPE https://sather.family/person
+1 NAME Lutzen /Slagter/
+2 GIVN Lutzen
+2 SURN Slagter
+2 NICK Louis
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 27 OCT 1899
+3 PHRASE October 27, 1899
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 DEAT
+2 DATE 1973
+3 PHRASE 1973
+2 PLAC Michigan, United States
+1 NOTE AlleGroningers Birth Act Oldehove 1899 #62; m. Jennie Kunnen.
+0 @I752@ INDI
+1 EXID sib-sietske-susie-slagter
+2 TYPE https://sather.family/person
+1 NAME Sietske /Slagter/
+2 GIVN Sietske
+2 SURN Slagter
+2 NICK Susie
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 7 JUN 1902
+3 PHRASE June 7, 1902
+2 PLAC Waarden, Grijpskerk, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Grijpskerk 1902 #43; 1920 Georgetown Twp. MI census (age 17).
+0 @I753@ INDI
+1 EXID sib-jandiena-dena-slagter
+2 TYPE https://sather.family/person
+1 NAME Jandiena /Slagter/
+2 GIVN Jandiena
+2 SURN Slagter
+2 NICK Dena
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 4 MAR 1904
+3 PHRASE March 4, 1904
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Oldehove 1904 #11; 1920 Georgetown Twp. MI census (age 15).
+0 @I754@ INDI
+1 EXID sib-jan-teunis-john-slagter-jr
+2 TYPE https://sather.family/person
+1 NAME Jan Teunis /Slagter/
+2 GIVN Jan
+2 _MIDN Teunis
+2 SURN Slagter
+2 NICK John
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 13 MAR 1906
+3 PHRASE March 13, 1906
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Oldehove 1906 #15; 1920 Georgetown Twp. MI census (age 13).
+0 @I755@ INDI
+1 EXID sib-lutske-lucy-slagter
+2 TYPE https://sather.family/person
+1 NAME Lutske /Slagter/
+2 GIVN Lutske
+2 SURN Slagter
+2 NICK Lucy
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 19 APR 1908
+3 PHRASE April 19, 1908
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Oldehove 1908 #17; 1920 Georgetown Twp. MI census (age 11).
+0 @I756@ INDI
+1 EXID sib-willem-william-slagter
+2 TYPE https://sather.family/person
+1 NAME Willem /Slagter/
+2 GIVN Willem
+2 SURN Slagter
+2 NICK William
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 9 DEC 1910
+3 PHRASE December 9, 1910
+2 PLAC Niehove, Oldehove, Groningen, Netherlands
+2 _COUNTRY NL
+1 DEAT
+2 DATE 13 SEP 1975
+3 PHRASE September 13, 1975
+2 PLAC Michigan, United States
+1 NOTE AlleGroningers Birth Act Oldehove 1910 #56; 1920 Georgetown Twp. MI census (age 9); bur. Hanley Cemetery Lot 160 Gr 4 beside parents.
+0 @I757@ INDI
+1 EXID sib-gerrit-slagter
+2 TYPE https://sather.family/person
+1 NAME Gerrit /Slagter/
+2 GIVN Gerrit
+2 SURN Slagter
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1912
+3 PHRASE c. 1912–1913
+2 PLAC Michigan, United States
+2 _COUNTRY US
+1 NOTE 1920 Georgetown Twp., Ottawa Co., MI census (p. 7B Fam #134, age 7); predeceased sister Johanna (Mar 2012).
+0 @I758@ INDI
+1 EXID sib-johanna-slagter-weaver
+2 TYPE https://sather.family/person
+1 NAME Johanna /Weaver/
+2 GIVN Johanna
+2 SURN Weaver
+2 NICK Janna
+1 NAME Johanna /Slagter/
+2 TYPE BIRTH
+2 SURN Slagter
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 17 SEP 1914
+3 PHRASE September 17, 1914
+2 PLAC Michigan, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 18 MAR 2012
+3 PHRASE March 18, 2012
+2 PLAC Grandville, Kent County, Michigan, United States
+1 NOTE 1920 Georgetown Twp. MI census (age 5); m. Sheldon Weaver; Cook Funeral Home obit confirms '14 siblings' (15 total children).
+0 @I759@ INDI
+1 EXID sib-anna-slagter
+2 TYPE https://sather.family/person
+1 NAME Anna /Slagter/
+2 GIVN Anna
+2 SURN Slagter
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT NOV 1915
+3 PHRASE c. November 1915
+2 PLAC Michigan, United States
+2 _COUNTRY US
+1 NOTE 1920 Georgetown Twp., Ottawa Co., MI census (p. 7B Fam #134, age 4 2/12).
+0 @I760@ INDI
+1 EXID sib-tiena-tina-slagter
+2 TYPE https://sather.family/person
+1 NAME Tiena /Slagter/
+2 GIVN Tiena
+2 SURN Slagter
+2 NICK Tina
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1918
+3 PHRASE c. 1918–1919
+2 PLAC Michigan, United States
+2 _COUNTRY US
+1 NOTE 1920 Georgetown Twp., Ottawa Co., MI census (p. 7B Fam #134, age 1).
+0 @I761@ INDI
+1 EXID sib-tiebegien-oosterhuis
+2 TYPE https://sather.family/person
+1 NAME Tiebegien /Oosterhuis/
+2 GIVN Tiebegien
+2 SURN Oosterhuis
+2 NICK Tiebigie
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 11 NOV 1902
+3 PHRASE November 11, 1902
+2 PLAC Stedum, Groningen, Netherlands
+2 _COUNTRY NL
+1 NOTE AlleGroningers Birth Act Stedum 1902 #60; emigrated with parents & sister Katie aboard S.S. Noordam May 1, 1909 to Hospers, Sioux Co., IA.
+0 @I762@ INDI
+1 EXID sib-geralyn-marie-rutar-neeley
+2 TYPE https://sather.family/person
+1 NAME Geralyn Marie /Neeley/
+2 GIVN Geralyn
+2 _MIDN Marie
+2 SURN Neeley
+1 NAME Geralyn Marie /Rutar/
+2 TYPE BIRTH
+2 SURN Rutar
+1 SEX F
+1 _LIVING Y
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1962
+3 PHRASE c. 1961–1962
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE Hibbing High School Class of 1980 (IRRC The Hematite 1977–1980, /details/12/3483).
+0 @I763@ INDI
+1 EXID sib-jon-michael-rutar
+2 TYPE https://sather.family/person
+1 NAME Jon Michael /Rutar/
+2 GIVN Jon
+2 _MIDN Michael
+2 SURN Rutar
+1 SEX M
+1 _LIVING Y
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1964
+3 PHRASE c. 1963–1964
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE Hibbing High School Class of 1982 (IRRC The Hematite 1979–1982, /details/12/6485); m. Sheri Ann Marion.
+0 @I764@ INDI
+1 EXID sp-joseph-rutkoski-rutchasky
+2 TYPE https://sather.family/person
+1 NAME Joseph /Rutchasky/
+2 GIVN Joseph
+2 SURN Rutchasky
+2 NICK Rutkoski
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1883
+3 PHRASE c. 1882–1884
+2 PLAC Poland
+2 _COUNTRY PL
+1 DEAT
+2 DATE 5 DEC 1927
+3 PHRASE December 5, 1927
+2 PLAC St. Louis County, Minnesota, United States
+1 OCCU Coal & iron miner / laborer
+1 NOTE First husband of Wanda Deleski (m. Jan 28, 1908, Fort Scott, Bourbon Co., KS; d. Dec 5, 1927, St. Louis Co., MN, MNHS Death 1927-MN-013543). Immigrated from Russian Poland in 1906 (1910 Virginia, MN census).
+0 @I765@ INDI
+1 EXID sib-anna-rutchasky-zidich
+2 TYPE https://sather.family/person
+1 NAME Anna /Zidich/
+2 GIVN Anna
+2 SURN Zidich
+1 NAME Anna /Rutchasky/
+2 TYPE BIRTH
+2 SURN Rutchasky
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 3 NOV 1908
+3 PHRASE November 3, 1908
+2 PLAC Kansas City, Missouri, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 14 MAY 1982
+3 PHRASE May 14, 1982
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 NOTE Maternal half-sister of Walter Rutar. 1910 Virginia & 1950 Hibbing censuses; m. Marko Zidich; MNHS Death 1982-MN-013115 (MMN Delesky); IRRC /details/8/62651; bur. Maple Hill Cemetery.
+0 @I766@ INDI
+1 EXID sib-mary-rutchasky-sokoloski
+2 TYPE https://sather.family/person
+1 NAME Mary /Sokoloski/
+2 GIVN Mary
+2 SURN Sokoloski
+1 NAME Mary /Rutchasky/
+2 TYPE BIRTH
+2 SURN Rutchasky
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 18 FEB 1911
+3 PHRASE February 18, 1911
+2 PLAC Virginia, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 20 FEB 1981
+3 PHRASE February 20, 1981
+2 PLAC Rochester, Olmsted County, Minnesota, United States
+1 NOTE Maternal half-sister of Walter Rutar. m. Edward G. Sokoloski; MNHS Death 1981-MN-004463 (MMN Delasky); IRRC /details/8/59055; bur. Maple Hill Cemetery BL 4 LT 12 GR 2 W 1/2.
+0 @I767@ INDI
+1 EXID sib-william-rutchaski
+2 TYPE https://sather.family/person
+1 NAME William /Rutchasky/
+2 GIVN William
+2 SURN Rutchasky
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1913
+3 PHRASE c. 1912–1914
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 17 JAN 1929
+3 PHRASE January 17, 1929
+2 PLAC St. Louis County, Minnesota, United States
+1 NOTE Maternal half-brother of Walter Rutar. MNHS Death 1929-MN-014214 (Rutchaski, William); fills the 7th brother slot in Margaret Hermann's 2021 obituary.
+0 @I768@ INDI
+1 EXID sib-frank-rutchasky
+2 TYPE https://sather.family/person
+1 NAME Frank /Rutchasky/
+2 GIVN Frank
+2 SURN Rutchasky
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 31 AUG 1915
+3 PHRASE August 31, 1915
+2 PLAC DePue, Bureau County, Illinois, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 9 DEC 1992
+3 PHRASE December 9, 1992
+2 PLAC Virginia, St. Louis County, Minnesota, United States
+1 NOTE Maternal half-brother of Walter Rutar. 1950 Portage Twp (Buyck) census; MNHS Death 1992-MN-033947 (MMN Dilesky); IRRC /details/8/57196; bur. Forest Home Cemetery, Buyck.
+0 @I769@ INDI
+1 EXID sib-zigmond-rutchasky
+2 TYPE https://sather.family/person
+1 NAME Zigmond /Rutchasky/
+2 GIVN Zigmond
+2 SURN Rutchasky
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1918
+3 PHRASE c. 1917–1918
+2 PLAC Pennsylvania, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before October 2021
+1 OCCU Logger / laborer
+1 NOTE Maternal half-brother of Walter Rutar. 1940 Leiding Twp census (stepson of Anthony Rutar, age 22, b. PA); m. Cecelia; predeceased Margaret Hermann.
+0 @I770@ INDI
+1 EXID sib-edward-rutchasky
+2 TYPE https://sather.family/person
+1 NAME Edward /Rutchasky/
+2 GIVN Edward
+2 SURN Rutchasky
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 4 MAY 1920
+3 PHRASE May 4, 1920
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before October 2021
+1 NOTE Maternal half-brother of Walter Rutar. MNHS Birth 1920-31899 (Ratskassky, MMN Deleska); 1940 Leiding Twp census (stepson, age 19); m. Clara Polich Steffes Nov 1952 (IRRC /details/5/4366).
+0 @I771@ INDI
+1 EXID sib-helen-rodkosky-rutchasky
+2 TYPE https://sather.family/person
+1 NAME Helen /Rutchasky/
+2 GIVN Helen
+2 SURN Rutchasky
+2 NICK Hallen
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 18 JAN 1923
+3 PHRASE January 18, 1923
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before October 2021
+1 NOTE Maternal half-sister of Walter Rutar. MNHS Birth 1923-31190 (Rodkosky, Hallen, MMN Delasky); completes the exact 7-daughter / 14-child count in Margaret Hermann's 2021 obituary.
+0 @I772@ INDI
+1 EXID sib-josephine-f-rutchasky-jacobson
+2 TYPE https://sather.family/person
+1 NAME Josephine F. /Jacobson/
+2 GIVN Josephine
+2 _MIDN F.
+2 SURN Jacobson
+1 NAME Josephine F. /Rutchasky/
+2 TYPE BIRTH
+2 SURN Rutchasky
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1924
+3 PHRASE c. 1923–1924
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before October 2021
+1 OCCU Waitress
+1 NOTE Maternal half-sister of Walter Rutar. 1940 Leiding Twp census (stepdaughter, age 16) & 1950 Hibbing census (ED 69-115 Sh. 75, stepdaughter, age 26, divorced).
+0 @I773@ INDI
+1 EXID sib-florence-helen-rutchasky-nehiba
+2 TYPE https://sather.family/person
+1 NAME Florence Helen /Nehiba/
+2 GIVN Florence
+2 _MIDN Helen
+2 SURN Nehiba
+1 NAME Florence Helen /Rutchasky/
+2 TYPE BIRTH
+2 SURN Rutchasky
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 16 NOV 1926
+3 PHRASE November 16, 1926
+2 PLAC Gheen, St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 27 AUG 2000
+3 PHRASE August 27, 2000
+2 PLAC Duluth, St. Louis County, Minnesota, United States
+1 NOTE Maternal half-sister of Walter Rutar (raised under stepfather Anthony Rutar's surname, but born Nov 16, 1926 — 13 months before Joseph Rutchasky's Dec 5, 1927 death). m. Bernard E. Nehiba; MNHS Death 2000-MN-025699 (MMN Delasky); IRRC /details/8/53182; bur. Maple Hill BL 10 LT 17 GR 5 E 1/2.
+0 @I774@ INDI
+1 EXID sib-george-rutar
+2 TYPE https://sather.family/person
+1 NAME George /Rutar/
+2 GIVN George
+2 SURN Rutar
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1928
+3 PHRASE c. 1927–1928
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 5 NOV 1942
+3 PHRASE November 5, 1942
+2 PLAC Rice County, Minnesota, United States
+1 NOTE 1940 Leiding Twp census (age 12, listed as Son of Anthony Rutar); MNHS Death 1942-MN-013044 (Rice Co., MN). Birth window (Apr 1927–Apr 1928) straddles Joseph Rutchasky's Dec 5, 1927 death — confirm exact DOB on 1942-MN-013044.
+0 @I775@ INDI
+1 EXID sib-anthony-k-aunch-rutar
+2 TYPE https://sather.family/person
+1 NAME Anthony K. /Rutar/
+2 GIVN Anthony
+2 _MIDN K.
+2 SURN Rutar
+2 NICK Aunch
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 4 MAR 1932
+3 PHRASE March 4, 1932
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE ABT 2020
+3 PHRASE c. 2019–2021
+2 PLAC Minnesota, United States
+1 OCCU Founder, Rutar Logging
+1 NOTE Full brother of Walter Rutar. 1940 Leiding Twp & 1950 Hibbing censuses (ED 69-115 Sh. 75, age 18); m. Jessie Frances Hoffman Apr 28, 1956 (Buyck, MN); co-founded Rutar Logging (1957); predeceased sister Margaret by Oct 30, 2021.
+0 @I776@ INDI
+1 EXID sib-delores-a-rutar
+2 TYPE https://sather.family/person
+1 NAME Delores A. /Rutar/
+2 GIVN Delores
+2 _MIDN A.
+2 SURN Rutar
+2 NICK Dolores
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1938
+3 PHRASE c. 1938
+2 PLAC Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 _DATE_TEXT Before October 2021
+1 NOTE Full sister of Walter Rutar. 1940 Leiding Twp census (age 2) & 1950 Hibbing census continuation Sheet 76 Line 1 (age 12); Hibbing HS 1954 (IRRC /details/12/59908); predeceased Margaret Hermann.
+0 @I777@ INDI
+1 EXID sib-zigmond-delasky
+2 TYPE https://sather.family/person
+1 NAME Zigmond /Delasky/
+2 GIVN Zigmond
+2 SURN Delasky
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 5 NOV 1895
+3 PHRASE November 5, 1895
+2 PLAC Pennsylvania, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 2 MAY 1975
+3 PHRASE May 2, 1975
+2 PLAC St. Louis County, Minnesota, United States
+1 OCCU Truck driver, Village of Hibbing · WWI Veteran
+1 NOTE Full brother of Wanda Deleski. 1910 Virginia census (age 14, b. PA) & 1950 Hibbing census (ED 69-105 Sh. 28, m. Mary Ceglisk); WWI veteran (MNHS WW1Q-11241781 & WW1B-103305); MNHS Death 1975-MN-012551 (MMN Lasota).
+1 EVEN U.S. Military Service (World War I)
+2 _ID ev-mil-zigmond-delasky-wwi
+2 TYPE military
+2 DATE 1918
+3 PHRASE World War I
+2 PLAC Chicago, Illinois, United States
+2 NOTE Confirmed World War I veteran via MNHS WWI Service Questionnaire (WW1Q-11241781, includes photograph) and MNHS WWI Bonus Claim (WW1B-103305, allowed).
+0 @I778@ INDI
+1 EXID sib-mary-delasky
+2 TYPE https://sather.family/person
+1 NAME Mary /Delasky/
+2 GIVN Mary
+2 SURN Delasky
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1897
+3 PHRASE c. 1896–1897
+2 PLAC Pennsylvania, United States
+2 _COUNTRY US
+1 NOTE Full sister of Wanda Deleski. Enumerated age 13, born Pennsylvania, in the 1910 Virginia Ward 2, St. Louis Co., MN census (ED 237 Sh. 14B, 4 of 4 children living).
+0 @I779@ INDI
+1 EXID sib-mary-maracchini-fiori
+2 TYPE https://sather.family/person
+1 NAME Mary /Fiori/
+2 GIVN Mary
+2 SURN Fiori
+2 NICK Maria
+1 NAME Mary /Maracchini/
+2 TYPE BIRTH
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 29 AUG 1902
+3 PHRASE August 29, 1902
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE MNHS Birth 1902-23545 (MMN Neirotti); 1905 Stuntz Twp MN census (age 3); m. (1) Lemoncelli, (2) Fiori (Roseann Rutar Jan 9, 2006 email).
+0 @I780@ INDI
+1 EXID sib-pierena-m-maracchini-scipioni
+2 TYPE https://sather.family/person
+1 NAME Pierena M. /Scipioni/
+2 GIVN Pierena
+2 _MIDN M.
+2 SURN Scipioni
+1 NAME Pierena M. /Maracchini/
+2 TYPE BIRTH
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 20 SEP 1907
+3 PHRASE September 20, 1907
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 1 FEB 1996
+3 PHRASE February 1, 1996
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 NOTE MNHS Birth 1907-24002 & Death 1996-MN-005370 (MMN Neirotti); m. Joseph Scipioni; 1950 Hibbing census ED 69-118 Sh. 71; IRRC /details/8/58038; bur. Maple Hill Cemetery.
+0 @I781@ INDI
+1 EXID sib-elvira-vera-maracchini-knudsen
+2 TYPE https://sather.family/person
+1 NAME Elvira Angela /Knudsen/
+2 GIVN Elvira
+2 _MIDN Angela
+2 SURN Knudsen
+2 NICK Vera
+1 NAME Elvira Angela /Maracchini/
+2 TYPE BIRTH
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 13 JUN 1909
+3 PHRASE June 13, 1909
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE MNHS Birth 1909-25070 (MMN Neirotti); m. Alex Knudsen (child born Mar 19, 1931, MNHS 1931-25324); Roseann Rutar 2006 email.
+0 @I782@ INDI
+1 EXID sib-angelo-maracchini
+2 TYPE https://sather.family/person
+1 NAME Angelo /Maracchini/
+2 GIVN Angelo
+2 SURN Maracchini
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 10 MAR 1911
+3 PHRASE March 10, 1911
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 NOTE MNHS Birth 1911-25524 (MMN Neirotti); named among surviving siblings in Roseann Rutar's Jan 9, 2006 Dawson email.
+0 @I783@ INDI
+1 EXID sib-louise-maracchini-selvo
+2 TYPE https://sather.family/person
+1 NAME Louise /Selvo/
+2 GIVN Louise
+2 SURN Selvo
+1 NAME Louise /Maracchini/
+2 TYPE BIRTH
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 28 FEB 1913
+3 PHRASE February 28, 1913
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY US
+1 DEAT
+2 DATE 2 FEB 2009
+3 PHRASE February 2, 2009
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 NOTE MNHS Birth 1913-28072 (MMN Neirotti); Hibbing HS 1933; m. Andrew Selvo Sr.; 1950 Hibbing census ED 69-105 Sh. 19; bur. Maple Hill Cemetery; son Andy Selvo's 2024 Dougherty obit.
+0 @I784@ INDI
+1 EXID sib-vincenzo-panichi
+2 TYPE https://sather.family/person
+1 NAME Vincenzo /Panichi/
+2 GIVN Vincenzo
+2 SURN Panichi
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1869
+3 PHRASE c. 1868–1869
+2 PLAC Cagli, Pesaro e Urbino, Marche, Italy
+2 _COUNTRY IT
+1 DEAT
+2 DATE 16 JUL 1920
+3 PHRASE July 16, 1920
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 NOTE Brother of Pietro Panichi (paternal uncle of Alipio Panichi, who traveled to Hibbing in May 1909 to join him). MNHS Death 1920-MN-014051 (age 51); bur. Maple Hill Cemetery BL 7 LT 381.
+0 @I785@ INDI
+1 EXID sib-francesco-panichi
+2 TYPE https://sather.family/person
+1 NAME Francesco /Panichi/
+2 GIVN Francesco
+2 SURN Panichi
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1878
+3 PHRASE c. 1877–1878
+2 PLAC Cagli, Pesaro e Urbino, Marche, Italy
+2 _COUNTRY IT
+1 OCCU Laborer
+1 NOTE Brother of Pietro Panichi (paternal uncle of Alipio Panichi). Traveled with brother Arcangelo and nephew Alipio aboard S.S. La Gascogne (arr. NY May 4, 1909, Line 23, age 31, wife Caterina in Cagli).
+0 @I786@ INDI
+1 EXID sib-arcangelo-panichi
+2 TYPE https://sather.family/person
+1 NAME Arcangelo /Panichi/
+2 GIVN Arcangelo
+2 SURN Panichi
+1 SEX M
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE ABT 1886
+3 PHRASE c. 1885–1886
+2 PLAC Cagli, Pesaro e Urbino, Marche, Italy
+2 _COUNTRY IT
+1 OCCU Laborer
+1 NOTE Brother of Pietro Panichi (paternal uncle of Alipio Panichi). Traveled with brother Francesco and nephew Alipio aboard S.S. La Gascogne (arr. NY May 4, 1909, Line 22, age 23, wife Filomena in Cagli).
+0 @I787@ INDI
+1 EXID sp-ursula-artristide-rutar
+2 TYPE https://sather.family/person
+1 NAME Ursula /Rutar/
+2 GIVN Ursula
+2 SURN Rutar
+1 NAME Ursula /Artristide/
+2 TYPE BIRTH
+2 SURN Artristide
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 PLAC Carniola, Slovenia
+2 _COUNTRY SI
+1 DEAT
+2 DATE 11 MAR 1879
+3 PHRASE March 11, 1879
+2 PLAC Dolenje Golo 1, Golo, Slovenia
+1 NOTE First wife of Anton Rutar Sr. (m. Jul 2, 1876, Golo 00505). Died Mar 11, 1879 — one day after giving birth to daughter Jera (marked deceased on Jera's Oct 26, 1903 marriage entry, Golo 00505 p. 44).
+0 @I788@ INDI
+1 EXID sib-jera-rutar-golob
+2 TYPE https://sather.family/person
+1 NAME Jera /Golob/
+2 GIVN Jera
+2 SURN Golob
+1 NAME Jera /Rutar/
+2 TYPE BIRTH
+2 SURN Rutar
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE 10 MAR 1879
+3 PHRASE March 10, 1879
+2 PLAC Dolenje Golo 1, Golo, Slovenia
+2 _COUNTRY SI
+1 NOTE Paternal half-sister of Anthony Rutar. Married Franc Golob Oct 26, 1903, Župnija Golo (Matricula Golo 00505 p. 44 #7, explicitly naming father Anton Rutar [living] & late mother Uršula Aristide).
+0 @I789@ INDI
+1 EXID sib-maria-rutar-golo
+2 TYPE https://sather.family/person
+1 NAME Maria /Rutar/
+2 GIVN Maria
+2 SURN Rutar
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE DEC 1882
+3 PHRASE December 1882
+2 PLAC Dolenje Golo 1, Golo, Slovenia
+2 _COUNTRY SI
+1 DEAT
+2 DATE 29 NOV 1891
+3 PHRASE November 29, 1891
+2 PLAC Dolenje Golo 1, Golo, Slovenia
+1 NOTE Full sister of Anthony Rutar. Died age 8y 11m of typhus (Matricula Golo Death Register 00502 p. 76 #14).
+0 @I790@ INDI
+1 EXID sib-franciska-rutar-golo
+2 TYPE https://sather.family/person
+1 NAME Franciska /Rutar/
+2 GIVN Franciska
+2 SURN Rutar
+1 SEX F
+1 _LIVING N
+1 _SIDE koopman
+1 _CONF verified
+1 BIRT
+2 DATE MAY 1887
+3 PHRASE May 1887
+2 PLAC Dolenje Golo 1, Golo, Slovenia
+2 _COUNTRY SI
+1 DEAT
+2 DATE 20 JUN 1887
+3 PHRASE June 20, 1887
+2 PLAC Dolenje Golo 1, Golo, Slovenia
+1 NOTE Full sister of Anthony Rutar. Died age 1 month of infantile convulsions (Matricula Golo Death Register 00502 p. 70 #1).
 0 @F1@ FAM
 1 EXID union-will-allison
 2 TYPE https://sather.family/union
@@ -19160,7 +22263,9 @@
 1 _STATUS married
 1 _CONF verified
 1 MARR
-2 PLAC Clay County, Minnesota
+2 DATE 19 JUN 1896
+3 PHRASE June 19, 1896
+2 PLAC Clay County, Minnesota, United States
 1 CHIL @I25@
 2 _REL biological
 2 _CONF verified
@@ -19298,6 +22403,12 @@
 1 CHIL @I51@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I649@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I650@
+2 _REL biological
+2 _CONF verified
 0 @F13@ FAM
 1 EXID union-gordon-mildred
 2 TYPE https://sather.family/union
@@ -19308,9 +22419,9 @@
 1 _STATUS married
 1 _CONF verified
 1 MARR
-2 DATE 1940
-3 PHRASE 1940
-2 PLAC Clay County, Minnesota
+2 DATE 20 APR 1940
+3 PHRASE April 20, 1940
+2 PLAC Moorhead, Clay County, Minnesota, United States
 1 CHIL @I6@
 2 _REL biological
 2 _CONF verified
@@ -19327,7 +22438,9 @@
 1 _STATUS married
 1 _CONF verified
 1 MARR
-2 PLAC Clay County, Minnesota
+2 DATE 10 FEB 1910
+3 PHRASE February 10, 1910
+2 PLAC Concordia Lutheran Church, Clay County, Minnesota, United States
 1 CHIL @I56@
 2 _REL biological
 2 _CONF verified
@@ -19352,6 +22465,27 @@
 2 PLAC Dal Church, Tinn, Telemark, Norway
 1 NOTE Established by both Tinn Ministerialbok (p. 262, no. D 4) and Dal Klokkerbok (p. 203, no. 1), resolving the earlier 1869 off-by-one error.
 1 CHIL @I59@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I665@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I666@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I667@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I668@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I669@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I670@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I671@
 2 _REL biological
 2 _CONF verified
 0 @F16@ FAM
@@ -19411,6 +22545,9 @@
 2 _REL biological
 2 _CONF verified
 1 CHIL @I79@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I656@
 2 _REL biological
 2 _CONF verified
 0 @F18@ FAM
@@ -19517,6 +22654,39 @@
 3 PHRASE c. 1876–1877
 2 PLAC Clay County, Minnesota
 1 CHIL @I84@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I672@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I673@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I674@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I675@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I676@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I677@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I678@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I679@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I680@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I681@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I682@
 2 _REL biological
 2 _CONF verified
 0 @F24@ FAM
@@ -19727,6 +22897,33 @@
 1 CHIL @I131@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I701@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I702@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I703@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I704@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I705@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I706@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I707@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I708@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I709@
+2 _REL biological
+2 _CONF verified
 0 @F34@ FAM
 1 EXID union-donald-jeanette-jasper
 2 TYPE https://sather.family/union
@@ -19744,6 +22941,18 @@
 1 CHIL @I150@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I710@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I711@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I712@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I713@
+2 _REL biological
+2 _CONF verified
 0 @F35@ FAM
 1 EXID union-walter-roseann-rutar
 2 TYPE https://sather.family/union
@@ -19759,6 +22968,12 @@
 2 PLAC Hibbing, St. Louis County, Minnesota
 1 NOTE MOMS St. Louis County Marriage Certificate 37000085.
 1 CHIL @I129@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I762@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I763@
 2 _REL biological
 2 _CONF verified
 0 @F36@ FAM
@@ -19880,6 +23095,18 @@
 1 CHIL @I133@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I720@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I721@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I722@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I723@
+2 _REL biological
+2 _CONF verified
 0 @F43@ FAM
 1 EXID union-charles-jane-heathfield
 2 TYPE https://sather.family/union
@@ -19893,6 +23120,30 @@
 2 DATE 18 NOV 1851
 3 PHRASE November 18, 1851
 1 CHIL @I135@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I728@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I729@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I730@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I731@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I732@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I733@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I734@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I735@
 2 _REL biological
 2 _CONF verified
 0 @F44@ FAM
@@ -19941,6 +23192,18 @@
 1 CHIL @I142@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I724@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I725@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I726@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I727@
+2 _REL biological
+2 _CONF verified
 0 @F47@ FAM
 1 EXID union-siefke-margaretha-bohlken
 2 TYPE https://sather.family/union
@@ -19985,6 +23248,21 @@
 1 CHIL @I149@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I714@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I715@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I716@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I717@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I718@
+2 _REL biological
+2 _CONF verified
 0 @F50@ FAM
 1 EXID union-isaac-bastiana-visser
 2 TYPE https://sather.family/union
@@ -19999,6 +23277,18 @@
 3 PHRASE 1893
 2 PLAC Barendrecht, Zuid-Holland, Netherlands
 1 CHIL @I153@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I743@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I744@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I745@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I746@
 2 _REL biological
 2 _CONF verified
 0 @F51@ FAM
@@ -20049,31 +23339,13 @@
 1 CHIL @I163@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I775@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I776@
+2 _REL biological
+2 _CONF verified
 0 @F54@ FAM
-1 EXID union-fs-fs-carrie-ethel-sidd-fs-robert-corbert-we
-2 TYPE https://sather.family/union
-1 HUSB @I170@
-1 WIFE @I171@
-1 _P1 @I171@
-1 _P2 @I170@
-1 _STATUS married
-1 _CONF verified
-1 MARR
-2 DATE 1922
-3 PHRASE 1922
-1 CHIL @I105@
-2 _REL biological
-2 _CONF verified
-1 CHIL @I539@
-2 _REL biological
-2 _CONF verified
-1 CHIL @I540@
-2 _REL biological
-2 _CONF verified
-1 CHIL @I541@
-2 _REL biological
-2 _CONF verified
-0 @F55@ FAM
 1 EXID union-fs-fs-gerhardt-koopman--fs-metta-teucher-lv7
 2 TYPE https://sather.family/union
 1 HUSB @I168@
@@ -20086,7 +23358,7 @@
 1 CHIL @I134@
 2 _REL biological
 2 _CONF probable
-0 @F56@ FAM
+0 @F55@ FAM
 1 EXID union-fs-fs-folke-gerdes-dewa-fs-johann-heinrich-l
 2 TYPE https://sather.family/union
 1 HUSB @I175@
@@ -20102,23 +23374,25 @@
 1 CHIL @I143@
 2 _REL biological
 2 _CONF probable
-0 @F57@ FAM
+0 @F56@ FAM
 1 EXID union-fs-fs-antje-anna-de-vri-fs-meike-mike-jasper
 2 TYPE https://sather.family/union
 1 HUSB @I173@
 1 WIFE @I174@
 1 _P1 @I174@
 1 _P2 @I173@
-1 _STATUS married
+1 _STATUS divorced
 1 _CONF verified
 1 MARR
 2 DATE 1894
 3 PHRASE 7 March 1894
 2 PLAC Orange City, Sioux, Iowa, United States
+1 DIV
+1 NOTE Sioux County, IA Death Register (p. 5-55) explicitly lists Antje (de Vries) Jasper as divorced at her Nov 10, 1908 death.
 1 CHIL @I152@
 2 _REL biological
 2 _CONF verified
-0 @F58@ FAM
+0 @F57@ FAM
 1 EXID union-fs-fs-magadaline-desota-fs-michael-dalesky-g
 2 TYPE https://sather.family/union
 1 HUSB @I187@
@@ -20134,7 +23408,13 @@
 1 CHIL @I575@
 2 _REL biological
 2 _CONF verified
-0 @F59@ FAM
+1 CHIL @I777@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I778@
+2 _REL biological
+2 _CONF verified
+0 @F58@ FAM
 1 EXID union-fs-fs-erminia-donini-g4-fs-pietro-panichi-ps
 2 TYPE https://sather.family/union
 1 HUSB @I181@
@@ -20151,7 +23431,7 @@
 1 CHIL @I166@
 2 _REL biological
 2 _CONF verified
-0 @F60@ FAM
+0 @F59@ FAM
 1 EXID union-fs-fs-clara-neirotti-gz-fs-giuseppe-maracchi
 2 TYPE https://sather.family/union
 1 HUSB @I177@
@@ -20171,7 +23451,22 @@
 1 CHIL @I366@
 2 _REL biological
 2 _CONF probable
-0 @F61@ FAM
+1 CHIL @I779@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I780@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I781@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I782@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I783@
+2 _REL biological
+2 _CONF verified
+0 @F60@ FAM
 1 EXID union-fs-fs-anne-olsdatter-lw-fs-jens-kristian-aug
 2 TYPE https://sather.family/union
 1 HUSB @I185@
@@ -20187,7 +23482,28 @@
 1 CHIL @I24@
 2 _REL biological
 2 _CONF probable
-0 @F62@ FAM
+1 CHIL @I642@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I643@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I644@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I645@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I646@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I647@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I648@
+2 _REL biological
+2 _CONF verified
+0 @F61@ FAM
 1 EXID union-fs-fs-berthe-marie-vell-fs-rasmus-johannes-o
 2 TYPE https://sather.family/union
 1 HUSB @I179@
@@ -20203,7 +23519,19 @@
 1 CHIL @I52@
 2 _REL biological
 2 _CONF verified
-0 @F63@ FAM
+1 CHIL @I651@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I652@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I653@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I654@
+2 _REL biological
+2 _CONF verified
+0 @F62@ FAM
 1 EXID union-fs-fs-johannes-bjerklei-fs-maria-johnson-kg3
 2 TYPE https://sather.family/union
 1 HUSB @I183@
@@ -20216,7 +23544,7 @@
 1 CHIL @I30@
 2 _REL biological
 2 _CONF probable
-0 @F64@ FAM
+0 @F63@ FAM
 1 EXID union-fs-fs-lars-johannessen--fs-regine-garden-ols
 2 TYPE https://sather.family/union
 1 HUSB @I189@
@@ -20232,7 +23560,7 @@
 1 CHIL @I54@
 2 _REL biological
 2 _CONF probable
-0 @F65@ FAM
+0 @F64@ FAM
 1 EXID union-fs-fs-christian-christo-fs-mathia-vatestad-g
 2 TYPE https://sather.family/union
 1 HUSB @I191@
@@ -20245,7 +23573,7 @@
 1 CHIL @I55@
 2 _REL biological
 2 _CONF probable
-0 @F66@ FAM
+0 @F65@ FAM
 1 EXID union-fs-fs-birgit-olsdatter--fs-ole-pedersen-boen
 2 TYPE https://sather.family/union
 1 HUSB @I198@
@@ -20261,7 +23589,7 @@
 1 CHIL @I60@
 2 _REL biological
 2 _CONF probable
-0 @F67@ FAM
+0 @F66@ FAM
 1 EXID union-fs-fs-gro-nielsdtr-273m-fs-ole-torgrimsen-mo
 2 TYPE https://sather.family/union
 1 HUSB @I193@
@@ -20277,7 +23605,7 @@
 1 CHIL @I88@
 2 _REL biological
 2 _CONF probable
-0 @F68@ FAM
+0 @F67@ FAM
 1 EXID union-fs-fs-anund-knudsen-kcj-fs-gunnild-torgrimsd
 2 TYPE https://sather.family/union
 1 HUSB @I196@
@@ -20293,7 +23621,7 @@
 1 CHIL @I70@
 2 _REL biological
 2 _CONF probable
-0 @F69@ FAM
+0 @F68@ FAM
 1 EXID union-fs-fs-lula-elizabeth-ar-fs-william-s-wester-
 2 TYPE https://sather.family/union
 1 HUSB @I202@
@@ -20306,7 +23634,19 @@
 2 DATE 1884
 3 PHRASE 5 November 1884
 2 PLAC , Lamar, Texas
-0 @F70@ FAM
+1 CHIL @I691@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I692@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I693@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I694@
+2 _REL biological
+2 _CONF verified
+0 @F69@ FAM
 1 EXID union-fs-fs-bessie-goodwin-kh-fs-william-macklin-t
 2 TYPE https://sather.family/union
 1 HUSB @I204@
@@ -20319,7 +23659,22 @@
 2 DATE 1910
 3 PHRASE 10 May 1910
 2 PLAC Cooper, Delta, Texas, United States
-0 @F71@ FAM
+1 CHIL @I686@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I687@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I688@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I689@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I690@
+2 _REL biological
+2 _CONF verified
+0 @F70@ FAM
 1 EXID union-fs-fs-harriet-m-miller--fs-riley-keller-l5kl
 2 TYPE https://sather.family/union
 1 HUSB @I200@
@@ -20335,7 +23690,7 @@
 1 CHIL @I172@
 2 _REL biological
 2 _CONF probable
-0 @F72@ FAM
+0 @F71@ FAM
 1 EXID union-fs-fs-jesse-monroe-bean-fs-rosalinda-elder-2
 2 TYPE https://sather.family/union
 1 HUSB @I206@
@@ -20351,7 +23706,7 @@
 1 CHIL @I108@
 2 _REL biological
 2 _CONF probable
-0 @F73@ FAM
+0 @F72@ FAM
 1 EXID union-fs-fs-jacobus-jans-jasp-fs-riemke-jacobs-els
 2 TYPE https://sather.family/union
 1 HUSB @I210@
@@ -20367,7 +23722,7 @@
 1 CHIL @I173@
 2 _REL biological
 2 _CONF verified
-0 @F74@ FAM
+0 @F73@ FAM
 1 EXID union-fs-fs-akke-klazes-wiers-fs-sybe-hiddes-de-vr
 2 TYPE https://sather.family/union
 1 HUSB @I208@
@@ -20383,7 +23738,7 @@
 1 CHIL @I174@
 2 _REL biological
 2 _CONF verified
-0 @F75@ FAM
+0 @F74@ FAM
 1 EXID union-fs-fs-gerd-harms-de-wal-fs-gretje-epkes-mein
 2 TYPE https://sather.family/union
 1 HUSB @I216@
@@ -20399,7 +23754,7 @@
 1 CHIL @I176@
 2 _REL biological
 2 _CONF probable
-0 @F76@ FAM
+0 @F75@ FAM
 1 EXID union-fs-fs-mary-ellis-gccg-n-fs-william-giles-lzn
 2 TYPE https://sather.family/union
 1 HUSB @I214@
@@ -20415,7 +23770,7 @@
 1 CHIL @I137@
 2 _REL biological
 2 _CONF probable
-0 @F77@ FAM
+0 @F76@ FAM
 1 EXID union-fs-fs-gesche-margarete--fs-terese-h-grerke-b
 2 TYPE https://sather.family/union
 1 HUSB @I218@
@@ -20428,7 +23783,7 @@
 1 CHIL @I147@
 2 _REL biological
 2 _CONF probable
-0 @F78@ FAM
+0 @F77@ FAM
 1 EXID union-fs-fs-giuseppe-neirotti-fs-maria-bretto-g4ng
 2 TYPE https://sather.family/union
 1 HUSB @I224@
@@ -20445,7 +23800,7 @@
 1 CHIL @I178@
 2 _REL biological
 2 _CONF verified
-0 @F79@ FAM
+0 @F78@ FAM
 1 EXID union-fs-fs-anders-colbensen--fs-berte-maria-david
 2 TYPE https://sather.family/union
 1 HUSB @I226@
@@ -20461,7 +23816,7 @@
 1 CHIL @I179@
 2 _REL biological
 2 _CONF verified
-0 @F80@ FAM
+0 @F79@ FAM
 1 EXID union-fs-fs-lars-knudsen-khjr-fs-oline-severine-la
 2 TYPE https://sather.family/union
 1 HUSB @I222@
@@ -20474,7 +23829,7 @@
 1 CHIL @I180@
 2 _REL biological
 2 _CONF verified
-0 @F81@ FAM
+0 @F80@ FAM
 1 EXID union-fs-fs-anna-petroni-ghdf-fs-antonio-panichi-g
 2 TYPE https://sather.family/union
 1 HUSB @I220@
@@ -20487,7 +23842,16 @@
 1 CHIL @I181@
 2 _REL biological
 2 _CONF verified
-0 @F82@ FAM
+1 CHIL @I784@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I785@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I786@
+2 _REL biological
+2 _CONF verified
+0 @F81@ FAM
 1 EXID union-fs-fs-anne-davidsdatter-fs-augustinus-jensen
 2 TYPE https://sather.family/union
 1 HUSB @I228@
@@ -20503,7 +23867,7 @@
 1 CHIL @I185@
 2 _REL biological
 2 _CONF verified
-0 @F83@ FAM
+0 @F82@ FAM
 1 EXID union-fs-fs-kari-gulbrandsdat-fs-ole-gulbrandsen-m
 2 TYPE https://sather.family/union
 1 HUSB @I232@
@@ -20519,7 +23883,7 @@
 1 CHIL @I186@
 2 _REL biological
 2 _CONF verified
-0 @F84@ FAM
+0 @F83@ FAM
 1 EXID union-fs-fs-marthe-larsdatter-fs-ole-rasmussen-27t
 2 TYPE https://sather.family/union
 1 HUSB @I230@
@@ -20532,7 +23896,7 @@
 1 CHIL @I190@
 2 _REL biological
 2 _CONF probable
-0 @F85@ FAM
+0 @F84@ FAM
 1 EXID union-fs-fs-christopher-gcwp--fs-johanna-gcwp-llg
 2 TYPE https://sather.family/union
 1 HUSB @I234@
@@ -20545,7 +23909,7 @@
 1 CHIL @I191@
 2 _REL biological
 2 _CONF probable
-0 @F86@ FAM
+0 @F85@ FAM
 1 EXID union-fs-fs-liva-l11x-vzs-fs-torgrim-morken-l1
 2 TYPE https://sather.family/union
 1 HUSB @I240@
@@ -20558,7 +23922,7 @@
 1 CHIL @I193@
 2 _REL biological
 2 _CONF probable
-0 @F87@ FAM
+0 @F86@ FAM
 1 EXID union-fs-fs-ingri-olesdr-kckw-fs-knud-iverson-mfmp
 2 TYPE https://sather.family/union
 1 HUSB @I236@
@@ -20574,7 +23938,7 @@
 1 CHIL @I195@
 2 _REL biological
 2 _CONF probable
-0 @F88@ FAM
+0 @F87@ FAM
 1 EXID union-fs-fs-helge-nilsdatter--fs-peder-olsen-ly41-
 2 TYPE https://sather.family/union
 1 HUSB @I238@
@@ -20590,7 +23954,7 @@
 1 CHIL @I198@
 2 _REL biological
 2 _CONF probable
-0 @F89@ FAM
+0 @F88@ FAM
 1 EXID union-fs-fs-aslaug-johnsdatte-fs-ole-jonsen-k8db-g
 2 TYPE https://sather.family/union
 1 HUSB @I242@
@@ -20606,7 +23970,7 @@
 1 CHIL @I199@
 2 _REL biological
 2 _CONF probable
-0 @F90@ FAM
+0 @F89@ FAM
 1 EXID union-fs-fs-martin-miller-jr--fs-susan-catherine-m
 2 TYPE https://sather.family/union
 1 HUSB @I244@
@@ -20622,7 +23986,7 @@
 1 CHIL @I201@
 2 _REL biological
 2 _CONF probable
-0 @F91@ FAM
+0 @F90@ FAM
 1 EXID union-fs-fs-james-m-wester-l6-fs-nancy-caroline-go
 2 TYPE https://sather.family/union
 1 HUSB @I246@
@@ -20638,7 +24002,7 @@
 1 CHIL @I202@
 2 _REL biological
 2 _CONF probable
-0 @F92@ FAM
+0 @F91@ FAM
 1 EXID union-fs-fs-james-william-too-fs-mary-tabitha-mccu
 2 TYPE https://sather.family/union
 1 HUSB @I248@
@@ -20653,7 +24017,7 @@
 1 CHIL @I204@
 2 _REL biological
 2 _CONF probable
-0 @F93@ FAM
+0 @F92@ FAM
 1 EXID union-fs-fs-andrew-jackson-go-fs-laura-maranda-cli
 2 TYPE https://sather.family/union
 1 HUSB @I250@
@@ -20681,7 +24045,7 @@
 1 CHIL @I552@
 2 _REL biological
 2 _CONF verified
-0 @F94@ FAM
+0 @F93@ FAM
 1 EXID union-fs-fs-barbara-2yr3-ggn-fs-joel-bean-lh25-zf
 2 TYPE https://sather.family/union
 1 HUSB @I252@
@@ -20696,7 +24060,7 @@
 1 CHIL @I206@
 2 _REL biological
 2 _CONF probable
-0 @F95@ FAM
+0 @F94@ FAM
 1 EXID union-fs-fs-antje-sybes-jorna-fs-hidde-jacobs-de-v
 2 TYPE https://sather.family/union
 1 HUSB @I255@
@@ -20712,7 +24076,7 @@
 1 CHIL @I208@
 2 _REL biological
 2 _CONF verified
-0 @F96@ FAM
+0 @F95@ FAM
 1 EXID union-fs-fs-klaas-aukes-wiers-fs-klaaske-douwes-we
 2 TYPE https://sather.family/union
 1 HUSB @I263@
@@ -20728,7 +24092,7 @@
 1 CHIL @I209@
 2 _REL biological
 2 _CONF verified
-0 @F97@ FAM
+0 @F96@ FAM
 1 EXID union-fs-fs-jan-hendrik-jaspe-fs-kaatje-jans-van-d
 2 TYPE https://sather.family/union
 1 HUSB @I259@
@@ -20744,7 +24108,7 @@
 1 CHIL @I210@
 2 _REL biological
 2 _CONF verified
-0 @F98@ FAM
+0 @F97@ FAM
 1 EXID union-fs-fs-jacob-meikes-myke-fs-tjamke-jacobs-hem
 2 TYPE https://sather.family/union
 1 HUSB @I261@
@@ -20757,7 +24121,7 @@
 1 CHIL @I211@
 2 _REL biological
 2 _CONF verified
-0 @F99@ FAM
+0 @F98@ FAM
 1 EXID union-fs-fs-frances-cox-khch--fs-john-busbridge-k4
 2 TYPE https://sather.family/union
 1 HUSB @I257@
@@ -20773,7 +24137,7 @@
 1 CHIL @I139@
 2 _REL biological
 2 _CONF probable
-0 @F100@ FAM
+0 @F99@ FAM
 1 EXID union-fs-fs-clas-luschen-kdbk-fs-gesche-engelbrech
 2 TYPE https://sather.family/union
 1 HUSB @I265@
@@ -20789,7 +24153,7 @@
 1 CHIL @I213@
 2 _REL biological
 2 _CONF probable
-0 @F101@ FAM
+0 @F100@ FAM
 1 EXID union-fs-fs-john-giles-lznp-1-fs-thomasin-groves-l
 2 TYPE https://sather.family/union
 1 HUSB @I267@
@@ -20805,7 +24169,7 @@
 1 CHIL @I214@
 2 _REL biological
 2 _CONF probable
-0 @F102@ FAM
+0 @F101@ FAM
 1 EXID union-fs-fs-harm-gerdes-de-wa-fs-janna-albers-knmp
 2 TYPE https://sather.family/union
 1 HUSB @I269@
@@ -20821,7 +24185,7 @@
 1 CHIL @I216@
 2 _REL biological
 2 _CONF probable
-0 @F103@ FAM
+0 @F102@ FAM
 1 EXID union-fs-fs-epke-janssen-mein-fs-folke-peters-l8m5
 2 TYPE https://sather.family/union
 1 HUSB @I271@
@@ -20837,7 +24201,7 @@
 1 CHIL @I217@
 2 _REL biological
 2 _CONF probable
-0 @F104@ FAM
+0 @F103@ FAM
 1 EXID union-fs-fs-francesca-petrell-fs-vitale-petroni-gh
 2 TYPE https://sather.family/union
 1 HUSB @I273@
@@ -20850,7 +24214,7 @@
 1 CHIL @I221@
 2 _REL biological
 2 _CONF verified
-0 @F105@ FAM
+0 @F104@ FAM
 1 EXID union-fs-fs-angelo-bretto-gsh-fs-maria-carneglia-g
 2 TYPE https://sather.family/union
 1 HUSB @I276@
@@ -20863,7 +24227,7 @@
 1 CHIL @I225@
 2 _REL biological
 2 _CONF verified
-0 @F106@ FAM
+0 @F105@ FAM
 1 EXID union-fs-fs-gerrit-lems-9qyc--fs-hilligje-veldhoen
 2 TYPE https://sather.family/union
 1 HUSB @I278@
@@ -20879,7 +24243,7 @@
 1 CHIL @I158@
 2 _REL biological
 2 _CONF verified
-0 @F107@ FAM
+0 @F106@ FAM
 1 EXID union-fs-fs-bastiaan-de-jong--fs-maria-kapteijn-kz
 2 TYPE https://sather.family/union
 1 HUSB @I280@
@@ -20895,7 +24259,7 @@
 1 CHIL @I159@
 2 _REL biological
 2 _CONF verified
-0 @F108@ FAM
+0 @F107@ FAM
 1 EXID union-fs-dora-kathryn-edwards
 2 TYPE https://sather.family/union
 1 HUSB @I282@
@@ -20924,7 +24288,7 @@
 1 CHIL @I468@
 2 _REL biological
 2 _CONF verified
-0 @F109@ FAM
+0 @F108@ FAM
 1 EXID union-linda-fs-edward-forrest--fs-goldie-pearl-gi
 2 TYPE https://sather.family/union
 1 HUSB @I284@
@@ -20937,7 +24301,7 @@
 1 CHIL @I282@
 2 _REL biological
 2 _CONF probable
-0 @F110@ FAM
+0 @F109@ FAM
 1 EXID union-linda-fs-ernest-neophus--fs-lena-greenfield
 2 TYPE https://sather.family/union
 1 HUSB @I286@
@@ -20962,7 +24326,7 @@
 1 CHIL @I473@
 2 _REL biological
 2 _CONF verified
-0 @F111@ FAM
+0 @F110@ FAM
 1 EXID union-linda-fs-john-edwards-lr-fs-nancy-jane-hend
 2 TYPE https://sather.family/union
 1 HUSB @I288@
@@ -20978,7 +24342,10 @@
 1 CHIL @I284@
 2 _REL biological
 2 _CONF probable
-0 @F112@ FAM
+1 CHIL @I697@
+2 _REL biological
+2 _CONF verified
+0 @F111@ FAM
 1 EXID union-linda-fs-isaac-m-gill-kh-fs-julia-ann-ronsh
 2 TYPE https://sather.family/union
 1 HUSB @I290@
@@ -20993,7 +24360,10 @@
 1 CHIL @I285@
 2 _REL biological
 2 _CONF probable
-0 @F113@ FAM
+1 CHIL @I698@
+2 _REL biological
+2 _CONF verified
+0 @F112@ FAM
 1 EXID union-linda-fs-florence-earl-t-fs-milburn-pendley
 2 TYPE https://sather.family/union
 1 HUSB @I292@
@@ -21015,7 +24385,7 @@
 1 CHIL @I559@
 2 _REL biological
 2 _CONF verified
-0 @F114@ FAM
+0 @F113@ FAM
 1 EXID union-linda-fs-dr-james-thomas-fs-luticia-lutitia
 2 TYPE https://sather.family/union
 1 HUSB @I294@
@@ -21043,7 +24413,7 @@
 1 CHIL @I478@
 2 _REL biological
 2 _CONF verified
-0 @F115@ FAM
+0 @F114@ FAM
 1 EXID union-linda-fs-edward-carner-e-fs-naoma-mcvay-kdb
 2 TYPE https://sather.family/union
 1 HUSB @I296@
@@ -21059,7 +24429,7 @@
 1 CHIL @I288@
 2 _REL biological
 2 _CONF probable
-0 @F116@ FAM
+0 @F115@ FAM
 1 EXID union-linda-fs-george-washingt-fs-rachel-mcmullen
 2 TYPE https://sather.family/union
 1 HUSB @I298@
@@ -21075,7 +24445,7 @@
 1 CHIL @I289@
 2 _REL biological
 2 _CONF probable
-0 @F117@ FAM
+0 @F116@ FAM
 1 EXID union-linda-fs-eli-gill-kh23-l-fs-rebecca-devolld
 2 TYPE https://sather.family/union
 1 HUSB @I300@
@@ -21091,7 +24461,7 @@
 1 CHIL @I290@
 2 _REL biological
 2 _CONF probable
-0 @F118@ FAM
+0 @F117@ FAM
 1 EXID union-linda-fs-christopher-ron-fs-ellen-cline-mqh
 2 TYPE https://sather.family/union
 1 HUSB @I302@
@@ -21107,7 +24477,7 @@
 1 CHIL @I291@
 2 _REL biological
 2 _CONF probable
-0 @F119@ FAM
+0 @F118@ FAM
 1 EXID union-linda-fs-nancy-j-benesh--fs-nelson-byron-pe
 2 TYPE https://sather.family/union
 1 HUSB @I304@
@@ -21123,7 +24493,7 @@
 1 CHIL @I560@
 2 _REL biological
 2 _CONF verified
-0 @F120@ FAM
+0 @F119@ FAM
 1 EXID union-linda-fs-abe-looney-tune-fs-annie-b-shull-9
 2 TYPE https://sather.family/union
 1 HUSB @I306@
@@ -21142,7 +24512,7 @@
 1 CHIL @I564@
 2 _REL biological
 2 _CONF verified
-0 @F121@ FAM
+0 @F120@ FAM
 1 EXID union-linda-fs-dr-thomas-gerra-fs-karen-kerenhapp
 2 TYPE https://sather.family/union
 1 HUSB @I308@
@@ -21158,7 +24528,7 @@
 1 CHIL @I294@
 2 _REL biological
 2 _CONF probable
-0 @F122@ FAM
+0 @F121@ FAM
 1 EXID union-linda-fs-john-calvert-la-fs-mary-frances-po
 2 TYPE https://sather.family/union
 1 HUSB @I310@
@@ -21195,7 +24565,7 @@
 1 CHIL @I486@
 2 _REL biological
 2 _CONF verified
-0 @F123@ FAM
+0 @F122@ FAM
 1 EXID union-linda-fs-edward-edwards--fs-preshia-ridgewa
 2 TYPE https://sather.family/union
 1 HUSB @I312@
@@ -21211,7 +24581,7 @@
 1 CHIL @I296@
 2 _REL biological
 2 _CONF probable
-0 @F124@ FAM
+0 @F123@ FAM
 1 EXID union-linda-fs-john-mcvay-l7nr-fs-mary-polly-clin
 2 TYPE https://sather.family/union
 1 HUSB @I314@
@@ -21227,7 +24597,7 @@
 1 CHIL @I297@
 2 _REL biological
 2 _CONF probable
-0 @F125@ FAM
+0 @F124@ FAM
 1 EXID union-linda-fs-margaret-winlan-fs-william-henders
 2 TYPE https://sather.family/union
 1 HUSB @I316@
@@ -21243,7 +24613,7 @@
 1 CHIL @I298@
 2 _REL biological
 2 _CONF probable
-0 @F126@ FAM
+0 @F125@ FAM
 1 EXID union-linda-fs-asa-mcmullen-gs-fs-mary-spencer-sm
 2 TYPE https://sather.family/union
 1 HUSB @I318@
@@ -21259,7 +24629,7 @@
 1 CHIL @I299@
 2 _REL biological
 2 _CONF probable
-0 @F127@ FAM
+0 @F126@ FAM
 1 EXID union-linda-fs-hannah-sutton-9-fs-william-lowry-g
 2 TYPE https://sather.family/union
 1 HUSB @I320@
@@ -21275,7 +24645,7 @@
 1 CHIL @I300@
 2 _REL biological
 2 _CONF probable
-0 @F128@ FAM
+0 @F127@ FAM
 1 EXID union-linda-fs-daniel-devolld--fs-matilda-morris-
 2 TYPE https://sather.family/union
 1 HUSB @I322@
@@ -21291,7 +24661,7 @@
 1 CHIL @I301@
 2 _REL biological
 2 _CONF probable
-0 @F129@ FAM
+0 @F128@ FAM
 1 EXID union-linda-fs-conrad-ronshaus-fs-dorothee-julian
 2 TYPE https://sather.family/union
 1 HUSB @I324@
@@ -21307,7 +24677,7 @@
 1 CHIL @I302@
 2 _REL biological
 2 _CONF probable
-0 @F130@ FAM
+0 @F129@ FAM
 1 EXID union-linda-fs-larkin-sylveste-fs-nancy-childress
 2 TYPE https://sather.family/union
 1 HUSB @I326@
@@ -21322,7 +24692,7 @@
 1 CHIL @I304@
 2 _REL biological
 2 _CONF probable
-0 @F131@ FAM
+0 @F130@ FAM
 1 EXID union-linda-fs-evaline-w-turne-fs-william-callowa
 2 TYPE https://sather.family/union
 1 HUSB @I328@
@@ -21338,7 +24708,7 @@
 1 CHIL @I305@
 2 _REL biological
 2 _CONF probable
-0 @F132@ FAM
+0 @F131@ FAM
 1 EXID union-linda-fs-elizabeth-ann-b-fs-william-pickard
 2 TYPE https://sather.family/union
 1 HUSB @I330@
@@ -21354,7 +24724,7 @@
 1 CHIL @I306@
 2 _REL biological
 2 _CONF probable
-0 @F133@ FAM
+0 @F132@ FAM
 1 EXID union-linda-fs-mary-ellen-jone-fs-samuel-adley-sh
 2 TYPE https://sather.family/union
 1 HUSB @I332@
@@ -21370,7 +24740,7 @@
 1 CHIL @I307@
 2 _REL biological
 2 _CONF probable
-0 @F134@ FAM
+0 @F133@ FAM
 1 EXID union-linda-fs-capt-thomas-tru-fs-priscilla-becke
 2 TYPE https://sather.family/union
 1 HUSB @I334@
@@ -21386,7 +24756,7 @@
 1 CHIL @I308@
 2 _REL biological
 2 _CONF probable
-0 @F135@ FAM
+0 @F134@ FAM
 1 EXID union-linda-fs-james-turner-sa-fs-winnefred-speig
 2 TYPE https://sather.family/union
 1 HUSB @I336@
@@ -21399,7 +24769,7 @@
 1 CHIL @I309@
 2 _REL biological
 2 _CONF probable
-0 @F136@ FAM
+0 @F135@ FAM
 1 EXID union-linda-fs-anderson-lavend-fs-catherine-fortu
 2 TYPE https://sather.family/union
 1 HUSB @I338@
@@ -21412,7 +24782,7 @@
 2 DATE 1826
 3 PHRASE 11 September 1826
 2 PLAC Williamson, Tennessee, United States
-0 @F137@ FAM
+0 @F136@ FAM
 1 EXID union-linda-fs-john-calvin-pot-fs-martha-patsey-h
 2 TYPE https://sather.family/union
 1 HUSB @I340@
@@ -21431,7 +24801,7 @@
 1 CHIL @I489@
 2 _REL biological
 2 _CONF verified
-0 @F138@ FAM
+0 @F137@ FAM
 1 EXID union-giovanni-filomena-cagli
 2 TYPE https://sather.family/union
 1 HUSB @I349@
@@ -21448,7 +24818,7 @@
 1 CHIL @I182@
 2 _REL biological
 2 _CONF verified
-0 @F139@ FAM
+0 @F138@ FAM
 1 EXID union-jan-lutske-slagter
 2 TYPE https://sather.family/union
 1 HUSB @I364@
@@ -21465,7 +24835,49 @@
 1 CHIL @I356@
 2 _REL biological
 2 _CONF verified
-0 @F140@ FAM
+1 CHIL @I747@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I748@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I749@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I750@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I751@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I752@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I753@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I754@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I755@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I756@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I757@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I758@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I759@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I760@
+2 _REL biological
+2 _CONF verified
+0 @F139@ FAM
 1 EXID union-andrew-katie-slagter
 2 TYPE https://sather.family/union
 1 HUSB @I356@
@@ -21478,7 +24890,10 @@
 1 CHIL @I151@
 2 _REL biological
 2 _CONF verified
-0 @F141@ FAM
+1 CHIL @I719@
+2 _REL biological
+2 _CONF verified
+0 @F140@ FAM
 1 EXID union-jakob-hendrikje-oosterhuis
 2 TYPE https://sather.family/union
 1 HUSB @I358@
@@ -21495,7 +24910,10 @@
 1 CHIL @I357@
 2 _REL biological
 2 _CONF verified
-0 @F142@ FAM
+1 CHIL @I761@
+2 _REL biological
+2 _CONF verified
+0 @F141@ FAM
 1 EXID union-dutch-line-albert-slagter
 2 TYPE https://sather.family/union
 1 HUSB @I351@
@@ -21511,7 +24929,7 @@
 1 CHIL @I364@
 2 _REL biological
 2 _CONF verified
-0 @F143@ FAM
+0 @F142@ FAM
 1 EXID union-dutch-line-anne-dijkstra
 2 TYPE https://sather.family/union
 1 HUSB @I353@
@@ -21528,7 +24946,7 @@
 1 CHIL @I365@
 2 _REL biological
 2 _CONF verified
-0 @F144@ FAM
+0 @F143@ FAM
 1 EXID union-dutch-line-freerk-oosterhuis
 2 TYPE https://sather.family/union
 1 HUSB @I360@
@@ -21544,7 +24962,7 @@
 1 CHIL @I358@
 2 _REL biological
 2 _CONF verified
-0 @F145@ FAM
+0 @F144@ FAM
 1 EXID union-dutch-line-derk-tamminga
 2 TYPE https://sather.family/union
 1 HUSB @I362@
@@ -21560,7 +24978,7 @@
 1 CHIL @I359@
 2 _REL biological
 2 _CONF verified
-0 @F146@ FAM
+0 @F145@ FAM
 1 EXID union-dutch-line-johannes-klasens-slagter
 2 TYPE https://sather.family/union
 1 HUSB @I367@
@@ -21577,7 +24995,7 @@
 1 CHIL @I351@
 2 _REL biological
 2 _CONF verified
-0 @F147@ FAM
+0 @F146@ FAM
 1 EXID union-dutch-line-jan-theunis-westra
 2 TYPE https://sather.family/union
 1 HUSB @I369@
@@ -21593,7 +25011,7 @@
 1 CHIL @I352@
 2 _REL biological
 2 _CONF verified
-0 @F148@ FAM
+0 @F147@ FAM
 1 EXID union-dutch-line-luitjen-brands-dijkstra
 2 TYPE https://sather.family/union
 1 HUSB @I371@
@@ -21610,7 +25028,7 @@
 1 CHIL @I353@
 2 _REL biological
 2 _CONF verified
-0 @F149@ FAM
+0 @F148@ FAM
 1 EXID union-dutch-line-lipke-malda
 2 TYPE https://sather.family/union
 1 HUSB @I373@
@@ -21627,7 +25045,7 @@
 1 CHIL @I354@
 2 _REL biological
 2 _CONF verified
-0 @F150@ FAM
+0 @F149@ FAM
 1 EXID union-dutch-line-freerk-alberts-oosterhuis
 2 TYPE https://sather.family/union
 1 HUSB @I375@
@@ -21643,7 +25061,7 @@
 1 CHIL @I360@
 2 _REL biological
 2 _CONF verified
-0 @F151@ FAM
+0 @F150@ FAM
 1 EXID union-dutch-line-jakob-rudolfs-leutscher
 2 TYPE https://sather.family/union
 1 HUSB @I377@
@@ -21659,7 +25077,7 @@
 1 CHIL @I361@
 2 _REL biological
 2 _CONF verified
-0 @F152@ FAM
+0 @F151@ FAM
 1 EXID union-dutch-line-willem-remkes-tamminga
 2 TYPE https://sather.family/union
 1 HUSB @I379@
@@ -21675,7 +25093,7 @@
 1 CHIL @I362@
 2 _REL biological
 2 _CONF verified
-0 @F153@ FAM
+0 @F152@ FAM
 1 EXID union-dutch-line-gerrit-hindriks-huisman
 2 TYPE https://sather.family/union
 1 HUSB @I381@
@@ -21692,7 +25110,7 @@
 1 CHIL @I363@
 2 _REL biological
 2 _CONF verified
-0 @F154@ FAM
+0 @F153@ FAM
 1 EXID union-john-aaste-tveten
 2 TYPE https://sather.family/union
 1 HUSB @I424@
@@ -21708,7 +25126,7 @@
 1 CHIL @I61@
 2 _REL biological
 2 _CONF verified
-0 @F155@ FAM
+0 @F154@ FAM
 1 EXID union-niels-gro-tveten
 2 TYPE https://sather.family/union
 1 HUSB @I426@
@@ -21724,7 +25142,7 @@
 1 CHIL @I424@
 2 _REL biological
 2 _CONF verified
-0 @F156@ FAM
+0 @F155@ FAM
 1 EXID union-gunnuf-gunhild-svadde
 2 TYPE https://sather.family/union
 1 HUSB @I428@
@@ -21740,7 +25158,7 @@
 1 CHIL @I425@
 2 _REL biological
 2 _CONF verified
-0 @F157@ FAM
+0 @F156@ FAM
 1 EXID union-simen-eli-bergsengstuen
 2 TYPE https://sather.family/union
 1 HUSB @I430@
@@ -21756,7 +25174,7 @@
 1 CHIL @I90@
 2 _REL biological
 2 _CONF probable
-0 @F158@ FAM
+0 @F157@ FAM
 1 EXID union-johann-gesche-willms
 2 TYPE https://sather.family/union
 1 HUSB @I432@
@@ -21772,7 +25190,7 @@
 1 CHIL @I146@
 2 _REL biological
 2 _CONF probable
-0 @F159@ FAM
+0 @F158@ FAM
 1 EXID union-henry-bessie-siddle
 2 TYPE https://sather.family/union
 1 HUSB @I355@
@@ -21798,7 +25216,7 @@
 1 CHIL @I548@
 2 _REL biological
 2 _CONF verified
-0 @F160@ FAM
+0 @F159@ FAM
 1 EXID union-joshua-melissa-siddle
 2 TYPE https://sather.family/union
 1 HUSB @I435@
@@ -21813,7 +25231,7 @@
 1 CHIL @I355@
 2 _REL biological
 2 _CONF verified
-0 @F161@ FAM
+0 @F160@ FAM
 1 EXID union-joshua-margaret-siddall
 2 TYPE https://sather.family/union
 1 HUSB @I437@
@@ -21826,7 +25244,7 @@
 1 CHIL @I435@
 2 _REL biological
 2 _CONF verified
-0 @F162@ FAM
+0 @F161@ FAM
 1 EXID union-joshua-nancy-siddall-sr
 2 TYPE https://sather.family/union
 1 HUSB @I439@
@@ -21839,7 +25257,7 @@
 1 CHIL @I437@
 2 _REL biological
 2 _CONF verified
-0 @F163@ FAM
+0 @F162@ FAM
 1 EXID union-john-elizabeth-armstrong
 2 TYPE https://sather.family/union
 1 HUSB @I441@
@@ -21852,7 +25270,7 @@
 1 CHIL @I203@
 2 _REL biological
 2 _CONF probable
-0 @F164@ FAM
+0 @F163@ FAM
 1 EXID union-francesco-teresa-neirotti
 2 TYPE https://sather.family/union
 1 HUSB @I443@
@@ -21866,7 +25284,7 @@
 1 CHIL @I224@
 2 _REL biological
 2 _CONF verified
-0 @F165@ FAM
+0 @F164@ FAM
 1 EXID union-domenico-maria-bretto
 2 TYPE https://sather.family/union
 1 HUSB @I446@
@@ -21879,7 +25297,7 @@
 1 CHIL @I276@
 2 _REL biological
 2 _CONF verified
-0 @F166@ FAM
+0 @F165@ FAM
 1 EXID union-anton-rutar-sr-ursula-volek
 2 TYPE https://sather.family/union
 1 HUSB @I449@
@@ -21895,7 +25313,13 @@
 1 CHIL @I161@
 2 _REL biological
 2 _CONF probable
-0 @F167@ FAM
+1 CHIL @I789@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I790@
+2 _REL biological
+2 _CONF verified
+0 @F166@ FAM
 1 EXID union-rochus-rutar-johana-pirc
 2 TYPE https://sather.family/union
 1 HUSB @I451@
@@ -21908,7 +25332,7 @@
 1 CHIL @I449@
 2 _REL biological
 2 _CONF verified
-0 @F168@ FAM
+0 @F167@ FAM
 1 EXID union-valentin-volek-maria-susman
 2 TYPE https://sather.family/union
 1 HUSB @I453@
@@ -21924,7 +25348,7 @@
 1 CHIL @I450@
 2 _REL biological
 2 _CONF verified
-0 @F169@ FAM
+0 @F168@ FAM
 1 EXID union-isaak-visser-anna-hemmes
 2 TYPE https://sather.family/union
 1 HUSB @I455@
@@ -21937,7 +25361,7 @@
 1 CHIL @I156@
 2 _REL biological
 2 _CONF verified
-0 @F170@ FAM
+0 @F169@ FAM
 1 EXID union-hendrik-jasper-rinske-haxe
 2 TYPE https://sather.family/union
 1 HUSB @I457@
@@ -21950,7 +25374,7 @@
 1 CHIL @I259@
 2 _REL biological
 2 _CONF verified
-0 @F171@ FAM
+0 @F170@ FAM
 1 EXID union-jan-vandenburg-dieuwke-vanschepen
 2 TYPE https://sather.family/union
 1 HUSB @I459@
@@ -21963,7 +25387,7 @@
 1 CHIL @I260@
 2 _REL biological
 2 _CONF verified
-0 @F172@ FAM
+0 @F171@ FAM
 1 EXID union-meike-elsma-rimke-pieters
 2 TYPE https://sather.family/union
 1 HUSB @I461@
@@ -21976,7 +25400,7 @@
 1 CHIL @I261@
 2 _REL biological
 2 _CONF verified
-0 @F173@ FAM
+0 @F172@ FAM
 1 EXID union-jacob-hempenius-hendrikje-jacobs
 2 TYPE https://sather.family/union
 1 HUSB @I463@
@@ -21989,7 +25413,7 @@
 1 CHIL @I262@
 2 _REL biological
 2 _CONF verified
-0 @F174@ FAM
+0 @F173@ FAM
 1 EXID union-kb-earl-kathryn-greenfield
 2 TYPE https://sather.family/union
 1 HUSB @I476@
@@ -22000,7 +25424,7 @@
 1 _CONF verified
 1 MARR
 1 NOTE Documented in Kathryn's memory book ('Aunt Kathryn, Earl's wife').
-0 @F175@ FAM
+0 @F174@ FAM
 1 EXID union-kb-bud-fairy-pendley
 2 TYPE https://sather.family/union
 1 HUSB @I469@
@@ -22011,7 +25435,7 @@
 1 _CONF verified
 1 MARR
 1 NOTE Confirmed by Kathryn's sibling genealogy sheet ('Uncle Bud & Fairy').
-0 @F176@ FAM
+0 @F175@ FAM
 1 EXID union-kb-viola-james-cox
 2 TYPE https://sather.family/union
 1 HUSB @I482@
@@ -22022,7 +25446,7 @@
 1 _CONF verified
 1 MARR
 1 NOTE Confirmed by Shiloh Cemetery ledger & 1932 sworn affidavit.
-0 @F177@ FAM
+0 @F176@ FAM
 1 EXID union-kb-dena-general-petty
 2 TYPE https://sather.family/union
 1 HUSB @I487@
@@ -22033,7 +25457,7 @@
 1 _CONF verified
 1 MARR
 1 NOTE Confirmed by Shiloh Cemetery ledger & 1932 sworn affidavit.
-0 @F178@ FAM
+0 @F177@ FAM
 1 EXID union-ld-golda-charles-dearth
 2 TYPE https://sather.family/union
 1 HUSB @I490@
@@ -22052,13 +25476,10 @@
 1 CHIL @I493@
 2 _REL biological
 2 _CONF verified
-1 CHIL @I494@
-2 _REL biological
-2 _CONF verified
 1 CHIL @I495@
 2 _REL biological
 2 _CONF verified
-0 @F179@ FAM
+0 @F178@ FAM
 1 EXID union-ld-golda-fred-francis
 2 TYPE https://sather.family/union
 1 HUSB @I491@
@@ -22071,7 +25492,7 @@
 2 DATE 1954
 3 PHRASE 1954
 2 PLAC Pleasants County, West Virginia, United States
-0 @F180@ FAM
+0 @F179@ FAM
 1 EXID union-ld-lange-wieditz
 2 TYPE https://sather.family/union
 1 HUSB @I497@
@@ -22085,7 +25506,7 @@
 1 CHIL @I325@
 2 _REL biological
 2 _CONF verified
-0 @F181@ FAM
+0 @F180@ FAM
 1 EXID union-ld-lewis-delphia-humphrey
 2 TYPE https://sather.family/union
 1 HUSB @I488@
@@ -22101,7 +25522,7 @@
 1 CHIL @I341@
 2 _REL biological
 2 _CONF verified
-0 @F182@ FAM
+0 @F181@ FAM
 1 EXID union-ld-gerrard-ann-greenfield
 2 TYPE https://sather.family/union
 1 HUSB @I501@
@@ -22115,7 +25536,7 @@
 1 CHIL @I334@
 2 _REL biological
 2 _CONF verified
-0 @F183@ FAM
+0 @F182@ FAM
 1 EXID union-ld-col-ttg-susannah
 2 TYPE https://sather.family/union
 1 HUSB @I503@
@@ -22129,7 +25550,7 @@
 1 CHIL @I501@
 2 _REL biological
 2 _CONF verified
-0 @F184@ FAM
+0 @F183@ FAM
 1 EXID union-ld-col-thomas-martha
 2 TYPE https://sather.family/union
 1 HUSB @I505@
@@ -22143,7 +25564,7 @@
 1 CHIL @I503@
 2 _REL biological
 2 _CONF verified
-0 @F185@ FAM
+0 @F184@ FAM
 1 EXID union-ld-john-elizabeth-beckett
 2 TYPE https://sather.family/union
 1 HUSB @I507@
@@ -22157,7 +25578,7 @@
 1 CHIL @I335@
 2 _REL biological
 2 _CONF verified
-0 @F186@ FAM
+0 @F185@ FAM
 1 EXID union-ld-john-priscilla-beckett
 2 TYPE https://sather.family/union
 1 HUSB @I509@
@@ -22171,7 +25592,7 @@
 1 CHIL @I507@
 2 _REL biological
 2 _CONF verified
-0 @F187@ FAM
+0 @F186@ FAM
 1 EXID union-ld-benson-mary-bond
 2 TYPE https://sather.family/union
 1 HUSB @I511@
@@ -22185,7 +25606,7 @@
 1 CHIL @I508@
 2 _REL biological
 2 _CONF verified
-0 @F188@ FAM
+0 @F187@ FAM
 1 EXID union-ld-james-elizabeth-turner
 2 TYPE https://sather.family/union
 1 HUSB @I513@
@@ -22201,7 +25622,7 @@
 1 CHIL @I337@
 2 _REL biological
 2 _CONF verified
-0 @F189@ FAM
+0 @F188@ FAM
 1 EXID union-ld-james-kerenhappuch-turner
 2 TYPE https://sather.family/union
 1 HUSB @I515@
@@ -22215,7 +25636,7 @@
 1 CHIL @I513@
 2 _REL biological
 2 _CONF verified
-0 @F190@ FAM
+0 @F189@ FAM
 1 EXID union-ld-william-abigail-speight
 2 TYPE https://sather.family/union
 1 HUSB @I517@
@@ -22229,7 +25650,7 @@
 1 CHIL @I514@
 2 _REL biological
 2 _CONF verified
-0 @F191@ FAM
+0 @F190@ FAM
 1 EXID union-ld-james-amelia-pendley
 2 TYPE https://sather.family/union
 1 HUSB @I519@
@@ -22243,7 +25664,7 @@
 1 CHIL @I326@
 2 _REL biological
 2 _CONF verified
-0 @F192@ FAM
+0 @F191@ FAM
 1 EXID union-ld-joshua-rhoda-tune
 2 TYPE https://sather.family/union
 1 HUSB @I522@
@@ -22259,7 +25680,7 @@
 1 CHIL @I330@
 2 _REL biological
 2 _CONF verified
-0 @F193@ FAM
+0 @F192@ FAM
 1 EXID union-ld-alexander-phoebe-beckum
 2 TYPE https://sather.family/union
 1 HUSB @I525@
@@ -22273,7 +25694,7 @@
 1 CHIL @I331@
 2 _REL biological
 2 _CONF verified
-0 @F194@ FAM
+0 @F193@ FAM
 1 EXID union-ld-samuel-margaret-shull
 2 TYPE https://sather.family/union
 1 HUSB @I527@
@@ -22289,7 +25710,7 @@
 1 CHIL @I332@
 2 _REL biological
 2 _CONF verified
-0 @F195@ FAM
+0 @F194@ FAM
 1 EXID union-ld-david-nancy-jones
 2 TYPE https://sather.family/union
 1 HUSB @I529@
@@ -22305,7 +25726,7 @@
 1 CHIL @I333@
 2 _REL biological
 2 _CONF verified
-0 @F196@ FAM
+0 @F195@ FAM
 1 EXID union-sp-robert-carrie-wester
 2 TYPE https://sather.family/union
 1 HUSB @I170@
@@ -22318,7 +25739,19 @@
 2 DATE 3 JUN 1922
 3 PHRASE June 3, 1922
 2 PLAC Delta County, Texas, United States
-0 @F197@ FAM
+1 CHIL @I105@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I539@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I540@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I541@
+2 _REL biological
+2 _CONF verified
+0 @F196@ FAM
 1 EXID union-sp-carrie-loy-thomas
 2 TYPE https://sather.family/union
 1 HUSB @I542@
@@ -22338,7 +25771,7 @@
 1 CHIL @I545@
 2 _REL biological
 2 _CONF verified
-0 @F198@ FAM
+0 @F197@ FAM
 1 EXID union-sp-bateman-mary-shup
 2 TYPE https://sather.family/union
 1 HUSB @I110@
@@ -22357,7 +25790,7 @@
 1 CHIL @I537@
 2 _REL biological
 2 _CONF verified
-0 @F199@ FAM
+0 @F198@ FAM
 1 EXID union-sp-betsey-moses-kuykendall
 2 TYPE https://sather.family/union
 1 HUSB @I556@
@@ -22368,7 +25801,7 @@
 1 _CONF verified
 1 MARR
 2 PLAC Pennsylvania / Kentucky, United States
-0 @F200@ FAM
+0 @F199@ FAM
 1 EXID union-ps-ernest-zelma-pendley
 2 TYPE https://sather.family/union
 1 HUSB @I286@
@@ -22382,7 +25815,7 @@
 2 PLAC Dallas, Texas, United States
 1 DIV
 2 _END_YEAR 1976
-0 @F201@ FAM
+0 @F200@ FAM
 1 EXID union-ps-lindy-dolaine-wood
 2 TYPE https://sather.family/union
 1 HUSB @I561@
@@ -22400,7 +25833,7 @@
 1 CHIL @I563@
 2 _REL biological
 2 _CONF verified
-0 @F202@ FAM
+0 @F201@ FAM
 1 EXID union-ps-james-elder-barbara-peevler
 2 TYPE https://sather.family/union
 1 HUSB @I568@
@@ -22417,7 +25850,7 @@
 1 CHIL @I207@
 2 _REL biological
 2 _CONF probable
-0 @F203@ FAM
+0 @F202@ FAM
 1 EXID union-us-williamson-matilda-wester
 2 TYPE https://sather.family/union
 1 HUSB @I569@
@@ -22432,7 +25865,7 @@
 1 CHIL @I246@
 2 _REL biological
 2 _CONF verified
-0 @F204@ FAM
+0 @F203@ FAM
 1 EXID union-us-jeremiah-rebecca-braddock
 2 TYPE https://sather.family/union
 1 HUSB @I571@
@@ -22449,7 +25882,7 @@
 1 CHIL @I436@
 2 _REL biological
 2 _CONF verified
-0 @F205@ FAM
+0 @F204@ FAM
 1 EXID union-us-stephen-mary-braddock
 2 TYPE https://sather.family/union
 1 HUSB @I573@
@@ -22466,7 +25899,7 @@
 1 CHIL @I571@
 2 _REL biological
 2 _CONF verified
-0 @F206@ FAM
+0 @F205@ FAM
 1 EXID union-nl-leendert-lems--nl-immetje-de-ruiter-lems
 2 TYPE https://sather.family/union
 1 HUSB @I576@
@@ -22481,7 +25914,7 @@
 1 CHIL @I278@
 2 _REL biological
 2 _CONF verified
-0 @F207@ FAM
+0 @F206@ FAM
 1 EXID union-nl-pleun-veldhoen--nl-jannigje-de-groot-veldhoen
 2 TYPE https://sather.family/union
 1 HUSB @I578@
@@ -22495,7 +25928,7 @@
 1 CHIL @I279@
 2 _REL biological
 2 _CONF verified
-0 @F208@ FAM
+0 @F207@ FAM
 1 EXID union-nl-jacob-hiddes-de-vries--nl-baukjen-yebs-de-vries
 2 TYPE https://sather.family/union
 1 HUSB @I580@
@@ -22510,7 +25943,7 @@
 1 CHIL @I255@
 2 _REL biological
 2 _CONF verified
-0 @F209@ FAM
+0 @F208@ FAM
 1 EXID union-nl-hidde-jacobs-de-vries-sr--nl-hinke-ypes
 2 TYPE https://sather.family/union
 1 HUSB @I582@
@@ -22524,7 +25957,7 @@
 1 CHIL @I580@
 2 _REL biological
 2 _CONF verified
-0 @F210@ FAM
+0 @F209@ FAM
 1 EXID union-nl-yeb-lieuwes-de-vries--nl-akke-sjoerds
 2 TYPE https://sather.family/union
 1 HUSB @I584@
@@ -22538,7 +25971,7 @@
 1 CHIL @I581@
 2 _REL biological
 2 _CONF verified
-0 @F211@ FAM
+0 @F210@ FAM
 1 EXID union-nl-sybe-tjeerds-jorna--nl-tietje-jongma-jorna
 2 TYPE https://sather.family/union
 1 HUSB @I586@
@@ -22553,7 +25986,7 @@
 1 CHIL @I256@
 2 _REL biological
 2 _CONF verified
-0 @F212@ FAM
+0 @F211@ FAM
 1 EXID union-nl-tjeerd-hilles--nl-antje-andries
 2 TYPE https://sather.family/union
 1 HUSB @I588@
@@ -22567,7 +26000,7 @@
 1 CHIL @I586@
 2 _REL biological
 2 _CONF verified
-0 @F213@ FAM
+0 @F212@ FAM
 1 EXID union-nl-auke-klazes-wiersma--nl-grietje-tjeerds-wiersma
 2 TYPE https://sather.family/union
 1 HUSB @I590@
@@ -22581,7 +26014,7 @@
 1 CHIL @I263@
 2 _REL biological
 2 _CONF verified
-0 @F214@ FAM
+0 @F213@ FAM
 1 EXID union-nl-klaas-aukes-wiersma-sr--nl-akke-wiersma
 2 TYPE https://sather.family/union
 1 HUSB @I592@
@@ -22595,7 +26028,7 @@
 1 CHIL @I590@
 2 _REL biological
 2 _CONF verified
-0 @F215@ FAM
+0 @F214@ FAM
 1 EXID union-nl-douwe-klazes-westra--nl-grietje-sikkes-bangma
 2 TYPE https://sather.family/union
 1 HUSB @I594@
@@ -22609,7 +26042,7 @@
 1 CHIL @I264@
 2 _REL biological
 2 _CONF verified
-0 @F216@ FAM
+0 @F215@ FAM
 1 EXID union-nl-klaas-tjallings--nl-lijsbeth-douwes
 2 TYPE https://sather.family/union
 1 HUSB @I596@
@@ -22623,7 +26056,7 @@
 1 CHIL @I594@
 2 _REL biological
 2 _CONF verified
-0 @F217@ FAM
+0 @F216@ FAM
 1 EXID union-nl-sikke-obes--nl-trijntje-oebles
 2 TYPE https://sather.family/union
 1 HUSB @I598@
@@ -22637,7 +26070,7 @@
 1 CHIL @I595@
 2 _REL biological
 2 _CONF verified
-0 @F218@ FAM
+0 @F217@ FAM
 1 EXID union-no-kolbein-findsen-hagen--no-inger-joensdatter-wiig
 2 TYPE https://sather.family/union
 1 HUSB @I600@
@@ -22652,7 +26085,7 @@
 1 CHIL @I226@
 2 _REL biological
 2 _CONF verified
-0 @F219@ FAM
+0 @F218@ FAM
 1 EXID union-no-david-rasmussen-mork--no-ragnilde-siursdatter-wiig
 2 TYPE https://sather.family/union
 1 HUSB @I603@
@@ -22667,7 +26100,7 @@
 1 CHIL @I227@
 2 _REL biological
 2 _CONF verified
-0 @F220@ FAM
+0 @F219@ FAM
 1 EXID union-no-siur-olsen-wiig--no-sissele-iversdatter-wiig
 2 TYPE https://sather.family/union
 1 HUSB @I605@
@@ -22681,7 +26114,7 @@
 1 CHIL @I604@
 2 _REL biological
 2 _CONF verified
-0 @F221@ FAM
+0 @F220@ FAM
 1 EXID union-no-jens-gulbrandsen-kopperud--no-anna-catharina-augustinusdatter
 2 TYPE https://sather.family/union
 1 HUSB @I607@
@@ -22696,7 +26129,7 @@
 1 CHIL @I228@
 2 _REL biological
 2 _CONF verified
-0 @F222@ FAM
+0 @F221@ FAM
 1 EXID union-no-david-olsen-lybekk--no-gudbjor-larsdatter-harstad
 2 TYPE https://sather.family/union
 1 HUSB @I609@
@@ -22711,7 +26144,7 @@
 1 CHIL @I229@
 2 _REL biological
 2 _CONF verified
-0 @F223@ FAM
+0 @F222@ FAM
 1 EXID union-no-gulbrand-halvorsen-lyshaug--no-ingeborg-eriksdatter-lyshaug
 2 TYPE https://sather.family/union
 1 HUSB @I611@
@@ -22725,7 +26158,7 @@
 1 CHIL @I233@
 2 _REL biological
 2 _CONF verified
-0 @F224@ FAM
+0 @F223@ FAM
 1 EXID union-no-erland-jacobsen-vottestad--no-marthe-gulbrandsdatter-skoug
 2 TYPE https://sather.family/union
 1 HUSB @I613@
@@ -22740,7 +26173,7 @@
 1 CHIL @I192@
 2 _REL biological
 2 _CONF verified
-0 @F225@ FAM
+0 @F224@ FAM
 1 EXID union-no-jacob-erlandsen-hindklev--no-marit-poulsdatter-hindklev
 2 TYPE https://sather.family/union
 1 HUSB @I615@
@@ -22754,7 +26187,7 @@
 1 CHIL @I613@
 2 _REL biological
 2 _CONF verified
-0 @F226@ FAM
+0 @F225@ FAM
 1 EXID union-no-johannes-engebretsen-losengen--no-maria-larsdatter-royslie
 2 TYPE https://sather.family/union
 1 HUSB @I617@
@@ -22769,7 +26202,7 @@
 1 CHIL @I189@
 2 _REL biological
 2 _CONF verified
-0 @F227@ FAM
+0 @F226@ FAM
 1 EXID union-mons-eriksen-lier--no-anne-olsdatter-lier
 2 TYPE https://sather.family/union
 1 HUSB @I423@
@@ -22784,7 +26217,7 @@
 1 CHIL @I41@
 2 _REL biological
 2 _CONF verified
-0 @F228@ FAM
+0 @F227@ FAM
 1 EXID union-no-knud-larsen-barbro-velle
 2 TYPE https://sather.family/union
 1 HUSB @I626@
@@ -22799,7 +26232,7 @@
 1 CHIL @I222@
 2 _REL biological
 2 _CONF verified
-0 @F229@ FAM
+0 @F228@ FAM
 1 EXID union-no-lars-einersen-marta-hustadnes
 2 TYPE https://sather.family/union
 1 HUSB @I628@
@@ -22814,7 +26247,7 @@
 1 CHIL @I223@
 2 _REL biological
 2 _CONF verified
-0 @F230@ FAM
+0 @F229@ FAM
 1 EXID union-no-gulbrand-christophersen-kari-knevelsrud
 2 TYPE https://sather.family/union
 1 HUSB @I630@
@@ -22829,7 +26262,7 @@
 1 CHIL @I232@
 2 _REL biological
 2 _CONF verified
-0 @F231@ FAM
+0 @F230@ FAM
 1 EXID union-no-niels-johannesen-marthe-bergseng
 2 TYPE https://sather.family/union
 1 HUSB @I632@
@@ -22844,7 +26277,7 @@
 1 CHIL @I431@
 2 _REL biological
 2 _CONF verified
-0 @F232@ FAM
+0 @F231@ FAM
 1 EXID union-no-amund-nielsen-berte-bjerkelien
 2 TYPE https://sather.family/union
 1 HUSB @I620@
@@ -22859,7 +26292,7 @@
 1 CHIL @I183@
 2 _REL biological
 2 _CONF verified
-0 @F233@ FAM
+0 @F232@ FAM
 1 EXID union-joe-maryann-panichi
 2 TYPE https://sather.family/union
 1 HUSB @I637@
@@ -22874,7 +26307,7 @@
 2 _END_YEAR 1992
 2 _END_DATE_TEXT January 26, 1992
 1 NOTE Confirmed by 1950 Stuntz Twp. U.S. Census (ED 69-173 Sheet 74) and Minnesota Birth Index for son Joseph Peter Panichi Jr.
-0 @F234@ FAM
+0 @F233@ FAM
 1 EXID union-rano-clara-bugliosi
 2 TYPE https://sather.family/union
 1 HUSB @I640@
@@ -22891,7 +26324,7 @@
 2 _END_YEAR 2004
 2 _END_DATE_TEXT December 17, 2004
 1 NOTE Married May 28, 1949 at Immaculate Conception Catholic Church, Hibbing (Minnesota civil marriage index & Sept 2018 Dougherty Funeral Home obituary).
-0 @F235@ FAM
+0 @F234@ FAM
 1 EXID union-peter-ruby-panichi
 2 TYPE https://sather.family/union
 1 HUSB @I165@
@@ -22908,25 +26341,234 @@
 2 _END_YEAR 2006
 2 _END_DATE_TEXT March 14, 2006
 1 NOTE Confirmed by Peter Vincent Panichi's 2021 Dougherty Funeral Home obituary.
+0 @F235@ FAM
+1 EXID union-ole-bergland-anne-juve
+2 TYPE https://sather.family/union
+1 HUSB @I655@
+1 WIFE @I656@
+1 _P1 @I655@
+1 _P2 @I656@
+1 _STATUS widowed
+1 _CONF verified
+1 MARR
+2 DATE 1 JAN 1879
+3 PHRASE January 1, 1879
+2 PLAC Concordia Lutheran Church, Clay County, Minnesota, United States
+1 DIV
+2 _END_YEAR 1894
+1 CHIL @I659@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I660@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I661@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I662@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I663@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I664@
+2 _REL biological
+2 _CONF verified
 0 @F236@ FAM
+1 EXID union-ole-bergland-anna-karine
+2 TYPE https://sather.family/union
+1 HUSB @I655@
+1 WIFE @I65@
+1 _P1 @I655@
+1 _P2 @I65@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 27 NOV 1897
+3 PHRASE November 27, 1897
+2 PLAC Concordia Lutheran Church, Clay County, Minnesota, United States
+1 CHIL @I657@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I658@
+2 _REL biological
+2 _CONF verified
+0 @F237@ FAM
+1 EXID union-sherman-sparks-helen-mildred
+2 TYPE https://sather.family/union
+1 HUSB @I104@
+1 WIFE @I683@
+1 _P1 @I104@
+1 _P2 @I683@
+1 _STATUS divorced
+1 _CONF verified
+1 DIV
+1 NOTE Married prior to Oct 16, 1940 (WWII Draft Card); ended before Feb 1946 marriage to Billie June Wester.
+1 CHIL @I684@
+2 _REL biological
+2 _CONF verified
+0 @F238@ FAM
+1 EXID union-dr-greenfield-frances-potts
+2 TYPE https://sather.family/union
+1 HUSB @I294@
+1 WIFE @I695@
+1 _P1 @I294@
+1 _P2 @I695@
+1 _STATUS widowed
+1 _CONF verified
+1 MARR
+2 DATE 26 AUG 1884
+3 PHRASE August 26, 1884
+2 PLAC Maury County, Tennessee, United States
+1 DIV
+2 _END_YEAR 1888
+1 CHIL @I565@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I566@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I567@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I696@
+2 _REL biological
+2 _CONF verified
+0 @F239@ FAM
+1 EXID union-jacob-keller-martha-bean
+2 TYPE https://sather.family/union
+1 HUSB @I172@
+1 WIFE @I108@
+1 _P1 @I172@
+1 _P2 @I108@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 PLAC Illinois, United States
+1 CHIL @I107@
+2 _REL biological
+2 _CONF probable
+1 CHIL @I699@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I700@
+2 _REL biological
+2 _CONF verified
+0 @F240@ FAM
+1 EXID union-mike-jasper-johanna-freriks
+2 TYPE https://sather.family/union
+1 HUSB @I173@
+1 WIFE @I736@
+1 _P1 @I173@
+1 _P2 @I736@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1900
+3 PHRASE c. 1900
+2 PLAC Minnesota, United States
+1 CHIL @I737@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I738@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I739@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I740@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I741@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I742@
+2 _REL biological
+2 _CONF verified
+0 @F241@ FAM
+1 EXID union-joseph-rutchasky-wanda-deleski
+2 TYPE https://sather.family/union
+1 HUSB @I764@
+1 WIFE @I162@
+1 _P1 @I764@
+1 _P2 @I162@
+1 _STATUS widowed
+1 _CONF verified
+1 MARR
+2 DATE 28 JAN 1908
+3 PHRASE January 28, 1908
+2 PLAC Fort Scott, Bourbon County, Kansas, United States
+1 DIV
+2 _END_YEAR 1927
+2 _END_DATE_TEXT December 5, 1927
+1 CHIL @I765@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I766@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I767@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I768@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I769@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I770@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I771@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I772@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I773@
+2 _REL biological
+2 _CONF verified
+0 @F242@ FAM
+1 EXID union-anton-rutar-sr-ursula-artristide
+2 TYPE https://sather.family/union
+1 HUSB @I449@
+1 WIFE @I787@
+1 _P1 @I449@
+1 _P2 @I787@
+1 _STATUS widowed
+1 _CONF verified
+1 MARR
+2 DATE 2 JUL 1876
+3 PHRASE July 2, 1876
+2 PLAC Golo, Carniola, Slovenia
+1 DIV
+2 _END_YEAR 1879
+2 _END_DATE_TEXT March 11, 1879
+1 CHIL @I788@
+2 _REL biological
+2 _CONF verified
+0 @F243@ FAM
+1 HUSB @I655@
+1 _STATUS single_parent
+1 CHIL @I58@
+2 _REL step
+2 _CONF verified
+0 @F244@ FAM
+1 WIFE @I285@
+1 _STATUS single_parent
+1 CHIL @I494@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I496@
+2 _REL biological
+2 _CONF verified
+0 @F245@ FAM
 1 HUSB @I213@
 1 _STATUS single_parent
 1 CHIL @I175@
 2 _REL biological
 2 _CONF probable
-0 @F237@ FAM
-1 WIFE @I108@
-1 _STATUS single_parent
-1 CHIL @I107@
-2 _REL biological
-2 _CONF probable
-0 @F238@ FAM
-1 HUSB @I172@
-1 _STATUS single_parent
-1 CHIL @I107@
-2 _REL biological
-2 _CONF probable
-0 @F239@ FAM
+0 @F246@ FAM
 1 HUSB @I125@
 1 _STATUS single_parent
 1 CHIL @I122@
@@ -22947,448 +26589,502 @@
 1 CHIL @I555@
 2 _REL biological
 2 _CONF verified
-0 @F240@ FAM
+0 @F247@ FAM
 1 WIFE @I195@
 1 _STATUS single_parent
 1 CHIL @I82@
 2 _REL biological
 2 _CONF probable
-0 @F241@ FAM
+0 @F248@ FAM
 1 HUSB @I202@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF probable
-0 @F242@ FAM
+0 @F249@ FAM
 1 WIFE @I203@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF verified
-0 @F243@ FAM
+0 @F250@ FAM
 1 WIFE @I212@
 1 _STATUS single_parent
 1 CHIL @I148@
 2 _REL biological
 2 _CONF probable
-0 @F244@ FAM
+0 @F251@ FAM
 1 WIFE @I275@
 1 _STATUS single_parent
 1 CHIL @I157@
 2 _REL biological
 2 _CONF verified
-0 @F245@ FAM
+0 @F252@ FAM
 1 HUSB @I304@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF probable
-0 @F246@ FAM
+0 @F253@ FAM
 1 WIFE @I305@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF verified
-0 @F247@ FAM
+0 @F254@ FAM
 1 HUSB @I338@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF verified
-0 @F248@ FAM
+0 @F255@ FAM
 1 WIFE @I339@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF probable
-0 @F249@ FAM
+0 @F256@ FAM
 1 HUSB @I343@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F250@ FAM
+0 @F257@ FAM
 1 WIFE @I344@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F251@ FAM
+0 @F258@ FAM
 1 HUSB @I345@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F252@ FAM
+0 @F259@ FAM
 1 WIFE @I346@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F253@ FAM
+0 @F260@ FAM
 1 HUSB @I347@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F254@ FAM
+0 @F261@ FAM
 1 WIFE @I348@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F255@ FAM
+0 @F262@ FAM
 1 HUSB @I383@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F256@ FAM
+0 @F263@ FAM
 1 WIFE @I384@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F257@ FAM
+0 @F264@ FAM
 1 HUSB @I385@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F258@ FAM
+0 @F265@ FAM
 1 WIFE @I386@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F259@ FAM
+0 @F266@ FAM
 1 HUSB @I387@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F260@ FAM
+0 @F267@ FAM
 1 WIFE @I388@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F261@ FAM
+0 @F268@ FAM
 1 HUSB @I389@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F262@ FAM
+0 @F269@ FAM
 1 WIFE @I390@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F263@ FAM
+0 @F270@ FAM
 1 HUSB @I391@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F264@ FAM
+0 @F271@ FAM
 1 WIFE @I392@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F265@ FAM
+0 @F272@ FAM
 1 HUSB @I393@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F266@ FAM
+0 @F273@ FAM
 1 WIFE @I394@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F267@ FAM
+0 @F274@ FAM
 1 HUSB @I395@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F268@ FAM
+0 @F275@ FAM
 1 WIFE @I396@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F269@ FAM
+0 @F276@ FAM
 1 HUSB @I397@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F270@ FAM
+0 @F277@ FAM
 1 WIFE @I398@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F271@ FAM
+0 @F278@ FAM
 1 HUSB @I399@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F272@ FAM
+0 @F279@ FAM
 1 WIFE @I400@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F273@ FAM
+0 @F280@ FAM
 1 HUSB @I401@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F274@ FAM
+0 @F281@ FAM
 1 WIFE @I402@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F275@ FAM
+0 @F282@ FAM
 1 HUSB @I403@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F276@ FAM
+0 @F283@ FAM
 1 WIFE @I404@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F277@ FAM
+0 @F284@ FAM
 1 HUSB @I405@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F278@ FAM
+0 @F285@ FAM
 1 WIFE @I406@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F279@ FAM
+0 @F286@ FAM
 1 HUSB @I407@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F280@ FAM
+0 @F287@ FAM
 1 WIFE @I408@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F281@ FAM
+0 @F288@ FAM
 1 HUSB @I409@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F282@ FAM
+0 @F289@ FAM
 1 WIFE @I410@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F283@ FAM
+0 @F290@ FAM
 1 HUSB @I411@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F284@ FAM
+0 @F291@ FAM
 1 WIFE @I412@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F285@ FAM
+0 @F292@ FAM
 1 HUSB @I413@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F286@ FAM
+0 @F293@ FAM
 1 WIFE @I414@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F287@ FAM
+0 @F294@ FAM
 1 HUSB @I415@
 1 _STATUS single_parent
 1 CHIL @I177@
 2 _REL biological
 2 _CONF verified
-0 @F288@ FAM
+0 @F295@ FAM
 1 WIFE @I416@
 1 _STATUS single_parent
 1 CHIL @I177@
 2 _REL biological
 2 _CONF verified
-0 @F289@ FAM
+0 @F296@ FAM
 1 HUSB @I417@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F290@ FAM
+0 @F297@ FAM
 1 WIFE @I418@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F291@ FAM
+0 @F298@ FAM
 1 HUSB @I419@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F292@ FAM
+0 @F299@ FAM
 1 WIFE @I420@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F293@ FAM
+0 @F300@ FAM
 1 HUSB @I421@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F294@ FAM
+0 @F301@ FAM
 1 WIFE @I422@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F295@ FAM
+0 @F302@ FAM
 1 HUSB @I434@
 1 _STATUS single_parent
 1 CHIL @I432@
 2 _REL biological
 2 _CONF probable
-0 @F296@ FAM
+0 @F303@ FAM
 1 HUSB @I445@
 1 _STATUS single_parent
 1 CHIL @I443@
 2 _REL biological
 2 _CONF verified
-0 @F297@ FAM
+0 @F304@ FAM
 1 HUSB @I448@
 1 _STATUS single_parent
 1 CHIL @I277@
 2 _REL biological
 2 _CONF verified
-0 @F298@ FAM
-1 WIFE @I285@
-1 _STATUS single_parent
-1 CHIL @I496@
-2 _REL biological
-2 _CONF verified
-0 @F299@ FAM
+0 @F305@ FAM
 1 HUSB @I499@
 1 _STATUS single_parent
 1 CHIL @I340@
 2 _REL biological
 2 _CONF verified
-0 @F300@ FAM
+0 @F306@ FAM
 1 HUSB @I521@
 1 _STATUS single_parent
 1 CHIL @I520@
 2 _REL biological
 2 _CONF verified
-0 @F301@ FAM
+0 @F307@ FAM
 1 HUSB @I524@
 1 _STATUS single_parent
 1 CHIL @I523@
 2 _REL biological
 2 _CONF verified
-0 @F302@ FAM
-1 HUSB @I294@
-1 _STATUS single_parent
-1 CHIL @I565@
-2 _REL biological
-2 _CONF verified
-1 CHIL @I566@
-2 _REL biological
-2 _CONF verified
-1 CHIL @I567@
-2 _REL biological
-2 _CONF verified
-0 @F303@ FAM
+0 @F308@ FAM
 1 HUSB @I602@
 1 _STATUS single_parent
 1 CHIL @I600@
 2 _REL biological
 2 _CONF verified
-0 @F304@ FAM
+0 @F309@ FAM
 1 HUSB @I619@
 1 _STATUS single_parent
 1 CHIL @I617@
 2 _REL biological
 2 _CONF verified
-0 @F305@ FAM
+0 @F310@ FAM
 1 HUSB @I621@
 1 _STATUS single_parent
 1 CHIL @I184@
 2 _REL biological
 2 _CONF verified
-0 @F306@ FAM
+0 @F311@ FAM
 1 HUSB @I623@
 1 _STATUS single_parent
 1 CHIL @I453@
 2 _REL biological
 2 _CONF verified
-0 @F307@ FAM
+0 @F312@ FAM
 1 HUSB @I624@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F308@ FAM
+0 @F313@ FAM
 1 WIFE @I625@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F309@ FAM
+0 @F314@ FAM
 1 HUSB @I634@
 1 _STATUS single_parent
 1 CHIL @I92@
 2 _REL biological
 2 _CONF verified
-0 @F310@ FAM
+0 @F315@ FAM
 1 HUSB @I635@
 1 _STATUS single_parent
 1 CHIL @I93@
 2 _REL biological
 2 _CONF verified
-0 @F311@ FAM
+0 @F316@ FAM
 1 WIFE @I167@
 1 _STATUS single_parent
 1 CHIL @I637@
 2 _REL biological
 2 _CONF verified
-0 @F312@ FAM
+0 @F317@ FAM
 1 HUSB @I166@
 1 _STATUS single_parent
 1 CHIL @I637@
+2 _REL step
+2 _CONF verified
+0 @F318@ FAM
+1 WIFE @I65@
+1 _STATUS single_parent
+1 CHIL @I659@
+2 _REL step
+2 _CONF verified
+1 CHIL @I660@
+2 _REL step
+2 _CONF verified
+1 CHIL @I661@
+2 _REL step
+2 _CONF verified
+1 CHIL @I662@
+2 _REL step
+2 _CONF verified
+1 CHIL @I663@
+2 _REL step
+2 _CONF verified
+1 CHIL @I664@
+2 _REL step
+2 _CONF verified
+0 @F319@ FAM
+1 HUSB @I104@
+1 _STATUS single_parent
+1 CHIL @I685@
+2 _REL biological
+2 _CONF verified
+0 @F320@ FAM
+1 HUSB @I161@
+1 _STATUS single_parent
+1 CHIL @I765@
+2 _REL step
+2 _CONF verified
+1 CHIL @I766@
+2 _REL step
+2 _CONF verified
+1 CHIL @I767@
+2 _REL step
+2 _CONF verified
+1 CHIL @I768@
+2 _REL step
+2 _CONF verified
+1 CHIL @I769@
+2 _REL step
+2 _CONF verified
+1 CHIL @I770@
+2 _REL step
+2 _CONF verified
+1 CHIL @I771@
+2 _REL step
+2 _CONF verified
+1 CHIL @I772@
+2 _REL step
+2 _CONF verified
+1 CHIL @I773@
+2 _REL step
+2 _CONF verified
+1 CHIL @I774@
+2 _REL biological
+2 _CONF probable
+0 @F321@ FAM
+1 WIFE @I162@
+1 _STATUS single_parent
+1 CHIL @I774@
+2 _REL biological
+2 _CONF verified
+0 @F322@ FAM
+1 WIFE @I450@
+1 _STATUS single_parent
+1 CHIL @I788@
 2 _REL step
 2 _CONF verified
 0 @M1@ OBJE
@@ -33555,4 +37251,36 @@
 1 _VERIFIED Y
 1 _PERSON @I637@
 1 _ART @M268@
+0 @S272@ SOUR
+1 EXID src-line1-nannestad-concordia-siblings
+2 TYPE https://sather.family/source
+1 TITL Digitalarkivet Nannestad Ministerialbøker (1853–1876) & Concordia Lutheran Parish Registers (1873–1940)
+1 _REPO Arkivverket (Digitalarkivet) & Concordia Lutheran Church, Clay County, MN
+1 TEXT Nannestad baptisms pd00000023484590..pd00000028035511 (incl. Dina Otilie b. 14 Jan 1876); Tinn out-migration pu00000000187975; Concordia baptisms, marriages, burials, and cemetery registers (Bergland, Boen, Juve, Morken); Norman Co. vital & 1885–1950 census indexes.
+1 WWW https://www.digitalarkivet.no/en/view/255/pd00000028035511
+1 _VERIFIED Y
+0 @S273@ SOUR
+1 EXID src-line2-sparks-wester-dearth-siblings
+2 TYPE https://sather.family/source
+1 TITL Sparks, Toon, Wester, Greenfield, Edwards, Gill, Keller & Dearth Sibling Verification Packet
+1 _REPO NARA 1950 Census (ED 37-7 Sh. 8), TX DSHS Vital Indexes, VA BIRLS, Goodspeed (1887), & Family Registers
+1 TEXT U.S. Congressional Record Vol. 148 E569 (2002); TX DSHS Rockwall Co. licenses #102750/#050368/#103504; Aunt Betty vital register & Cooper Review obituaries (1944, 1957, 1973); Greenfield Cemetery survey; 1950 St. Marys WV Census ED 37-7 Sh. 8 & VA BIRLS #23363806.
+1 WWW https://www.congress.gov/107/crec/2002/04/18/CREC-2002-04-18-extensions.pdf
+1 _VERIFIED Y
+0 @S274@ SOUR
+1 EXID src-line3-pipestone-groningen-siblings
+2 TYPE https://sather.family/source
+1 TITL Pipestone/Lincoln MNHS Vital Indexes, AlleGroningers Civil Birth Acts & 1885–1950 Censuses (Koopman–Jasper–Slagter)
+1 _REPO Minnesota Historical Society, AlleGroningers (OpenArchieven.nl), & NARA 1950 Census
+1 TEXT MNHS Births & Deaths (1904–2001), Dr. A. H. Brown & Dr. H. DeBoer birth ledgers, Old Woodlawn & Hillside cemetery registers, Sioux Co. Death Reg. p. 5-55, AlleGroningers Grijpskerk/Oldehove/Stedum birth acts (1892–1910), 1920 Georgetown Twp MI & 1950 Pipestone Co. censuses, and Hartquist/Pipestone Star obituaries.
+1 WWW https://www.mnhs.org/search/people
+1 _VERIFIED Y
+0 @S275@ SOUR
+1 EXID src-line4-rutar-rutchasky-maracchini-siblings
+2 TYPE https://sather.family/source
+1 TITL St. Louis Co. MNHS Vital Indexes, 1905–1950 Censuses, IRRC Records & Matricula Golo Parish Registers (Rutar–Rutchasky–Maracchini)
+1 _REPO Minnesota Historical Society, Iron Range Research Center, NARA 1950 Census, & Nadškofijski arhiv Ljubljana
+1 TEXT MNHS Birth/Death certs (1902–2000, incl. 1927-MN-013543, 1923-31190, 1929-MN-014214, 1942-MN-013044, 1975-MN-012551, WW1Q-11241781); 1950 Hibbing Census ED 69-115 Sh. 75–76; Margaret Hermann (2021) & Dougherty obituaries; Matricula Golo 00505 p. 44 & 00502 pp. 70, 76.
+1 WWW https://data.matricula-online.eu/en/slovenia/ljubljana/golo/00505/?pg=44
+1 _VERIFIED Y
 0 TRLR

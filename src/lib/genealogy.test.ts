@@ -739,5 +739,42 @@ describe("chat markdown recursive parser", () => {
     );
     expect(split.citations).toEqual(["PA Archives 6th Ser., Vol. II, p. 344"]);
     expect(split.prose).not.toContain("PA Archives");
+
+    // Full / half / step sibling classification across blended families
+    const { classifySiblings } = await import("./genealogy");
+    const index = buildArchiveIndex(archive);
+
+    const randySibs = classifySiblings(index, "randal-paul-sparks");
+    expect(
+      randySibs.find((s) => s.person.id === "robert-dale-sparks")?.kind,
+    ).toBe("full");
+    expect(
+      randySibs.find((s) => s.person.id === "sib-james-e-sparks"),
+    ).toMatchObject({ kind: "half", label: "Half-brother" });
+    expect(
+      randySibs.find((s) => s.person.id === "sib-david-p-sparks"),
+    ).toMatchObject({ kind: "half", label: "Half-brother" });
+
+    const aldenSibs = classifySiblings(index, "alden-oberlin-juve");
+    expect(
+      aldenSibs.find((s) => s.person.id === "sib-allard-eugene-bergland"),
+    ).toMatchObject({ kind: "half", label: "Half-brother" });
+    expect(
+      aldenSibs.find((s) => s.person.id === "sib-rudolph-benjamin-bergland"),
+    ).toMatchObject({ kind: "step", label: "Step-brother" });
+
+    const walterSibs = classifySiblings(index, "walter-ferdinand-rutar");
+    expect(walterSibs.length).toBe(13);
+    expect(
+      walterSibs.find((s) => s.person.id === "margaret-rutar-hermann")?.kind,
+    ).toBe("full");
+    expect(
+      walterSibs.find((s) => s.person.id === "sib-anna-rutchasky-zidich"),
+    ).toMatchObject({ kind: "half", label: "Half-sister" });
+
+    const roseannSibs = classifySiblings(index, "roseann-panichi-rutar");
+    expect(
+      roseannSibs.find((s) => s.person.id === "joseph-peter-panichi"),
+    ).toMatchObject({ kind: "half", label: "Half-brother" });
   });
 });
