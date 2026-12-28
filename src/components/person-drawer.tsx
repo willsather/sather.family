@@ -14,7 +14,16 @@ import {
 } from "lucide-react";
 import { useMemo, useState } from "react";
 
-import { formatShortPlace, inferCountryCode } from "@/lib/countries";
+import {
+  formatBurialPlace,
+  formatShortPlace,
+  inferCountryCode,
+} from "@/lib/countries";
+import {
+  classifyEventNote,
+  cleanEventTitle,
+  matchArtifactsForEvent,
+} from "@/lib/event-artifacts";
 import {
   type ArchiveIndex,
   classifySiblings,
@@ -34,7 +43,6 @@ import {
 import {
   extractMilitaryProfile,
   inferEventMilitaryBranch,
-  splitEventCitations,
 } from "@/lib/military";
 import type { Artifact, FamilyArchive, Person } from "@/lib/types";
 import {
@@ -149,9 +157,12 @@ export function PersonDrawer({
       title: string;
       titlePrefix?: string;
       linkedPerson?: Person;
+      spouseId?: string | null;
       place: string | null;
       countryFallback?: string | null;
+      burialText?: string | null;
       description: string | null;
+      artifacts: Artifact[];
     }> = [];
 
     if (person.birthDateText || person.birthYear || person.birthPlace) {
@@ -166,78 +177,124 @@ export function PersonDrawer({
         place: person.birthPlace,
         countryFallback: person.birthCountry,
         description: null,
+        artifacts: [],
       });
     }
 
+    const personUnions = (index.unionsOf.get(person.id) ?? []).filter(
+      ({ union }) => union.status !== "unmarried",
+    );
+    const mergedUnionIds = new Set<string>();
+
     for (const ev of index.eventsOf.get(person.id) ?? []) {
       if (ev.eventType === "birth" && list.length > 0) continue;
+
+      // If this explicit LifeEvent is a marriage that corresponds to a Union, merge them into one rich row
+      if (ev.eventType === "marriage") {
+        const matchedUnion = personUnions.find(
+          ({ union, spouse }) =>
+            !mergedUnionIds.has(union.id) &&
+            ((union.startYear != null &&
+              ev.year != null &&
+              union.startYear === ev.year) ||
+              ev.title.toLowerCase().includes(spouse.firstName.toLowerCase())),
+        );
+        if (matchedUnion) {
+          mergedUnionIds.add(matchedUnion.union.id);
+          list.push({
+            id: `union-${matchedUnion.union.id}`,
+            eventType: "marriage",
+            year: matchedUnion.union.startYear ?? ev.year,
+            dateText:
+              matchedUnion.union.startDateText ??
+              ev.dateText ??
+              (ev.year ? String(ev.year) : ""),
+            title: `Married ${formatDisplayName(matchedUnion.spouse)}`,
+            titlePrefix: "Married",
+            linkedPerson: matchedUnion.spouse,
+            spouseId: matchedUnion.spouse.id,
+            place: matchedUnion.union.startPlace ?? ev.place,
+            countryFallback: null,
+            description: ev.description ?? matchedUnion.union.notes,
+            artifacts: [],
+          });
+          continue;
+        }
+      }
+
       list.push({
         id: ev.id,
         eventType: ev.eventType,
         year: ev.year,
         dateText: ev.dateText ?? (ev.year ? String(ev.year) : ""),
-        title: ev.title,
+        title: cleanEventTitle(ev.title, ev.place),
         place: ev.place,
         countryFallback: null,
         description: ev.description,
+        artifacts: [],
       });
     }
 
-    for (const { union, spouse } of index.unionsOf.get(person.id) ?? []) {
-      if (union.status === "unmarried") continue;
-      if (
-        !list.some(
-          (e) =>
-            e.title.toLowerCase().includes("married") &&
-            e.year === union.startYear,
-        )
-      ) {
-        list.push({
-          id: `union-${union.id}`,
-          year: union.startYear,
-          dateText:
-            union.startDateText ??
-            (union.startYear ? String(union.startYear) : ""),
-          title: `Married ${formatDisplayName(spouse)}`,
-          titlePrefix: "Married",
-          linkedPerson: spouse,
-          place: union.startPlace,
-          countryFallback: null,
-          description:
-            union.status === "divorced" && union.endDateText
-              ? `Divorced ${union.endDateText}`
-              : union.notes,
-        });
-      }
+    for (const { union, spouse } of personUnions) {
+      if (mergedUnionIds.has(union.id)) continue;
+      list.push({
+        id: `union-${union.id}`,
+        eventType: "marriage",
+        year: union.startYear,
+        dateText:
+          union.startDateText ??
+          (union.startYear ? String(union.startYear) : ""),
+        title: `Married ${formatDisplayName(spouse)}`,
+        titlePrefix: "Married",
+        linkedPerson: spouse,
+        spouseId: spouse.id,
+        place: union.startPlace,
+        countryFallback: null,
+        description:
+          union.status === "divorced" && union.endDateText
+            ? `Divorced ${union.endDateText}`
+            : union.notes,
+        artifacts: [],
+      });
     }
 
     for (const child of index.childrenOf.get(person.id) ?? []) {
+      const relType = getParentChildType(index, person.id, child.id);
+      if (relType === "step") continue;
       const childName = formatDisplayName(child);
       const alreadyLogged = list.some(
         (e) =>
           e.year === child.birthYear &&
           e.title.toLowerCase().includes(child.firstName.toLowerCase()) &&
-          /birth|born/i.test(e.title),
+          /birth|born|adopted/i.test(e.title),
       );
       if (alreadyLogged) continue;
+      const isAdopted = relType === "adopted";
       list.push({
         id: `child-birth-${child.id}`,
         year: child.birthYear,
         dateText:
           child.birthDateText ??
           (child.birthYear ? String(child.birthYear) : ""),
-        title: `Birth of ${childName}`,
-        titlePrefix: "Birth of",
+        title: isAdopted ? `Adopted ${childName}` : `Birth of ${childName}`,
+        titlePrefix: isAdopted ? "Adopted" : "Birth of",
         linkedPerson: child,
         place: child.birthPlace,
         countryFallback: child.birthCountry,
         description: null,
+        artifacts: [],
       });
     }
 
-    if (person.deathDateText || person.deathYear || person.deathPlace) {
+    if (
+      person.deathDateText ||
+      person.deathYear ||
+      person.deathPlace ||
+      person.burialPlace
+    ) {
       list.push({
         id: "synthetic-death",
+        eventType: "death",
         year: person.deathYear,
         dateText:
           person.deathDateText ??
@@ -245,22 +302,38 @@ export function PersonDrawer({
         title: "Died",
         place: person.deathPlace,
         countryFallback: person.deathCountry,
-        description: person.burialPlace
-          ? `Buried: ${person.burialPlace}`
+        burialText: person.burialPlace
+          ? formatBurialPlace(person.burialPlace)
           : null,
+        description: null,
+        artifacts: [],
       });
     }
 
     const eventRank = (id: string) =>
       id === "synthetic-birth" ? 0 : id === "synthetic-death" ? 2 : 1;
 
-    return list.sort((a, b) => {
+    list.sort((a, b) => {
       const ra = eventRank(a.id);
       const rb = eventRank(b.id);
       if (ra !== rb) return ra - rb;
       return (a.year ?? 9999) - (b.year ?? 9999);
     });
-  }, [person, index]);
+
+    // Attach relevant scanned Artifacts directly onto each Life Event (no duplicate artifact across events)
+    const usedArtifactIds = new Set<string>();
+    for (const item of list) {
+      item.artifacts = matchArtifactsForEvent(
+        item,
+        person,
+        personArtifacts,
+        usedArtifactIds,
+        2,
+      );
+    }
+
+    return list;
+  }, [person, index, personArtifacts]);
 
   const parents = person ? (index.parentsOf.get(person.id) ?? []) : [];
   const children = person ? (index.childrenOf.get(person.id) ?? []) : [];
@@ -1178,22 +1251,38 @@ export function PersonDrawer({
                                     </span>
                                   )}
                                 </div>
+                                {ev.burialText && (
+                                  <div className="mt-1 text-[11px] text-ink-muted leading-snug">
+                                    <span className="text-ink-subtle">
+                                      Buried:{" "}
+                                    </span>
+                                    <span>{ev.burialText}</span>
+                                  </div>
+                                )}
                                 {ev.description &&
                                   (() => {
                                     const { prose, citations } =
-                                      splitEventCitations(ev.description);
+                                      classifyEventNote(ev.description);
+                                    if (!prose && citations.length === 0) {
+                                      return null;
+                                    }
+                                    if (!prose) {
+                                      return (
+                                        <div className="mt-1 font-mono text-[10px] text-ink-subtle leading-snug">
+                                          {citations.join(" · ")}
+                                        </div>
+                                      );
+                                    }
                                     return (
                                       <div className="mt-2 rounded-xl border border-ink/8 bg-parchment-100/60 px-3 py-2">
-                                        {prose && (
-                                          <StoryText
-                                            story={prose}
-                                            currentPerson={person}
-                                            index={index}
-                                            onSelectPerson={onSelectPerson}
-                                            className="space-y-1.5"
-                                            paragraphClassName="text-pretty text-ink/80 text-xs leading-relaxed"
-                                          />
-                                        )}
+                                        <StoryText
+                                          story={prose}
+                                          currentPerson={person}
+                                          index={index}
+                                          onSelectPerson={onSelectPerson}
+                                          className="space-y-1.5"
+                                          paragraphClassName="text-pretty text-ink/80 text-xs leading-relaxed"
+                                        />
                                         {citations.length > 0 && (
                                           <div className="mt-1.5 border-ink/8 border-t pt-1 font-mono text-[10px] text-ink-subtle leading-snug">
                                             {citations.join(" · ")}
@@ -1202,6 +1291,34 @@ export function PersonDrawer({
                                       </div>
                                     );
                                   })()}
+                                {ev.artifacts.length > 0 && (
+                                  <div className="mt-2 flex flex-wrap gap-1.5">
+                                    {ev.artifacts.map((art) => (
+                                      <button
+                                        key={art.id}
+                                        type="button"
+                                        onClick={() => onSelectArtifact(art)}
+                                        className="group flex max-w-full items-center gap-2 rounded-lg border border-ink/10 bg-white py-1 pr-2.5 pl-1 text-left transition-colors hover:border-ink/25 hover:bg-parchment-100/70"
+                                      >
+                                        <div className="flex size-7 shrink-0 items-center justify-center overflow-hidden rounded bg-parchment-200 text-ink-muted">
+                                          {art.blobUrl ? (
+                                            <img
+                                              src={art.blobUrl}
+                                              alt={art.title}
+                                              className="size-full object-cover"
+                                            />
+                                          ) : (
+                                            <BookOpen className="size-3.5" />
+                                          )}
+                                        </div>
+                                        <span className="truncate font-medium text-[11px] text-ink/85 group-hover:text-ink">
+                                          {art.title}
+                                        </span>
+                                        <ChevronRight className="size-3 shrink-0 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-ink" />
+                                      </button>
+                                    ))}
+                                  </div>
+                                )}
                               </>
                             )}
                           </div>

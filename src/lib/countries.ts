@@ -388,3 +388,57 @@ export function formatShortPlace(place: string | null | undefined): string {
   }
   return formatSinglePlace(trimmed);
 }
+
+/**
+ * Formats a cemetery / burial place concisely without repeating counties or
+ * raw "rural" prefixes:
+ *   "Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota"
+ *     -> "Maple Hill Cemetery in Hibbing, Minnesota"
+ *   "Concordia Cemetery (Sect 8, Ln B3, Lot 8), Glyndon, Clay County, Minnesota"
+ *     -> "Concordia Cemetery (Sect 8, Ln B3, Lot 8) in Glyndon, Minnesota"
+ */
+export function formatBurialPlace(
+  burialPlace: string | null | undefined,
+): string {
+  if (!burialPlace) return "";
+  const trimmed = burialPlace.trim();
+  if (!trimmed) return "";
+
+  // Split respecting parentheses so "(Sect 8, Ln B3, Lot 8)" stays intact inside the cemetery part
+  const parts: string[] = [];
+  let depth = 0;
+  let start = 0;
+  for (let i = 0; i < trimmed.length; i += 1) {
+    const ch = trimmed[i];
+    if (ch === "(") depth += 1;
+    else if (ch === ")" && depth > 0) depth -= 1;
+    else if (ch === "," && depth === 0) {
+      parts.push(trimmed.slice(start, i).trim());
+      start = i + 1;
+    }
+  }
+  parts.push(trimmed.slice(start).trim());
+
+  const cleanParts = parts.filter(Boolean);
+  if (cleanParts.length <= 1) return trimmed;
+
+  const cemeteryRx =
+    /\b(cemetery|graveyard|churchyard|memorial gardens?|memorial park|burial|mausoleum|kirke|kirkegård|columbarium|crematorium)\b/i;
+
+  if (cemeteryRx.test(cleanParts[0])) {
+    const cemeteryName = cleanParts[0];
+    const locRaw = cleanParts
+      .slice(1)
+      .map((p) => p.replace(/^rural\s+/i, "").trim())
+      .filter(Boolean)
+      .join(", ");
+    const shortLoc = formatShortPlace(locRaw);
+    if (!shortLoc) return cemeteryName;
+    if (cemeteryName.toLowerCase().includes(shortLoc.toLowerCase())) {
+      return cemeteryName;
+    }
+    return `${cemeteryName} in ${shortLoc}`;
+  }
+
+  return formatShortPlace(trimmed);
+}

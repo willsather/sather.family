@@ -861,5 +861,50 @@ describe("chat markdown recursive parser", () => {
         expect(p.story).not.toMatch(brokenBreakRe);
       }
     }
+
+    // Life events formatting & artifact-linking regression tests
+    const { formatBurialPlace } = await import("./countries");
+    const { classifyEventNote, matchArtifactsForEvent } = await import(
+      "./event-artifacts"
+    );
+    expect(
+      formatBurialPlace(
+        "Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota",
+      ),
+    ).toBe("Maple Hill Cemetery in Hibbing, Minnesota");
+    expect(
+      formatBurialPlace(
+        "Concordia Cemetery (Sect 8, Ln B3, Lot 8), Glyndon, Clay County, Minnesota",
+      ),
+    ).toBe("Concordia Cemetery (Sect 8, Ln B3, Lot 8) in Glyndon, Minnesota");
+
+    const momCite = classifyEventNote(
+      "MOMS St. Louis County Marriage Certificate 37000085.",
+    );
+    expect(momCite.prose).toBeNull();
+    expect(momCite.citations[0]).toContain("37000085");
+
+    const doraPerson = mustGet("fs-dora-eugene-edwards-gx29-h73");
+    const doraArts = archive.artifacts.filter((a) =>
+      a.personIds.includes(doraPerson.id),
+    );
+    const used = new Set<string>();
+    const doraMarriageArts = matchArtifactsForEvent(
+      {
+        id: "union-fs-dora-kathryn-edwards",
+        eventType: "marriage",
+        year: 1947,
+        title: "Married Kathryn Pendley",
+        spouseId: "fs-kathryn-ann-pendley-gx29-42n",
+      },
+      doraPerson,
+      doraArts,
+      used,
+    );
+    expect(
+      doraMarriageArts.some(
+        (a) => a.id === "art-kb-edwards-marriage-certificate-1947",
+      ),
+    ).toBe(true);
   });
 });

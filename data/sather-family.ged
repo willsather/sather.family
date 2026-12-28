@@ -2160,14 +2160,14 @@
 2 _ID ev-juve-1850
 2 TYPE marriage
 2 DATE 15 JAN 1850
-3 PHRASE January 15, 1850
+3 PHRASE February 12, 1850
 2 PLAC Vrådal, Kviteseid, Telemark, Norway
 3 MAP
 4 LATI N59.324
 4 LONG E8.497
 2 _COUNTRY NO
 2 _SORT 0
-2 NOTE Married in Vrådal before immigrating to Wisconsin and Minnesota (~1852–1853).
+2 NOTE Married in a double wedding at Vrådal alongside his brother Gjermund Johnsen Juve before emigrating to Wisconsin and Minnesota (Kviteseid MINI 1836–1858, p. 413, no. 2).
 1 EVEN Emigrated from Telemark to Wisconsin & Houston County
 2 _ID ev-juve-1853
 2 TYPE immigration
@@ -3552,7 +3552,7 @@
 2 PLAC Illinois / Kirksville, Missouri
 2 _SORT 0
 2 NOTE Taught chemistry for ten years before entering osteopathic medical school in Kirksville, Missouri—where he also became a Master Mason—before establishing a 50-year medical practice in Rockwall, Texas.
-1 EVEN Married Billie June Wester in Dallas, Texas
+1 EVEN Married Billie June Wester
 2 _ID ev-sp-sherman-billie-wedding-1946
 2 TYPE marriage
 2 DATE 1946
@@ -3666,7 +3666,7 @@
 2 CONT
 2 CONT Married Nancy Jane Keller on December 31, 1898 in Toledo, Illinois; father of Dr. Sherman Paul Sparks and young brothers Walter and Melvin Earl. Lived west of Toledo, in Chicago and Marshall, and at 205 E. Illinois St., Urbana as a real estate broker—passing down the battlefield story of Bateman's service under General Sherman that inspired his son's name. Died June 12, 1948.
 1 NOTE Birth date Sept 3, 1872 comes from father Bateman's July 5, 1898 Bureau of Pensions questionnaire (TSQ #140 p. 3153); Leigha's & Randy's family charts record Sept 6, 1872, Terre Haute, IN and Dec 31, 1898 Toledo wedding.
-1 EVEN Married Nancy Jane Keller in Toledo, Illinois
+1 EVEN Married Nancy Jane Keller
 2 _ID ev-sp-ernest-nancy-wedding-1898
 2 TYPE marriage
 2 DATE 1898
@@ -3838,7 +3838,7 @@
 1 _STORY Born April 10, 1841 in Lost Creek Township, Vigo County, Indiana to Ezra Sparks and Catherine Griffey. Enlisted June 1, 1862 in Company A, 54th Illinois Infantry (5'7½", light complexion, brown hair, blue eyes; NARA Pension #418,573), serving alongside younger brother Isaac H. Sparks until discharged near Little Rock, Arkansas on May 30, 1865. Suffered sunstroke on an August 1862 march, rejoined in 1864, and—in an April 1975 letter by grandson Dr. Sherman Sparks—was remembered for firing his musket at a charging Rebel horseman, getting struck with the flat of a sword and tied up, and being freed hours later when Union Regulars recaptured the ground.
 2 CONT
 2 CONT Married (1) Catherine E. Habermeir on July 1, 1866 (four sons: John E., twins Isaac W. & George A., and Ernest M.; divorced Nov. 1876) and (2) Mary J. Shup on Feb 22, 1876 (children Henry Donham & Mary C. 'Molly'); died April 29, 1918 at Kankakee State Hospital.
-1 EVEN Enlisted in 54th Regiment Illinois Volunteer Infantry (Civil War)
+1 EVEN Union Army Service (54th Illinois Infantry) & Brief Confederate Capture
 2 _ID ev-bateman-sparks-1862
 2 TYPE military
 2 DATE 1 JUN 1862
@@ -3850,14 +3850,6 @@
 2 _COUNTRY US
 2 _SORT 0
 2 NOTE Served in Company A, 54th Illinois Infantry. The published pension abstract records a medical absence from August 1862 to February 1864. A family account of capture and rescue and service under General Sherman are not established.
-1 EVEN Union Army Enlistment (54th IL Infantry) & Brief Confederate Capture
-2 _ID ev-sp-bateman-capture-1862
-2 TYPE military
-2 DATE 1862
-3 PHRASE June 1, 1862 – May 30, 1865
-2 PLAC Mattoon, Illinois / Little Rock, Arkansas
-2 _SORT 0
-2 NOTE Enlisted June 1, 1862 in Co. A, 54th Illinois Infantry under Gen. Sherman. Recalled in Dr. Sherman Sparks's 1975 letter: while loading his musket, a Rebel horseman charged him—Bateman fired and singed the Rebel's shirt, was struck by the flat of the sword, tied up and gagged, and freed hours later when Union Regulars recaptured the ground. Suffered sunstroke in Aug 1862, rejoined 1864, and served alongside brother Isaac H. Sparks until discharged near Little Rock.
 0 @I111@ INDI
 1 EXID catherine-habermeir-sparks
 2 TYPE https://sather.family/person
@@ -4277,18 +4269,6 @@
 2 CONT
 2 CONT Approved NSSAR Patriot Ancestor through whom great-great-grandson Dr. Sherman Paul Sparks joined the Sons of the American Revolution. Migrated to Broad Run / Floyds Fork in Jefferson County, Kentucky around 1785–1786, raising ten children with Phoebe (including Ezra and War of 1812 veterans Elijah and James).
 1 NOTE Primary RevWar proof: Yohogania Co. VA Minute Book May 25, 1778 (Crumrine Vol. II pp. 220–221) & PA Archives 6th Ser. Vol. II p. 344 (Capt. Joseph Beckett's Co., 5th Bn., Westmoreland Co. Militia — correcting earlier Capt. John Wall attribution). NSSAR Patriot (TSQ #103/108 p. 2172; #181 p. 4969). [Refs: SFA #32.4]
-1 EVEN Took Revolutionary War Oath of Allegiance
-2 _ID ev-walter-sparks-1778
-2 TYPE military
-2 DATE 25 MAY 1778
-3 PHRASE May 25, 1778
-2 PLAC Yohogania County, Virginia (now Allegheny County, PA)
-3 MAP
-4 LATI N40.296
-4 LONG W79.88
-2 _COUNTRY US
-2 _SORT 0
-2 NOTE Swore the Oath of Allegiance and Fidelity to the American cause; later drafted into Capt. Joseph Beckett's Company of Westmoreland County Militia (August 8, 1782).
 1 EVEN Pioneered Broad Run / Floyds Fork, Kentucky
 2 _ID ev-walter-sparks-1786
 2 TYPE residence
@@ -4301,7 +4281,7 @@
 2 _COUNTRY US
 2 _SORT 0
 2 NOTE Migrated down the Ohio River valley with brothers James and Daniel to settle the Kentucky frontier.
-1 EVEN Took Revolutionary War Oath of Allegiance (Yohogania County, VA)
+1 EVEN Took Revolutionary War Oath of Allegiance
 2 _ID ev-sp-walter-oath-1778
 2 TYPE military
 2 DATE 1778
@@ -4989,7 +4969,7 @@
 1 _STORY Christened October 28, 1798 in the Wealden village of Bethersden, Kent to Thomas and Amelia Heathfield.
 2 CONT
 2 CONT He married Amy Burbridge (Busbridge) at neighboring Smarden on June 27, 1820, and raised their sons—including James and future Civil War veteran Charles Heathfield—at Snoad Hill in Bethersden (1841 census) before following his sons across the Atlantic around 1853 to farm in Vernon, Oneida County, New York.
-1 EVEN Married Amy Burbridge in Smarden, Kent
+1 EVEN Married Amy Busbridge
 2 _ID ev-heathfield-marriage-1820
 2 TYPE marriage
 2 DATE 27 JUN 1820
@@ -5756,7 +5736,7 @@
 2 TYPE military
 2 DATE 16 SEP 1955
 3 PHRASE September 16, 1955 – August 27, 1957
-2 PLAC Hibbing, Minnesota / U.S. Army
+2 PLAC Hibbing, St. Louis County, Minnesota
 3 MAP
 4 LATI N47.4272
 4 LONG W92.9377
