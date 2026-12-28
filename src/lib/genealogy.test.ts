@@ -806,5 +806,60 @@ describe("chat markdown recursive parser", () => {
         (s) => s.person.id === "mary-beth-panichi",
       )?.kind,
     ).toBe("full");
+
+    // StoryText matcher & archive-wide story cleanliness regression tests
+    const { compileStoryMatcher, segmentStoryText } = await import(
+      "./story-text-matcher"
+    );
+    const clara = mustGet("fs-clara-neirotti-gz8f-flr");
+    expect(clara.story).toContain("S.S. La Champagne");
+    expect(clara.story).not.toMatch(/S\.S\.\n/);
+
+    const claraMatcher = compileStoryMatcher(clara, index, clara.story ?? "");
+    const claraSeen = new Set<string>();
+    const claraPills = (clara.story ?? "")
+      .split(/\n\s*\n/)
+      .flatMap((para) => segmentStoryText(para, claraMatcher, claraSeen))
+      .filter((s) => s.type === "pill")
+      .map((s) => `${s.text}=>${s.person?.id}`);
+    expect(claraPills).toContain(
+      "Giuseppe Antonio Neirotti=>fs-giuseppe-neirotti-g4ng-cqp",
+    );
+    expect(claraPills).toContain("Maria Bretto=>fs-maria-bretto-g4ng-hs7");
+    expect(claraPills).toContain(
+      "Giuseppe Maracchini=>fs-giuseppe-maracchini-gz8f-2n8",
+    );
+    expect(claraPills).toContain("Rose=>rose-panichi");
+    expect(claraPills).toContain("Joseph Anthony=>joseph-anthony-maracchini");
+
+    // Must not falsely link unrelated neighbor "Benjamin Applegate" on Richard Sparks's profile
+    const richard = mustGet("richard-sparks");
+    const richardMatcher = compileStoryMatcher(
+      richard,
+      index,
+      richard.story ?? "",
+    );
+    const richardSegs = segmentStoryText(
+      richard.story ?? "",
+      richardMatcher,
+      new Set(),
+    );
+    expect(
+      richardSegs.some(
+        (s) =>
+          s.type === "pill" &&
+          s.text === "Benjamin" &&
+          s.person?.id === "sp-benjamin-sparks-revwar",
+      ),
+    ).toBe(false);
+
+    // Zero broken abbreviation/initial paragraph splits across all stories
+    const brokenBreakRe =
+      /\b(?:S\.S|U\.S|St|Dr|Mr|Mrs|Rev|Capt|Col|Maj|Lt|Sgt|Jr|Sr|Co|Twp|Vol|No|bap|chr|bur|f|Mt|Ft|[A-Z])\.\n\n/;
+    for (const p of archive.people) {
+      if (p.story) {
+        expect(p.story).not.toMatch(brokenBreakRe);
+      }
+    }
   });
 });
