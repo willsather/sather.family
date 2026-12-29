@@ -211,8 +211,13 @@
 4 LATI N46.9631
 4 LONG W96.6602
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/genelle-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M208@
 1 OBJE @M241@
+1 OBJE @M394@
 1 _STORY Elder daughter of Gordon Kenneth Juve and Mildred (Morken) Juve, born in Clay County, Minnesota into a deep Norwegian-American pioneer family whose homestead in Kragnes Township became a Minnesota Century Farm. Married Allen Sather in 1960.
 0 @I7@ INDI
 1 EXID brenda-sather
@@ -343,6 +348,11 @@
 3 PHRASE April 1944
 2 PLAC Clay County, Minnesota
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/diane-rasmussen.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M393@
 1 _STORY Born in April 1944 in Clay County, Minnesota, the younger daughter of Gordon Kenneth Juve and Mildred (Morken) Juve and sister of Genelle (Juve) Sather.
 2 CONT
 2 CONT Grew up on the 1882 Juve family Century Farm in Kragnes Township, where the 1950 census captures her as a six-year-old alongside her parents and sister.
@@ -536,6 +546,11 @@
 1 BURI
 2 PLAC Black Hills National Cemetery, Sturgis, South Dakota
 1 OCCU Korean War U.S. Navy Veteran · Construction & Feed Sales
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/erling-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M395@
 1 _STORY Born in Keene Township and served in the U.S. Navy during the Korean War (1952–1954). Married Beatrice Syverson in Twin Valley in December 1952 (67 years of marriage).
 2 CONT
 2 CONT Spent eight months in Greenland in 1959 helping construct the Ballistic Missile Early Warning System before settling in Mobridge, South Dakota. Traveled to Norway twice with his brother Allen and Genelle.
@@ -927,6 +942,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Keene Lutheran Cemetery, Clay County, Minnesota
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/johannes-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in August 1869—just four months after his parents Christian Johannesen Aastad Sather and Mathia Bjørklien sailed from Kristiania aboard the S.S. Humber—Johannes ('John') was the eldest of their eight American-born children, named in the Norwegian tradition for his paternal grandfather Johannes Monsen Aastad.
 2 CONT
@@ -955,6 +974,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Keene Lutheran Cemetery, Clay County, Minnesota
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/clara-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in February 1871 as the eldest daughter of Ringsaker immigrants Christian Johannesen Aastad Sather and Mathia Bjørklien, Clara grew up on the family's pioneer homestead in Keene Township, Clay County, Minnesota alongside her seven siblings.
 2 CONT
@@ -980,6 +1003,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Keene Lutheran Cemetery, Clay County, Minnesota
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/julius-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in December 1872, Julius C. Sæther was the third child of Norwegian pioneers Christian Johannesen Aastad Sather and Mathia Bjørklien and an older brother of Matthias Sather.
 2 CONT
@@ -1003,6 +1030,10 @@
 2 DATE AUG 1942
 3 PHRASE August 1942
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/anton-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in January 1877 to Norwegian homesteaders Christian Johannesen Aastad Sather and Mathia Bjørklien, Anton C. Sæther grew up on the family farm in Keene Township and appears in the c. 1898 family gathering portrait.
 2 CONT
@@ -1028,6 +1059,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Keene Lutheran Cemetery, Clay County, Minnesota
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/ole-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in March 1879 to Norwegian pioneers Christian and Mathia (Bjørklien) Sather, Ole C. Sæther grew up in Keene Township, Clay County alongside his seven siblings. In November 1900, his name was embroidered on Row 7, Block 7 of the Buffalo River Menigheds Pigeforening Autograph Quilt alongside sisters Emma and Anna—a cherished pioneer textile preserved by the Clay County Historical Society.
 2 CONT
@@ -1050,6 +1085,10 @@
 2 DATE NOV 1903
 3 PHRASE November 1903
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/emma-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in January 1882 in Clay County, Minnesota, Emma was the seventh of eight children of Christian and Mathia (Bjørklien) Sather. Photographed in the c. 1898 Sather family portrait, she left a lasting stitch in local history when her name was embroidered alongside brother Ole and sister Anna on Row 7, Block 7 of the 1900 Buffalo River Pigeforening Autograph Quilt.
 2 CONT
@@ -1072,6 +1111,10 @@
 2 DATE MAR 1922
 3 PHRASE March 1922
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/anna-sather.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M2@
 1 _STORY Born in January 1885 in Clay County, Minnesota, Anna was the youngest of the eight children of Norwegian pioneers Christian and Mathia (Bjørklien) Sather. Raised in Keene Township and pictured in the c. 1898 family gathering portrait, she joined her siblings Ole and Emma on Row 7, Block 7 of the 1900 Buffalo River Menigheds Pigeforening Autograph Quilt preserved by the Clay County Historical Society.
 2 CONT
@@ -2459,6 +2502,11 @@
 2 DATE OCT 1958
 3 PHRASE October 1958
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/tilda-juve.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M397@
 1 _STORY Born in January 1867 to Ole Johnson Juve and Gunhild Olavsdatter Kragnes, Tilda S. Juve was the seventh of their nine children and moved north with the family to Clay County's Buffalo River settlement around 1877.
 2 CONT
 2 CONT Outliving all of her brothers and sisters, she reached age 91 before passing away in October 1958.
@@ -3209,7 +3257,12 @@
 3 PHRASE December 2, 1975
 2 _COUNTRY US
 1 OCCU Clinical Neurologist (M.D.), Penn Medicine
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/terra-hussar.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M287@
+1 OBJE @M398@
 1 _STORY Born December 2, 1975 to Dr. Randal Paul Sparks and Linda Ann (Edwards) Sparks. Board-certified neurologist at Penn Medicine Lancaster General Health Neuroscience Institute specializing in memory disorders and dementia.
 2 CONT
 2 CONT Earned her M.D. in Alabama (Class of 2003), married Eric Hussar on March 29, 2003, and mother of Alex (b. July 8, 2006), Wesley (b. September 18, 2007), and twins Cora Lee and Anna Kathryn (b. January 31, 2009).
@@ -3337,6 +3390,10 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/linda-ann-sparks.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M91@
 1 OBJE @M262@
 1 OBJE @M284@
@@ -3373,9 +3430,14 @@
 2 PLAC Rockwall, Rockwall County, Texas
 2 _COUNTRY US
 1 OCCU Family Physician (D.O.) & Rockwall City Councilman
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/robert-dale-sparks.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M24@
 1 OBJE @M51@
 1 OBJE @M289@
+1 OBJE @M399@
 1 _STORY Delivered at home in Rockwall by his father Dr. Sherman Paul Sparks on August 26, 1948 (age 1 on the 1950 Census).
 2 CONT
 2 CONT Earned his D.O. from Texas College of Osteopathic Medicine (1977), practiced at Sparks Clinic for 46 years, served on the Rockwall City Council, and preserved extensive Sparks family history.
@@ -3744,7 +3806,12 @@
 4 LONG W88.7901
 2 _COUNTRY US
 1 OCCU Founder of Sparks Business College & Illinois State Senator
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/henry-donham-sparks.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M295@
+1 OBJE @M400@
 1 _STORY Half-brother of Ernest Melvin Sparks (son of Bateman R. Sparks and 2nd wife Mary Jane Shup, born August 4, 1879 per Bateman's pension file). Graduated Toledo High School (1894), founded Sparks Business College in Shelbyville, Illinois in 1908 (which operated for 101 years until 2009), and served across multiple terms in the Illinois House of Representatives and Illinois State Senate (40th District).
 1 EVEN Founded Sparks Business College & Elected to Illinois General Assembly
 2 _ID ev-henry-sparks-college-1908
@@ -4474,6 +4541,11 @@
 4 LONG W94.2069
 2 _COUNTRY US
 1 OCCU Corporate Strategy Associate, Cargill
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/jason-koopman.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M407@
 1 _STORY Older brother of Allison (Koopman) Sather.
 2 CONT
 2 CONT Graduated Sartell Senior High School (2015, varsity baseball and football), earned his B.S.B. in Finance (cum laude, 2019) and M.B.A. with Carlson Honors (2026) at the University of Minnesota Carlson School of Management, spending eight years at Land O'Lakes before joining Cargill.
@@ -14325,6 +14397,10 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-bill-edwards.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M284@
 1 OBJE @M287@
 1 OBJE @M331@
@@ -14351,6 +14427,10 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-patti-edwards.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M287@
 1 _STORY Twin daughter of Dora Eugene ('Gene') Edwards and Kathryn Ann (Pendley) Edwards, born January 3, 1962 in Dallas, Texas alongside her twin brother Mike.
 2 CONT
@@ -14477,6 +14557,10 @@
 4 LATI N32.4824
 4 LONG W96.9945
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-naomi-pendley.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M358@
 1 OBJE @M362@
 1 OBJE @M370@
@@ -14509,6 +14593,10 @@
 2 DATE 30 MAY 2007
 3 PHRASE May 30, 2007
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-louine-pendley.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M262@
 1 OBJE @M284@
 1 OBJE @M287@
@@ -14549,6 +14637,10 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-delaine-pendley.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M262@
 1 OBJE @M284@
 1 OBJE @M316@
@@ -14588,6 +14680,10 @@
 3 PHRASE 1990
 2 PLAC Texas, United States
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-mary-turner-greenfield.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M304@
 1 OBJE @M313@
 1 OBJE @M330@
@@ -14718,6 +14814,10 @@
 1 _VERIF {"name":"confirmed"}
 1 BIRT
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-kathryn-greenfield.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M359@
 1 _STORY Married World War I U.S. Navy veteran Earl Moore ('Uncle Earl') Greenfield, becoming a cherished aunt in the extended Greenfield and Pendley family of North Texas.
 2 CONT
@@ -14751,6 +14851,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-dewey-duke-greenfield.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M288@
 1 OBJE @M304@
 1 OBJE @M341@
@@ -14851,6 +14955,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-viola-lavender-cox.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M260@
 1 OBJE @M288@
 1 OBJE @M361@
@@ -14985,6 +15093,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-witt-t-lavender.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M260@
 1 OBJE @M288@
 1 OBJE @M359@
@@ -15022,6 +15134,10 @@
 2 _COUNTRY US
 1 BURI
 2 PLAC Shiloh Cemetery, Ovilla, Ellis County, Texas
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/kb-dena-lavender-petty.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M260@
 1 OBJE @M288@
 1 OBJE @M356@
@@ -16337,6 +16453,10 @@
 3 PHRASE May 19, 1867
 2 PLAC Vigo County, Indiana, United States
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sp-john-e-sparks.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M295@
 1 _STORY Eldest son of Civil War veteran Bateman R. Sparks and Catherine E. Habermeir, born May 19, 1867 in Indiana. Pictured seated at center in the classic studio portrait alongside his younger brothers Ernest Melvin Sparks and George Augustus Sparks preserved by Dr. Sherman P. Sparks.
 1 NOTE Birth date May 19, 1867 established by Bateman R. Sparks's July 5, 1898 Bureau of Pensions questionnaire (The Sparks Quarterly #140, p. 3153; photo caption prints 'John R.' while pension text gives 'John E.').
@@ -16359,6 +16479,10 @@
 2 PLAC Vigo County, Indiana, United States
 2 _COUNTRY US
 1 OCCU Pharmacist
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sp-george-augustus-sparks.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M291@
 1 OBJE @M295@
 1 _STORY Twin son of Bateman R. Sparks and Catherine E. Habermeir, born March 17, 1870 (his twin brother Isaac W. Sparks died at four months old).
@@ -16646,6 +16770,10 @@
 3 PHRASE January 9, 1961
 2 PLAC Texas, United States
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sp-richard-elmer-siddle.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M294@
 1 OBJE @M301@
 1 _STORY Son of Henry Joshua Siddle and Bessie Goodwin, born December 1, 1901, and younger brother of Ethel Carrie Siddle. Married August 12, 1922 (father of Lillian Juanelle, born June 11, 1923) and died January 9, 1961.
@@ -16674,6 +16802,10 @@
 2 DATE 16 OCT 1987
 3 PHRASE October 16, 1987
 2 PLAC Wills Point, Van Zandt County, Texas, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sp-edye-lorene-siddle-eddy.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M301@
 1 _STORY Daughter of Henry Joshua Siddle and Bessie Goodwin, born August 25, 1904, and younger sister of Ethel Carrie Siddle. Married Oscar Eddy on December 27, 1918 in Texas.
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
@@ -16701,6 +16833,10 @@
 2 DATE 20 MAY 1995
 3 PHRASE May 20, 1995
 2 PLAC Fort Worth, Tarrant County, Texas, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sp-lily-beatrice-siddle-mcbride.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M301@
 1 _STORY Youngest child of Henry Joshua Siddle and Bessie Goodwin, born May 4, 1907 (less than two years before her father's death), and sister of Ethel Carrie Siddle. Married Horace McBride on June 30, 1935 (mother of Martha Jane, b. March 12, 1941).
 1 NOTE Documented in Aunt Betty Ruth Groff's handwritten Siddle family notes.
@@ -16940,6 +17076,10 @@
 4 LATI N32.7767
 4 LONG W96.797
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/ps-zelma-allison-pendley.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M326@
 1 OBJE @M327@
 1 OBJE @M328@
@@ -17130,6 +17270,10 @@
 4 LATI N32.3865
 4 LONG W96.8483
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/ps-rex-tune.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M307@
 1 _STORY Born June 23, 1883 in Ovilla, Ellis County, Texas to Abe Looney Tune and Annie B. Shull, Rex was the eldest brother of Florence Earl (Tune) Pendley and appears seated in the front row of the circa-1913 Abe Looney Tune family portrait.
 2 CONT
@@ -17190,6 +17334,10 @@
 2 _COUNTRY US
 1 DEAT
 2 DATE 1974
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/ps-jane-hawkins-greenfield.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M304@
 1 _STORY Born in 1885 in Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Frances Ophelia Potts, Jane was raised by stepmother and cousin Luticia ('Granny Lu') Lavender after Frances died in 1888.
 2 CONT
@@ -17218,6 +17366,10 @@
 2 _COUNTRY US
 1 DEAT
 2 DATE 1946
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/ps-frances-ophelia-greenfield-jr.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M304@
 1 _STORY Born in 1887 in Maury County, Tennessee to Dr. James Thomas Sanford Greenfield and Frances Ophelia Potts—just a year before her mother died—'Fannie' was cared for by stepmother and cousin Luticia ('Granny Lu') Lavender from age three.
 2 CONT
@@ -18851,8 +19003,13 @@
 3 PHRASE September 22, 2018
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
 1 OCCU Huffer Drug Staff & Homemaker
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/clara-amelia-panichi-bugliosi.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M89@
 1 OBJE @M383@
+1 OBJE @M401@
 1 _STORY Born at home in Boeing Location, Hibbing, Minnesota on July 9, 1926 to Alipio Panichi and Rosa Cecelia Maracchini; older sister of Peter Vincent Panichi and Roseann Pierina (Panichi) Rutar, and younger half-sister of Joseph Peter Panichi. Raised in North Hibbing and near Frank Hibbing Park, she graduated from Hibbing High School and worked at Huffer Drug.
 2 CONT
 2 CONT On May 28, 1949 she married Rano Vincent Bugliosi at Immaculate Conception Catholic Church in Hibbing, raising three children—David Joseph (b. 1950), Jerald ('Jerry') Joseph (b. 1952), and Susan Claire Schleppegrell (b. 1956). A devoted parishioner of Blessed Sacrament Catholic Church, curler, ceramic artist, and member of her high school 'Club 13' circle, she lived to age 92 and rests beside Rano at Maple Hill Cemetery.
@@ -19257,6 +19414,11 @@
 3 PHRASE May 1987
 2 PLAC Moorhead, Clay County, Minnesota, United States
 1 OCCU Treasurer, F-M Hotel Corporation
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-allard-eugene-bergland.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M391@
 1 NOTE Maternal half-brother of Alden Oberlin Juve. Bap. Jun 11, 1899 (Concordia 1899 #12); bur. Concordia Cemetery Sec 2 Ln 15 Lot 4.
 0 @I658@ INDI
 1 EXID sib-william-truman-bergland
@@ -19357,6 +19519,11 @@
 3 PHRASE c. 1887
 2 PLAC Minnesota, United States
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-milton-oberlin-bergland.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M387@
 1 NOTE Step-brother and paternal first cousin of Alden Oberlin Juve. Conf. 1901 Concordia age 14; 1904 bio.
 0 @I663@ INDI
 1 EXID sib-elsie-johanna-bergland-davis
@@ -19381,6 +19548,10 @@
 2 DATE 1987
 3 PHRASE 1987
 2 PLAC Minnesota, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-elsie-johanna-bergland-davis.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 NOTE Step-sister and paternal first cousin of Alden Oberlin Juve (witness at his Feb 10, 1910 wedding). Conf. 1904; bur. Concordia Cemetery Sec 2 Ln 14 Lot 1.
 0 @I664@ INDI
 1 EXID sib-rudolph-benjamin-bergland
@@ -19404,6 +19575,11 @@
 3 PHRASE September 1954
 2 PLAC Fargo, Cass County, North Dakota, United States
 1 OCCU Mayor of Moorhead (1941–1947)
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-rudolph-benjamin-bergland.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M396@
 1 NOTE Step-brother and paternal first cousin of Alden Oberlin Juve. Served as Mayor of Moorhead, MN (1941–1947) and co-founded the F-M Hotel; SSA NUMIDENT claim Sep 22, 1954.
 0 @I665@ INDI
 1 EXID sib-ole-pedersen-boen
@@ -19467,6 +19643,10 @@
 2 DATE 1972
 3 PHRASE 1972
 2 PLAC Minnesota, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-anne-isabel-boen-kragnes.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 NOTE Bap. Oct 28, 1882, Concordia pp. 47–48; m. Oliver Martin Kragnes 1906; bur. Concordia Cemetery Sec 3 Ln 3 Lot 7.
 0 @I668@ INDI
 1 EXID sib-john-almer-boen
@@ -19508,6 +19688,11 @@
 2 _COUNTRY US
 1 DEAT
 2 _DATE_TEXT After July 1930
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-ole-albert-boen.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M386@
 1 NOTE Twin of John Almer Boen; bap. Apr 3, 1885 (Concordia 1885 #8); witness at Edna & Alden's 1910 wedding; survived father in Jul 1930.
 0 @I670@ INDI
 1 EXID sib-edwin-bernhard-boen
@@ -19548,6 +19733,11 @@
 2 DATE FEB 1980
 3 PHRASE February 1980
 2 PLAC Moorhead, Clay County, Minnesota, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-emil-falk-boen.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M389@
 1 NOTE Bap. Apr 24, 1892 (Concordia 1892 #4); m. Signe Theodora Kosen Jul 14, 1923; SSA DMF.
 0 @I672@ INDI
 1 EXID sib-andrew-olaus-morken
@@ -19570,6 +19760,11 @@
 3 PHRASE February 13, 1965
 2 PLAC Marshall County, Minnesota, United States
 1 OCCU Farmer
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-andrew-olaus-morken.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M384@
 1 NOTE Bap. 1878 Concordia; m. Bergine Bergseng (sister of Martin's wife Emma); MN Death Index (MMN Kassenborg).
 0 @I673@ INDI
 1 EXID sib-gilbert-theodor-morken
@@ -19588,6 +19783,11 @@
 2 PLAC Morken Township, Clay County, Minnesota, United States
 2 _COUNTRY US
 1 OCCU Lumberman
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-gilbert-theodor-morken.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M385@
 1 NOTE Bap. Nov 2, 1879 Concordia; conf. 1894; worked in lumber camp at Rose Lake, ID in 1918 bio.
 0 @I674@ INDI
 1 EXID sib-salve-alexander-morken
@@ -19659,6 +19859,11 @@
 2 DATE 1974
 3 PHRASE 1974
 2 PLAC Minnesota, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-thilde-ogenia-morken.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M388@
 1 NOTE Bap. Aug 24, 1890 Concordia; 1940 Morken Twp census; bur. Concordia Cemetery Sec 1 Ln 8 Lot 7.
 0 @I677@ INDI
 1 EXID sib-thrine-amalia-morken
@@ -19681,6 +19886,11 @@
 2 DATE 1984
 3 PHRASE 1984
 2 PLAC Minnesota, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-thrine-amalia-morken.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M389@
 1 NOTE Bap. Dec 4, 1892 Concordia; 1940 Morken Twp census; bur. Concordia Cemetery Sec 1 Ln 8 Lot 4.
 0 @I678@ INDI
 1 EXID sib-obert-melvin-morken
@@ -19703,6 +19913,11 @@
 3 PHRASE 1975
 2 PLAC Minnesota, United States
 1 OCCU Farmer
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-obert-melvin-morken.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M390@
 1 NOTE Bap. Oct 28, 1895 Concordia; World War I veteran; 1940 Morken Twp census; bur. Concordia Cemetery Sec 1 Ln 8 Lot 6 (Vet: Yes).
 1 EVEN U.S. Military Service (World War I)
 2 _ID ev-mil-obert-melvin-morken-wwi
@@ -19771,6 +19986,11 @@
 3 PHRASE July 31, 1902
 2 PLAC Morken Township, Clay County, Minnesota, United States
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-sophia-maline-morken.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M392@
 1 NOTE Bap. Sep 7, 1902 Concordia; conf. 1916; living with mother in 1918 bio.
 0 @I682@ INDI
 1 EXID sib-william-otto-morken
@@ -19881,6 +20101,10 @@
 2 DATE MAR 1982
 3 PHRASE March 1982
 2 PLAC Albuquerque, Bernalillo County, New Mexico, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-weldon-marvin-toon.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 NOTE Maternal half-brother of Carrie Ethel Siddle (misprinted 'William Toon, Albuquerque' in Carrie's 1973 obituary). Married Leola T. Aug 17, 1940; bur. Mar 29, 1982, Sandia Memory Gardens, Albuquerque.
 0 @I688@ INDI
 1 EXID sib-myrtle-mozelle-toon-stockton
@@ -19905,6 +20129,10 @@
 2 DATE 1993
 3 PHRASE 1993
 2 PLAC Dallas, Dallas County, Texas, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-myrtle-mozelle-toon-stockton.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 NOTE Maternal half-sister of Carrie Ethel Siddle. Married Weldon Stockton Sep 1, 1934 (Aunt Betty's vital register; Carrie's 1973 obit).
 0 @I689@ INDI
 1 EXID sib-gladys-faye-toon-moses
@@ -20507,6 +20735,11 @@
 3 PHRASE January 12, 2026
 2 PLAC Edgerton, Pipestone County, Minnesota, United States
 1 OCCU Farmer · U.S. Army Veteran (Korean War)
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-harold-james-jasper.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M405@
 1 NOTE MNHS Birth 1932-21161 (MMN Visser); Dr. DeBoer #32-07; U.S. Army Korean War veteran (1952–1954); m. Gertrude 1953; Edgerton Burial Assoc. obit Jan 2026.
 1 EVEN U.S. Army Service (Korean War, 1952–1954)
 2 _ID ev-mil-harold-james-jasper-korea
@@ -21326,6 +21559,11 @@
 2 DATE 18 MAR 2012
 3 PHRASE March 18, 2012
 2 PLAC Grandville, Kent County, Michigan, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-johanna-slagter-weaver.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M406@
 1 NOTE 1920 Georgetown Twp. MI census (age 5); m. Sheldon Weaver; Cook Funeral Home obit confirms '14 siblings' (15 total children).
 0 @I759@ INDI
 1 EXID sib-anna-slagter
@@ -21458,6 +21696,11 @@
 2 DATE 14 MAY 1982
 3 PHRASE May 14, 1982
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-anna-rutchasky-zidich.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M403@
 1 NOTE Maternal half-sister of Walter Rutar. 1910 Virginia & 1950 Hibbing censuses; m. Marko Zidich; MNHS Death 1982-MN-013115 (MMN Delesky); IRRC /details/8/62651; bur. Maple Hill Cemetery.
 0 @I766@ INDI
 1 EXID sib-mary-rutchasky-sokoloski
@@ -21648,9 +21891,9 @@
 0 @I775@ INDI
 1 EXID sib-anthony-k-aunch-rutar
 2 TYPE https://sather.family/person
-1 NAME Anthony K. /Rutar/
+1 NAME Anthony C. /Rutar/
 2 GIVN Anthony
-2 _MIDN K.
+2 _MIDN C.
 2 SURN Rutar
 2 NICK Aunch
 1 SEX M
@@ -21663,11 +21906,16 @@
 2 PLAC Minnesota, United States
 2 _COUNTRY US
 1 DEAT
-2 DATE ABT 2020
-3 PHRASE c. 2019–2021
+2 DATE ABT 9 AUG 2021
+3 PHRASE August 9, 2021
 2 PLAC Minnesota, United States
 1 OCCU Founder, Rutar Logging
-1 NOTE Full brother of Walter Rutar. 1940 Leiding Twp & 1950 Hibbing censuses (ED 69-115 Sh. 75, age 18); m. Jessie Frances Hoffman Apr 28, 1956 (Buyck, MN); co-founded Rutar Logging (1957); predeceased sister Margaret by Oct 30, 2021.
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sib-anthony-k-aunch-rutar.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M402@
+1 NOTE Full brother of Walter Rutar. 1940 Leiding Twp & 1950 Hibbing censuses (ED 69-115 Sh. 75, age 18); m. Jessie Frances Hoffman Apr 28, 1956 (Buyck, MN); co-founded Rutar Logging (1957); predeceased sister Margaret by Oct 30, 2021. Exact DOB (March 4, 1932, Greaney, MN), middle initial C. (A.C./Aunch), and DOD (August 9, 2021) verified via Mlaker Funeral Home of Cook obituary.
 0 @I776@ INDI
 1 EXID sib-delores-a-rutar
 2 TYPE https://sather.family/person
@@ -21999,6 +22247,11 @@
 1 BIRT
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
 2 _COUNTRY US
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/mary-beth-panichi.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M404@
 1 NOTE Adopted as a young child by Peter Vincent Panichi and Ruby (Maras) Panichi (per family knowledge & Peter Panichi’s Oct 21, 2021 Dougherty Funeral Home obituary, which names surviving daughter Mary Beth [April McGuire] Panichi).
 0 @F1@ FAM
 1 EXID union-will-allison
@@ -34231,6 +34484,341 @@
 1 _PERSON @I637@
 1 _PERSON @I639@
 1 _PERSON @I165@
+0 @M384@ OBJE
+1 EXID art-portrait-sib-andrew-olaus-morken
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-andrew-olaus-morken.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Andrew Olaus Morken — Concordia Lutheran Church — Confirmation Class of 1893
+1 _TYPE photo
+1 _YEAR 1893
+1 _DATE_TEXT 1893
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1893
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1893.htm
+1 NOTE Second seated from left, with a girl seated in front of him. Churchbook #3: Andrew Olaus Morken (16 December 1877), son of T. O. and Mina Augusta Morken.
+1 _PERSON @I672@
+0 @M385@ OBJE
+1 EXID art-portrait-sib-gilbert-theodor-morken
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-gilbert-theodor-morken.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Gilbert Theodor Morken — Concordia Lutheran Church — Confirmation Class of 1894
+1 _TYPE photo
+1 _YEAR 1894
+1 _DATE_TEXT 1894
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1894
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1894.htm
+1 NOTE Fourth seated on the floor. Churchbook #3: Gilbert Theodore, born 25 September 1879, son of Thorgrim and Augusta Morken.
+1 _PERSON @I673@
+0 @M386@ OBJE
+1 EXID art-portrait-sib-ole-albert-boen
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-ole-albert-boen.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Ole Albert Boen — Concordia Lutheran Church — Confirmation Class of 1900
+1 _TYPE photo
+1 _YEAR 1900
+1 _DATE_TEXT 1900
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1900
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1900.htm
+1 NOTE The caption identifies Albert Boen first seated from left, and the churchbook records Albert Boen, age 16, in 1900 in Clay County, consistent with Ole Albert Boen born there in 1884.
+1 _PERSON @I669@
+0 @M387@ OBJE
+1 EXID art-portrait-sib-milton-oberlin-bergland
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-milton-oberlin-bergland.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Milton Oberlin Bergland — Concordia Lutheran Church — Confirmation Class of 1901
+1 _TYPE photo
+1 _YEAR 1901
+1 _DATE_TEXT 1901
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1901
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1901.htm
+1 NOTE Seated fifth from left. Churchbook #2: Milton Oberlin Bergland, age 14.
+1 _PERSON @I662@
+0 @M388@ OBJE
+1 EXID art-portrait-sib-thilde-ogenia-morken
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-thilde-ogenia-morken.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Thilde Ogenia Morken — Concordia Lutheran Church — Confirmation Class of 1905
+1 _TYPE photo
+1 _YEAR 1905
+1 _DATE_TEXT 1905
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1905
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1905.htm
+1 NOTE First standing from left. Churchbook #5: Tilde Ogenia Morken, age 15, daughter of T. O. and Augusta Morken.
+1 _PERSON @I676@
+0 @M389@ OBJE
+1 EXID art-portrait-sib-thrine-amalia-morken
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-thrine-amalia-morken.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Thrine Amalia Morken — Concordia Lutheran Church — Confirmation Class of 1907
+1 _TYPE photo
+1 _YEAR 1907
+1 _DATE_TEXT 1907
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1907
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1907.htm
+1 NOTE First seated from left. Churchbook #11: Trina Amalie Morken, age 14, daughter of T. O. and Augusta Morken. Also depicts Emil Falk Boen: Second kneeling from left. Churchbook #7: Emil Falk Boen, age 15, son of Peder and Gro Boen.
+1 _PERSON @I677@
+1 _PERSON @I671@
+0 @M390@ OBJE
+1 EXID art-portrait-sib-obert-melvin-morken
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-obert-melvin-morken.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Obert Melvin Morken — Concordia Lutheran Church — Confirmation Class of 1909
+1 _TYPE photo
+1 _YEAR 1909
+1 _DATE_TEXT 1909
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1909
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1909.htm
+1 NOTE Fourth from left in back row. Churchbook #16: Obert Melvin Morken, age 14, son of T. O. and Augusta Morken.
+1 _PERSON @I678@
+0 @M391@ OBJE
+1 EXID art-portrait-sib-allard-eugene-bergland
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-allard-eugene-bergland.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Allard Eugene Bergland — Concordia Lutheran Church — Confirmation Class of 1913
+1 _TYPE photo
+1 _YEAR 1913
+1 _DATE_TEXT 1913
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1913
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1913.htm
+1 NOTE First from left in the second row of confirmands. Churchbook #7: Allard Eugene Bergland, age 14, son of O. C. and Anne Bergland.
+1 _PERSON @I657@
+0 @M392@ OBJE
+1 EXID art-portrait-sib-sophia-maline-morken
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-sophia-maline-morken.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Sophia Maline Morken — Concordia Lutheran Church — Confirmation Class of 1916
+1 _TYPE photo
+1 _YEAR 1916
+1 _DATE_TEXT 1916
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1916
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1916.htm
+1 NOTE Sixth from left. Caption names Sophie Maline Morken; churchbook #2 records Sophie Malvine Morken, age 14, daughter of T. O. and Augusta Morken.
+1 _PERSON @I681@
+0 @M393@ OBJE
+1 EXID art-portrait-diane-rasmussen
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-diane-rasmussen.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Diane Rasmussen — Concordia Lutheran Church — Congregational Photo
+1 _TYPE photo
+1 _REPO Concordia Lutheran Church — Congregational Photo
+1 _URL http://www.concordianews.org/images/cc/photos/gr13.htm
+1 NOTE The church’s clickable image map labels the woman with blonde hair in a patterned blouse, in the back row immediately left of Pastor Floyd Synstelien, Diane Jones. Her daughter Kelly’s obituary identifies her as Diane Juve Jones Rasmussen and the daughter of Gordon and Mildred Juve (https://www.wrightfuneral.com/obituaries/kelly-jones-peterson). The church page does not date the photograph.
+1 _PERSON @I14@
+0 @M394@ OBJE
+1 EXID art-portrait-genelle-sather
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-genelle-sather.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Genelle Sather — Concordia Lutheran Church — Confirmation Class of 1955
+1 _TYPE photo
+1 _YEAR 1955
+1 _DATE_TEXT 1955
+1 _REPO Concordia Lutheran Church — Confirmation Class of 1955
+1 _URL http://www.concordianews.org/congregation/history/confirmation/1955.htm
+1 NOTE Rightmost person in the standing row, captioned Genelle Juve; age about 14, matching 1941 birth in Clay County. The older anniversary image does not admit a clean solo crop.
+1 _PERSON @I6@
+0 @M395@ OBJE
+1 EXID art-portrait-erling-sather
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-erling-sather.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Erling Sather — Kesling Funeral Home — Mick Sather obituary
+1 _TYPE photo
+1 _YEAR 2020
+1 _DATE_TEXT 2020
+1 _REPO Kesling Funeral Home — Mick Sather obituary
+1 _URL https://www.keslingfuneralhome.net/obituaries/mick-sather
+1 NOTE The obituary’s single-subject profile photo accompanies the full birth and death dates (1935–2020), Keene Township birthplace, and parents Carl and Bernice (Garden) Sather. Photo date unknown; 2020 is publication year.
+1 _PERSON @I19@
+0 @M396@ OBJE
+1 EXID art-portrait-sib-rudolph-benjamin-bergland
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-rudolph-benjamin-bergland.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Rudolph Benjamin Bergland — The Hourglass, Spring 2014, p. 10 — Blackout!
+1 _TYPE photo
+1 _YEAR 1942
+1 _DATE_TEXT 1942
+1 _REPO The Hourglass, Spring 2014, p. 10 — Blackout!
+1 _URL https://claycountyhistory.org/wp-content/uploads/2026/10/the_hourglass_spring_2014.pdf#page=6
+1 NOTE Clay County Historical Society, Jacob Kiefer Collection. The 1942 Moorhead Control Center photo caption identifies Jacob Kiefer at left, and Mayor R. B. Bergland at right. The city mayoral list confirms Rudy Bergland held office then, and Concordia’s 1907 churchbook identifies Rudolph Benjamin Bergland of Crookston.
+1 _PERSON @I664@
+0 @M397@ OBJE
+1 EXID art-portrait-tilda-juve
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-tilda-juve.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Tilda S. Juve — History of Clay and Norman Counties (1918), vol. II — Theodore H. Skrei and Family
+1 _TYPE photo
+1 _YEAR 1918
+1 _DATE_TEXT 1918
+1 _REPO History of Clay and Norman Counties (1918), vol. II — Theodore H. Skrei and Family
+1 _URL https://archive.org/details/historyofclaynor02turn/page/n134/mode/1up
+1 NOTE The printed plate identifies Theodore H. Skrei and family; the accompanying biography names his wife Tilda Juve (born 1867, Houston County, daughter of Ole and Gunhild Juve) and their four children. The photo shows one adult man and one adult woman, seated with four children. Photo date unknown; 1918 is publication year.
+1 _PERSON @I77@
+0 @M398@ OBJE
+1 EXID art-portrait-terra-hussar
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-terra-hussar.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Terra Lee Hussar — Terra Hussar, MD — Official Penn Medicine Provider Headshot
+1 _TYPE photo
+1 _YEAR 2025
+1 _DATE_TEXT 2025
+1 _REPO Terra Hussar, MD — Official Penn Medicine Provider Headshot
+1 _URL https://www.pennmedicine.org/providers/terra-hussar
+1 NOTE Official Penn Medicine provider headshot for Terra Hussar, MD (Neurology, Lancaster General Hospital). Federal CMS NPPES NPI Registry #1639396088 explicitly lists Former Name: TERRA LEE SPARKS (nickname in tree: Dr. Terra Hussar), and colleague/husband Eric F. Hussar, MD is also listed at Penn Medicine Lancaster General (matching Mar 29, 2003 marriage to Eric Hussar).
+1 _PERSON @I99@
+0 @M399@ OBJE
+1 EXID art-portrait-robert-dale-sparks
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-robert-dale-sparks.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Robert Dale Sparks — Rockwall Herald-Banner (Sep 15, 2017) — Dr. Robert Sparks Pioneer Medicine Lecture
+1 _TYPE photo
+1 _YEAR 2017
+1 _DATE_TEXT 2017
+1 _REPO Rockwall Herald-Banner (Sep 15, 2017) — Dr. Robert Sparks Pioneer Medicine Lecture
+1 _URL https://www.rockwallheraldbanner.com/news/local_news/lecture-life-of-an-md-on-the-frontier/article_352be336-98cc-11e7-90be-8bbb86e9f364.html
+1 NOTE Rockwall Herald-Banner (Sept. 15, 2017) feature photograph captioned: "Dr. Robert Sparks discusses pioneer medicine at the Sheri Stodghill Lecture Series at the historic downtown courthouse on Sept. 8." Article confirms he owns Sparks Clinic in Rockwall, TX (founded by his father Dr. Sherman Sparks in 1946), served as Rockwall City Health Officer, and was a founding member of Lake Pointe Medical Center — matching Dr. Robert Dale "Bob" Sparks (1948–2022).
+1 _PERSON @I103@
+0 @M400@ OBJE
+1 EXID art-portrait-henry-donham-sparks
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-henry-donham-sparks.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Henry Donham Sparks — Illinois Blue Book, 1931–1932 (p. 293) — Rep. Henry D. Sparks Official Portrait (Illinois State Library / IDA bb:18408)
+1 _TYPE photo
+1 _YEAR 1931
+1 _DATE_TEXT 1931
+1 _REPO Illinois Blue Book, 1931–1932 (p. 293) — Rep. Henry D. Sparks Official Portrait (Illinois State Library / IDA bb:18408)
+1 _URL https://www.idaillinois.org/digital/collection/bb/id/18408/
+1 NOTE Official studio portrait directly labeled "HENRY D. SPARKS / REPRESENTATIVE" (Fortieth District, 57th General Assembly) on p. 293 of the Illinois Blue Book 1931–1932 (Illinois Digital Archives bb:18408). Accompanying biography (bb:18407 and 1943–1944 Blue Book bb:31253) confirms born on a farm in Cumberland County, Aug. 4, 1878/79, Toledo High School, moved to Shelbyville and founded Sparks College in June 1908 — exact match to Bateman R. Sparks’s son Henry Donham Sparks.
+1 _PERSON @I109@
+0 @M401@ OBJE
+1 EXID art-portrait-clara-amelia-panichi-bugliosi
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-clara-amelia-panichi-bugliosi.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Clara Amelia Bugliosi — Clara Amelia Bugliosi Obituary — Dougherty Funeral Home of Hibbing
+1 _TYPE photo
+1 _YEAR 2018
+1 _DATE_TEXT 2018
+1 _REPO Clara Amelia Bugliosi Obituary — Dougherty Funeral Home of Hibbing
+1 _URL https://www.doughertyofhibbing.com/obituaries/clara-bugliosi
+1 NOTE Official Dougherty Funeral Home of Hibbing obituary (original image https://cdn.tukioswebsites.com/befe3d34-9124-4bb5-878b-6ea2e37e7baf/original). Exact match: Clara Amelia (Panichi) Bugliosi, born July 9, 1926 in Hibbing, MN to Alipio and Rose (Maracchini) Panichi, died September 22, 2018 in Hibbing, MN; survived by sister Roseann Rutar and brother Peter Panichi; predeceased by husband Rano Bugliosi, sister Louise Selvo, and brothers Joseph and Henry Panichi.
+1 _PERSON @I639@
+0 @M402@ OBJE
+1 EXID art-portrait-sib-anthony-k-aunch-rutar
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-anthony-k-aunch-rutar.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Anthony K. Rutar — Anthony C. Rutar Jr. Obituary — Mlaker Funeral Home of Cook
+1 _TYPE photo
+1 _YEAR 2021
+1 _DATE_TEXT 2021
+1 _REPO Anthony C. Rutar Jr. Obituary — Mlaker Funeral Home of Cook
+1 _URL https://www.mlakerfuneralhome.com/obituaries/anthony-rutar-jr
+1 NOTE Official Mlaker Funeral Home of Cook obituary (original image https://cdn.tukioswebsites.com/48cf26e2-6b56-4396-a6e6-db57b4a84175/original). Exact match: Anthony C. 'A.C.' / 'Aunch' Rutar Jr., born March 4, 1932 in Greaney, MN to Anthony and Wanda (Deleski) Rutar, died August 9, 2021 in Hibbing (resident of Buyck, MN); retired U.S. Steel lab analyst; predeceased by brothers Walter Rutar, Frank, Zigmond, and Edward Rutchasky, and sisters Anna Zidich, Mary Sokoloski, Florence Nehiba, Pierena Scipioni, Helen Shimek, and Delores Rutar. (Note: obituary records middle initial C. and death year 2021 vs. 2020 in GEDCOM.)
+1 _PERSON @I775@
+0 @M403@ OBJE
+1 EXID art-portrait-sib-anna-rutchasky-zidich
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-anna-rutchasky-zidich.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Anna Zidich — Big Oliver Families — Mesabi Tribune (reprinting March 1953 Ore, Iron and Men photo of Marko and Anna Zidich family)
+1 _TYPE photo
+1 _YEAR 1953
+1 _DATE_TEXT 1953
+1 _REPO Big Oliver Families — Mesabi Tribune (reprinting March 1953 Ore, Iron and Men photo of Marko and Anna Zidich family)
+1 _URL https://www.mesabitribune.com/news/local/big-oliver-families/article_63a6f180-0aca-11ee-b5a7-07f44b7c2545.html
+1 NOTE Original March 1953 Ore, Iron and Men magazine family photograph reprinted in Mesabi Tribune (June 17, 2023; full image https://bloximages.chicago2.vip.townnews.com/mesabitribune.com/content/tncms/assets/v3/editorial/0/ce/0ce8b00c-0acc-11ee-ba46-133c9f279f0b/6489e3381eff4.image.jpg). Original printed caption directly beneath photo unambiguously identifies Row 2 left-to-right as 'Mrs. Zidich, Veronica, Marko, Sr., Bernice and Theresa.' Article names Marko and Anna Zidich of Hibbing (Sherman-Fraser mines track boss) with 14 children; cross-verified via SSA NUMIDENT records naming Marko Zidich & Anna Rutchasky/Rutar (b. Nov 3, 1908, MMN Delesky, d. May 14, 1982, St. Louis County, MN) as exact parents of Rose Mary Zidich (b. 1933, Row 3) and William Joseph Zidich (b. 1945, Row 1). Age 44 in 1953.
+1 _PERSON @I765@
+0 @M404@ OBJE
+1 EXID art-portrait-mary-beth-panichi
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-mary-beth-panichi.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Mary Beth Panichi — MB Panichi Author Profile — Deep Valley Book Festival
+1 _TYPE photo
+1 _YEAR 2014
+1 _DATE_TEXT 2014
+1 _REPO MB Panichi Author Profile — Deep Valley Book Festival
+1 _URL https://www.deepvalleybookfestival.com/team/mb-panichi
+1 NOTE Public author profile photo (original image https://static.wixstatic.com/media/374805_4c9aed4298394df4855c5fc3143c4873~mv2.jpg, EXIF date 2014). Cross-verified across three independent public sources: (1) Deep Valley Book Festival bio states Bella Books author MB Panichi 'hails from Minnesota's Iron Range' and 'lives in Richfield with her wife'; (2) LinkedIn profile linkedin.com/in/mb-panichi-48042916 (Minneapolis, QA Analyst at Korn Ferry & Bella Books author) has recommendations explicitly addressing her as 'MB (Mary Beth)'; (3) Peter Vincent Panichi's 2021 Dougherty Funeral Home obituary names surviving daughter 'Mary Beth (April McGuire) Panichi' of Minneapolis.
+1 _PERSON @I792@
+0 @M405@ OBJE
+1 EXID art-portrait-sib-harold-james-jasper
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-harold-james-jasper.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Harold James Jasper — Harold James Jasper Obituary — Edgerton Burial Association / Colonial Funeral Chapel
+1 _TYPE photo
+1 _YEAR 2026
+1 _DATE_TEXT 2026
+1 _REPO Harold James Jasper Obituary — Edgerton Burial Association / Colonial Funeral Chapel
+1 _URL https://www.edgertonburialassociation.com/obituary/Harold-Jasper
+1 NOTE Official Edgerton Burial Association obituary (original image https://d1q40j6jx1d8h6.cloudfront.net/Obituaries/46911004/Image_5.png, converted to clean JPEG). Exact match: Harold James Jasper, born February 23, 1932 in Woodstock, MN to James and Henrietta (Visser) Jasper, died January 12, 2026 in Edgerton, MN; married Marilyn Vander Pol (June 9, 1954); brother of Donald Roy Jasper.
+1 _PERSON @I717@
+0 @M406@ OBJE
+1 EXID art-portrait-sib-johanna-slagter-weaver
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-sib-johanna-slagter-weaver.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Johanna Weaver — Johanna Weaver Obituary — Cook Funeral and Cremation Services / Dignity Memorial
+1 _TYPE photo
+1 _YEAR 2012
+1 _DATE_TEXT 2012
+1 _REPO Johanna Weaver Obituary — Cook Funeral and Cremation Services / Dignity Memorial
+1 _URL https://www.dignitymemorial.com/obituaries/grandville-mi/johanna-weaver-9336357
+1 NOTE Official Cook Funeral & Cremation Services / Dignity Memorial obituary (original image https://d27790xjhw2fza.cloudfront.net/as/assets-mem-com/cmi/7/5/3/6/9336357/20200831_161442720_0_orig.jpg/-/johanna-weaver-grandville-mi-obituary.jpg). Exact match: Johanna (Slagter) Weaver, born September 17, 1914, died March 18, 2012 in Grandville, MI, age 97; daughter of John and Lucy Slagter and last surviving of their 15 children (younger sister of Andrew Slagter, 1896-1955); predeceased by husband Charles Weaver.
+1 _PERSON @I758@
+0 @M407@ OBJE
+1 EXID art-portrait-jason-koopman
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/portrait-orig-jason-koopman.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Jason Koopman — Jason Koopman Public Profile — LinkedIn
+1 _TYPE photo
+1 _YEAR 2025
+1 _DATE_TEXT 2025
+1 _REPO Jason Koopman Public Profile — LinkedIn
+1 _URL https://www.linkedin.com/in/jason-koopman
+1 NOTE Public LinkedIn profile (linkedin.com/in/jason-koopman) verified via exact biographical chain: Sartell Senior High School (2011-2015, matching birth March 6, 1997 in Sartell, MN), University of Minnesota Carlson School of Management (BSB 2015-2019, MBA 2023-2026), Senior Financial Analyst at Land O'Lakes (Arden Hills, MN) & Cargill; cross-verified by grandmother Audrey Kay Koopman's 2022 obituary naming son Bryan (Joleen) Koopman of Sartell and grandchildren Jason and Ally Koopman of Sartell, MN.
+1 _PERSON @I127@
 0 @S1@ SOUR
 1 EXID src-ringsaker-1811
 2 TYPE https://sather.family/source
