@@ -5729,7 +5729,7 @@
 1 OBJE @M90@
 1 OBJE @M130@
 1 OBJE @M176@
-1 _STORY Born November 4, 1934 in St. Louis County, Minnesota — one of fourteen children of Anthony Rutar and Wanda (Deleski) Rutar (definitively verified on the 1950 U.S. Census at 2225 1st Ave West, Hibbing).
+1 _STORY Born November 4, 1934 in St. Louis County, Minnesota — one of fourteen children of Anthony Rutar and Wanda (Delasky) Rutar (definitively verified on the 1950 U.S. Census at 2225 1st Ave West, Hibbing).
 2 CONT
 2 CONT Served in the United States Army (Sept 16, 1955 – Aug 27, 1957), married Roseann Pierina Panichi, and raised his family at 1510 E 16th St. in Hibbing. Buried at Maple Hill Cemetery (FG #209099250).
 1 EVEN Served in the United States Army
@@ -5811,9 +5811,9 @@
 1 NAME Wanda /Rutar/
 2 GIVN Wanda
 2 SURN Rutar
-1 NAME Wanda /Deleski/
+1 NAME Wanda /Delasky/
 2 TYPE BIRTH
-2 SURN Deleski
+2 SURN Delasky
 1 SEX F
 1 _LIVING N
 1 _SIDE rutar
@@ -5842,10 +5842,18 @@
 1 OBJE @M176@
 1 OBJE @M182@
 1 OBJE @M217@
-1 _STORY Born March 6, 1891 in Russian Poland to Mike and Magdalene (Lasota) Delesky; immigrated c. 1906–1907.
+1 _STORY Born March 6, 1891 in Russian Poland to Michael Delasky and Michalena Lasota, Wanda immigrated to the United States in 1906 with her mother and younger siblings Zigmond and Mary to join her father in the zinc-smelting town of Iola, Allen County, Kansas.
 2 CONT
-2 CONT Married Joseph Rutkoski in Fort Scott, Kansas on January 28, 1908 (widowed December 1927 in Virginia, MN), then married Anthony Rutar (~1928–1929) and raised a large blended family in Leiding Township and Hibbing, living to age 93.
-1 NOTE 'Warsaw' is an unverified tree lead not stated on her 1910–1950 censuses; check her companion Virginia, MN naturalization petition (Reel 46, Vol. 43, p. 91) and father Mike Delasky's naturalization for exact Polish parish.
+2 CONT On January 28, 1908 she married Polish immigrant Joseph Rutkoski (Rutchasky) in nearby Fort Scott, Kansas, following the zinc-smelter and Iron Range labor corridor through Kansas City, Virginia (Minnesota), DePue (Illinois), and Donora (Pennsylvania) before settling permanently in St. Louis County, Minnesota. Widowed in December 1927, she married Slovenian immigrant Anthony Rutar on November 19, 1931 and raised a remarkable blended fourteen-child family in Leiding Township and Hibbing, living to age ninety-three before resting at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: KN46-L9V. Canonical maiden name normalized to Delasky (matching family settlement spelling & GenealogyBank obituary 'Wanda Delasky Rutar'; variants on records include Deleski on Jan 28, 1908 Fort Scott KS marriage license & Walter’s 1934 birth cert, Delesky on 1910 census). MNHS Death 1984-MN-033861 (MMN LASOTA); IRRC Obit /details/8/57194 (Vol. 10 p. RGS 54). 'Warsaw, Poland' on FS has 0 attached sources; order IRRC Virginia Naturalizations (Decl. /details/7/584125 Reel 13 Vol. 27 p. 169 & Petition /details/7/571623 Reel 46 Vol. 43 p. 91) for exact Polish parish & ship manifest.
+1 EVEN Immigrated from Russian Poland to Iola, Kansas
+2 _ID ev-wanda-delasky-imm-1906
+2 TYPE immigration
+2 DATE 1906
+3 PHRASE 1906
+2 PLAC Russian Poland → Iola, Allen County, Kansas
+2 _SORT 0
+2 NOTE Crossed the Atlantic in 1906 with mother Michalena and siblings Zigmond and Mary to join father Michael in the zinc-smelting town of Iola, Allen County, Kansas.
 0 @I163@ INDI
 1 EXID margaret-rutar-hermann
 2 TYPE https://sather.family/person
@@ -5881,7 +5889,7 @@
 2 _PRIM Y
 1 OBJE @M71@
 1 OBJE @M74@
-1 _STORY Born June 6, 1929 in the north-woods logging and farming settlement of Greaney in St. Louis County, Minnesota, Margaret was an older sister of Walter Ferdinand Rutar in the lively fourteen-child household of Anthony Rutar and Wanda (Deleski) Rutar.
+1 _STORY Born June 6, 1929 in the north-woods logging and farming settlement of Greaney in St. Louis County, Minnesota, Margaret was an older sister of Walter Ferdinand Rutar in the lively fourteen-child household of Anthony Rutar and Wanda (Delasky) Rutar.
 2 CONT
 2 CONT Enumerated alongside Walter in Hibbing on the 1950 census as Margaret A. Mayo, she lived to age 92 and rests at Maple Hill Cemetery; her October 2021 obituary became a vital family record confirming all fourteen Rutar children.
 0 @I164@ INDI
@@ -5910,6 +5918,8 @@
 1 OBJE @M89@
 1 OBJE @M245@
 1 OBJE @M246@
+1 OBJE @M418@
+1 OBJE @M419@
 1 _STORY Born December 21, 1936 in Hibbing, Minnesota to Italian immigrant Alipio Panichi and Rose Cecilia (Maracchini) Panichi; sister of WWII Navy veteran Peter Vincent Panichi (1927–2021), Joseph Peter Panichi (d. 1993), and Clara Bugliosi (1926–2018).
 2 CONT
 2 CONT Graduated Hibbing High School (1955) and married Walter Ferdinand Rutar on November 8, 1958. In 2012, she shared a family note researching her father's roots in Acquaviva, Italy.
@@ -5947,6 +5957,8 @@
 1 OBJE @M89@
 1 OBJE @M245@
 1 OBJE @M383@
+1 OBJE @M418@
+1 OBJE @M419@
 1 _STORY Born November 1, 1927 in Hibbing to Alipio and Rose (Maracchini) Panichi, Pete enlisted in the U.S. Navy on June 16, 1944 at age 16—shifting his birthday forward five months to June 1, 1927 on his enlistment papers (still preserved on his official VA BIRLS file) so he appeared to have just turned 17—following his older half-brother Joe into World War II. He served in the South Pacific through July 14, 1946, fighting at the Battle of Okinawa.
 2 CONT
 2 CONT After returning home to bartend at his father’s Monarch Bar—where the 1950 census captures him at 1833 8th Ave East—he married Ruby Maras in 1953. Pete and Ruby adopted and raised two children from a young age (Paul and Mary Beth), and Pete co-owned Panichi Drive-In Liquors with his brother Joe. Known around Hibbing for his ready smile, he played hockey goalie, softball, and league bowling, belonged to the VFW and American Legion, and lived to age 93 before burial at Maple Hill Cemetery.
@@ -5991,7 +6003,7 @@
 3 MAP
 4 LATI N47.40027
 4 LONG W92.95824
-1 OCCU WWI Veteran & Proprietor, The Monarch Bar (Hibbing, MN)
+1 OCCU WWI Veteran, Monarch Bar Proprietor & Boxing Promoter
 1 OBJE @M70@
 1 OBJE @M74@
 1 OBJE @M88@
@@ -6006,10 +6018,15 @@
 1 OBJE @M245@
 1 OBJE @M246@
 1 OBJE @M383@
-1 _STORY Born December 11, 1893 in Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy to Pietro Panichi (1864–1931) and Erminia Donini (FamilySearch PID GW49-PJ1). Made his first U.S. arrival on May 4, 1909 aboard S.S. La Gascogne from Le Havre (heading to Hibbing to join Vincenzo Panichi), served in the U.S. Army during World War I (discharged February 5, 1919; 1938 Rex manifest reports Deming, NM naturalization June 24, 1918), and settled on Minnesota's Mesabi Iron Range at 1833 8th Ave East in Hibbing, operating The Monarch Bar with wife Rosa Cecelia Maracchini.
+1 OBJE @M418@
+1 OBJE @M419@
+1 OBJE @M420@
+1 _STORY Born December 11, 1893 in Acquaviva, Cagli, Pesaro e Urbino, Marche, Italy to Pietro Panichi and Erminia Donini, Alipio sailed from Le Havre aboard S.S. La Gascogne at age fifteen (arriving New York May 4, 1909) to join his uncle Vincenzo Panichi in Hibbing, Minnesota. Mobilized into the U.S. Army on July 15, 1917—training at Camp Cody in Deming, New Mexico, where he became a naturalized U.S. citizen on June 24, 1918—he served through World War I until his honorable discharge on February 5, 1919.
 2 CONT
-2 CONT Died June 24, 1966; buried at Maple Hill Cemetery (Pontem ID 10449, FG #20022002).
-1 NOTE FamilySearch PID: GW49-PJ1. MNHS Death 1966-MN-015743; WWI Bonus WW1B-5470 (Allowed); 1930 Hibbing Census (Image 485, Family 73) records age 37, married at 34 (1925), Proprietor of Pool & Billiards, WWI Veteran. Raised Rosa's eldest son Joseph Peter (b. 1923, Dawson, NM) alongside biological children Clara, Peter, and Roseann. Legally adopted stepson Joseph Peter (“Joe”) Panichi (b. June 24, 1923, Dawson, NM) after marrying Rosa Maracchini on December 7, 1925.
+2 CONT Returning to Hibbing during Prohibition (where police registers note two still-unopened arrests indexed as 'Alipio Penichi' on May 21, 1924 and June 18, 1927), he married Rosa Cecelia Maracchini on December 7, 1925, legally adopted her son Joseph Peter, and welcomed Clara Amelia, Peter Vincent, and Roseann Pierina. Listed on the 1930 census as Proprietor of Pool & Billiards, by May 1936 he partnered with George Alexander ('Sandy') McHardy to operate The Monarch Bar at 411 East Howard Street—billed as the 'Range’s most modern and elaborate bar and cocktail room'—building the business into an $8,000 family homestead at 1833 8th Ave. East by 1940 and incorporating Monarch Bar, Inc. in July 1954.
+2 CONT
+2 CONT Beyond the tavern, Alipio was celebrated across the Iron Range as a professional boxing promoter: in fall 1937, 'the fistic combine of A. Panichi and Norm Chessen' put Hibbing Memorial Arena on the boxing map with three major cards headlined by Jack Gibbons (son of Hall of Famer Mike Gibbons), Minnesota Hall of Famer Fred Lenhart (winning the state heavyweight title over Eveleth’s Johnny Erjavec), and a Barney Ross eliminator between Henry Schaft and Frankie Sagilio. Monarch Bar, Inc. filed its winding-up trustee certificate on June 16, 1966—exactly eight days before Alipio passed away on June 24, 1966, remembered by The Duluth Herald as 'one of Hibbing’s best known and best liked sportsmen.'
+1 NOTE FamilySearch PID: GW49-PJ1. MNHS Death 1966-MN-015743; IRRC Obit /details/8/31487 (CB 506B & 507); WWI Bonus WW1B-5470 (Allowed). Monarch Bar (411 E. Howard St., 1922 Rano-Buzzelli Building NRHP 93000255): 1930 Census (ARK X3DV-3H9, Pool & Billiards), May 1, 1936 St. Louis Co. Independent ad with partner G. A. 'Sandy' McHardy, 1940 Census (ED 69-74A Sh. 61A, Cocktail Lounge, $8,000 home), 1950 Census (ED 69-109 Sh. 22), MN SOS File O-431 (Monarch Bar, Inc., inc. July 31, 1954, Certificate of Trustee June 16, 1966). Boxing promotion: Dec 9, 1937 Duluth Herald pp. 18–19 (Panichi & Norm Chessen), AP wires Sept 29 & Nov 4, 1937, June 30, 1966 Duluth Herald p. 19. Prohibition-era IRRC Hibbing Police arrests indexed 'Alipio Penichi': /details/1/12745 (May 21, 1924, ID 193307) & /details/1/15436 (June 18, 1927, ID 195998) — charges/dispositions offline (no federal Volstead Act or organized-crime records found). Legally adopted stepson Joseph Peter Panichi after marrying Rosa Maracchini on Dec 7, 1925.
 1 EVEN Arrived in New York aboard S.S. La Gascogne
 2 _ID ev-panichi-hibbing
 2 TYPE immigration
@@ -6022,6 +6039,38 @@
 2 _COUNTRY US
 2 _SORT 0
 2 NOTE Sailed from Le Havre on April 24, 1909 at age 17 (first U.S. entry), bound for Hibbing, Minnesota, where he later operated The Monarch Bar.
+1 EVEN U.S. Army Service & Military Naturalization (World War I)
+2 _ID ev-mil-alipio-panichi-wwi
+2 TYPE military
+2 DATE 1917
+3 PHRASE July 15, 1917 – February 5, 1919
+2 PLAC Camp Cody, Deming, New Mexico (U.S. Army)
+2 _SORT 0
+2 NOTE Enlisted July 15, 1917, trained at Camp Cody in Deming, New Mexico (where he became a naturalized U.S. citizen on June 24, 1918), and received his honorable discharge on February 5, 1919 (MNHS WWI Bonus WW1B-5470, Allowed).
+1 EVEN Prohibition-Era Hibbing Police Register Entries
+2 _ID ev-alipio-prohibition-arrests
+2 TYPE milestone
+2 DATE 1924
+3 PHRASE May 21, 1924 & June 18, 1927
+2 PLAC Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Recorded twice in the Hibbing Police Arrest Index under 'Alipio Penichi' (IRRC /details/1/12745 ID 193307 & /details/1/15436 ID 195998); exact charges and dispositions remain offline in the physical police ledger.
+1 EVEN Proprietor of The Monarch Bar (411 E. Howard St.)
+2 _ID ev-alipio-monarch-bar-1936
+2 TYPE occupation
+2 DATE 1936
+3 PHRASE May 1, 1936 – June 16, 1966
+2 PLAC 411 East Howard Street, Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Transitioning from a Prohibition-era pool & billiards parlor (1930 census), Alipio partnered with G. A. ('Sandy') McHardy to operate The Monarch Bar ('Range’s most modern and elaborate bar and cocktail room'), incorporated Monarch Bar, Inc. on July 31, 1954 (MN SOS O-431), and wound up the corporation June 16, 1966—eight days before his death.
+1 EVEN Co-Promoted Three Pro Boxing Cards at Hibbing Memorial Arena
+2 _ID ev-alipio-boxing-promoter-1937
+2 TYPE milestone
+2 DATE 1937
+3 PHRASE September 28 – December 10, 1937
+2 PLAC Hibbing Memorial Building Arena, Hibbing, Minnesota
+2 _SORT 0
+2 NOTE The 'fistic combine of A. Panichi and Norm Chessen' promoted three major fall 1937 cards headlined by Jack Gibbons (Sept. 28), MN Hall of Famer Fred Lenhart vs. Eveleth’s Johnny Erjavec for the MN State Heavyweight Title (Nov. 3), and a Barney Ross eliminator between Henry Schaft and Frankie Sagilio (Dec. 10).
 0 @I167@ INDI
 1 EXID rose-panichi
 2 TYPE https://sather.family/person
@@ -6078,6 +6127,8 @@
 1 OBJE @M410@
 1 OBJE @M415@
 1 OBJE @M416@
+1 OBJE @M418@
+1 OBJE @M419@
 1 _STORY Born August 28, 1904 in Hibbing, St. Louis County, Minnesota, to Italian immigrants Giuseppe Maracchini and Clara Neirotti. Growing up between Hibbing’s summer iron mines and her family’s winter coal-camp boarding house in Dawson, New Mexico, Rosa sheltered at age fifteen with her five younger siblings at Aunt Rosa and Uncle Battista Viora’s house (512 Garfield Street, Hibbing) in January 1920 after her mother died in Dawson—before returning to Dawson by November 1921 (noted in The Dawson News).
 2 CONT
 2 CONT After her father perished in the February 8, 1923 Stag Cañon Mine #1 explosion, Rosa gave birth to her eldest son Joseph Peter in Dawson on June 24, 1923 before returning permanently to Hibbing. On December 7, 1925 she married WWI veteran Alipio Panichi in St. Louis County (MOMS 171-142). Alipio legally adopted Joe and raised him alongside their three Hibbing-born children—Clara Amelia (1926–2018), Peter Vincent (1927–2021), and Roseann Pierina (b. 1936)—at 1833 8th Ave East while operating The Monarch Bar. Rosa lived to age ninety-eight, passing away February 15, 2003 and resting beside Alipio at Maple Hill Cemetery.
@@ -6452,6 +6503,7 @@
 1 OBJE @M409@
 1 OBJE @M415@
 1 OBJE @M416@
+1 OBJE @M421@
 1 _STORY Born in November 1877 in Italy (probably November 2/4 in Montelago, Sassoferrato, Ancona, Marche to Luigi Maracchini and Maria Baiocco), he married Piedmontese immigrant Clara Neirotti on January 11, 1901 in St. Louis County, Minnesota (MOMS R-089) and settled on North Street in Hibbing.
 2 CONT
 2 CONT After a 1906 visit back to Sassoferrato aboard S.S. Moltke, he and Clara adopted a grueling seasonal rhythm shared by many Italian Iron Range miners: working Hibbing’s open-pit iron mines in summer (recorded in Hibbing’s 1918 Alien Registration and May 1921 Dawson News) and heading south every winter to mine coal and run a family boarding house in Dawson, New Mexico. Following Clara’s death from pelvic hemorrhage in October 1919, their six unmarried children sheltered with Aunt Rosa Viora in Hibbing in January 1920 before Giuseppe returned to Dawson.
@@ -6529,12 +6581,13 @@
 1 OBJE @M154@
 1 OBJE @M180@
 1 OBJE @M409@
+1 OBJE @M421@
 1 _STORY Born October 6, 1884 in Piedmont, Italy to Giuseppe Antonio Neirotti and Maria Bretto, she emigrated from Caselle aboard S.S. La Champagne in May 1900 at age fifteen with her mother and sister Teresa to join her father and married sisters Aurelia Scipioni and Rosa Viora in Hibbing, Minnesota.
 2 CONT
 2 CONT Eight months later, on January 11, 1901, she married Giuseppe Maracchini in St. Louis County, living three doors from her parents on North Street in 1905. Because Hibbing’s open-pit iron mines shut down each winter, the couple migrated seasonally between Hibbing and the coal-mining camp of Dawson, New Mexico—operating a Dawson boarding house while still appearing in Hibbing’s 1918 Alien Registration and Women in Industry Survey (as a day worker).
 2 CONT
-2 CONT Mother of eleven children—seven who survived to adulthood (Mary, Rose, Pierena, Elvira, Angelo, Louise, and Joseph Anthony) plus three infant losses including Infant Daughter Maracchini (1913–1914)—Clara died young in Dawson on October 11, 1919 of acute pelvic hemorrhage, certified by Phelps Dodge hospital surgeon Dr. Carey B. Elliott. An unlinked New Mexico Death Index record for two-month-old infant Clara Marachini (died January 5, 1920 in Colfax County) points strongly to childbirth-related obstetric hemorrhage as the tragic trigger.
-1 NOTE FamilySearch PID: GZ8F-FLR. Original Oct 11, 1919 Colfax County Certificate of Death (FHL 2032879, ARK 1:1:FLYM-7NY) certifies cause of death as 'Pelvic Hemorrhage', signed by Dr. Carey B. Elliott, M.D. (Stag Cañon Branch Hospital surgeon, Dawson). Provisional obstetric link: NMDI mar1.txt records infant 'MARACHINI CLARA' (also 'MARCHINI CLARA'), d. Jan 5, 1920, Colfax Co., age code 024 (2 months -> born ca. Oct 6–Nov 5, 1919; Oct 11 is 2m 25d prior). Also documented in 1905 Hibbing Census (110 North St.), 1918 Hibbing Alien Registration (IRRC /details/0/149760 'Marankini, Clara', age 33), and 1918 Women in Industry Survey (IRRC /details/11/1324). Age conflict on 1919 death half-sheet (33 vs. 35 from Oct 6, 1884 baptism & tombstone).
+2 CONT Mother of eleven children—seven who survived to adulthood (Mary, Rose, Pierena, Elvira, Angelo, Louise, and Joseph Anthony) plus infant losses including an unnamed child born February 28, 1913 in Minnesota—Clara died young in Dawson on October 11, 1919 of acute pelvic hemorrhage, certified by Phelps Dodge hospital surgeon Dr. Carey B. Elliott. A New Mexico Death Index record for two-month-old infant Clara Marachini (died January 5, 1920 in Colfax County) points strongly to childbirth-related obstetric hemorrhage as the tragic trigger.
+1 NOTE FamilySearch PID: GZ8F-FLR. Original Oct 11, 1919 Colfax County Certificate of Death (FHL 2032879, ARK 1:1:FLYM-7NY) certifies cause of death as 'Pelvic Hemorrhage', signed by Dr. Carey B. Elliott, M.D. (Stag Cañon Branch Hospital surgeon, Dawson). Provisional obstetric link: NMDI mar1.txt records infant 'MARACHINI CLARA' (also 'MARCHINI CLARA'), d. Jan 5, 1920, Colfax Co., age code 024 (2 months -> born ca. Oct 6–Nov 5, 1919; Oct 11 is 2m 25d prior). Also documented in 1905 Hibbing Census (110 North St.), 1918 Hibbing Alien Registration (IRRC /details/0/149760 'Marankini, Clara', age 33), and 1918 Women in Industry Survey (IRRC /details/11/1324). Age conflict on 1919 death half-sheet (33 vs. 35 from Oct 6, 1884 baptism & tombstone). Note on unlinked Colfax Co. infant deaths: a separate half-sheet for 'Baby Marachini' (d. Jan 1, 1914, age 8 mos., pneumonia, ARK FLB6-LPT) lists NO parents and is NOT linked because a second Maracchini couple (Maracchini × Antonelli) also lived in Dawson in 1912–1914.
 1 EVEN Immigrated aboard S.S. La Champagne with Mother & Sister Teresa
 2 _ID ev-clara-arrival-1900
 2 TYPE immigration
@@ -6805,9 +6858,9 @@
 0 @I187@ INDI
 1 EXID fs-michael-dalesky-gss8-n2z
 2 TYPE https://sather.family/person
-1 NAME Michael /Delesky/
+1 NAME Michael /Delasky/
 2 GIVN Michael
-2 SURN Delesky
+2 SURN Delasky
 2 NICK Mike
 1 SEX M
 1 _LIVING N
@@ -6823,19 +6876,44 @@
 3 PHRASE November 14, 1942
 2 PLAC St. Louis County, Minnesota
 2 _COUNTRY US
+1 OCCU City Laborer & Farmer
 1 OBJE @M169@
 1 OBJE @M182@
-1 _STORY Polish immigrant enumerated in the same Virginia, Minnesota building as daughter Wanda in 1910 (imm. 1897), registered as an alien in Cusson in 1918 (age 54, Roll 331 Frame 0574), and farmed two doors from Wanda in Leiding Township in 1930–1940.
+1 _STORY Polish immigrant born around 1862–1864 in Russian Poland (Congress Poland), where he married Michalena Lasota around 1890—raising all four of their children (Wanda, Zigmond, Mary, and Helen). Emigrating ahead of his family around 1897, Michael worked in America for roughly eight to nine years before bringing Michalena and their three Polish-born children over in 1905–1906 to the zinc-smelting town of Iola, Allen County, Kansas.
 2 CONT
-2 CONT Died November 14, 1942 in St. Louis County.
-1 NOTE Spelled Delesky (1910), Delisky (1918), and Delasky/Delaski (1930–1942). Pull 1918 Alien Registration Roll 331 Frame 0574 and MNHS 1942-MN-013559 for his exact Polish village.
+2 CONT By April 1910 the family had relocated north to 227 Oak Street in Virginia, Minnesota alongside newly married daughter Wanda, where Michael worked as a city laborer. Registered as an alien in Cusson in 1918 ('Mike Delisky', age 54), he later farmed in Leiding Township two doors from Wanda and Anthony Rutar through the 1930 and 1940 censuses before passing away November 14, 1942 in St. Louis County.
+1 NOTE FamilySearch PID: GSS8-N2Z. Canonical surname normalized to Delasky (highest-frequency settled spelling across 9 of 23 direct-family primary records, 1918–1990); historical variants across records include Delesky (1910 census), Delisky (1918 Cusson Alien Reg., IRRC /details/0/150794 Roll 331 Frame 0574), Delasky (1930 census), and Delaski (MNHS Death 1942-MN-013559). Likely Polish root Dylewski, Dolecki, Doliński, or Daleski (unproved pending 1918 Alien Reg. & 1942 death cert). 1910 Virginia census (ED 237 Sh. 14B) confirms single marriage (M1, 20 yrs), 4 children born/living, imm. 1897.
+1 EVEN Emigrated Ahead of Family to the United States
+2 _ID ev-michael-delasky-imm-1897
+2 TYPE immigration
+2 DATE 1897
+3 PHRASE c. 1897
+2 PLAC Russian Poland → United States
+2 _SORT 0
+2 NOTE Arrived in the United States around 1897 (per 1910 census), working roughly eight to nine years before bringing wife Michalena and children Wanda, Zigmond, and Mary over in 1905–1906 to Iola, Kansas.
+1 EVEN 1910 U.S. Census — Virginia, Minnesota (With Wanda’s Family)
+2 _ID ev-michael-delasky-virginia-1910
+2 TYPE census
+2 DATE 1910
+3 PHRASE April 28, 1910
+2 PLAC 227 Oak Street, Virginia, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Enumerated with wife Helena (Michalena), Zigmond (15), Mary (13), and Kansas-born Helen (2) in the same Oak Street house as newlyweds Joe and Wanda Rutkoski (ED 237, Sheet 14B).
+1 EVEN 1918 Minnesota Alien Registration in Cusson
+2 _ID ev-michael-delasky-alien-1918
+2 TYPE residence
+2 DATE 1918
+3 PHRASE 1918
+2 PLAC Cusson, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Registered as 'Mike Delisky', age 54, in Cusson, St. Louis County (IRRC /details/0/150794, Roll 331, Frame 0574).
 0 @I188@ INDI
 1 EXID fs-magadaline-desota-gss8-fj2
 2 TYPE https://sather.family/person
-1 NAME Michalena /Delesky/
+1 NAME Michalena /Delasky/
 2 GIVN Michalena
-2 SURN Delesky
-2 NICK Magdalene / Helena
+2 SURN Delasky
+2 NICK Helena
 1 NAME Michalena /Lasota/
 2 TYPE BIRTH
 2 SURN Lasota
@@ -6855,10 +6933,10 @@
 2 _COUNTRY US
 1 OBJE @M169@
 1 OBJE @M182@
-1 _STORY Polish immigrant born around 1872 in Russian Poland (maiden name Lasota, proved across the Minnesota death records of three children: Wanda, Zigmond, and Helen, and recorded variously as Helena, Magdelin, and Michalena). Following husband Michael ('Mike') Delesky to America around 1905–1906, she lived briefly in Kansas before settling at 227 Oak Street in Virginia, Minnesota (1910 Census) alongside newly married daughter Wanda and later in Cusson and Leiding Township (1930–1940), supported by logging-camp cookee son Zigmond.
+1 _STORY Born around 1872 in Russian Poland with maiden surname Lasota (independently proven across the Minnesota death records of three children: Wanda, Zigmond, and Helen) and recorded variously as Helena, Magdelin, Mihaleno, and Michalena (Polish Michalina). Marrying Michael ('Mike') Delasky around 1890, she remained in Russian Poland raising Wanda, Zigmond, and Mary after Michael emigrated in 1897, then crossed the Atlantic with all three children in 1905–1906 to rejoin him in Iola, Kansas—where youngest daughter Helen Marion was born in June 1908.
 2 CONT
-2 CONT Outliving Mike by four years, she died February 4, 1947 in St. Louis County.
-1 NOTE Given name varies across records: Helena (1910), Magdelin (1930), Mihaleno (1940), and Michalena (1947 death cert)—likely Polish Michalina or Magdalena. Order MNHS 1947-MN-014908 for parents and exact Polish birthplace.
+2 CONT Moving north to 227 Oak Street in Virginia, Minnesota by 1910 and later to Cusson and Leiding Township (1930–1940), she outlived Michael by four years before passing away February 4, 1947 in St. Louis County.
+1 NOTE FamilySearch PIDs: GSS8-FJ2 & duplicate GCYG-TTS. Canonical surname normalized to Delasky (MNHS Death 1947-MN-014908 records 'Michalena Deleski'). Maiden name Lasota verified on MNHS deaths 1975-MN-012551 (Zigmond), 1984-MN-033861 (Wanda) & 1992-MN-010827 (Helen). 1910 Virginia census confirms M1 (20 yrs), 4 of 4 children living, imm. 1905. Order MNHS 1947-MN-014908 for parents & exact Polish village.
 0 @I189@ INDI
 1 EXID fs-lars-johannessen-l2gr-vff
 2 TYPE https://sather.family/person
@@ -8031,6 +8109,8 @@
 1 OBJE @M172@
 1 OBJE @M409@
 1 OBJE @M410@
+1 OBJE @M421@
+1 OBJE @M422@
 1 _STORY Born and baptized May 24, 1842 in Borgaro Torinese to Francesco Neirotti and Teresa Malacarne.
 2 CONT
 2 CONT Married Maria Bretto on February 5, 1871 in Torino/Lingotto, lived in Rivoli, Robassomero, and Caselle Torinese, and later settled in Hibbing, Minnesota, where he died January 20, 1929.
@@ -8069,6 +8149,8 @@
 1 OBJE @M409@
 1 OBJE @M410@
 1 OBJE @M412@
+1 OBJE @M421@
+1 OBJE @M422@
 1 _STORY Born April 3, 1850 in Pozzo di Strada, Torino, Piedmont, Italy to Montanaro kiln worker (fornaciaio) Angelo Bretto and Maria Cornelio/Carneglia (Parish Act #17, distinct from older sister Maria Cattarina, b. 1848). On February 5, 1871 she married Borgaro Torinese native Giuseppe Antonio Neirotti at Lingotto parish in Turin, emigrating from Caselle aboard S.S. La Champagne in May 1900 with daughters Clara and Teresa to join Giuseppe in Hibbing, Minnesota. Living to age eighty-one, she died April 19, 1931 in Hibbing and rests at Maple Hill Cemetery.
 1 NOTE Distinct from older sister Maria Cattarina Bretto (b. June 26, 1848 Montanaro; m. Domenico Milano 1880; d. 1912 Montalenghe). [Refs: MNHS 1931-MN-013341]
 0 @I226@ INDI
@@ -17693,32 +17775,36 @@
 2 GIVN Helen
 2 _MIDN Marion
 2 SURN Shimek
-1 NAME Helen Marion /Delaski/
+1 NAME Helen Marion /Delasky/
 2 TYPE BIRTH
-2 SURN Delaski
+2 SURN Delasky
 1 SEX F
 1 _LIVING N
 1 _SIDE rutar
 1 _CONF verified
 1 _VERIF {"name":"confirmed","birth":"confirmed","death":"confirmed"}
 1 BIRT
-2 DATE 1908
-2 PLAC Kansas, United States
+2 DATE 5 JUN 1908
+3 PHRASE June 5, 1908
+2 PLAC Iola, Allen County, Kansas, United States
 3 MAP
 4 LATI N37.4109
 4 LONG W94.7049
 2 _COUNTRY US
 1 DEAT
-2 DATE 1992
+2 DATE 7 APR 1992
+3 PHRASE April 7, 1992
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
 3 MAP
 4 LATI N47.4272
 4 LONG W92.9377
 2 _COUNTRY US
-1 _STORY Born June 5, 1908 in Kansas to Polish immigrants Michael Delesky and Michalena Lasota, Helen Marion Delaski moved north to Minnesota's Iron Range, married Frank Shimek (1899–1966), and lived in Gheen, East Grand Forks, and Hibbing.
+1 BURI
+2 PLAC Calvary Cemetery, Grand Forks, Grand Forks County, North Dakota
+1 _STORY Youngest child of Polish immigrants Michael Delasky and Michalena Lasota, born June 5, 1908 in the zinc-smelting town of Iola, Allen County, Kansas—their only American-born child, arriving eleven years after sister Mary following the family’s 1905–1906 reunion in America.
 2 CONT
-2 CONT Her MN death record and NUMIDENT ('child of LASOTA') independently corroborate Michalena's true maiden name Lasota.
-1 NOTE Established via MN Death Index / SSA NUMIDENT (SSN 501-12-0416).
+2 CONT Moving north to Virginia, Cusson, and Leiding Township in St. Louis County, Minnesota, Helen married Frank H. Shimek on June 23, 1930. Raising their family in Greaney, East Grand Forks (Polk County), and Hibbing—including children Joseph, Shirley, Janice, Ronald, Sharon, and Gregory, plus young losses Billy and Delores—Helen lived to age eighty-three before passing away April 7, 1992 in Hibbing and resting at Calvary Cemetery in Grand Forks.
+1 NOTE FamilySearch PID: GCYG-198. Canonical maiden name normalized to Delasky (IRRC Obituary /details/8/58405 Vol. 14 p. RGS 58 lists 'Helen D (AKA Delasky)', b. Iola, KS; MNHS Death 1992-MN-010827 confirms DOB June 5, 1908, DOD April 7, 1992, MMN LASOTA). 1910 Virginia, 1930 Leiding Twp., & 1950 Grand Forks Twp. (ARK 6FM5-VHV6) censuses.
 0 @I576@ INDI
 1 EXID nl-leendert-lems
 2 TYPE https://sather.family/person
@@ -19060,10 +19146,12 @@
 1 OBJE @M89@
 1 OBJE @M246@
 1 OBJE @M383@
+1 OBJE @M418@
+1 OBJE @M420@
 1 _STORY Born June 24, 1923 in Dawson, Colfax County, New Mexico to Rosa Cecelia Maracchini—just four and a half months after his maternal grandfather Giuseppe Maracchini died in the February 8, 1923 Dawson Mine #1 explosion, and two and a half years before Rosa married Alipio Panichi in Minnesota. Alipio legally adopted Joe and raised him under the Panichi surname alongside Clara, Peter, and Roseann.
 2 CONT
 2 CONT Raised in Hibbing as the eldest son in Alipio and Rosa's household alongside half-siblings Clara, Peter, and Roseann, Joe grew up carrying the Panichi surname. After serving as a World War II veteran (confirmed on his 1950 Stuntz Township census), he married Nebraska-born Mary Ann Kirchmeier, raised son Joseph Peter Panichi Jr., tended bar at the family tavern, and co-owned Panichi Drive-In Liquors in Hibbing with his brother Pete. He passed away August 16, 1993 in St. Louis County and rests at Maple Hill Cemetery.
-1 NOTE FamilySearch PID: GW4S-3ZG (11 sources). PARENTAGE NOTE: Born June 24, 1923 in Dawson, NM—2½ years before Rosa Maracchini married Alipio Panichi (Dec 7, 1925, MOMS 171-142). Family history confirms Joe was Rosa's biological son and not Alipio's, though Alipio raised him as his own son (enumerated as 'Son' on 1930 & 1940 Hibbing censuses; Joe listed Alipio Panichi & Rose Maracchini on his April 1942 SS-5 NUMIDENT; 1993 MN Death Index records mother's maiden name 'Marcchini'). Joe's 1923 New Mexico birth certificate became public under NM's 100-year rule in June 2023 and can be ordered from NM DOH Vital Records to confirm his biological father. Buried Maple Hill Cemetery (FG #20022033). U.S. VA BIRLS Death File (BIRLS-14253442) confirms U.S. Army active duty from June 2, 1943 to February 10, 1946 (entered age 19, released age 22). Per family knowledge, Alipio Panichi legally adopted Joe after marrying Rosa in December 1925 (modeled with Rosa as biological mother and Alipio as step-father to preserve the pre-marriage biological distinction).
+1 NOTE FamilySearch PID: GW4S-3ZG (11 sources). PARENTAGE NOTE: Born June 24, 1923 in Dawson, NM—2½ years before Rosa Maracchini married Alipio Panichi (Dec 7, 1925, MOMS 171-142). Family history confirms Joe was Rosa's biological son and not Alipio's, though Alipio raised him as his own son (enumerated as 'Son' on 1930 & 1940 Hibbing censuses; Joe listed Alipio Panichi & Rose Maracchini on his April 1942 SS-5 NUMIDENT; 1993 MN Death Index records mother's maiden name 'Marcchini'). Joe's 1923 New Mexico birth certificate became public under NM's 100-year rule in June 2023 and can be ordered from NM DOH Vital Records to confirm his biological father. Buried Maple Hill Cemetery (FG #20022033). U.S. VA BIRLS Death File (BIRLS-14253442) confirms U.S. Army active duty from June 2, 1943 to February 10, 1946 (entered age 19, released age 22). Per family knowledge, Alipio Panichi legally adopted Joe after marrying Rosa in December 1925 (modeled with Rosa as biological mother and Alipio as step-father to preserve the pre-marriage biological distinction). Co-founded Panichi Drive-In Liquors (Arrowhead Liquor, Inc., MN SOS File M-1134, inc. May 15, 1953, CEO Joseph P. Panichi, 602 E. Howard St., Hibbing—two blocks east of Monarch Bar, operating until 1992). June 30, 1942 WWII Draft Card (ARK QLFS-51Z6) stamped '2-10-46 Hon. Disc. U.S.A.' confirms VA BIRLS discharge date; actual 1993 obit held offline at IRRC /details/8/54616 (Vol. 15 p. RGS 11).
 1 EVEN U.S. Army Service (World War II, 1943–1946)
 2 _ID ev-mil-joe-panichi-wwii
 2 TYPE military
@@ -19076,6 +19164,14 @@
 2 _COUNTRY US
 2 _SORT 0
 2 NOTE Served on active duty in the U.S. Army during World War II from June 2, 1943 to February 10, 1946 (U.S. Department of Veterans Affairs BIRLS Death File, BIRLS-14253442; also confirmed WWII Veteran on the 1950 Stuntz Township, MN Census).
+1 EVEN Co-Founded Panichi Drive-In Liquors (Arrowhead Liquor, Inc.)
+2 _ID ev-joe-panichi-arrowhead-liquor-1953
+2 TYPE occupation
+2 DATE 1953
+3 PHRASE May 15, 1953 – 1992
+2 PLAC 602 East Howard Street, Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Incorporated Arrowhead Liquor, Inc. (MN SOS M-1134, CEO Joseph P. Panichi) two blocks east of his father’s Monarch Bar, co-owning Panichi Drive-In Liquors with brother Peter Vincent Panichi for nearly four decades.
 0 @I638@ INDI
 1 EXID mary-ann-kirchmeier-panichi
 2 TYPE https://sather.family/person
@@ -19136,6 +19232,7 @@
 1 OBJE @M89@
 1 OBJE @M383@
 1 OBJE @M401@
+1 OBJE @M418@
 1 _STORY Born at home in Boeing Location, Hibbing, Minnesota on July 9, 1926 to Alipio Panichi and Rosa Cecelia Maracchini; older sister of Peter Vincent Panichi and Roseann Pierina (Panichi) Rutar, and younger half-sister of Joseph Peter Panichi. Raised in North Hibbing and near Frank Hibbing Park, she graduated from Hibbing High School and worked at Huffer Drug.
 2 CONT
 2 CONT On May 28, 1949 she married Rano Vincent Bugliosi at Immaculate Conception Catholic Church in Hibbing, raising three children—David Joseph (b. 1950), Jerald ('Jerry') Joseph (b. 1952), and Susan Claire Schleppegrell (b. 1956). A devoted parishioner of Blessed Sacrament Catholic Church, curler, ceramic artist, and member of her high school 'Club 13' circle, she lived to age 92 and rests beside Rano at Maple Hill Cemetery.
@@ -22070,27 +22167,39 @@
 2 SURN Delasky
 1 SEX M
 1 _LIVING N
-1 _SIDE koopman
+1 _SIDE rutar
 1 _CONF verified
 1 BIRT
 2 DATE 5 NOV 1895
 3 PHRASE November 5, 1895
-2 PLAC Pennsylvania, United States
-2 _COUNTRY US
+2 PLAC Wanchansky, Russian Poland
+2 _COUNTRY Poland
 1 DEAT
 2 DATE 2 MAY 1975
 3 PHRASE May 2, 1975
 2 PLAC St. Louis County, Minnesota, United States
-1 OCCU Truck driver, Village of Hibbing · WWI Veteran
-1 NOTE Full brother of Wanda Deleski. 1910 Virginia census (age 14, b. PA) & 1950 Hibbing census (ED 69-105 Sh. 28, m. Mary Ceglisk); WWI veteran (MNHS WW1Q-11241781 & WW1B-103305); MNHS Death 1975-MN-012551 (MMN Lasota).
-1 EVEN U.S. Military Service (World War I)
+1 OCCU Logging-Camp Cookee & School Janitor
+1 OBJE @M417@
+1 _STORY Born November 5, 1895 in Russian Poland (recorded as 'Wanchansky, Russia' on his 1917 WWI draft card—possibly Wąchock in Radom gubernia) to Michael Delasky and Michalena Lasota, Zigmond immigrated to the United States in 1906 with his mother and sisters Wanda and Mary to join his father in Iola, Kansas.
+2 CONT
+2 CONT Moving north to Virginia, Minnesota by 1910, he worked as a logging-camp cookee for the Virginia & Rainy Lake Company at Camp #59 in Cusson (supporting his parents) before moving to Chicago, Illinois and serving in World War I. Returning to northern Minnesota with wife Mary Majdanowski (1900–1990) and son Edward M. Delasky (1920–1963), he worked as a public-school janitor in Willow Valley Township (1950 census) before passing away May 2, 1975 in St. Louis County at age seventy-nine.
+1 NOTE FamilySearch PID: GCYG-T8F. Primary-scan correction: 1910 Virginia census (ED 237 Sh. 14B, 'Russia Pol', imm. 1906), signed June 1, 1917 WWI Draft Card ('Zigmond Dellasky', b. 'Wanchansky, Russia'), and April 6, 1950 Willow Valley Twp. census (ED 69-203 Sh. 71, 'Poland', School Janitor) all prove Polish birth—correcting prior Pennsylvania error (which was wife Mary Majdanowski’s birthplace!). WWI vet (MNHS WW1Q-11241781 [includes photo!] & WW1B-103305, Chicago res.); MNHS Death 1975-MN-012551 (MMN LASOTA).
+1 EVEN World War I Military Service
 2 _ID ev-mil-zigmond-delasky-wwi
 2 TYPE military
 2 DATE 1918
-3 PHRASE World War I
-2 PLAC Chicago, Illinois, United States
+3 PHRASE World War I (1917–1919)
+2 PLAC Chicago, Illinois (U.S. Military Service)
 2 _SORT 0
-2 NOTE Confirmed World War I veteran via MNHS WWI Service Questionnaire (WW1Q-11241781, includes photograph) and MNHS WWI Bonus Claim (WW1B-103305, allowed).
+2 NOTE Registered for the draft at Virginia & Rainy Lake Co. Camp #59 in Cusson (June 1, 1917, signed 'Zigmond Dellasky', born 'Wanchansky, Russia'), moved to Chicago, and served in World War I (MNHS WWI Service Questionnaire WW1Q-11241781 & WWI Bonus WW1B-103305, Allowed).
+1 EVEN 1950 U.S. Census — School Janitor in Willow Valley Township
+2 _ID ev-zigmond-delasky-1950
+2 TYPE census
+2 DATE 1950
+3 PHRASE April 6, 1950
+2 PLAC Willow Valley Township, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Enumerated with Pennsylvania-born wife Mary (Majdanowski) Delasky (age 50) in Willow Valley Township, working as a public-school janitor (ED 69-203, Sheet 71, Lines 16–17).
 0 @I778@ INDI
 1 EXID sib-mary-delasky
 2 TYPE https://sather.family/person
@@ -22099,14 +22208,15 @@
 2 SURN Delasky
 1 SEX F
 1 _LIVING N
-1 _SIDE koopman
+1 _SIDE rutar
 1 _CONF verified
 1 BIRT
 2 DATE ABT 1897
 3 PHRASE c. 1896–1897
-2 PLAC Pennsylvania, United States
-2 _COUNTRY US
-1 NOTE Full sister of Wanda Deleski. Enumerated age 13, born Pennsylvania, in the 1910 Virginia Ward 2, St. Louis Co., MN census (ED 237 Sh. 14B, 4 of 4 children living).
+2 PLAC Russian Poland
+2 _COUNTRY Poland
+1 _STORY Second daughter of Michael Delasky and Michalena Lasota, born around 1896–1897 in Russian Poland just as her father emigrated to America. She crossed the Atlantic in 1906 with her mother, Wanda, and Zigmond to join Michael in Iola, Kansas, and was enumerated at age thirteen with her parents at 227 Oak Street in Virginia, Minnesota on the 1910 U.S. Census. Her later marriage and residence remain open archival leads.
+1 NOTE FamilySearch PID: GCYG-BFD. Primary-scan correction: 1910 Virginia Ward 2 census (ED 237 Sh. 14B, Line 63) proves birthplace 'Russia Pol', imm. 1906 (correcting prior Pennsylvania error). Not in MNHS Deaths 1955–2001 under MMN=LASOTA (likely died before 1955 or moved out of state, e.g., Chicago); check Mike’s 1918 Alien Reg. (Roll 331 Frame 0574) & MOMS St. Louis Co. marriages (1912–1928).
 0 @I779@ INDI
 1 EXID sib-mary-maracchini-fiori
 2 TYPE https://sather.family/person
@@ -22285,18 +22395,18 @@
 1 _SIDE koopman
 1 _CONF verified
 1 BIRT
-2 DATE 28 FEB 1913
-3 PHRASE February 28, 1913
-2 PLAC St. Louis County, Minnesota, United States
+2 DATE 4 MAR 1914
+3 PHRASE March 4, 1914
+2 PLAC Dawson, Colfax County, New Mexico, United States
 2 _COUNTRY US
 1 DEAT
 2 DATE 2 FEB 2009
 3 PHRASE February 2, 2009
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
-1 _STORY Born in late February or early March 1913/1914 to Giuseppe Maracchini and Clara Neirotti, Louise spent her early years between Hibbing and Dawson, New Mexico before growing up in Hibbing after her parents’ deaths in 1919 and 1923. She graduated from Hibbing High School in 1933 and married Andrew Selvo Sr. in Hibbing on July 27, 1935.
+1 _STORY Born March 4, 1914 in the coal camp of Dawson, Colfax County, New Mexico to Giuseppe Maracchini and Clara Neirotti, Louise spent her childhood between Dawson and Hibbing before growing up on Minnesota’s Iron Range after her parents’ deaths in 1919 and 1923. She graduated from Hibbing High School in 1933 and married Andrew Selvo Sr. in Hibbing on July 27, 1935.
 2 CONT
-2 CONT Together they raised their family in Hibbing, including son Andrew D. ('Andy') Selvo Jr. (1940–2024). The last surviving child of Giuseppe and Clara Maracchini, Louise lived to age ninety-four, passing away in Hibbing on February 2, 2009 and resting beside Andrew at Maple Hill Cemetery.
-1 NOTE FamilySearch PID: GZ8F-FLS. Note minor birth-date conflict: MNHS Birth 1913-28072 records Feb 28, 1913 in St. Louis Co. (MMN Neirotti), whereas SSDI & later records give March 4, 1914 in Dawson, NM. Verified via 1920, 1930 & 1950 Hibbing Censuses (ED 69-105 Sh. 19), Hibbing HS Hematite 1933 p. 41, July 27, 1935 marriage to Andrew Selvo, Feb 2009 obit, and Maple Hill Cemetery.
+2 CONT Together they raised their family at 2316 3rd Ave. East in Hibbing, including son Andrew D. ('Andy') Selvo Jr. (1940–2024). The last surviving child of Giuseppe and Clara Maracchini, Louise lived to age ninety-four, passing away in Hibbing on February 2, 2009 and resting beside Andrew at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GZ8F-FLS. Birth date (March 4, 1914) & birthplace (Dawson, NM) corroborated across three independent primary records: 1950 Hibbing Census (2316 3rd Ave. E., Line 25, age 36, b. New Mexico, ARK 6F99-HSZV), SSDI (ARK JGP8-7ZC), and Feb 2009 obituary (ARK X91L-5GKP). (Earlier unnamed Feb 28, 1913 St. Louis Co. birth MNHS 1913-28072 belongs to an earlier infant sibling who died young.) Also verified via Hibbing HS Hematite 1933 p. 41, July 27, 1935 marriage to Andrew Selvo, and Maple Hill Cemetery.
 1 EVEN Graduated from Hibbing High School
 2 _ID ev-louise-hs-1933
 2 TYPE education
@@ -22536,6 +22646,7 @@
 3 PHRASE c. 1875
 2 PLAC Piedmont, Italy
 1 OBJE @M410@
+1 OBJE @M421@
 1 _STORY Sister of Clara (Neirotti) Maracchini, remembered in family lore as 'Aunt Rose Viora' of Hibbing. Immigrating from Italy around 1900 with her husband Battista Viora, she settled at 512 Garfield Street in Hibbing—just four doors down from her parents Giuseppe and Maria Neirotti and sister Teresa Romani at 504 Garfield Street.
 2 CONT
 2 CONT When Clara died suddenly in Dawson, New Mexico in October 1919, Rosa and Battista stepped in immediately: the January 17, 1920 census captures fifteen-year-old niece Rosa Maracchini and her younger siblings sheltered under the Viora roof on Garfield Street.
@@ -22555,6 +22666,7 @@
 3 PHRASE c. 1872
 2 PLAC Italy
 1 OBJE @M410@
+1 OBJE @M421@
 1 _STORY Italian immigrant who arrived in 1899 (naturalized 1909) and owned his home free of mortgage at 512 Garfield Street in Hibbing with wife Rosa (Neirotti) Viora, four doors from the Neirotti and Romani households. After Clara Maracchini’s October 1919 death in Dawson, Battista and Rosa sheltered the Maracchini children in January 1920.
 1 NOTE 1920 U.S. Census, Hibbing Village, ED 170, Sheet 22B, Line 98 (512 Garfield St., Head, O F, M W 47, imm. 1899, Na 1909, Italy).
 0 @I797@ INDI
@@ -22584,6 +22696,7 @@
 1 OBJE @M409@
 1 OBJE @M410@
 1 OBJE @M412@
+1 OBJE @M421@
 1 _STORY Youngest daughter of Giuseppe Antonio Neirotti and Maria Bretto, born July 13, 1888 in Piedmont, Italy. She crossed the Atlantic at age eleven with her mother and sister Clara aboard S.S. La Champagne in May 1900 to join her father in Hibbing.
 2 CONT
 2 CONT Marrying Giochino ('Joseph H.') Romani around 1908, she lived alongside her parents at 504 Garfield Street—and after Clara died in 1919 and Giuseppe Maracchini perished in the 1923 Dawson mine explosion, Teresa and Joe Romani helped raise her widowed mother Maria and orphaned nephew Joseph Anthony Maracchini (enumerated in their household in 1930). Living nearly a full century to age ninety-nine, she passed away in Hibbing on February 21, 1988.
@@ -22615,28 +22728,6 @@
 1 _STORY Italian immigrant who arrived in 1902 (naturalized 1911) and married Teresa Francesca Neirotti around 1908. From their home at 504 Garfield Street in Hibbing, he and Teresa cared for Teresa’s aging parents and raised orphaned nephew Joseph Anthony Maracchini after the 1923 Dawson mine disaster—so closely that Joseph named 'G. H. Romani, uncle' as his next of kin on his 1940 WWII draft card.
 1 NOTE 1920 (ED 170 Sh. 22B) & 1930 (504 Garfield St., Joseph H. Romani, age 55) Hibbing Censuses; IRRC Obituary /details/8/33126 (Joe Romani, age 88, d. 5/8/1963, Maple Hill Cemetery).
 0 @I799@ INDI
-1 EXID sib-baby-girl-maracchini-1913
-2 TYPE https://sather.family/person
-1 NAME Infant Daughter /Maracchini/
-2 GIVN Infant Daughter
-2 SURN Maracchini
-1 SEX F
-1 _LIVING N
-1 _SIDE rutar
-1 _CONF verified
-1 BIRT
-2 DATE MAY 1913
-3 PHRASE May 1913
-2 PLAC United States
-1 DEAT
-2 DATE 1 JAN 1914
-3 PHRASE January 1, 1914
-2 PLAC Dawson, Colfax County, New Mexico, United States
-1 BURI
-2 PLAC Dawson Cemetery, Dawson, Colfax County, New Mexico
-1 _STORY Infant daughter of Giuseppe Maracchini and Clara Neirotti who died on New Year’s Day, January 1, 1914, in Dawson, Colfax County, New Mexico at eight months old—one of the three infant losses later recalled by niece Roseann (Panichi) Rutar.
-1 NOTE FamilySearch PID: GXD4-BWK ('Baby Girl Maracchini', May 1913–1 January 1914); New Mexico Deaths 1889–1945 & NMDI mar1.txt ('MARACHNI FEMALE 01 01 14 COLFAX 084' = 8 months old); buried Dawson Cemetery.
-0 @I800@ INDI
 1 EXID sp-joseph-scipioni
 2 TYPE https://sather.family/person
 1 NAME Joseph /Scipioni/
@@ -22659,7 +22750,7 @@
 1 OCCU Fireman
 1 _STORY Born January 22, 1900 in Hibbing, Minnesota to Sassoferrato native David Scipioni and Piedmontese immigrant Aurelia Neirotti—making him the maternal first cousin of his wife Pierena Maracchini (and sharing Sassoferrato Baiocco roots through his paternal grandmother). Working as a fireman in Hibbing, he and Pierena raised two sons, John David (1927–1984) and Joseph Alipio (1929–1983), while caring for his widowed mother Aurelia at home. He passed away March 7, 1965 at age sixty-five and rests at Maple Hill Cemetery.
 1 NOTE FamilySearch PID: GZ8F-YY3. MNHS Birth 1900-22904 (MMN Neirotti); MNHS Death 1965-MN-006793; IRRC Obituary /details/8/33923; 1930/1940/1950 Hibbing Censuses (ED 69-118 Sh. 71); 1942 WWII Draft Card (ARK 1:1:QLFS-6K4C).
-0 @I801@ INDI
+0 @I800@ INDI
 1 EXID ch-john-david-scipioni
 2 TYPE https://sather.family/person
 1 NAME John David /Scipioni/
@@ -22691,7 +22782,7 @@
 2 PLAC U.S. Naval Reserve
 2 _SORT 0
 2 NOTE Served in the U.S. Naval Reserve during the WWII era; Hibbing draft card (Aug 26, 1946, ARK QLF9-L5HW) bears official stamp '8-20-46 Hon. Disc. USNR.'
-0 @I802@ INDI
+0 @I801@ INDI
 1 EXID ch-joseph-alipio-scipioni
 2 TYPE https://sather.family/person
 1 NAME Joseph Alipio /Scipioni/
@@ -22714,7 +22805,7 @@
 2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
 1 _STORY Younger son of Joseph Scipioni and Pierena Maracchini, born July 23, 1929 in Hibbing and given the middle name Alipio in honor of his uncle Alipio Panichi. Enumerated at age twenty with his parents and grandmother Aurelia in the 1950 Hibbing census, he lived his life in Hibbing before dying April 9, 1983 at age fifty-three.
 1 NOTE FamilySearch PID: GJRG-4R6. 1950 Hibbing Census (ED 69-118 Sh. 71); MN Death Index (MMN MARACCHINI); SSDI.
-0 @I803@ INDI
+0 @I802@ INDI
 1 EXID sp-andrew-selvo-sr
 2 TYPE https://sather.family/person
 1 NAME Andrew /Selvo/
@@ -22736,7 +22827,7 @@
 2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
 1 _STORY Born March 19, 1910 in Minnesota, Andrew Selvo Sr. married Louise Maracchini in Hibbing on July 27, 1935. Together they raised their family in Hibbing, including son Andrew D. ('Andy') Selvo Jr. (1940–2024), sharing sixty-three years of marriage before Andrew’s death on July 27, 1998.
 1 NOTE MNHS Death 1998-MN-021278 (MMN CORNELIO); 1950 Hibbing Census (ED 69-105 Sh. 19); son Andy Selvo’s Dec 2024 Dougherty Funeral Home obituary.
-0 @I804@ INDI
+0 @I803@ INDI
 1 EXID sp-ersaline-lee-selvo
 2 TYPE https://sather.family/person
 1 NAME Ersaline /Maracchini/
@@ -22758,7 +22849,7 @@
 3 PHRASE 2001
 1 _STORY Known as Lee, she married Joseph Anthony Maracchini in St. Louis County, Minnesota in September 1943 (announced September 23, 1943), deepening the Selvo–Maracchini family bond forged by Joseph’s sister Louise and Andrew Selvo.
 1 NOTE IRRC Marriage Announcement /details/5/4133 (Sept 23, 1943, Joseph A. Marachini & Lee Selvo); FamilySearch spouse of GZ82-F71 (1916–2001).
-0 @I805@ INDI
+0 @I804@ INDI
 1 EXID sp-michele-limoncelli
 2 TYPE https://sather.family/person
 1 NAME Michele /Limoncelli/
@@ -22797,7 +22888,7 @@
 2 PLAC Eynon, Pennsylvania → Sassoferrato, Italy
 2 _SORT 0
 2 NOTE Applied solo in Lackawanna County, PA (NARA M1490 Roll 2401 Img. 569–570) to sail aboard S.S. Paris on January 15, 1924; married Angela Nataloni in Sassoferrato on August 17, 1924.
-0 @I806@ INDI
+0 @I805@ INDI
 1 EXID sp-angela-nataloni
 2 TYPE https://sather.family/person
 1 NAME Angela /Limoncelli/
@@ -22820,7 +22911,7 @@
 2 PLAC Albuquerque, Bernalillo County, New Mexico, United States
 1 _STORY Born April 19, 1904 in Coldellanoce, Sassoferrato, Marche, Italy, Angela Nataloni married Michele Limoncelli in Sassoferrato on August 17, 1924 and immigrated to America in 1925. She became stepmother to Ernest and Clara Lemoncelli alongside her own children Divo, Velia, Danilo, and Fred between Eynon, Pennsylvania and Dawson, New Mexico—settling in Albuquerque after Michele’s 1940 passing and living to age ninety-four.
 1 NOTE FamilySearch PID: G9HR-541. Sassoferrato marriage Aug 17, 1924 (ARK XWTC-6RXK); 1940 Dawson Census; 1950 Albuquerque Census (ED 1-74 Sh. 24, 408 N. 15th St.); Albuquerque Journal obituary Dec 15, 1998.
-0 @I807@ INDI
+0 @I806@ INDI
 1 EXID ch-ernest-alfred-lemoncelli
 2 TYPE https://sather.family/person
 1 NAME Ernest Alfred /Lemoncelli/
@@ -22855,7 +22946,7 @@
 2 PLAC Santa Fe, New Mexico (U.S. Army Air Forces)
 2 _SORT 0
 2 NOTE Registered for the WWII draft in Dawson, NM on Oct 16, 1940 (ARK QKJ1-BPYG), inducted at Santa Fe on Aug 28, 1942, and served as Sergeant (SGT), U.S. Army Air Forces (VA Nationwide Gravesite Locator, St. Francis Cemetery, Archbald, PA).
-0 @I808@ INDI
+0 @I807@ INDI
 1 EXID sp-ethel-joan-andreoli
 2 TYPE https://sather.family/person
 1 NAME Ethel Joan /Lemoncelli/
@@ -22882,7 +22973,7 @@
 1 OCCU Beauty-Shop Co-Owner & Hospital Seamstress
 1 _STORY Born August 30, 1918 in Eynon, Pennsylvania to Fortunato ('James') Andreoli and Ermelinda Boccadori. An Archbald High School Class of 1937 graduate, beauty-shop co-owner, and longtime seamstress at Mid-Valley Hospital in Peckville, she married WWII Army Air Forces veteran Ernest Alfred Lemoncelli on April 28, 1951, raising sons James and Ernest D. Lemoncelli before passing away March 28, 2012 at age ninety-three.
 1 NOTE FamilySearch PID: GK9F-3MG. Scranton Times-Tribune obituary March 31, 2012; buried St. Francis Cemetery, Eynon, PA.
-0 @I809@ INDI
+0 @I808@ INDI
 1 EXID ch-ernest-d-lemoncelli
 2 TYPE https://sather.family/person
 1 NAME Ernest D. /Lemoncelli/
@@ -22896,7 +22987,7 @@
 1 BIRT
 2 PLAC Eynon, Archbald, Lackawanna County, Pennsylvania, United States
 1 NOTE Son of Ernest Alfred Lemoncelli (1917–2004) and Ethel Joan Andreoli (1918–2012); 2nd cousin to Joleen (Rutar) Koopman. Explicitly named in Ethel Lemoncelli’s March 2012 obituary and aunt Clara (Lemoncelli) Trani’s March 2016 Pueblo Chieftain obituary ('nephew Ernest Lemoncelli of Eynon Pa.').
-0 @I810@ INDI
+0 @I809@ INDI
 1 EXID ch-james-m-lemoncelli
 2 TYPE https://sather.family/person
 1 NAME James M. /Lemoncelli/
@@ -22910,7 +23001,7 @@
 1 BIRT
 2 PLAC Lackawanna County, Pennsylvania, United States
 1 NOTE Son of Ernest Alfred Lemoncelli (1917–2004) and Ethel Joan Andreoli (1918–2012); 2nd cousin to Joleen (Rutar) Koopman. Named in mother Ethel Lemoncelli’s March 2012 Scranton Times-Tribune obituary.
-0 @I811@ INDI
+0 @I810@ INDI
 1 EXID ch-clara-lemoncelli-trani
 2 TYPE https://sather.family/person
 1 NAME Clara /Trani/
@@ -22939,7 +23030,7 @@
 2 CONT
 2 CONT Moving to Pueblo, Colorado in 1945, they raised children Madelyn Kay (1942–2016) and Louis Michael and celebrated over sixty years together before Dominic’s passing in 2000. Clara retired from Pueblo Catholic High School food services in 1973, later moved to Salt Lake City near her son, and lived to age ninety-six before returning home to rest beside Dominic at Roselawn Cemetery in Pueblo.
 1 NOTE FamilySearch PIDs: G6NS-S4Q & LYVG-BTT. Verified via 1920 Dawson Census (ED 27 Sh. 13A, age 3/12, b. NM), Pueblo Chieftain 60th anniversary notice (Aug 1, 1999), and Pueblo Chieftain obituary (March 6, 2016, chuckspeed.com/Dawson_Association/Clara_Trani2016.pdf, naming parents Michael & Maria Limoncelli and nephew Ernest Lemoncelli of Eynon, PA).
-0 @I812@ INDI
+0 @I811@ INDI
 1 EXID sp-dominic-anthony-trani
 2 TYPE https://sather.family/person
 1 NAME Dominic Anthony /Trani/
@@ -22971,6 +23062,284 @@
 2 PLAC U.S. Army
 2 _SORT 0
 2 NOTE Served as Private (PVT), U.S. Army during World War II (VA Nationwide Gravesite Locator, Roselawn Cemetery, Pueblo, CO).
+0 @I812@ INDI
+1 EXID sib-infant-maracchini-1913
+2 TYPE https://sather.family/person
+1 NAME Infant /Maracchini/
+2 GIVN Infant
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 28 FEB 1913
+3 PHRASE February 28, 1913
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE ABT 1 JAN 1914
+3 PHRASE January 1, 1914 (probable)
+2 PLAC Dawson, Colfax County, New Mexico, United States
+2 _COUNTRY United States
+1 BURI
+2 PLAC Dawson Cemetery, Dawson, Colfax County, New Mexico
+1 _STORY Infant child of Giuseppe Maracchini and Clara Neirotti born February 28, 1913 in St. Louis County, Minnesota (registered unnamed with mother’s maiden name Neirotto) who did not survive infancy—one of the three infant losses later recalled by niece Roseann (Panichi) Rutar. Probably matches the unparented Dawson death certificate for 'Baby Marachini' (female, died of pneumonia January 1, 1914 in Dawson, New Mexico).
+1 NOTE Birth established by MNHS Birth Certificate 1913-28072 (Maricchino, None, b. Feb 28, 1913, St. Louis Co., MN, MMN Neirotto)—proven distinct from sister Louise (who was born March 4, 1914 in Dawson, NM per 1950 Census, SSDI & 2009 obituary). Death probable match to Colfax Co. Certificate of Death (Jan 1, 1914, Dawson Pct. 13, Baby Marachini, Female, age 8 mos., Pneumonia, ARK FLB6-LPT; no parents listed on half-sheet).
+0 @I813@ INDI
+1 EXID sib-clara-maracchini-1919
+2 TYPE https://sather.family/person
+1 NAME Clara /Maracchini/
+2 GIVN Clara
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF probable
+1 BIRT
+2 DATE ABT OCT 1919
+3 PHRASE c. October 1919
+2 PLAC Dawson, Colfax County, New Mexico, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 5 JAN 1920
+3 PHRASE January 5, 1920
+2 PLAC Colfax County, New Mexico, United States
+2 _COUNTRY United States
+1 BURI
+2 PLAC Dawson Cemetery, Dawson, Colfax County, New Mexico
+1 _STORY Provisional infant daughter of Giuseppe Maracchini and Clara Neirotti born in October 1919 around the time her mother died of acute pelvic hemorrhage on October 11, 1919 in Dawson, New Mexico. Recorded in the New Mexico Death Index as two-month-old 'Clara Marachini' who died January 5, 1920 in Colfax County—just twelve days before her six surviving unmarried siblings were enumerated together in Hibbing, Minnesota.
+1 NOTE PROVISIONAL / PROBABLE LINK pending inspection of full Jan 5, 1920 NM state death certificate (FHL Film 2032881 / NM DOH). Source: NMDI mar1.txt ('MARACHINI CLARA 01 05 20 COLFAX 024' = 2 months old -> born Oct 6–Nov 5, 1919; Oct 11, 1919 mother Clara’s pelvic hemorrhage death is 2m 25d prior). Marked probable until parents are verified directly on the 1920 certificate.
+0 @I814@ INDI
+1 EXID sp-mary-majdanowski-delasky
+2 TYPE https://sather.family/person
+1 NAME Mary /Delasky/
+2 GIVN Mary
+2 SURN Delasky
+1 NAME Mary /Majdanowski/
+2 TYPE BIRTH
+2 SURN Majdanowski
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 1 APR 1900
+3 PHRASE April 1, 1900
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 20 FEB 1990
+3 PHRASE February 20, 1990
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY United States
+1 OBJE @M417@
+1 _STORY Born April 1, 1900 in Pittsburgh, Pennsylvania (mother’s maiden name Ceglisk), Mary Majdanowski lived in Chicago, Illinois by 1920—where she met WWI veteran Zigmond Delasky. Moving with Zigmond and son Edward M. Delasky (1920–1963) to northern St. Louis County, Minnesota (enumerated in Willow Valley Township in 1950), she lived nearly ninety years before passing away February 20, 1990.
+1 NOTE FamilySearch PID: GDKL-6CH. SSA NUMIDENT (ARK 6K7T-71FK) confirms maiden name Majdanowski & Pittsburgh, PA birth; MNHS Death 1990-MN-008178 ('Mary Delasky', MMN CEGLISK—previously misread as her own maiden name); 1940 (ARK KS2Q-GXS) & 1950 Willow Valley Twp. (ED 69-203 Sh. 71) censuses.
+0 @I815@ INDI
+1 EXID ch-edward-m-delasky
+2 TYPE https://sather.family/person
+1 NAME Edward M. /Delasky/
+2 GIVN Edward
+2 _MIDN M.
+2 SURN Delasky
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 30 AUG 1920
+3 PHRASE August 30, 1920
+2 PLAC Illinois, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 23 APR 1963
+3 PHRASE April 23, 1963
+2 PLAC St. Louis County, Minnesota, United States
+2 _COUNTRY United States
+1 BURI
+2 PLAC Greaney, St. Louis County, Minnesota
+1 _STORY Son of Zigmond Delasky and Mary Majdanowski, born August 30, 1920. Growing up in St. Louis County, Minnesota (1940 census), he married Bonnie Jean Fisher in Coeur d’Alene, Idaho on June 1, 1946 and lived in Spokane, Washington (1950 census) before returning to northern Minnesota, passing away April 23, 1963 at age forty-two and resting in Greaney.
+1 NOTE FamilySearch PID: GVNV-D38. MNHS Death 1963-MN-017443 ('Edward M. Delaski (delasky)', DOB Aug 30, 1920, DOD Apr 23, 1963); 1940 St. Louis Co. (ARK KS2Q-GX3) & 1950 Spokane WA (ARK 6X1H-4XNM) censuses.
+0 @I816@ INDI
+1 EXID sp-frank-h-shimek
+2 TYPE https://sather.family/person
+1 NAME Frank H. /Shimek/
+2 GIVN Frank
+2 _MIDN H.
+2 SURN Shimek
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 28 FEB 1898
+3 PHRASE February 28, 1898
+2 PLAC New Prague, Scott County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 19 APR 1966
+3 PHRASE April 19, 1966
+2 PLAC Hennepin County, Minnesota, United States
+2 _COUNTRY United States
+1 BURI
+2 PLAC Calvary Cemetery, Grand Forks, Grand Forks County, North Dakota
+1 _STORY Born February 28, 1898 in New Prague, Minnesota, Frank H. Shimek married Helen Marion Delasky in St. Louis County on June 23, 1930. Living in Greaney and East Grand Forks (Grand Forks Township, Polk County), they raised a large family before Frank passed away in April 1966 at age sixty-eight.
+1 NOTE FamilySearch PID: GMPW-VVH. WWII Draft Card (ARK QLFS-QFM3); 1950 Grand Forks Twp. census (ARK 6FM5-VHV6); IRRC Obituary /details/8/34196 (CB 504).
+0 @I817@ INDI
+1 EXID ch-joseph-robert-shimek
+2 TYPE https://sather.family/person
+1 NAME Joseph Robert /Shimek/
+2 GIVN Joseph
+2 _MIDN Robert
+2 SURN Shimek
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 18 MAR 1931
+3 PHRASE March 18, 1931
+2 PLAC Greaney, St. Louis County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 11 JAN 1992
+3 PHRASE January 11, 1992
+2 PLAC Duluth, St. Louis County, Minnesota, United States
+2 _COUNTRY United States
+1 NOTE MNHS Birth DC-73646 (MMN Delaski) & MNHS Death 1992-MN-002244 (MMN DELASKY).
+0 @I818@ INDI
+1 EXID ch-william-james-shimek
+2 TYPE https://sather.family/person
+1 NAME William James /Shimek/
+2 GIVN William
+2 _MIDN James
+2 SURN Shimek
+2 NICK Billy
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 21 OCT 1932
+3 PHRASE October 21, 1932
+2 PLAC Polk County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 1936
+3 PHRASE 1936
+2 _COUNTRY United States
+1 NOTE MNHS Birth 1932-21660 (MMN Velasky [Delasky]); died in early childhood (1936).
+0 @I819@ INDI
+1 EXID ch-delores-ann-shimek
+2 TYPE https://sather.family/person
+1 NAME Delores Ann /Shimek/
+2 GIVN Delores
+2 _MIDN Ann
+2 SURN Shimek
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 11 SEP 1934
+3 PHRASE September 11, 1934
+2 PLAC Polk County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 1939
+3 PHRASE 1939
+2 _COUNTRY United States
+1 NOTE MNHS Birth 1934-21984 (MMN DeLasky); died in childhood (1939).
+0 @I820@ INDI
+1 EXID ch-shirley-marie-shimek-traeger
+2 TYPE https://sather.family/person
+1 NAME Shirley Marie /Traeger/
+2 GIVN Shirley
+2 _MIDN Marie
+2 SURN Traeger
+1 NAME Shirley Marie /Shimek/
+2 TYPE BIRTH
+2 SURN Shimek
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 3 NOV 1936
+3 PHRASE November 3, 1936
+2 PLAC East Grand Forks, Polk County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 19 MAR 2019
+3 PHRASE March 19, 2019
+2 PLAC Duluth, St. Louis County, Minnesota, United States
+2 _COUNTRY United States
+1 NOTE Dougherty Funeral Home obituary (March 2019) naming parents Frank & Helen (Delaski) Shimek and siblings.
+0 @I821@ INDI
+1 EXID ch-janice-annette-shimek
+2 TYPE https://sather.family/person
+1 NAME Janice Annette /Shimek/
+2 GIVN Janice
+2 _MIDN Annette
+2 SURN Shimek
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 28 JAN 1940
+3 PHRASE January 28, 1940
+2 PLAC East Grand Forks, Polk County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 2017
+3 PHRASE 2017
+2 _COUNTRY United States
+1 NOTE 1950 Grand Forks Twp. census (ARK 6FM5-VHV6); predeceased sister Shirley Traeger (2019).
+0 @I822@ INDI
+1 EXID ch-ronald-shimek
+2 TYPE https://sather.family/person
+1 NAME Ronald /Shimek/
+2 GIVN Ronald
+2 SURN Shimek
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 5 DEC 1945
+3 PHRASE December 5, 1945
+2 PLAC East Grand Forks, Polk County, Minnesota, United States
+2 _COUNTRY United States
+1 DEAT
+2 DATE 2025
+3 PHRASE 2025
+2 _COUNTRY United States
+1 NOTE 1950 Grand Forks Twp. census (ARK 6FM5-VHV6); named in sister Shirley Traeger’s 2019 obituary.
+0 @I823@ INDI
+1 EXID sib-thomas-cellino-neirotti
+2 TYPE https://sather.family/person
+1 NAME Thomas /Cellino/
+2 GIVN Thomas
+2 SURN Cellino
+2 NICK Tom
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE OCT 1882
+3 PHRASE October 1882
+2 PLAC Italy
+2 _COUNTRY Italy
+1 OCCU Iron Mine Motorman
+1 OBJE @M421@
+1 OBJE @M422@
+1 _STORY Adopted son of Giuseppe Antonio Neirotti and Maria Bretto, born October 1882 in Italy and immigrating to Hibbing, Minnesota in 1899. Enumerated as 'Thomas Nirotta, Son' on Pine Street in 1900 and explicitly as 'Tom Cellino, Son (Adopted), Iron Mine Motorman' at 504 Garfield Street in 1910, he naturalized in Duluth right alongside brother-in-law Battista Viora.
+2 CONT
+2 CONT Remembered by grandniece Roseann (Panichi) Rutar in her 2006 email as 'Uncle Tom Cellini' who lived with Rose and Aunt Rosa Viora in Hibbing before leaving one day and never being heard from again.
+1 NOTE FamilySearch PID: GFTN-S4B ('Thomas Neirotti'). Forensically proven via 1900 Hibbing Census (ED 304 Sh. 25A, Line 10, 'Thomas Nirotta', b. Oct 1882, imm. 1899, ARK M93T-VJ3), 1910 Hibbing Census (ED 235 Sh. 45A, 504 Garfield St., Line 8, 'Cellino, Tom — Son (Adopted)', misindexed 'Tom Allino', ARK M2PK-DLG), and Duluth Naturalization (IRRC /details/7/37363 Reel 41 Vol. 30 p. 87 'Tomaso Cellino', consecutive page after Battista Viora p. 86!). Solves the 'Uncle Tom Cellini' mystery in Roseann Rutar’s Jan 9, 2006 email.
 0 @F1@ FAM
 1 EXID union-will-allison
 2 TYPE https://sather.family/union
@@ -24306,9 +24675,12 @@
 1 CHIL @I783@
 2 _REL biological
 2 _CONF verified
-1 CHIL @I799@
+1 CHIL @I812@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I813@
+2 _REL biological
+2 _CONF probable
 0 @F60@ FAM
 1 EXID union-fs-fs-anne-olsdatter-lw-fs-jens-kristian-aug
 2 TYPE https://sather.family/union
@@ -24651,6 +25023,9 @@
 2 _CONF verified
 1 CHIL @I797@
 2 _REL biological
+2 _CONF verified
+1 CHIL @I823@
+2 _REL adopted
 2 _CONF verified
 0 @F78@ FAM
 1 EXID union-fs-fs-anders-colbensen--fs-berte-maria-david
@@ -27435,7 +27810,7 @@
 2 DATE 1899
 3 PHRASE April 8, 1899
 2 PLAC Hibbing, St. Louis County, Minnesota
-1 CHIL @I800@
+1 CHIL @I799@
 2 _REL biological
 2 _CONF verified
 0 @F245@ FAM
@@ -27465,9 +27840,9 @@
 0 @F247@ FAM
 1 EXID u-joseph-pierena-scipioni
 2 TYPE https://sather.family/union
-1 HUSB @I800@
+1 HUSB @I799@
 1 WIFE @I780@
-1 _P1 @I800@
+1 _P1 @I799@
 1 _P2 @I780@
 1 _STATUS married
 1 _CONF verified
@@ -27476,18 +27851,18 @@
 3 PHRASE c. 1926
 2 PLAC Hibbing, St. Louis County, Minnesota
 1 NOTE First son John David Scipioni born July 6, 1927 in Hibbing; Joseph & Pierena were maternal first cousins (children of Neirotti sisters Aurelia & Clara).
-1 CHIL @I801@
+1 CHIL @I800@
 2 _REL biological
 2 _CONF verified
-1 CHIL @I802@
+1 CHIL @I801@
 2 _REL biological
 2 _CONF verified
 0 @F248@ FAM
 1 EXID u-andrew-louise-selvo
 2 TYPE https://sather.family/union
-1 HUSB @I803@
+1 HUSB @I802@
 1 WIFE @I783@
-1 _P1 @I803@
+1 _P1 @I802@
 1 _P2 @I783@
 1 _STATUS married
 1 _CONF verified
@@ -27499,9 +27874,9 @@
 1 EXID u-joseph-lee-maracchini
 2 TYPE https://sather.family/union
 1 HUSB @I366@
-1 WIFE @I804@
+1 WIFE @I803@
 1 _P1 @I366@
-1 _P2 @I804@
+1 _P2 @I803@
 1 _STATUS married
 1 _CONF verified
 1 MARR
@@ -27512,9 +27887,9 @@
 0 @F250@ FAM
 1 EXID u-michele-maria-limoncelli
 2 TYPE https://sather.family/union
-1 HUSB @I805@
+1 HUSB @I804@
 1 WIFE @I779@
-1 _P1 @I805@
+1 _P1 @I804@
 1 _P2 @I779@
 1 _STATUS divorced
 1 _CONF verified
@@ -27526,19 +27901,19 @@
 2 _END_YEAR 1923
 2 _END_DATE_TEXT 1923
 1 NOTE Married ca. 1916; enumerated together in Dawson, NM on Jan 21, 1920 (ED 27, Sh. 13A); separated between Jan 1920 and Dec 1923 (when Michele applied solo for a passport before remarrying in Sassoferrato in Aug 1924).
-1 CHIL @I807@
+1 CHIL @I806@
 2 _REL biological
 2 _CONF verified
-1 CHIL @I811@
+1 CHIL @I810@
 2 _REL biological
 2 _CONF verified
 0 @F251@ FAM
 1 EXID u-michele-angela-limoncelli
 2 TYPE https://sather.family/union
-1 HUSB @I805@
-1 WIFE @I806@
-1 _P1 @I805@
-1 _P2 @I806@
+1 HUSB @I804@
+1 WIFE @I805@
+1 _P1 @I804@
+1 _P2 @I805@
 1 _STATUS married
 1 _CONF verified
 1 MARR
@@ -27549,29 +27924,29 @@
 0 @F252@ FAM
 1 EXID u-ernest-ethel-lemoncelli
 2 TYPE https://sather.family/union
-1 HUSB @I807@
-1 WIFE @I808@
-1 _P1 @I807@
-1 _P2 @I808@
+1 HUSB @I806@
+1 WIFE @I807@
+1 _P1 @I806@
+1 _P2 @I807@
 1 _STATUS married
 1 _CONF verified
 1 MARR
 2 DATE 1951
 3 PHRASE April 28, 1951
 2 PLAC Lackawanna County, Pennsylvania
-1 CHIL @I809@
+1 CHIL @I808@
 2 _REL biological
 2 _CONF verified
-1 CHIL @I810@
+1 CHIL @I809@
 2 _REL biological
 2 _CONF verified
 0 @F253@ FAM
 1 EXID u-dominic-clara-trani
 2 TYPE https://sather.family/union
-1 HUSB @I812@
-1 WIFE @I811@
-1 _P1 @I812@
-1 _P2 @I811@
+1 HUSB @I811@
+1 WIFE @I810@
+1 _P1 @I811@
+1 _P2 @I810@
 1 _STATUS married
 1 _CONF verified
 1 MARR
@@ -27579,12 +27954,66 @@
 3 PHRASE July 29, 1939
 2 PLAC St. John the Baptist Catholic Church, Dawson, Colfax County, New Mexico
 0 @F254@ FAM
+1 EXID u-zigmond-mary-delasky
+2 TYPE https://sather.family/union
+1 HUSB @I777@
+1 WIFE @I814@
+1 _P1 @I777@
+1 _P2 @I814@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1919
+3 PHRASE c. 1919
+2 PLAC Chicago, Cook County, Illinois (probable)
+1 DIV
+2 _END_YEAR 1975
+2 _END_DATE_TEXT May 2, 1975
+1 NOTE Both lived in Chicago ca. 1918–1920; son Edward M. born Aug 30, 1920 out of state.
+1 CHIL @I815@
+2 _REL biological
+2 _CONF verified
+0 @F255@ FAM
+1 EXID u-frank-helen-shimek
+2 TYPE https://sather.family/union
+1 HUSB @I816@
+1 WIFE @I575@
+1 _P1 @I816@
+1 _P2 @I575@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 23 JUN 1930
+3 PHRASE June 23, 1930
+2 PLAC St. Louis County, Minnesota
+1 DIV
+2 _END_YEAR 1966
+2 _END_DATE_TEXT April 19, 1966
+1 CHIL @I817@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I818@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I819@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I820@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I821@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I822@
+2 _REL biological
+2 _CONF verified
+0 @F256@ FAM
 1 HUSB @I655@
 1 _STATUS single_parent
 1 CHIL @I58@
 2 _REL step
 2 _CONF verified
-0 @F255@ FAM
+0 @F257@ FAM
 1 WIFE @I65@
 1 _STATUS single_parent
 1 CHIL @I659@
@@ -27605,7 +28034,7 @@
 1 CHIL @I664@
 2 _REL step
 2 _CONF verified
-0 @F256@ FAM
+0 @F258@ FAM
 1 HUSB @I161@
 1 _STATUS single_parent
 1 CHIL @I765@
@@ -27638,19 +28067,19 @@
 1 CHIL @I774@
 2 _REL biological
 2 _CONF probable
-0 @F257@ FAM
+0 @F259@ FAM
 1 WIFE @I450@
 1 _STATUS single_parent
 1 CHIL @I788@
 2 _REL step
 2 _CONF verified
-0 @F258@ FAM
+0 @F260@ FAM
 1 WIFE @I162@
 1 _STATUS single_parent
 1 CHIL @I774@
 2 _REL biological
 2 _CONF verified
-0 @F259@ FAM
+0 @F261@ FAM
 1 WIFE @I285@
 1 _STATUS single_parent
 1 CHIL @I494@
@@ -27659,13 +28088,13 @@
 1 CHIL @I496@
 2 _REL biological
 2 _CONF verified
-0 @F260@ FAM
+0 @F262@ FAM
 1 HUSB @I213@
 1 _STATUS single_parent
 1 CHIL @I175@
 2 _REL biological
 2 _CONF probable
-0 @F261@ FAM
+0 @F263@ FAM
 1 HUSB @I125@
 1 _STATUS single_parent
 1 CHIL @I122@
@@ -27686,421 +28115,421 @@
 1 CHIL @I555@
 2 _REL biological
 2 _CONF verified
-0 @F262@ FAM
+0 @F264@ FAM
 1 WIFE @I195@
 1 _STATUS single_parent
 1 CHIL @I82@
 2 _REL biological
 2 _CONF probable
-0 @F263@ FAM
+0 @F265@ FAM
 1 HUSB @I202@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF probable
-0 @F264@ FAM
+0 @F266@ FAM
 1 WIFE @I203@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF verified
-0 @F265@ FAM
+0 @F267@ FAM
 1 WIFE @I212@
 1 _STATUS single_parent
 1 CHIL @I148@
 2 _REL biological
 2 _CONF probable
-0 @F266@ FAM
+0 @F268@ FAM
 1 WIFE @I275@
 1 _STATUS single_parent
 1 CHIL @I157@
 2 _REL biological
 2 _CONF verified
-0 @F267@ FAM
+0 @F269@ FAM
 1 HUSB @I304@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF probable
-0 @F268@ FAM
+0 @F270@ FAM
 1 WIFE @I305@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF verified
-0 @F269@ FAM
+0 @F271@ FAM
 1 HUSB @I338@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF verified
-0 @F270@ FAM
+0 @F272@ FAM
 1 WIFE @I339@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF probable
-0 @F271@ FAM
+0 @F273@ FAM
 1 HUSB @I343@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F272@ FAM
+0 @F274@ FAM
 1 WIFE @I344@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F273@ FAM
+0 @F275@ FAM
 1 HUSB @I345@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F274@ FAM
+0 @F276@ FAM
 1 WIFE @I346@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F275@ FAM
+0 @F277@ FAM
 1 HUSB @I347@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F276@ FAM
+0 @F278@ FAM
 1 WIFE @I348@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F277@ FAM
+0 @F279@ FAM
 1 HUSB @I383@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F278@ FAM
+0 @F280@ FAM
 1 WIFE @I384@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F279@ FAM
+0 @F281@ FAM
 1 HUSB @I385@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F280@ FAM
+0 @F282@ FAM
 1 WIFE @I386@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F281@ FAM
+0 @F283@ FAM
 1 HUSB @I387@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F282@ FAM
+0 @F284@ FAM
 1 WIFE @I388@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F283@ FAM
+0 @F285@ FAM
 1 HUSB @I389@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F284@ FAM
+0 @F286@ FAM
 1 WIFE @I390@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F285@ FAM
+0 @F287@ FAM
 1 HUSB @I391@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F286@ FAM
+0 @F288@ FAM
 1 WIFE @I392@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F287@ FAM
+0 @F289@ FAM
 1 HUSB @I393@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F288@ FAM
+0 @F290@ FAM
 1 WIFE @I394@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F289@ FAM
+0 @F291@ FAM
 1 HUSB @I395@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F290@ FAM
+0 @F292@ FAM
 1 WIFE @I396@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F291@ FAM
+0 @F293@ FAM
 1 HUSB @I397@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F292@ FAM
+0 @F294@ FAM
 1 WIFE @I398@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F293@ FAM
+0 @F295@ FAM
 1 HUSB @I399@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F294@ FAM
+0 @F296@ FAM
 1 WIFE @I400@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F295@ FAM
+0 @F297@ FAM
 1 HUSB @I401@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F296@ FAM
+0 @F298@ FAM
 1 WIFE @I402@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F297@ FAM
+0 @F299@ FAM
 1 HUSB @I403@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F298@ FAM
+0 @F300@ FAM
 1 WIFE @I404@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F299@ FAM
+0 @F301@ FAM
 1 HUSB @I405@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F300@ FAM
+0 @F302@ FAM
 1 WIFE @I406@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F301@ FAM
+0 @F303@ FAM
 1 HUSB @I407@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F302@ FAM
+0 @F304@ FAM
 1 WIFE @I408@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F303@ FAM
+0 @F305@ FAM
 1 HUSB @I409@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F304@ FAM
+0 @F306@ FAM
 1 WIFE @I410@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F305@ FAM
+0 @F307@ FAM
 1 HUSB @I411@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F306@ FAM
+0 @F308@ FAM
 1 WIFE @I412@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F307@ FAM
+0 @F309@ FAM
 1 HUSB @I413@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F308@ FAM
+0 @F310@ FAM
 1 WIFE @I414@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F309@ FAM
+0 @F311@ FAM
 1 HUSB @I417@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F310@ FAM
+0 @F312@ FAM
 1 WIFE @I418@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F311@ FAM
+0 @F313@ FAM
 1 HUSB @I419@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F312@ FAM
+0 @F314@ FAM
 1 WIFE @I420@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F313@ FAM
+0 @F315@ FAM
 1 HUSB @I421@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F314@ FAM
+0 @F316@ FAM
 1 WIFE @I422@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F315@ FAM
+0 @F317@ FAM
 1 HUSB @I434@
 1 _STATUS single_parent
 1 CHIL @I432@
 2 _REL biological
 2 _CONF probable
-0 @F316@ FAM
+0 @F318@ FAM
 1 HUSB @I445@
 1 _STATUS single_parent
 1 CHIL @I443@
 2 _REL biological
 2 _CONF verified
-0 @F317@ FAM
+0 @F319@ FAM
 1 HUSB @I448@
 1 _STATUS single_parent
 1 CHIL @I277@
 2 _REL biological
 2 _CONF verified
-0 @F318@ FAM
+0 @F320@ FAM
 1 HUSB @I499@
 1 _STATUS single_parent
 1 CHIL @I340@
 2 _REL biological
 2 _CONF verified
-0 @F319@ FAM
+0 @F321@ FAM
 1 HUSB @I521@
 1 _STATUS single_parent
 1 CHIL @I520@
 2 _REL biological
 2 _CONF verified
-0 @F320@ FAM
+0 @F322@ FAM
 1 HUSB @I524@
 1 _STATUS single_parent
 1 CHIL @I523@
 2 _REL biological
 2 _CONF verified
-0 @F321@ FAM
+0 @F323@ FAM
 1 HUSB @I602@
 1 _STATUS single_parent
 1 CHIL @I600@
 2 _REL biological
 2 _CONF verified
-0 @F322@ FAM
+0 @F324@ FAM
 1 HUSB @I619@
 1 _STATUS single_parent
 1 CHIL @I617@
 2 _REL biological
 2 _CONF verified
-0 @F323@ FAM
+0 @F325@ FAM
 1 HUSB @I621@
 1 _STATUS single_parent
 1 CHIL @I184@
 2 _REL biological
 2 _CONF verified
-0 @F324@ FAM
+0 @F326@ FAM
 1 HUSB @I623@
 1 _STATUS single_parent
 1 CHIL @I453@
 2 _REL biological
 2 _CONF verified
-0 @F325@ FAM
+0 @F327@ FAM
 1 HUSB @I624@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F326@ FAM
+0 @F328@ FAM
 1 WIFE @I625@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F327@ FAM
+0 @F329@ FAM
 1 HUSB @I634@
 1 _STATUS single_parent
 1 CHIL @I92@
 2 _REL biological
 2 _CONF verified
-0 @F328@ FAM
+0 @F330@ FAM
 1 HUSB @I635@
 1 _STATUS single_parent
 1 CHIL @I93@
 2 _REL biological
 2 _CONF verified
-0 @F329@ FAM
+0 @F331@ FAM
 1 WIFE @I167@
 1 _STATUS single_parent
 1 CHIL @I637@
 2 _REL biological
 2 _CONF verified
-0 @F330@ FAM
+0 @F332@ FAM
 1 HUSB @I166@
 1 _STATUS single_parent
 1 CHIL @I637@
 2 _REL step
 2 _CONF verified
-0 @F331@ FAM
+0 @F333@ FAM
 1 HUSB @I104@
 1 _STATUS single_parent
 1 CHIL @I685@
@@ -35790,10 +36219,10 @@
 1 NOTE 1920 Federal Census of Dawson, New Mexico capturing coal miner Mike Lemoncelli (24, Italy), wife Mary (18, MN), son Ernest (3, PA), and three-month-old daughter Clara (NM) together shortly before Maria’s departure to Italy.
 1 _TRANS Dwelling 267, Lines 9–12: Lemoncelli Mike (Head, 24, Italy, Miner—Coal mine), Mary (Wife, 18, Minnesota), Ernest (Son, 3, Pennsylvania), Clara (Daughter, 3/12, New Mexico).
 1 _ANAL Establishes the intact Limoncelli household in Dawson on Jan 21, 1920 (no boarders, no Fiori neighbors on Sheet 13A) and confirms Ernest’s PA birthplace and Clara’s NM birth.
-1 _PERSON @I805@
+1 _PERSON @I804@
 1 _PERSON @I779@
-1 _PERSON @I807@
-1 _PERSON @I811@
+1 _PERSON @I806@
+1 _PERSON @I810@
 0 @M412@ OBJE
 1 EXID art-c1930-romani-neirotti-hibbing
 2 TYPE https://sather.family/artifact
@@ -35850,7 +36279,7 @@
 1 NOTE Selective Service card for Pierena Scipioni’s elder son John David Scipioni (born July 6, 1927, Hibbing), stamped '8-20-46 Hon. Disc. USNR' and listing mother Mrs. Priena Scipioni at 2521 4th Ave. East.
 1 _TRANS DSS 166 / 8-20-46 Hon. Disc. USNR — John David Scipioni, 2521 4th Ave. E., Hibbing, MN; Age 19, DOB July 6, 1927, Hibbing; Contact: Mrs. Priena Scipioni (Mother); 5'8½", 150 lbs, hazel eyes, brown hair.
 1 _ANAL Establishes John David Scipioni’s WWII-era U.S. Naval Reserve service and Pierena’s 1946 Hibbing street address.
-1 _PERSON @I801@
+1 _PERSON @I800@
 1 _PERSON @I780@
 0 @M415@ OBJE
 1 EXID art-press-dawson-news-1921-may
@@ -35890,6 +36319,132 @@
 1 _ANAL Directly corroborates the family’s seasonal summer-Hibbing / winter-Dawson migration pattern.
 1 _PERSON @I167@
 1 _PERSON @I177@
+0 @M417@ OBJE
+1 EXID art-c1950-zigmond-delasky
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1950-zigmond-delasky-willow-valley.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1950 U.S. Census — Zigmond & Mary (Majdanowski) Delasky (Willow Valley Twp., MN)
+2 _PATH family/artifacts/c1950-zigmond-delasky-willow-valley.jpg
+1 _TYPE census
+1 _YEAR 1950
+1 _DATE_TEXT April 6, 1950
+1 _PLAC Willow Valley Township, St. Louis County, Minnesota
+1 _REPO National Archives (NARA 1950 Census, ED 69-203, Sheet 71)
+1 NOTE 1950 Federal Census of Willow Valley Township confirming Zigmond Delasky (age 55, born Poland, naturalized, Public School Janitor) and wife Mary Majdanowski Delasky (age 50, born Pennsylvania).
+1 _TRANS Lines 16–17: Delasky, Zigmond (Head, W M 55 Mar, Poland, Natz Yes, Janitor — School, Gov't); Mary (Wife, W F 50 Mar, Pennsylvania).
+1 _ANAL Resolves the prior GEDCOM error attributing Pennsylvania birth to Zigmond and sister Mary—Pennsylvania was wife Mary Majdanowski’s birthplace.
+1 _PERSON @I777@
+1 _PERSON @I814@
+0 @M418@ OBJE
+1 EXID art-c1940-alipio-panichi-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1940-alipio-panichi-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1940 U.S. Census — Alipio & Rose Panichi Household (1833 8th Ave. E., Hibbing)
+2 _PATH family/artifacts/c1940-alipio-panichi-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1940
+1 _DATE_TEXT April 5, 1940
+1 _PLAC 1833 8th Avenue East, Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch (ED 69-74A, Sheet 61A)
+1 _URL https://familysearch.org/ark:/61903/1:1:KS2Q-9PQ
+1 NOTE 1940 Federal Census showing Alipio Panichi (Proprietor — Cocktail Lounge, owning an $8,000 home) with wife Rose and children Joseph (16, b. New Mexico), Clara (13), Peter (12), and Roseann (3).
+1 _TRANS 1833 8th Ave E: Panichi Alipio (45, Italy, Proprietor — Cocktail Lounge, Home $8,000), Rose (36, MN), Joseph (16, New Mexico), Clara (13, MN), Peter (12, MN), Roseann (3, MN).
+1 _ANAL Documents the post-Repeal prosperity of The Monarch Bar (home value rising >5x from $1,500 in 1930 to $8,000 in 1940) and Joe’s New Mexico birthplace.
+1 _PERSON @I166@
+1 _PERSON @I167@
+1 _PERSON @I637@
+1 _PERSON @I639@
+1 _PERSON @I165@
+1 _PERSON @I164@
+0 @M419@ OBJE
+1 EXID art-c1950-alipio-panichi-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1950-alipio-panichi-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1950 U.S. Census — Alipio, Rose, Peter & Roseann Panichi (1833 8th Ave. E., Hibbing)
+2 _PATH family/artifacts/c1950-alipio-panichi-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1950
+1 _DATE_TEXT April 13, 1950
+1 _PLAC 1833 8th Avenue East, Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch (ED 69-109, Sheet 22)
+1 _URL https://familysearch.org/ark:/61903/1:1:6F9W-C8FL
+1 NOTE 1950 Federal Census of 1833 8th Ave. E., Hibbing showing Alipio Panichi (56, Bartender — Tavern, own business) and son Peter Vincent Panichi (22, Bartender — Tavern, 48 hrs/wk) working together at The Monarch Bar alongside Rose and Roseann.
+1 _TRANS 1833 8th Ave E: Panichi Alipo (56, Italy, Bartender — Tavern, O), Rose (45, MN), Peter (22, MN, Bartender — Tavern, P, 48 hrs), Roseann (13, MN).
+1 _ANAL Establishes Peter Panichi bartending alongside his father at The Monarch Bar three years before co-founding Panichi Drive-In Liquors.
+1 _PERSON @I166@
+1 _PERSON @I167@
+1 _PERSON @I165@
+1 _PERSON @I164@
+0 @M420@ OBJE
+1 EXID art-draft-joe-panichi-1942
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/draft-joe-panichi-1942.jpg
+2 FORM image/jpeg
+3 MEDI military_record
+2 TITL Joseph Peter Panichi — 1942 WWII Draft Card & Army Discharge Stamp (Hibbing, MN)
+2 _PATH family/artifacts/draft-joe-panichi-1942.jpg
+1 _TYPE military_record
+1 _YEAR 1942
+1 _DATE_TEXT June 30, 1942
+1 _PLAC Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch (Local Board No. 6, Serial N-530)
+1 _URL https://familysearch.org/ark:/61903/1:1:QLFS-51Z6
+1 NOTE World War II Selective Service registration card signed 'Joe Panichi' on June 30, 1942 in Hibbing, listing DOB June 24, 1923 in Dawson, New Mexico, contact Alipio Panichi (1833 8th Ave. E.), and bearing the official stamp '2-10-46 Hon. Disc. U.S.A.'
+1 _TRANS 2-10-46 Hon. Disc. U.S.A. — Joe Peter Panichi, 1833 8th Ave. E., Hibbing, MN; Age 19, DOB June 24, 1923, Dawson, N. Mexico; Contact: Alipio Panichi; Employer: Pat Dargan, 2922 2nd Ave W., Salesman; 5'7", 150 lbs, brown eyes/hair, freckled, scar right eyebrow.
+1 _ANAL Independently corroborates Joe’s VA BIRLS honorable discharge date (Feb. 10, 1946), Dawson birthplace, signature, and physical description.
+1 _PERSON @I637@
+1 _PERSON @I166@
+0 @M421@ OBJE
+1 EXID art-c1900-neirotti-cellino-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1900-neirotti-cellino-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1900 U.S. Census — Neirotti, Thomas Cellino, Viora & Maracchini Neighbors (Pine St., Hibbing)
+2 _PATH family/artifacts/c1900-neirotti-cellino-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1900
+1 _DATE_TEXT June 23, 1900
+1 _PLAC Pine Street, Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch (ED 304, Sheet 25A)
+1 _URL https://familysearch.org/ark:/61903/1:1:M93T-VJ3
+1 NOTE 1900 Federal Census taken weeks after Maria, Clara, and Teresa Neirotti arrived from Italy: Giuseppe & Maria Neirotti live on Pine Street with adopted son Thomas (b. Oct 1882), Clara (16), Teresa (12), and boarders Battista & Rosa Viora—while 22-year-old Joseph Maracchini boards right next door with David & Aurelia Scipioni eight months before marrying Clara.
+1 _TRANS Line 7: Marakini, Joseph (22, Nov 1877, Single, Italy, imm. 1899). Lines 8–14: Nirotta Guiseppa (58), Maria (50), Thomas (Son, Oct 1882, 17, Italy, Iron Miner), Clara (16), Teresa (12); Viorra Battista (29), Rosa (26).
+1 _ANAL Establishes the exact moment Giuseppe Maracchini met Clara Neirotti in Hibbing and documents adopted son Thomas Cellino’s 1899 arrival.
+1 _PERSON @I224@
+1 _PERSON @I225@
+1 _PERSON @I178@
+1 _PERSON @I797@
+1 _PERSON @I823@
+1 _PERSON @I795@
+1 _PERSON @I796@
+1 _PERSON @I177@
+0 @M422@ OBJE
+1 EXID art-c1910-neirotti-cellino-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1910-neirotti-cellino-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1910 U.S. Census — Giuseppe & Maria Neirotti with Adopted Son Tom Cellino (504 Garfield St., Hibbing)
+2 _PATH family/artifacts/c1910-neirotti-cellino-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1910
+1 _DATE_TEXT May 9, 1910
+1 _PLAC 504 Garfield Street, Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch (ED 235, Sheet 45A)
+1 _URL https://familysearch.org/ark:/61903/1:1:M2PK-DLG
+1 NOTE 1910 Federal Census of 504 Garfield Street, Hibbing explicitly recording 'Cellino, Tom — Son (Adopted)' (age 27, Iron Mine Motorman, misindexed on FamilySearch as 'Tom Allino'), solving the 'Uncle Tom Cellini' mystery from Roseann Rutar’s 2006 email.
+1 _TRANS 504 Garfield St., Line 8: Cellino, Tom | Son (Adopted) | M W 27 S | It-Italian | imm. 1899 Na | Motor Man, Iron Mine.
+1 _ANAL Definitively identifies 'Uncle Tom Cellini' as Clara Neirotti’s adopted brother—ruling him out as Joseph Peter Panichi’s biological father.
+1 _PERSON @I224@
+1 _PERSON @I225@
+1 _PERSON @I823@
 0 @S1@ SOUR
 1 EXID src-ringsaker-1811
 2 TYPE https://sather.family/source
@@ -38408,5 +38963,19 @@
 1 _REPO National Archives / MNHS / Iron Range Research Center / FamilySearch
 1 TEXT 1905 MN State Census (Hibbing ED 42 Sh. 50, North St.); 1918 Hibbing Alien Reg. (IRRC /details/0/149759–149760) & Women in Industry (/details/11/1324); 1920 Hibbing Census (ED 170 Sh. 22B–23A, 504 & 512 Garfield St., ARKs MW1J-88Z & MW1J-8DF); 1930 Hibbing Census (504 Garfield St., ARK X3DJ-BNX); Roseann Rutar Jan 9, 2006 email (silogic.com).
 1 WWW http://www.silogic.com/genealogy/Dawson,%20NM.html
+1 _VERIFIED Y
+0 @S281@ SOUR
+1 EXID src-delasky-lasota-primary-audit
+2 TYPE https://sather.family/source
+1 TITL Delasky / Lasota Primary Audit — 1908 KS Marriage, 1910 & 1950 Censuses, 1917 WWI Draft, MNHS & IRRC Records
+1 _REPO NARA / MNHS / IRRC / FamilySearch
+1 TEXT 1908 Bourbon Co. KS Marriage Register p. 309; 1910 Virginia MN Census (ED 237 Sh. 14B); Zigmond Dellasky June 1, 1917 WWI Draft Card ('Wanchansky, Russia'); 1918 Cusson Alien Reg. (IRRC /details/0/150794 Roll 331 Frame 0574); 1950 Willow Valley Twp. Census (ED 69-203 Sh. 71); MNHS Deaths 1942-MN-013559, 1947-MN-014908, 1963-MN-017443, 1975-MN-012551, 1984-MN-033861, 1990-MN-008178, 1992-MN-010827; IRRC Obit /details/8/58405 (Helen Shimek, b. Iola, KS).
+1 _VERIFIED Y
+0 @S282@ SOUR
+1 EXID src-alipio-monarch-boxing-audit
+2 TYPE https://sather.family/source
+1 TITL Alipio Panichi — Monarch Bar (MN SOS O-431, NRHP 93000255), 1937 Boxing Cards, Arrowhead Liquor (M-1134) & IRRC Police Index
+1 _REPO Minnesota Secretary of State / IRRC / Duluth Herald / AP Wire / NARA
+1 TEXT NRHP 93000255 (411 E. Howard St., 1922 Rano-Buzzelli Bldg); St. Louis Co. Independent May 1, 1936 p. 4; Duluth Herald Dec 9, 1937 pp. 18–19 & June 30, 1966 p. 19; Lethbridge Herald Sept 29, 1937 p. 12 & Bismarck Tribune Nov 4, 1937 p. 10 (AP); MN SOS O-431 (Monarch Bar, Inc., 1954–1966) & M-1134 (Arrowhead Liquor, Inc., 1953–1996); IRRC Hibbing Police Arrest Index /details/1/12745 (5/21/1924) & /details/1/15436 (6/18/1927).
 1 _VERIFIED Y
 0 TRLR
