@@ -6058,6 +6058,10 @@
 3 MAP
 4 LATI N47.40027
 4 LONG W92.95824
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/rose-panichi.jpg
+3 FORM image/jpeg
+2 _PRIM Y
 1 OBJE @M70@
 1 OBJE @M74@
 1 OBJE @M88@
@@ -6069,10 +6073,39 @@
 1 OBJE @M245@
 1 OBJE @M246@
 1 OBJE @M383@
-1 _STORY Born August 28, 1904 in Hibbing, St. Louis County, Minnesota, to Italian immigrants Giuseppe Maracchini and Clara Neirotti. Raised in Hibbing and later in the coal-mining camp of Dawson, New Mexico—where her mother died in 1919 and her father perished in the February 8, 1923 Stag Cañon Mine #1 explosion—Rosa gave birth to her eldest son Joseph Peter in Dawson on June 24, 1923 before returning home to Hibbing.
+1 OBJE @M408@
+1 OBJE @M409@
+1 OBJE @M410@
+1 OBJE @M415@
+1 OBJE @M416@
+1 _STORY Born August 28, 1904 in Hibbing, St. Louis County, Minnesota, to Italian immigrants Giuseppe Maracchini and Clara Neirotti. Growing up between Hibbing’s summer iron mines and her family’s winter coal-camp boarding house in Dawson, New Mexico, Rosa sheltered at age fifteen with her five younger siblings at Aunt Rosa and Uncle Battista Viora’s house (512 Garfield Street, Hibbing) in January 1920 after her mother died in Dawson—before returning to Dawson by November 1921 (noted in The Dawson News).
 2 CONT
-2 CONT On December 7, 1925 she married WWI veteran Alipio Panichi in St. Louis County (MOMS 171-142). Alipio raised Joe alongside their three children born in Hibbing—Clara Amelia (1926–2018), Peter Vincent (1927–2021), and Roseann Pierina (b. 1936)—at 1833 8th Ave East while operating The Monarch Bar. Rosa lived to age 98, passing away February 15, 2003 and resting beside Alipio at Maple Hill Cemetery.
+2 CONT After her father perished in the February 8, 1923 Stag Cañon Mine #1 explosion, Rosa gave birth to her eldest son Joseph Peter in Dawson on June 24, 1923 before returning permanently to Hibbing. On December 7, 1925 she married WWI veteran Alipio Panichi in St. Louis County (MOMS 171-142). Alipio legally adopted Joe and raised him alongside their three Hibbing-born children—Clara Amelia (1926–2018), Peter Vincent (1927–2021), and Roseann Pierina (b. 1936)—at 1833 8th Ave East while operating The Monarch Bar. Rosa lived to age ninety-eight, passing away February 15, 2003 and resting beside Alipio at Maple Hill Cemetery.
 1 NOTE FamilySearch PID: GZ8F-LQJ. Birth year resolved to 1904 by MNHS Birth Certificate 1904-25037 (superseding 1905 on the 1938 Rex manifest and Social Security index). Eldest son Joseph Peter (b. June 24, 1923, Dawson, NM) was born 2½ years before her Dec 7, 1925 marriage to Alipio Panichi; family history holds Joe was Rosa's son prior to Alipio and raised by Alipio under the Panichi name. [Refs: MNHS Birth Cert. 1904-25037; MOMS 171-142; 1930/1940/1950 U.S. Censuses]
+1 EVEN Sheltered at Aunt Rosa Viora’s Home After Mother’s Death
+2 _ID ev-rose-viora-1920
+2 TYPE census
+2 DATE 1920
+3 PHRASE January 17, 1920
+2 PLAC 512 Garfield Street, Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Enumerated at age fifteen as niece in Battista and Rosa (Neirotti) Viora’s household (ED 170, Sheet 22B) alongside her five younger siblings, four doors from their Neirotti grandparents.
+1 EVEN Returned to Dawson Boarding House (The Dawson News)
+2 _ID ev-rose-dawson-return-1921
+2 TYPE migration
+2 DATE 1921
+3 PHRASE November 3, 1921
+2 PLAC Hibbing, Minnesota → Dawson, New Mexico
+2 _SORT 0
+2 NOTE The Dawson News (Nov 3, 1921, p. 213) noted: 'Miss Rose Maracchini, who has been visiting at Hibbing, Minn., for the past five months, has returned to her home at Lorita [Dawson].'
+1 EVEN Returned from Italy with Alipio aboard S.S. Rex
+2 _ID ev-rose-rex-1938
+2 TYPE migration
+2 DATE 1938
+3 PHRASE 1938
+2 PLAC Italy → New York → Hibbing, Minnesota
+2 _SORT 0
+2 NOTE Traveled back to the United States with husband Alipio Panichi aboard the Italian ocean liner S.S. Rex.
 0 @I168@ INDI
 1 EXID fs-gerhardt-koopman-lv7f-syz
 2 TYPE https://sather.family/person
@@ -6416,12 +6449,55 @@
 1 OBJE @M148@
 1 OBJE @M180@
 1 OBJE @M216@
-1 _STORY Born in November 1877 in Italy (probably November 2/4 in Montelago, Sassoferrato, Ancona, Marche to Luigi Maracchini and Maria Baiocco), he married Piedmontese immigrant Clara Neirotti on January 11, 1901 in St. Louis County, Minnesota (MOMS R-089).
+1 OBJE @M409@
+1 OBJE @M415@
+1 OBJE @M416@
+1 _STORY Born in November 1877 in Italy (probably November 2/4 in Montelago, Sassoferrato, Ancona, Marche to Luigi Maracchini and Maria Baiocco), he married Piedmontese immigrant Clara Neirotti on January 11, 1901 in St. Louis County, Minnesota (MOMS R-089) and settled on North Street in Hibbing.
 2 CONT
-2 CONT Returning from a 1906 visit to Sassoferrato aboard S.S. Moltke to Hibbing, he and Clara raised Rose (Panichi, b. 1904) and Joseph Anthony (b. 1915) before relocating to the coal-mining camp of Dawson, New Mexico.
+2 CONT After a 1906 visit back to Sassoferrato aboard S.S. Moltke, he and Clara adopted a grueling seasonal rhythm shared by many Italian Iron Range miners: working Hibbing’s open-pit iron mines in summer (recorded in Hibbing’s 1918 Alien Registration and May 1921 Dawson News) and heading south every winter to mine coal and run a family boarding house in Dawson, New Mexico. Following Clara’s death from pelvic hemorrhage in October 1919, their six unmarried children sheltered with Aunt Rosa Viora in Hibbing in January 1920 before Giuseppe returned to Dawson.
 2 CONT
-2 CONT Working as a machine coal contractor for Phelps-Dodge Corp., he was killed at age forty-five in the catastrophic February 8, 1923 Stag Canon No. 1 Mine explosion ('Gios Marachino' in The Dawson News) and rests in Dawson Cemetery.
-1 NOTE His Dawson certificate gives November 4, 1877 and “Sanaforato,” Italy. The likely matching Sassoferrato act gives November 2, registered November 4, in Montelago to Luigi Maracchini and Maria Baiocco. The transatlantic link and voyage remain unconfirmed.
+2 CONT Working as a machine coal contractor for Phelps-Dodge Corp., he was killed at age forty-five in the catastrophic February 8, 1923 Stag Cañon No. 1 Mine explosion ('Gios Marachino' in The Dawson News) and rests beneath a white iron miner’s cross in Dawson Cemetery.
+1 NOTE FamilySearch PID: GZ8F-2N8. Dawson death cert #136 gives Nov 4, 1877 & 'Sanaforato,' Italy (likely matching Sassoferrato Act 278, Nov 2/4, 1877, Montelago, parents Luigi Maracchini & Maria Baiocco). Verified in 1905 Hibbing Census (110 North St.), 1906 S.S. Moltke manifest, 1918 Hibbing Alien Registration (IRRC /details/0/149759 'Marankino, Joe', age 40), May 26, 1921 Dawson News p. 92 ('Joseph Maracchini and family left Sunday for Hibbing, Minn.'), and Feb 8, 1923 Dawson Mine #1 explosion (Plot Miners Block 4 Grave 50).
+1 EVEN 1905 Minnesota State Census — North Street, Hibbing
+2 _ID ev-maracchini-census-1905
+2 TYPE census
+2 DATE 1905
+3 PHRASE June 1905
+2 PLAC 110 North Street, Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Enumerated as Joe (27, miner) and Clara (21) Maracini with daughters Mary (3) and Rosa (1), just three doors down from Clara’s parents Giuseppe and Maria Neirotti at 104 North Street.
+1 EVEN Returned from Sassoferrato aboard S.S. Moltke
+2 _ID ev-maracchini-moltke-1906
+2 TYPE immigration
+2 DATE 1906
+3 PHRASE 1906
+2 PLAC Sassoferrato, Italy → New York → Hibbing, Minnesota
+2 _SORT 0
+2 NOTE Returned from visiting Sassoferrato, Italy aboard S.S. Moltke (List 10, Line 19), passage paid by wife Clara Neirotti in Hibbing (Box 434).
+1 EVEN 1918 Minnesota Alien Registration in Hibbing
+2 _ID ev-maracchini-alien-1918
+2 TYPE residence
+2 DATE 1918
+3 PHRASE February 1918
+2 PLAC Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Registered in Hibbing/Stuntz with Clara (IRRC Roll 347 Frames 0505 & 0507, 'Joe Marankino' age 40 & 'Clara Marankini' age 33), confirming the family’s seasonal moves between Hibbing and Dawson, New Mexico.
+1 EVEN Returned with family from Dawson to Hibbing (The Dawson News)
+2 _ID ev-maracchini-hibbing-move-1921
+2 TYPE migration
+2 DATE 1921
+3 PHRASE May 22, 1921
+2 PLAC Dawson, New Mexico → Hibbing, Minnesota
+2 _SORT 0
+2 NOTE The Dawson News (May 26, 1921, p. 92) reported: 'Joseph Maracchini and family left Sunday for Hibbing, Minn., where they expect to make their future home.'
+1 EVEN Killed in Stag Cañon Mine No. 1 Explosion
+2 _ID ev-maracchini-explosion-1923
+2 TYPE milestone
+2 DATE 1923
+3 PHRASE February 8, 1923
+2 PLAC Stag Cañon Mine No. 1, Dawson, Colfax County, New Mexico
+2 _SORT 0
+2 NOTE Machine coal contractor for Phelps-Dodge Corp. among 120 miners killed in the catastrophic coal-dust explosion; buried beneath a white iron miner’s cross in Dawson Cemetery (Miners Plot, Block 4, Grave 50).
 0 @I178@ INDI
 1 EXID fs-clara-neirotti-gz8f-flr
 2 TYPE https://sather.family/person
@@ -6452,10 +6528,29 @@
 1 OBJE @M153@
 1 OBJE @M154@
 1 OBJE @M180@
-1 _STORY Born October 6, 1884 in Piedmont, Italy to Giuseppe Antonio Neirotti and Maria Bretto, she emigrated from Caselle aboard S.S. La Champagne in May 1900 at age fifteen with her mother and sister Teresa to join her father in Duluth and Hibbing, Minnesota.
+1 OBJE @M409@
+1 _STORY Born October 6, 1884 in Piedmont, Italy to Giuseppe Antonio Neirotti and Maria Bretto, she emigrated from Caselle aboard S.S. La Champagne in May 1900 at age fifteen with her mother and sister Teresa to join her father and married sisters Aurelia Scipioni and Rosa Viora in Hibbing, Minnesota.
 2 CONT
-2 CONT Eight months later, on January 11, 1901, she married Giuseppe Maracchini in St. Louis County. Together they raised seven surviving children—Mary, Rose, Pierena, Elvira (Vera), Angelo, Louise, and Joseph Anthony—before moving southwest to the coal camp of Dawson, Colfax County, New Mexico, where she died young on October 11, 1919 and is buried in Dawson Cemetery.
-1 NOTE Conflicted birth year: the certificate age implies about 1886, while a cemetery transcription gives 1884. This certificate does not name her parents. [Refs: Cert. R-089]
+2 CONT Eight months later, on January 11, 1901, she married Giuseppe Maracchini in St. Louis County, living three doors from her parents on North Street in 1905. Because Hibbing’s open-pit iron mines shut down each winter, the couple migrated seasonally between Hibbing and the coal-mining camp of Dawson, New Mexico—operating a Dawson boarding house while still appearing in Hibbing’s 1918 Alien Registration and Women in Industry Survey (as a day worker).
+2 CONT
+2 CONT Mother of eleven children—seven who survived to adulthood (Mary, Rose, Pierena, Elvira, Angelo, Louise, and Joseph Anthony) plus three infant losses including Infant Daughter Maracchini (1913–1914)—Clara died young in Dawson on October 11, 1919 of acute pelvic hemorrhage, certified by Phelps Dodge hospital surgeon Dr. Carey B. Elliott. An unlinked New Mexico Death Index record for two-month-old infant Clara Marachini (died January 5, 1920 in Colfax County) points strongly to childbirth-related obstetric hemorrhage as the tragic trigger.
+1 NOTE FamilySearch PID: GZ8F-FLR. Original Oct 11, 1919 Colfax County Certificate of Death (FHL 2032879, ARK 1:1:FLYM-7NY) certifies cause of death as 'Pelvic Hemorrhage', signed by Dr. Carey B. Elliott, M.D. (Stag Cañon Branch Hospital surgeon, Dawson). Provisional obstetric link: NMDI mar1.txt records infant 'MARACHINI CLARA' (also 'MARCHINI CLARA'), d. Jan 5, 1920, Colfax Co., age code 024 (2 months -> born ca. Oct 6–Nov 5, 1919; Oct 11 is 2m 25d prior). Also documented in 1905 Hibbing Census (110 North St.), 1918 Hibbing Alien Registration (IRRC /details/0/149760 'Marankini, Clara', age 33), and 1918 Women in Industry Survey (IRRC /details/11/1324). Age conflict on 1919 death half-sheet (33 vs. 35 from Oct 6, 1884 baptism & tombstone).
+1 EVEN Immigrated aboard S.S. La Champagne with Mother & Sister Teresa
+2 _ID ev-clara-arrival-1900
+2 TYPE immigration
+2 DATE 1900
+3 PHRASE May 1900
+2 PLAC Caselle, Italy → New York → Hibbing, Minnesota
+2 _SORT 0
+2 NOTE Sailed from Piedmont at age fifteen with Maria Bretto and eleven-year-old sister Teresa to join father Giuseppe Neirotti in Duluth and Hibbing.
+1 EVEN Hibbing Day Worker & 1918 Alien Registration
+2 _ID ev-clara-women-industry-1918
+2 TYPE occupation
+2 DATE 1918
+3 PHRASE 1918
+2 PLAC Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Recorded as 'Mrs. C. Maracchini, age 34, Day Worker' in Minnesota’s 1918 Women in Industry Survey (IRRC /details/11/1324) alongside her 1918 Alien Registration before returning to Dawson.
 0 @I179@ INDI
 1 EXID fs-rasmus-johannes-ose-lvcw-zl3
 2 TYPE https://sather.family/person
@@ -7934,6 +8029,8 @@
 2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
 1 OBJE @M171@
 1 OBJE @M172@
+1 OBJE @M409@
+1 OBJE @M410@
 1 _STORY Born and baptized May 24, 1842 in Borgaro Torinese to Francesco Neirotti and Teresa Malacarne.
 2 CONT
 2 CONT Married Maria Bretto on February 5, 1871 in Torino/Lingotto, lived in Rivoli, Robassomero, and Caselle Torinese, and later settled in Hibbing, Minnesota, where he died January 20, 1929.
@@ -7969,6 +8066,9 @@
 2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
 1 OBJE @M171@
 1 OBJE @M173@
+1 OBJE @M409@
+1 OBJE @M410@
+1 OBJE @M412@
 1 _STORY Born April 3, 1850 in Pozzo di Strada, Torino, Piedmont, Italy to Montanaro kiln worker (fornaciaio) Angelo Bretto and Maria Cornelio/Carneglia (Parish Act #17, distinct from older sister Maria Cattarina, b. 1848). On February 5, 1871 she married Borgaro Torinese native Giuseppe Antonio Neirotti at Lingotto parish in Turin, emigrating from Caselle aboard S.S. La Champagne in May 1900 with daughters Clara and Teresa to join Giuseppe in Hibbing, Minnesota. Living to age eighty-one, she died April 19, 1931 in Hibbing and rests at Maple Hill Cemetery.
 1 NOTE Distinct from older sister Maria Cattarina Bretto (b. June 26, 1848 Montanaro; m. Domenico Milano 1880; d. 1912 Montalenghe). [Refs: MNHS 1931-MN-013341]
 0 @I226@ INDI
@@ -12456,8 +12556,34 @@
 3 PHRASE February 28, 1915
 2 PLAC Dawson, Colfax County, New Mexico
 2 _COUNTRY US
+1 DEAT
+2 DATE 2 JUN 1990
+3 PHRASE June 2, 1990
+2 PLAC New Mexico, United States
+1 BURI
+2 PLAC Santa Fe, Santa Fe County, New Mexico
 1 OBJE @M131@
-1 _STORY The younger Joseph Maracchini, not the Dawson mine victim. Registered for the draft on October 16, 1940 in Hibbing and named G. H. Romani as his uncle. An Army enlistment index reports induction at Fort Snelling on May 29, 1941; the underlying record has not been checked.
+1 OBJE @M412@
+1 _STORY Youngest surviving child of Giuseppe Maracchini and Clara Neirotti, born in February 1915 in the coal camp of Dawson, New Mexico. Only four when his mother died in Dawson and seven when his father perished in the 1923 mine explosion, Joseph grew up in Hibbing—first sheltering with his siblings at Aunt Rosa Viora’s house in 1920, then raised at 504 Garfield Street by Aunt Teresa (Neirotti) and Uncle Giochino ('Joseph H.') Romani alongside Grandmother Maria Neirotti.
+2 CONT
+2 CONT A 1934 graduate of Hibbing High School, he registered for the draft in October 1940 naming Uncle G. H. Romani as next of kin, entered the U.S. Army at Fort Snelling on May 29, 1941, and married Ersaline ('Lee') Selvo in September 1943. Returning later in life to his birth state of New Mexico, he passed away June 2, 1990 at age seventy-five and rests in Santa Fe.
+1 NOTE FamilySearch PID: GZ82-F71. Born Feb 25/28, 1915 in Dawson, NM (1940 Draft Card gives Feb 28; SSDI/FS gives Feb 25). Verified via 1920 Hibbing Census, 1930 Hibbing Census in household of Uncle Joseph H. & Aunt Teresa Romani (504 Garfield St., ARK X3DJ-BNX), Hibbing HS Class of 1934 (IRRC /details/12/14121), Oct 16, 1940 WWII Draft Card (ARK QLF3-NNWH), May 29, 1941 Army enlistment index (ARK K8G8-K6F), Sept 23, 1943 marriage notice to Lee Selvo (IRRC /details/5/4133), and SSDI (d. June 2, 1990, bur. Santa Fe, NM).
+1 EVEN U.S. Army Induction at Fort Snelling (WWII)
+2 _ID ev-mil-joseph-maracchini-wwii
+2 TYPE military
+2 DATE 1941
+3 PHRASE May 29, 1941 – World War II
+2 PLAC Fort Snelling, Minnesota (U.S. Army)
+2 _SORT 0
+2 NOTE Registered in Hibbing Oct 16, 1940 naming Uncle G. H. Romani as next of kin; inducted into the U.S. Army at Fort Snelling on May 29, 1941 (NARA WWII Enlistment Index ARK K8G8-K6F).
+1 EVEN Raised by Aunt Teresa & Uncle Joe Romani (1930 Census)
+2 _ID ev-joseph-maracchini-1930
+2 TYPE census
+2 DATE 1930
+3 PHRASE April 1930
+2 PLAC 504 Garfield Street, Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Enumerated at age fifteen in the household of Uncle Joseph H. and Aunt Teresa (Neirotti) Romani alongside Grandmother Maria Neirotti at 504 Garfield Street (ARK X3DJ-BNX).
 0 @I367@ INDI
 1 EXID johannes-klasens-slagter
 2 TYPE https://sather.family/person
@@ -21984,11 +22110,11 @@
 0 @I779@ INDI
 1 EXID sib-mary-maracchini-fiori
 2 TYPE https://sather.family/person
-1 NAME Mary /Fiori/
-2 GIVN Mary
+1 NAME Maria /Fiori/
+2 GIVN Maria
 2 SURN Fiori
-2 NICK Maria
-1 NAME Mary /Maracchini/
+2 NICK Mary
+1 NAME Maria /Maracchini/
 2 TYPE BIRTH
 2 SURN Maracchini
 1 SEX F
@@ -22000,7 +22126,28 @@
 3 PHRASE August 29, 1902
 2 PLAC St. Louis County, Minnesota, United States
 2 _COUNTRY US
-1 NOTE MNHS Birth 1902-23545 (MMN Neirotti); 1905 Stuntz Twp MN census (age 3); m. (1) Lemoncelli, (2) Fiori (Roseann Rutar Jan 9, 2006 email).
+1 OBJE @M409@
+1 OBJE @M411@
+1 _STORY Eldest surviving child of Giuseppe Maracchini and Clara Neirotti, born August 29, 1902 in St. Louis County (Hibbing), Minnesota and enumerated at age three on North Street in 1905. As a young teenager around 1916 she married Michele ('Mike') Limoncelli (1896–1940), a coal miner from Sassoferrato, Italy—her father’s exact hometown—whose family lived in Eynon, Pennsylvania.
+2 CONT
+2 CONT Maria gave birth to son Ernest Alfred Lemoncelli in Eynon on April 16, 1917 and moved with Mike to Dawson, New Mexico, where daughter Clara was born October 24, 1919—just thirteen days after Maria’s mother died in Dawson. The January 21, 1920 Dawson census captures Mike, Mary, Ernest, and infant Clara living together South of Tipple. Between January 1920 and December 1923, however, Maria left Dawson and—according to enduring family lore—departed for Italy with a man surnamed Fiori. Primary records corroborate the timing and remarriage: Mike applied solo for a U.S. passport in December 1923 before remarrying in Sassoferrato in August 1924 (raising Ernest and Clara inside the Limoncelli family between Dawson and Eynon), both Roseann Rutar’s 2006 email and Louise Selvo’s 2009 obituary name her 'Maria Fiori,' and Maria disappears completely from all post-1920 U.S. census and Social Security records.
+1 NOTE FamilySearch PID: G6NS-SWT. MNHS Birth 1902-23545 (MMN Neirotti); 1905 Hibbing Census (110 North St.); 1920 Dawson, NM Census (ED 27 Sh. 13A, Dwelling 267, 'Mary Lemoncelli', misindexed Lenconselli); Mike Limoncelli’s Dec 13, 1923 solo U.S. Passport App. (NARA M1490 Roll 2401 Img. 569–570) & Aug 17, 1924 Sassoferrato remarriage narrow Maria’s departure to Jan 21, 1920 – Dec 13, 1923. Second marriage surname 'Fiori' confirmed by Roseann Rutar’s Jan 9, 2006 email & Louise Selvo’s Feb 2009 obituary (ARK QKPS-35CT); husband’s given name & exact Italian death date remain open archival leads (zero post-1920 U.S. SSA/1950 Census/A-File hits, supporting permanent return to Italy).
+1 EVEN 1920 U.S. Census — Limoncelli Household in Dawson
+2 _ID ev-maria-dawson-1920
+2 TYPE census
+2 DATE 1920
+3 PHRASE January 21, 1920
+2 PLAC Dawson South of Tipple, Colfax County, New Mexico
+2 _SORT 0
+2 NOTE Enumerated as Mary Lemoncelli with coal-miner husband Mike (24) and children Ernest (3, b. PA) and infant Clara (3 mos., b. NM) (ED 27, Sheet 13A, Dwelling 267).
+1 EVEN Departed Dawson for Italy & Later Married Fiori
+2 _ID ev-maria-italy-departure
+2 TYPE migration
+2 DATE 1922
+3 PHRASE Between Jan 1920 and Dec 1923
+2 PLAC Dawson, New Mexico → Italy
+2 _SORT 0
+2 NOTE Left her marriage to Michele Limoncelli between Jan 1920 and Dec 1923 (when Mike applied solo for a U.S. passport), traveling to Italy with a man surnamed Fiori; remembered as Maria Fiori in Roseann Rutar’s 2006 email and Louise Selvo’s 2009 obituary.
 0 @I780@ INDI
 1 EXID sib-pierena-m-maracchini-scipioni
 2 TYPE https://sather.family/person
@@ -22024,7 +22171,38 @@
 2 DATE 1 FEB 1996
 3 PHRASE February 1, 1996
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
-1 NOTE MNHS Birth 1907-24002 & Death 1996-MN-005370 (MMN Neirotti); m. Joseph Scipioni; 1950 Hibbing census ED 69-118 Sh. 71; IRRC /details/8/58038; bur. Maple Hill Cemetery.
+1 OBJE @M410@
+1 OBJE @M414@
+1 _STORY Born September 20, 1907 in St. Louis County (Hibbing), Minnesota to Italian immigrants Giuseppe Maracchini and Clara Neirotti. Family tradition remembers that during her parents’ seasonal winter trips to the coal camp of Dawson, New Mexico, Pierena was left behind in a Minnesota orphanage—most likely Duluth’s Catholic St. James Orphans Home, which regularly accepted temporary seasonal placements from working Iron Range families—while her siblings traveled south.
+2 CONT
+2 CONT No federal census fell during the 1913–1919 winter trips, leaving that interim placement between censuses; by January 17, 1920—three months after her mother Clara died in Dawson and twelve days after infant Clara passed away—twelve-year-old Pierena was reunited in Hibbing with sister Rosa and younger siblings Elvira, Angelo, Louise, and Joseph Anthony under Aunt Rosa and Uncle Battista Viora’s roof at 512 Garfield Street (four doors from her Neirotti grandparents).
+2 CONT
+2 CONT Around 1926 Pierena married her maternal first cousin Joseph Scipioni (1900–1965), son of Clara’s eldest sister Aurelia Neirotti and Sassoferrato native David Scipioni. Settling in Hibbing alongside Aunt Aurelia, they raised two sons—WWII Navy veteran John David Scipioni (1927–1984) and Joseph Alipio Scipioni (1929–1983), named after brother-in-law Alipio Panichi. Pierena lived to age eighty-eight, passing away February 1, 1996 and resting at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GZ8F-TCG. MNHS Birth 1907-24002 & Death 1996-MN-005370 (MMN Neirotti/Narotti). 1920 Hibbing Census (ED 170 Sh. 22B–23A, ARK MW1J-8DF: Sheet 22B Line 100 ends with niece Rosa Maracchini at Battista & Rosa Viora’s 512 Garfield St. home and Sheet 23A continues with Piereni & Elvara Maracchine, causing FS to misindex 'in household of Piereni Maracchine'). Family tradition holds Pierena spent time in an orphanage (likely St. James Orphans Home, Duluth) during her parents’ 1913–1919 winter trips to Dawson (between federal censuses). Married maternal first cousin Joseph Scipioni (1900–1965); 1940 & 1950 Hibbing Censuses (ED 69-118 Sh. 71); IRRC /details/8/58038; Maple Hill Cemetery.
+1 EVEN Temporary Orphanage Placement During Parents’ Dawson Winters
+2 _ID ev-pierena-orphanage-tradition
+2 TYPE residence
+2 DATE 1916
+3 PHRASE c. 1914–1919 (family tradition)
+2 PLAC St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Family lore recalls Pierena was left in an orphanage (likely Duluth’s St. James Orphans Home, which accepted temporary seasonal boarders from Iron Range Catholic families) while her parents and siblings wintered in Dawson, NM; falls between the 1910 and 1920 censuses.
+1 EVEN 1920 U.S. Census — Garfield Street, Hibbing (With Siblings & Aunt Rosa Viora)
+2 _ID ev-pierena-census-1920
+2 TYPE census
+2 DATE 1920
+3 PHRASE January 17, 1920
+2 PLAC 512 Garfield Street, Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Three months after Clara’s death in Dawson, twelve-year-old Pierena and younger siblings Elvira, Angelo, Louise, and Joseph were reunited with Rosa at Aunt Rosa Viora’s house on Garfield Street (ED 170, Sheets 22B–23A).
+1 EVEN 1950 U.S. Census — Scipioni Household in Hibbing
+2 _ID ev-pierena-census-1950
+2 TYPE census
+2 DATE 1950
+3 PHRASE April 17, 1950
+2 PLAC Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Enumerated with husband Joseph (50, fireman), son Joseph A. (20), mother-in-law/aunt Aurelia Scipioni (77), and brother-in-law John (49) (ED 69-118, Sheet 71).
 0 @I781@ INDI
 1 EXID sib-elvira-vera-maracchini-knudsen
 2 TYPE https://sather.family/person
@@ -22045,12 +22223,23 @@
 3 PHRASE June 13, 1909
 2 PLAC St. Louis County, Minnesota, United States
 2 _COUNTRY US
-1 NOTE MNHS Birth 1909-25070 (MMN Neirotti); m. Alex Knudsen (child born Mar 19, 1931, MNHS 1931-25324); Roseann Rutar 2006 email.
+1 DEAT
+2 DATE 23 NOV 1986
+3 PHRASE November 23, 1986
+2 PLAC Detroit, Wayne County, Michigan, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 OBJE @M410@
+1 _STORY Born June 13, 1909 in St. Louis County (Hibbing), Minnesota to Giuseppe Maracchini and Clara Neirotti. Known throughout her life as Vera, she sheltered in Hibbing at age ten with Pierena, Rosa, and her younger siblings at Aunt Rosa Viora’s Garfield Street home in January 1920 after their mother’s death in Dawson.
+2 CONT
+2 CONT She married first Alex Knudsen in St. Louis County (welcoming a child in March 1931) and later married a Mr. Martin—living in Michigan by her final years. Passing away in Detroit on November 23, 1986 at age seventy-seven, she was brought home to rest at Maple Hill Cemetery in Hibbing.
+1 NOTE FamilySearch PID: GZ8F-21B. MNHS Birth 1909-25070 (MMN Neirotti); 1920 Hibbing Census (ED 170 Sh. 23A, ARK MW1J-8DF 'Elvara Maracchine'); MNHS Birth 1931-25324 (child with Alex Knudsen); SSDI ('Elvera Martin', d. Nov 23, 1986, Detroit, MI); Louise Selvo 2009 obit ('Vera Martin'); buried Maple Hill Cemetery, Hibbing (Nov 26, 1986).
 0 @I782@ INDI
 1 EXID sib-angelo-maracchini
 2 TYPE https://sather.family/person
-1 NAME Angelo /Maracchini/
+1 NAME Angelo Joseph /Maracchini/
 2 GIVN Angelo
+2 _MIDN Joseph
 2 SURN Maracchini
 1 SEX M
 1 _LIVING N
@@ -22061,14 +22250,34 @@
 3 PHRASE March 10, 1911
 2 PLAC St. Louis County, Minnesota, United States
 2 _COUNTRY US
-1 NOTE MNHS Birth 1911-25524 (MMN Neirotti); named among surviving siblings in Roseann Rutar's Jan 9, 2006 Dawson email.
+1 DEAT
+2 DATE 22 OCT 1991
+3 PHRASE October 22, 1991
+2 PLAC San Diego County, California, United States
+1 BURI
+2 PLAC Glen Abbey Memorial Park, Bonita, San Diego County, California
+1 OCCU W.P.A. Worker
+1 OBJE @M413@
+1 _STORY Born March 10, 1911 in Hibbing, Minnesota to Giuseppe Maracchini and Clara Neirotti. Orphaned young after losing his mother in Dawson (1919) and his father in the 1923 Dawson Mine #1 explosion, Angelo grew up in Hibbing (1920 and 1930 censuses) before moving to Duluth, where his October 1940 WWII draft card records him living at 1110 West 3rd Street with his first wife Louise Esther Eddy and working for the Works Progress Administration (WPA).
+2 CONT
+2 CONT Father of four children—Clara Lou, Darlene, Richard, and infant Roberta—he later resided in Lincoln Park, Michigan (1950) before moving west to San Diego, California, where he married Florence Josephine Knight on December 4, 1950 and lived to age eighty before burial at Glen Abbey Memorial Park in Bonita.
+1 NOTE FamilySearch PID: LL4F-RRK. MNHS Birth 1911-25524 (MMN Neirotti); 1920 & 1930 Hibbing Censuses; IRRC Hibbing Arrest /details/1/18181 (Nov 5, 1931); Oct 16, 1940 Duluth WWII Draft Card (ARK QLFS-P3ND, notes burn scar over right temple, shoulder & arm); 1950 Lincoln Park, MI Census; San Diego marriage Dec 4, 1950; d. Oct 22, 1991, San Diego Co., CA, bur. Glen Abbey Memorial Park.
+1 EVEN WWII Draft Registration & W.P.A. Employment in Duluth
+2 _ID ev-angelo-draft-1940
+2 TYPE residence
+2 DATE 1940
+3 PHRASE October 16, 1940
+2 PLAC 1110 West 3rd Street, Duluth, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Registered in Duluth at age twenty-nine, living with wife Louise Esther Eddy and employed by the Works Progress Administration (W.P.A.) (ARK QLFS-P3ND).
 0 @I783@ INDI
 1 EXID sib-louise-maracchini-selvo
 2 TYPE https://sather.family/person
-1 NAME Louise /Selvo/
+1 NAME Louise M. /Selvo/
 2 GIVN Louise
+2 _MIDN M.
 2 SURN Selvo
-1 NAME Louise /Maracchini/
+1 NAME Louise M. /Maracchini/
 2 TYPE BIRTH
 2 SURN Maracchini
 1 SEX F
@@ -22084,7 +22293,18 @@
 2 DATE 2 FEB 2009
 3 PHRASE February 2, 2009
 2 PLAC Hibbing, St. Louis County, Minnesota, United States
-1 NOTE MNHS Birth 1913-28072 (MMN Neirotti); Hibbing HS 1933; m. Andrew Selvo Sr.; 1950 Hibbing census ED 69-105 Sh. 19; bur. Maple Hill Cemetery; son Andy Selvo's 2024 Dougherty obit.
+1 _STORY Born in late February or early March 1913/1914 to Giuseppe Maracchini and Clara Neirotti, Louise spent her early years between Hibbing and Dawson, New Mexico before growing up in Hibbing after her parents’ deaths in 1919 and 1923. She graduated from Hibbing High School in 1933 and married Andrew Selvo Sr. in Hibbing on July 27, 1935.
+2 CONT
+2 CONT Together they raised their family in Hibbing, including son Andrew D. ('Andy') Selvo Jr. (1940–2024). The last surviving child of Giuseppe and Clara Maracchini, Louise lived to age ninety-four, passing away in Hibbing on February 2, 2009 and resting beside Andrew at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GZ8F-FLS. Note minor birth-date conflict: MNHS Birth 1913-28072 records Feb 28, 1913 in St. Louis Co. (MMN Neirotti), whereas SSDI & later records give March 4, 1914 in Dawson, NM. Verified via 1920, 1930 & 1950 Hibbing Censuses (ED 69-105 Sh. 19), Hibbing HS Hematite 1933 p. 41, July 27, 1935 marriage to Andrew Selvo, Feb 2009 obit, and Maple Hill Cemetery.
+1 EVEN Graduated from Hibbing High School
+2 _ID ev-louise-hs-1933
+2 TYPE education
+2 DATE 1933
+3 PHRASE 1933
+2 PLAC Hibbing, St. Louis County, Minnesota
+2 _SORT 0
+2 NOTE Pictured in Hibbing High School’s 1933 Hematite yearbook, p. 41 (IRRC /details/12/14075).
 0 @I784@ INDI
 1 EXID sib-vincenzo-panichi
 2 TYPE https://sather.family/person
@@ -22253,6 +22473,504 @@
 2 _PRIM Y
 1 OBJE @M404@
 1 NOTE Adopted as a young child by Peter Vincent Panichi and Ruby (Maras) Panichi (per family knowledge & Peter Panichi’s Oct 21, 2021 Dougherty Funeral Home obituary, which names surviving daughter Mary Beth [April McGuire] Panichi).
+0 @I793@ INDI
+1 EXID sib-aurelia-neirotti-scipioni
+2 TYPE https://sather.family/person
+1 NAME Aurelia /Scipioni/
+2 GIVN Aurelia
+2 SURN Scipioni
+1 NAME Aurelia /Neirotti/
+2 TYPE BIRTH
+2 SURN Neirotti
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 14 JUN 1872
+3 PHRASE June 14, 1872
+2 PLAC Piedmont, Italy
+1 DEAT
+2 DATE 21 MAY 1960
+3 PHRASE May 21, 1960
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 _STORY Eldest daughter of Giuseppe Antonio Neirotti and Maria Bretto, born June 14, 1872 in Piedmont, Italy—just over a year after her parents married in Turin. On April 8, 1899 she married Sassoferrato native David Scipioni in Hibbing, Minnesota, linking the Piedmontese Neirottis with the Marche mining families of Sassoferrato.
+2 CONT
+2 CONT Their eldest son Joseph Scipioni later married Aurelia’s niece Pierena Maracchini, and Aurelia lived in Hibbing alongside Joseph and Pierena through the 1930, 1940, and 1950 censuses until her death at age eighty-seven in May 1960.
+1 NOTE FamilySearch PID: LB25-ZPN (indexed as Aurelia Marotti/Neirotti). MNHS Death Certificate 1960-MN-016635 confirms DOB June 14, 1872, DOD May 21, 1960, St. Louis Co., MMN BRETTO; IRRC Obituary /details/8/33920; 1930/1940/1950 Hibbing Censuses.
+0 @I794@ INDI
+1 EXID sp-david-scipioni
+2 TYPE https://sather.family/person
+1 NAME David /Scipioni/
+2 GIVN David
+2 SURN Scipioni
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 1868
+3 PHRASE 1868
+2 PLAC Sassoferrato, Ancona, Marche, Italy
+1 OCCU Iron Miner
+1 _STORY Born in 1868 in Sassoferrato, Ancona, Marche, Italy to Giuseppe Scipioni and Maddalena Baiocco—sharing the same Marche mountain town and Baiocco maternal roots as Giuseppe Maracchini. Immigrated to the United States in 1893 and married Aurelia Neirotti in Hibbing on April 8, 1899, fathering Joseph, Giovanni, Angelo, Vincenzo, and Mary Elizabeth Scipioni.
+1 NOTE FamilySearch PID: G6D2-R6W. Married Aurelia Neirotti April 8, 1899 in Hibbing, St. Louis County, MN; parents Giuseppe Scipioni & Maddalena Baiocco (Sassoferrato, Ancona, Marche).
+0 @I795@ INDI
+1 EXID sib-rosa-neirotti-viora
+2 TYPE https://sather.family/person
+1 NAME Rosa /Viora/
+2 GIVN Rosa
+2 SURN Viora
+2 NICK Rose
+1 NAME Rosa /Neirotti/
+2 TYPE BIRTH
+2 SURN Neirotti
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 1875
+3 PHRASE c. 1875
+2 PLAC Piedmont, Italy
+1 OBJE @M410@
+1 _STORY Sister of Clara (Neirotti) Maracchini, remembered in family lore as 'Aunt Rose Viora' of Hibbing. Immigrating from Italy around 1900 with her husband Battista Viora, she settled at 512 Garfield Street in Hibbing—just four doors down from her parents Giuseppe and Maria Neirotti and sister Teresa Romani at 504 Garfield Street.
+2 CONT
+2 CONT When Clara died suddenly in Dawson, New Mexico in October 1919, Rosa and Battista stepped in immediately: the January 17, 1920 census captures fifteen-year-old niece Rosa Maracchini and her younger siblings sheltered under the Viora roof on Garfield Street.
+1 NOTE 1920 U.S. Census, Hibbing Village, Stuntz Twp., St. Louis Co., MN, ED 170, Sheet 22B, 512 Garfield St. (Dwelling 318, Family 438: Battista Viora 47, wife Rosa 44, imm. 1900, niece Rosa Maracchini 15); Roseann Panichi Rutar Jan 9, 2006 email ('her aunt Rose Viora in Hibbing, mn'); IRRC Italian-American Oral History accession 1991.2348 ('Viora, Rosa').
+0 @I796@ INDI
+1 EXID sp-battista-viora
+2 TYPE https://sather.family/person
+1 NAME Battista /Viora/
+2 GIVN Battista
+2 SURN Viora
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 1872
+3 PHRASE c. 1872
+2 PLAC Italy
+1 OBJE @M410@
+1 _STORY Italian immigrant who arrived in 1899 (naturalized 1909) and owned his home free of mortgage at 512 Garfield Street in Hibbing with wife Rosa (Neirotti) Viora, four doors from the Neirotti and Romani households. After Clara Maracchini’s October 1919 death in Dawson, Battista and Rosa sheltered the Maracchini children in January 1920.
+1 NOTE 1920 U.S. Census, Hibbing Village, ED 170, Sheet 22B, Line 98 (512 Garfield St., Head, O F, M W 47, imm. 1899, Na 1909, Italy).
+0 @I797@ INDI
+1 EXID sib-teresa-neirotti-romani
+2 TYPE https://sather.family/person
+1 NAME Teresa Francesca /Romani/
+2 GIVN Teresa
+2 _MIDN Francesca
+2 SURN Romani
+1 NAME Teresa Francesca /Neirotti/
+2 TYPE BIRTH
+2 SURN Neirotti
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 13 JUL 1888
+3 PHRASE July 13, 1888
+2 PLAC Piedmont, Italy
+1 DEAT
+2 DATE 21 FEB 1988
+3 PHRASE February 21, 1988
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 OBJE @M409@
+1 OBJE @M410@
+1 OBJE @M412@
+1 _STORY Youngest daughter of Giuseppe Antonio Neirotti and Maria Bretto, born July 13, 1888 in Piedmont, Italy. She crossed the Atlantic at age eleven with her mother and sister Clara aboard S.S. La Champagne in May 1900 to join her father in Hibbing.
+2 CONT
+2 CONT Marrying Giochino ('Joseph H.') Romani around 1908, she lived alongside her parents at 504 Garfield Street—and after Clara died in 1919 and Giuseppe Maracchini perished in the 1923 Dawson mine explosion, Teresa and Joe Romani helped raise her widowed mother Maria and orphaned nephew Joseph Anthony Maracchini (enumerated in their household in 1930). Living nearly a full century to age ninety-nine, she passed away in Hibbing on February 21, 1988.
+1 NOTE FamilySearch PID: GFTN-3Z7. 1900 La Champagne manifest (with Maria Bretto & Clara); 1905, 1920 & 1930 Hibbing Censuses (504 Garfield St.); MNHS Death Certificate 1988-MN-008613 (m.m.n. CORNEGLIO/BRETTO); IRRC Oral History accession 1991.2348.
+0 @I798@ INDI
+1 EXID sp-giochino-romani
+2 TYPE https://sather.family/person
+1 NAME Giochino H. /Romani/
+2 GIVN Giochino
+2 _MIDN H.
+2 SURN Romani
+2 NICK Joe
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 1875
+3 PHRASE c. 1875
+2 PLAC Italy
+1 DEAT
+2 DATE 8 MAY 1963
+3 PHRASE May 8, 1963
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 OBJE @M410@
+1 OBJE @M412@
+1 _STORY Italian immigrant who arrived in 1902 (naturalized 1911) and married Teresa Francesca Neirotti around 1908. From their home at 504 Garfield Street in Hibbing, he and Teresa cared for Teresa’s aging parents and raised orphaned nephew Joseph Anthony Maracchini after the 1923 Dawson mine disaster—so closely that Joseph named 'G. H. Romani, uncle' as his next of kin on his 1940 WWII draft card.
+1 NOTE 1920 (ED 170 Sh. 22B) & 1930 (504 Garfield St., Joseph H. Romani, age 55) Hibbing Censuses; IRRC Obituary /details/8/33126 (Joe Romani, age 88, d. 5/8/1963, Maple Hill Cemetery).
+0 @I799@ INDI
+1 EXID sib-baby-girl-maracchini-1913
+2 TYPE https://sather.family/person
+1 NAME Infant Daughter /Maracchini/
+2 GIVN Infant Daughter
+2 SURN Maracchini
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE MAY 1913
+3 PHRASE May 1913
+2 PLAC United States
+1 DEAT
+2 DATE 1 JAN 1914
+3 PHRASE January 1, 1914
+2 PLAC Dawson, Colfax County, New Mexico, United States
+1 BURI
+2 PLAC Dawson Cemetery, Dawson, Colfax County, New Mexico
+1 _STORY Infant daughter of Giuseppe Maracchini and Clara Neirotti who died on New Year’s Day, January 1, 1914, in Dawson, Colfax County, New Mexico at eight months old—one of the three infant losses later recalled by niece Roseann (Panichi) Rutar.
+1 NOTE FamilySearch PID: GXD4-BWK ('Baby Girl Maracchini', May 1913–1 January 1914); New Mexico Deaths 1889–1945 & NMDI mar1.txt ('MARACHNI FEMALE 01 01 14 COLFAX 084' = 8 months old); buried Dawson Cemetery.
+0 @I800@ INDI
+1 EXID sp-joseph-scipioni
+2 TYPE https://sather.family/person
+1 NAME Joseph /Scipioni/
+2 GIVN Joseph
+2 SURN Scipioni
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 22 JAN 1900
+3 PHRASE January 22, 1900
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 DEAT
+2 DATE 7 MAR 1965
+3 PHRASE March 7, 1965
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 OCCU Fireman
+1 _STORY Born January 22, 1900 in Hibbing, Minnesota to Sassoferrato native David Scipioni and Piedmontese immigrant Aurelia Neirotti—making him the maternal first cousin of his wife Pierena Maracchini (and sharing Sassoferrato Baiocco roots through his paternal grandmother). Working as a fireman in Hibbing, he and Pierena raised two sons, John David (1927–1984) and Joseph Alipio (1929–1983), while caring for his widowed mother Aurelia at home. He passed away March 7, 1965 at age sixty-five and rests at Maple Hill Cemetery.
+1 NOTE FamilySearch PID: GZ8F-YY3. MNHS Birth 1900-22904 (MMN Neirotti); MNHS Death 1965-MN-006793; IRRC Obituary /details/8/33923; 1930/1940/1950 Hibbing Censuses (ED 69-118 Sh. 71); 1942 WWII Draft Card (ARK 1:1:QLFS-6K4C).
+0 @I801@ INDI
+1 EXID ch-john-david-scipioni
+2 TYPE https://sather.family/person
+1 NAME John David /Scipioni/
+2 GIVN John
+2 _MIDN David
+2 SURN Scipioni
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 6 JUL 1927
+3 PHRASE July 6, 1927
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 DEAT
+2 DATE 8 JUL 1984
+3 PHRASE July 8, 1984
+2 PLAC St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Aurora, St. Louis County, Minnesota
+1 OBJE @M414@
+1 _STORY Elder son of Joseph Scipioni and Pierena Maracchini, born July 6, 1927 in Hibbing. Served in the U.S. Naval Reserve during the World War II era, receiving his honorable discharge on August 20, 1946 before registering with Hibbing Local Board No. 6 six days later from his mother’s home at 2521 4th Ave. East. Married Elaine Marie Graff in Hibbing on June 4, 1949 and raised two children before passing away July 8, 1984 at age fifty-seven.
+1 NOTE FamilySearch PID: G7NY-LJ4. WWII Draft Card (Aug 26, 1946, Hibbing, stamped '8-20-46 Hon. Disc. USNR', ARK 1:1:QLF9-L5HW); IRRC Marriage Announcement /details/5/1996 (June 4, 1949, Elaine Graff); 1940 & 1950 Hibbing Censuses.
+1 EVEN U.S. Naval Reserve Service (Hon. Discharge Aug 20, 1946)
+2 _ID ev-mil-john-scipioni-wwii
+2 TYPE military
+2 DATE 1945
+3 PHRASE World War II – August 20, 1946
+2 PLAC U.S. Naval Reserve
+2 _SORT 0
+2 NOTE Served in the U.S. Naval Reserve during the WWII era; Hibbing draft card (Aug 26, 1946, ARK QLF9-L5HW) bears official stamp '8-20-46 Hon. Disc. USNR.'
+0 @I802@ INDI
+1 EXID ch-joseph-alipio-scipioni
+2 TYPE https://sather.family/person
+1 NAME Joseph Alipio /Scipioni/
+2 GIVN Joseph
+2 _MIDN Alipio
+2 SURN Scipioni
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 23 JUL 1929
+3 PHRASE July 23, 1929
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 DEAT
+2 DATE 9 APR 1983
+3 PHRASE April 9, 1983
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 _STORY Younger son of Joseph Scipioni and Pierena Maracchini, born July 23, 1929 in Hibbing and given the middle name Alipio in honor of his uncle Alipio Panichi. Enumerated at age twenty with his parents and grandmother Aurelia in the 1950 Hibbing census, he lived his life in Hibbing before dying April 9, 1983 at age fifty-three.
+1 NOTE FamilySearch PID: GJRG-4R6. 1950 Hibbing Census (ED 69-118 Sh. 71); MN Death Index (MMN MARACCHINI); SSDI.
+0 @I803@ INDI
+1 EXID sp-andrew-selvo-sr
+2 TYPE https://sather.family/person
+1 NAME Andrew /Selvo/
+2 GIVN Andrew
+2 SURN Selvo
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 19 MAR 1910
+3 PHRASE March 19, 1910
+2 PLAC Minnesota, United States
+1 DEAT
+2 DATE 27 JUL 1998
+3 PHRASE July 27, 1998
+2 PLAC Hibbing, St. Louis County, Minnesota, United States
+1 BURI
+2 PLAC Maple Hill Cemetery, Hibbing, St. Louis County, Minnesota
+1 _STORY Born March 19, 1910 in Minnesota, Andrew Selvo Sr. married Louise Maracchini in Hibbing on July 27, 1935. Together they raised their family in Hibbing, including son Andrew D. ('Andy') Selvo Jr. (1940–2024), sharing sixty-three years of marriage before Andrew’s death on July 27, 1998.
+1 NOTE MNHS Death 1998-MN-021278 (MMN CORNELIO); 1950 Hibbing Census (ED 69-105 Sh. 19); son Andy Selvo’s Dec 2024 Dougherty Funeral Home obituary.
+0 @I804@ INDI
+1 EXID sp-ersaline-lee-selvo
+2 TYPE https://sather.family/person
+1 NAME Ersaline /Maracchini/
+2 GIVN Ersaline
+2 SURN Maracchini
+2 NICK Lee
+1 NAME Ersaline /Selvo/
+2 TYPE BIRTH
+2 SURN Selvo
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 1916
+3 PHRASE 1916
+1 DEAT
+2 DATE 2001
+3 PHRASE 2001
+1 _STORY Known as Lee, she married Joseph Anthony Maracchini in St. Louis County, Minnesota in September 1943 (announced September 23, 1943), deepening the Selvo–Maracchini family bond forged by Joseph’s sister Louise and Andrew Selvo.
+1 NOTE IRRC Marriage Announcement /details/5/4133 (Sept 23, 1943, Joseph A. Marachini & Lee Selvo); FamilySearch spouse of GZ82-F71 (1916–2001).
+0 @I805@ INDI
+1 EXID sp-michele-limoncelli
+2 TYPE https://sather.family/person
+1 NAME Michele /Limoncelli/
+2 GIVN Michele
+2 SURN Limoncelli
+2 NICK Mike
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 23 MAR 1896
+3 PHRASE March 23, 1896
+2 PLAC Sassoferrato, Ancona, Marche, Italy
+1 DEAT
+2 DATE 28 DEC 1940
+3 PHRASE December 28, 1940
+2 PLAC Dawson, Colfax County, New Mexico, United States
+1 BURI
+2 PLAC Fairmont Cemetery, Raton, Colfax County, New Mexico
+1 OCCU Coal Miner
+1 OBJE
+2 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/portraits/sp-michele-limoncelli.jpg
+3 FORM image/jpeg
+2 _PRIM Y
+1 OBJE @M411@
+1 _STORY Born March 23, 1896 in Sassoferrato, Ancona, Marche, Italy—the exact same Apennine hill town as his father-in-law Giuseppe Maracchini—to Francesco Limoncelli and Giovanna Maria Adele Morucci. Immigrating as a boy (1904/1905) to the coal town of Eynon (Archbald), Lackawanna County, Pennsylvania, he derived U.S. citizenship through his father’s 1912 Scranton naturalization.
+2 CONT
+2 CONT Around 1916 he married young Maria Maracchini, welcoming son Ernest Alfred in Eynon (April 1917) and moving to Dawson, New Mexico, where daughter Clara was born on October 24, 1919—just thirteen days after Maria’s mother died. Enumerated together in Dawson in January 1920, Michele and Maria separated before December 1923, when Michele obtained a U.S. passport in Pennsylvania to sail solo to Italy aboard S.S. Paris. On August 17, 1924 he remarried Angela Nataloni in Sassoferrato, raising Ernest, Clara, and four younger children between Eynon and Dawson until his death at age forty-four in December 1940.
+1 NOTE FamilySearch PID: L6ZQ-P95. Verified via Dec 13, 1923 U.S. Passport App. (NARA M1490 Roll 2401 Img. 569–570, with signed photo), 1920 Dawson Census (ED 27 Sh. 13A, Dwelling 267), Aug 17, 1924 Sassoferrato marriage act (ARK XWTC-6RXK), 1940 Dawson Census, NM Deaths 1889–1945 (Dec 28, 1940; SSA NUMIDENT records Dec 29, 1940), and Fairmont Cemetery, Raton, NM.
+1 EVEN U.S. Passport Issued for Solo Voyage to Italy (S.S. Paris)
+2 _ID ev-michele-passport-1923
+2 TYPE migration
+2 DATE 1923
+3 PHRASE December 13, 1923
+2 PLAC Eynon, Pennsylvania → Sassoferrato, Italy
+2 _SORT 0
+2 NOTE Applied solo in Lackawanna County, PA (NARA M1490 Roll 2401 Img. 569–570) to sail aboard S.S. Paris on January 15, 1924; married Angela Nataloni in Sassoferrato on August 17, 1924.
+0 @I806@ INDI
+1 EXID sp-angela-nataloni
+2 TYPE https://sather.family/person
+1 NAME Angela /Limoncelli/
+2 GIVN Angela
+2 SURN Limoncelli
+1 NAME Angela /Nataloni/
+2 TYPE BIRTH
+2 SURN Nataloni
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 19 APR 1904
+3 PHRASE April 19, 1904
+2 PLAC Coldellanoce, Sassoferrato, Ancona, Marche, Italy
+1 DEAT
+2 DATE 14 DEC 1998
+3 PHRASE December 14, 1998
+2 PLAC Albuquerque, Bernalillo County, New Mexico, United States
+1 _STORY Born April 19, 1904 in Coldellanoce, Sassoferrato, Marche, Italy, Angela Nataloni married Michele Limoncelli in Sassoferrato on August 17, 1924 and immigrated to America in 1925. She became stepmother to Ernest and Clara Lemoncelli alongside her own children Divo, Velia, Danilo, and Fred between Eynon, Pennsylvania and Dawson, New Mexico—settling in Albuquerque after Michele’s 1940 passing and living to age ninety-four.
+1 NOTE FamilySearch PID: G9HR-541. Sassoferrato marriage Aug 17, 1924 (ARK XWTC-6RXK); 1940 Dawson Census; 1950 Albuquerque Census (ED 1-74 Sh. 24, 408 N. 15th St.); Albuquerque Journal obituary Dec 15, 1998.
+0 @I807@ INDI
+1 EXID ch-ernest-alfred-lemoncelli
+2 TYPE https://sather.family/person
+1 NAME Ernest Alfred /Lemoncelli/
+2 GIVN Ernest
+2 _MIDN Alfred
+2 SURN Lemoncelli
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 16 APR 1917
+3 PHRASE April 16, 1917
+2 PLAC Eynon, Archbald, Lackawanna County, Pennsylvania, United States
+1 DEAT
+2 DATE 3 SEP 2004
+3 PHRASE September 3, 2004
+2 PLAC Eynon, Archbald, Lackawanna County, Pennsylvania, United States
+1 BURI
+2 PLAC St. Francis Cemetery, Eynon, Archbald, Lackawanna County, Pennsylvania
+1 OCCU Coal Miner & Machinist
+1 OBJE @M411@
+1 _STORY Born April 16, 1917 in Eynon, Lackawanna County, Pennsylvania to Michele Limoncelli and Maria Maracchini—making him a first cousin to Roseann (Panichi) Rutar and first cousin once removed to Joleen (Rutar) Koopman. After his mother left Dawson in the early 1920s, Ernest grew up between his Limoncelli grandparents and aunts in Eynon, Pennsylvania (where he was issued a Social Security number consecutive with his twin paternal uncles Rudolph and Arnold) and his father and stepmother Angela’s home in Dawson, New Mexico.
+2 CONT
+2 CONT Enumerated in Dawson in April 1940, he registered for the WWII draft there in October 1940 and entered military service in Santa Fe on August 28, 1942, serving as a Sergeant in the U.S. Army Air Forces during World War II. Returning to Lackawanna County, he married Ethel Joan Andreoli on April 28, 1951, worked as a coal miner and machinist, and raised sons James and Ernest D. Lemoncelli in Eynon until his passing at age eighty-seven in September 2004.
+1 NOTE FamilySearch PID: L6ZQ-ZMX. Verified via 1920 Dawson Census (ED 27 Sh. 13A, age 3, b. PA), 1940 Dawson Census, Oct 16, 1940 NM WWII Draft Card (ARK QKJ1-BPYG), VA Nationwide Gravesite Locator (SGT, US Army Air Forces, WWII, St. Francis Cemetery, Archbald, PA), 1950 Old Forge PA Census (ARK 6XBB-B25G, living with aunt Genevieve Smargiassi), SSDI, and wife Ethel Lemoncelli’s March 31, 2012 Scranton Times-Tribune obituary.
+1 EVEN U.S. Army Air Forces Service — Sergeant (WWII)
+2 _ID ev-mil-ernest-lemoncelli-wwii
+2 TYPE military
+2 DATE 1942
+3 PHRASE August 28, 1942 – World War II
+2 PLAC Santa Fe, New Mexico (U.S. Army Air Forces)
+2 _SORT 0
+2 NOTE Registered for the WWII draft in Dawson, NM on Oct 16, 1940 (ARK QKJ1-BPYG), inducted at Santa Fe on Aug 28, 1942, and served as Sergeant (SGT), U.S. Army Air Forces (VA Nationwide Gravesite Locator, St. Francis Cemetery, Archbald, PA).
+0 @I808@ INDI
+1 EXID sp-ethel-joan-andreoli
+2 TYPE https://sather.family/person
+1 NAME Ethel Joan /Lemoncelli/
+2 GIVN Ethel
+2 _MIDN Joan
+2 SURN Lemoncelli
+1 NAME Ethel Joan /Andreoli/
+2 TYPE BIRTH
+2 SURN Andreoli
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 30 AUG 1918
+3 PHRASE August 30, 1918
+2 PLAC Eynon, Archbald, Lackawanna County, Pennsylvania, United States
+1 DEAT
+2 DATE 28 MAR 2012
+3 PHRASE March 28, 2012
+2 PLAC Eynon, Archbald, Lackawanna County, Pennsylvania, United States
+1 BURI
+2 PLAC St. Francis Cemetery, Eynon, Archbald, Lackawanna County, Pennsylvania
+1 OCCU Beauty-Shop Co-Owner & Hospital Seamstress
+1 _STORY Born August 30, 1918 in Eynon, Pennsylvania to Fortunato ('James') Andreoli and Ermelinda Boccadori. An Archbald High School Class of 1937 graduate, beauty-shop co-owner, and longtime seamstress at Mid-Valley Hospital in Peckville, she married WWII Army Air Forces veteran Ernest Alfred Lemoncelli on April 28, 1951, raising sons James and Ernest D. Lemoncelli before passing away March 28, 2012 at age ninety-three.
+1 NOTE FamilySearch PID: GK9F-3MG. Scranton Times-Tribune obituary March 31, 2012; buried St. Francis Cemetery, Eynon, PA.
+0 @I809@ INDI
+1 EXID ch-ernest-d-lemoncelli
+2 TYPE https://sather.family/person
+1 NAME Ernest D. /Lemoncelli/
+2 GIVN Ernest
+2 _MIDN D.
+2 SURN Lemoncelli
+1 SEX M
+1 _LIVING Y
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 PLAC Eynon, Archbald, Lackawanna County, Pennsylvania, United States
+1 NOTE Son of Ernest Alfred Lemoncelli (1917–2004) and Ethel Joan Andreoli (1918–2012); 2nd cousin to Joleen (Rutar) Koopman. Explicitly named in Ethel Lemoncelli’s March 2012 obituary and aunt Clara (Lemoncelli) Trani’s March 2016 Pueblo Chieftain obituary ('nephew Ernest Lemoncelli of Eynon Pa.').
+0 @I810@ INDI
+1 EXID ch-james-m-lemoncelli
+2 TYPE https://sather.family/person
+1 NAME James M. /Lemoncelli/
+2 GIVN James
+2 _MIDN M.
+2 SURN Lemoncelli
+1 SEX M
+1 _LIVING Y
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 PLAC Lackawanna County, Pennsylvania, United States
+1 NOTE Son of Ernest Alfred Lemoncelli (1917–2004) and Ethel Joan Andreoli (1918–2012); 2nd cousin to Joleen (Rutar) Koopman. Named in mother Ethel Lemoncelli’s March 2012 Scranton Times-Tribune obituary.
+0 @I811@ INDI
+1 EXID ch-clara-lemoncelli-trani
+2 TYPE https://sather.family/person
+1 NAME Clara /Trani/
+2 GIVN Clara
+2 SURN Trani
+1 NAME Clara /Lemoncelli/
+2 TYPE BIRTH
+2 SURN Lemoncelli
+1 SEX F
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 24 OCT 1919
+3 PHRASE October 24, 1919
+2 PLAC Dawson, Colfax County, New Mexico, United States
+1 DEAT
+2 DATE 1 MAR 2016
+3 PHRASE March 1, 2016
+2 PLAC Salt Lake City, Salt Lake County, Utah, United States
+1 BURI
+2 PLAC Roselawn Cemetery, Pueblo, Pueblo County, Colorado
+1 OCCU School Food Services
+1 OBJE @M411@
+1 _STORY Born October 24, 1919 in Dawson, New Mexico to Michele Limoncelli and Maria Maracchini—just thirteen days after her maternal grandmother Clara (Neirotti) Maracchini died in Dawson, and named in her memory. Raised in Dawson by her father and stepmother Angela after Maria departed for Italy, Clara married Dawson native Dominic Anthony Trani at St. John the Baptist Catholic Church on July 29, 1939.
+2 CONT
+2 CONT Moving to Pueblo, Colorado in 1945, they raised children Madelyn Kay (1942–2016) and Louis Michael and celebrated over sixty years together before Dominic’s passing in 2000. Clara retired from Pueblo Catholic High School food services in 1973, later moved to Salt Lake City near her son, and lived to age ninety-six before returning home to rest beside Dominic at Roselawn Cemetery in Pueblo.
+1 NOTE FamilySearch PIDs: G6NS-S4Q & LYVG-BTT. Verified via 1920 Dawson Census (ED 27 Sh. 13A, age 3/12, b. NM), Pueblo Chieftain 60th anniversary notice (Aug 1, 1999), and Pueblo Chieftain obituary (March 6, 2016, chuckspeed.com/Dawson_Association/Clara_Trani2016.pdf, naming parents Michael & Maria Limoncelli and nephew Ernest Lemoncelli of Eynon, PA).
+0 @I812@ INDI
+1 EXID sp-dominic-anthony-trani
+2 TYPE https://sather.family/person
+1 NAME Dominic Anthony /Trani/
+2 GIVN Dominic
+2 _MIDN Anthony
+2 SURN Trani
+1 SEX M
+1 _LIVING N
+1 _SIDE rutar
+1 _CONF verified
+1 BIRT
+2 DATE 28 JUN 1919
+3 PHRASE June 28, 1919
+2 PLAC Dawson, Colfax County, New Mexico, United States
+1 DEAT
+2 DATE 27 DEC 2000
+3 PHRASE December 27, 2000
+2 PLAC Pueblo, Pueblo County, Colorado, United States
+1 BURI
+2 PLAC Roselawn Cemetery, Pueblo, Pueblo County, Colorado
+1 OCCU CF&I Rail Mill Worker
+1 _STORY Born June 28, 1919 in Dawson, New Mexico to Ralph and Pasqualina (Antonelli) Trani. Married Clara Lemoncelli at St. John the Baptist Catholic Church in Dawson on July 29, 1939, served as a Private in the U.S. Army during World War II, and moved with Clara to Pueblo, Colorado in 1945, retiring in 1979 after thirty years at the CF&I Rail Mill.
+1 NOTE FamilySearch PID: LYVL-P4D. VA Nationwide Gravesite Locator (PVT, US Army, WWII, Roselawn Cemetery, Pueblo, CO); 1940 Dawson & 1950 Pueblo CO Censuses; Pueblo Chieftain Aug 1, 1999 & Mar 6, 2016.
+1 EVEN U.S. Army Service — Private (WWII)
+2 _ID ev-mil-dominic-trani-wwii
+2 TYPE military
+2 DATE 1942
+3 PHRASE World War II
+2 PLAC U.S. Army
+2 _SORT 0
+2 NOTE Served as Private (PVT), U.S. Army during World War II (VA Nationwide Gravesite Locator, Roselawn Cemetery, Pueblo, CO).
 0 @F1@ FAM
 1 EXID union-will-allison
 2 TYPE https://sather.family/union
@@ -23588,6 +24306,9 @@
 1 CHIL @I783@
 2 _REL biological
 2 _CONF verified
+1 CHIL @I799@
+2 _REL biological
+2 _CONF verified
 0 @F60@ FAM
 1 EXID union-fs-fs-anne-olsdatter-lw-fs-jens-kristian-aug
 2 TYPE https://sather.family/union
@@ -23920,6 +24641,15 @@
 2 PLAC Lingotto, Torino, Piedmont, Italy
 1 NOTE Established by Torino Civil Act 116 / Collegno Act 5 (3Q9M-CSDM-YQD3-8) and Lingotto Parish Act 3 (3Q9M-CS8K-8PGJ); January 14, 1871 was only the civil publication.
 1 CHIL @I178@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I793@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I795@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I797@
 2 _REL biological
 2 _CONF verified
 0 @F78@ FAM
@@ -26693,12 +27423,168 @@
 2 _REL biological
 2 _CONF verified
 0 @F244@ FAM
+1 EXID u-david-aurelia-scipioni
+2 TYPE https://sather.family/union
+1 HUSB @I794@
+1 WIFE @I793@
+1 _P1 @I794@
+1 _P2 @I793@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1899
+3 PHRASE April 8, 1899
+2 PLAC Hibbing, St. Louis County, Minnesota
+1 CHIL @I800@
+2 _REL biological
+2 _CONF verified
+0 @F245@ FAM
+1 EXID u-battista-rosa-viora
+2 TYPE https://sather.family/union
+1 HUSB @I796@
+1 WIFE @I795@
+1 _P1 @I796@
+1 _P2 @I795@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+0 @F246@ FAM
+1 EXID u-giochino-teresa-romani
+2 TYPE https://sather.family/union
+1 HUSB @I798@
+1 WIFE @I797@
+1 _P1 @I798@
+1 _P2 @I797@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1908
+3 PHRASE c. 1908
+2 PLAC Hibbing, St. Louis County, Minnesota
+1 NOTE 1930 Census reports Joseph H. age 55 (married at 33) and Teresa F. age 41 (married at 20), placing marriage ca. 1908.
+0 @F247@ FAM
+1 EXID u-joseph-pierena-scipioni
+2 TYPE https://sather.family/union
+1 HUSB @I800@
+1 WIFE @I780@
+1 _P1 @I800@
+1 _P2 @I780@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1926
+3 PHRASE c. 1926
+2 PLAC Hibbing, St. Louis County, Minnesota
+1 NOTE First son John David Scipioni born July 6, 1927 in Hibbing; Joseph & Pierena were maternal first cousins (children of Neirotti sisters Aurelia & Clara).
+1 CHIL @I801@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I802@
+2 _REL biological
+2 _CONF verified
+0 @F248@ FAM
+1 EXID u-andrew-louise-selvo
+2 TYPE https://sather.family/union
+1 HUSB @I803@
+1 WIFE @I783@
+1 _P1 @I803@
+1 _P2 @I783@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1935
+3 PHRASE July 27, 1935
+2 PLAC Hibbing, St. Louis County, Minnesota
+0 @F249@ FAM
+1 EXID u-joseph-lee-maracchini
+2 TYPE https://sather.family/union
+1 HUSB @I366@
+1 WIFE @I804@
+1 _P1 @I366@
+1 _P2 @I804@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1943
+3 PHRASE September 1943
+2 PLAC St. Louis County, Minnesota
+1 NOTE Marriage announcement appeared September 23, 1943 (IRRC /details/5/4133, Raymond Remington papers).
+0 @F250@ FAM
+1 EXID u-michele-maria-limoncelli
+2 TYPE https://sather.family/union
+1 HUSB @I805@
+1 WIFE @I779@
+1 _P1 @I805@
+1 _P2 @I779@
+1 _STATUS divorced
+1 _CONF verified
+1 MARR
+2 DATE 1916
+3 PHRASE c. 1916
+2 PLAC United States
+1 DIV
+2 _END_YEAR 1923
+2 _END_DATE_TEXT 1923
+1 NOTE Married ca. 1916; enumerated together in Dawson, NM on Jan 21, 1920 (ED 27, Sh. 13A); separated between Jan 1920 and Dec 1923 (when Michele applied solo for a passport before remarrying in Sassoferrato in Aug 1924).
+1 CHIL @I807@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I811@
+2 _REL biological
+2 _CONF verified
+0 @F251@ FAM
+1 EXID u-michele-angela-limoncelli
+2 TYPE https://sather.family/union
+1 HUSB @I805@
+1 WIFE @I806@
+1 _P1 @I805@
+1 _P2 @I806@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1924
+3 PHRASE August 17, 1924
+2 PLAC Sassoferrato, Ancona, Marche, Italy
+1 NOTE Italia, Ancona, Stato Civile (Tribunale), 1862–1929 (FS ARK: XWTC-6RXK).
+0 @F252@ FAM
+1 EXID u-ernest-ethel-lemoncelli
+2 TYPE https://sather.family/union
+1 HUSB @I807@
+1 WIFE @I808@
+1 _P1 @I807@
+1 _P2 @I808@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1951
+3 PHRASE April 28, 1951
+2 PLAC Lackawanna County, Pennsylvania
+1 CHIL @I809@
+2 _REL biological
+2 _CONF verified
+1 CHIL @I810@
+2 _REL biological
+2 _CONF verified
+0 @F253@ FAM
+1 EXID u-dominic-clara-trani
+2 TYPE https://sather.family/union
+1 HUSB @I812@
+1 WIFE @I811@
+1 _P1 @I812@
+1 _P2 @I811@
+1 _STATUS married
+1 _CONF verified
+1 MARR
+2 DATE 1939
+3 PHRASE July 29, 1939
+2 PLAC St. John the Baptist Catholic Church, Dawson, Colfax County, New Mexico
+0 @F254@ FAM
 1 HUSB @I655@
 1 _STATUS single_parent
 1 CHIL @I58@
 2 _REL step
 2 _CONF verified
-0 @F245@ FAM
+0 @F255@ FAM
 1 WIFE @I65@
 1 _STATUS single_parent
 1 CHIL @I659@
@@ -26719,7 +27605,7 @@
 1 CHIL @I664@
 2 _REL step
 2 _CONF verified
-0 @F246@ FAM
+0 @F256@ FAM
 1 HUSB @I161@
 1 _STATUS single_parent
 1 CHIL @I765@
@@ -26752,19 +27638,19 @@
 1 CHIL @I774@
 2 _REL biological
 2 _CONF probable
-0 @F247@ FAM
+0 @F257@ FAM
 1 WIFE @I450@
 1 _STATUS single_parent
 1 CHIL @I788@
 2 _REL step
 2 _CONF verified
-0 @F248@ FAM
+0 @F258@ FAM
 1 WIFE @I162@
 1 _STATUS single_parent
 1 CHIL @I774@
 2 _REL biological
 2 _CONF verified
-0 @F249@ FAM
+0 @F259@ FAM
 1 WIFE @I285@
 1 _STATUS single_parent
 1 CHIL @I494@
@@ -26773,13 +27659,13 @@
 1 CHIL @I496@
 2 _REL biological
 2 _CONF verified
-0 @F250@ FAM
+0 @F260@ FAM
 1 HUSB @I213@
 1 _STATUS single_parent
 1 CHIL @I175@
 2 _REL biological
 2 _CONF probable
-0 @F251@ FAM
+0 @F261@ FAM
 1 HUSB @I125@
 1 _STATUS single_parent
 1 CHIL @I122@
@@ -26800,421 +27686,421 @@
 1 CHIL @I555@
 2 _REL biological
 2 _CONF verified
-0 @F252@ FAM
+0 @F262@ FAM
 1 WIFE @I195@
 1 _STATUS single_parent
 1 CHIL @I82@
 2 _REL biological
 2 _CONF probable
-0 @F253@ FAM
+0 @F263@ FAM
 1 HUSB @I202@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF probable
-0 @F254@ FAM
+0 @F264@ FAM
 1 WIFE @I203@
 1 _STATUS single_parent
 1 CHIL @I170@
 2 _REL biological
 2 _CONF verified
-0 @F255@ FAM
+0 @F265@ FAM
 1 WIFE @I212@
 1 _STATUS single_parent
 1 CHIL @I148@
 2 _REL biological
 2 _CONF probable
-0 @F256@ FAM
+0 @F266@ FAM
 1 WIFE @I275@
 1 _STATUS single_parent
 1 CHIL @I157@
 2 _REL biological
 2 _CONF verified
-0 @F257@ FAM
+0 @F267@ FAM
 1 HUSB @I304@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF probable
-0 @F258@ FAM
+0 @F268@ FAM
 1 WIFE @I305@
 1 _STATUS single_parent
 1 CHIL @I292@
 2 _REL biological
 2 _CONF verified
-0 @F259@ FAM
+0 @F269@ FAM
 1 HUSB @I338@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF verified
-0 @F260@ FAM
+0 @F270@ FAM
 1 WIFE @I339@
 1 _STATUS single_parent
 1 CHIL @I310@
 2 _REL biological
 2 _CONF probable
-0 @F261@ FAM
+0 @F271@ FAM
 1 HUSB @I343@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F262@ FAM
+0 @F272@ FAM
 1 WIFE @I344@
 1 _STATUS single_parent
 1 CHIL @I273@
 2 _REL biological
 2 _CONF verified
-0 @F263@ FAM
+0 @F273@ FAM
 1 HUSB @I345@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F264@ FAM
+0 @F274@ FAM
 1 WIFE @I346@
 1 _STATUS single_parent
 1 CHIL @I349@
 2 _REL biological
 2 _CONF verified
-0 @F265@ FAM
+0 @F275@ FAM
 1 HUSB @I347@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F266@ FAM
+0 @F276@ FAM
 1 WIFE @I348@
 1 _STATUS single_parent
 1 CHIL @I350@
 2 _REL biological
 2 _CONF verified
-0 @F267@ FAM
+0 @F277@ FAM
 1 HUSB @I383@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F268@ FAM
+0 @F278@ FAM
 1 WIFE @I384@
 1 _STATUS single_parent
 1 CHIL @I367@
 2 _REL biological
 2 _CONF verified
-0 @F269@ FAM
+0 @F279@ FAM
 1 HUSB @I385@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F270@ FAM
+0 @F280@ FAM
 1 WIFE @I386@
 1 _STATUS single_parent
 1 CHIL @I368@
 2 _REL biological
 2 _CONF verified
-0 @F271@ FAM
+0 @F281@ FAM
 1 HUSB @I387@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F272@ FAM
+0 @F282@ FAM
 1 WIFE @I388@
 1 _STATUS single_parent
 1 CHIL @I369@
 2 _REL biological
 2 _CONF verified
-0 @F273@ FAM
+0 @F283@ FAM
 1 HUSB @I389@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F274@ FAM
+0 @F284@ FAM
 1 WIFE @I390@
 1 _STATUS single_parent
 1 CHIL @I370@
 2 _REL biological
 2 _CONF verified
-0 @F275@ FAM
+0 @F285@ FAM
 1 HUSB @I391@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F276@ FAM
+0 @F286@ FAM
 1 WIFE @I392@
 1 _STATUS single_parent
 1 CHIL @I371@
 2 _REL biological
 2 _CONF verified
-0 @F277@ FAM
+0 @F287@ FAM
 1 HUSB @I393@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F278@ FAM
+0 @F288@ FAM
 1 WIFE @I394@
 1 _STATUS single_parent
 1 CHIL @I372@
 2 _REL biological
 2 _CONF verified
-0 @F279@ FAM
+0 @F289@ FAM
 1 HUSB @I395@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F280@ FAM
+0 @F290@ FAM
 1 WIFE @I396@
 1 _STATUS single_parent
 1 CHIL @I373@
 2 _REL biological
 2 _CONF verified
-0 @F281@ FAM
+0 @F291@ FAM
 1 HUSB @I397@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F282@ FAM
+0 @F292@ FAM
 1 WIFE @I398@
 1 _STATUS single_parent
 1 CHIL @I374@
 2 _REL biological
 2 _CONF verified
-0 @F283@ FAM
+0 @F293@ FAM
 1 HUSB @I399@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F284@ FAM
+0 @F294@ FAM
 1 WIFE @I400@
 1 _STATUS single_parent
 1 CHIL @I375@
 2 _REL biological
 2 _CONF verified
-0 @F285@ FAM
+0 @F295@ FAM
 1 HUSB @I401@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F286@ FAM
+0 @F296@ FAM
 1 WIFE @I402@
 1 _STATUS single_parent
 1 CHIL @I376@
 2 _REL biological
 2 _CONF verified
-0 @F287@ FAM
+0 @F297@ FAM
 1 HUSB @I403@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F288@ FAM
+0 @F298@ FAM
 1 WIFE @I404@
 1 _STATUS single_parent
 1 CHIL @I377@
 2 _REL biological
 2 _CONF verified
-0 @F289@ FAM
+0 @F299@ FAM
 1 HUSB @I405@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F290@ FAM
+0 @F300@ FAM
 1 WIFE @I406@
 1 _STATUS single_parent
 1 CHIL @I378@
 2 _REL biological
 2 _CONF verified
-0 @F291@ FAM
+0 @F301@ FAM
 1 HUSB @I407@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F292@ FAM
+0 @F302@ FAM
 1 WIFE @I408@
 1 _STATUS single_parent
 1 CHIL @I379@
 2 _REL biological
 2 _CONF verified
-0 @F293@ FAM
+0 @F303@ FAM
 1 HUSB @I409@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F294@ FAM
+0 @F304@ FAM
 1 WIFE @I410@
 1 _STATUS single_parent
 1 CHIL @I380@
 2 _REL biological
 2 _CONF verified
-0 @F295@ FAM
+0 @F305@ FAM
 1 HUSB @I411@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F296@ FAM
+0 @F306@ FAM
 1 WIFE @I412@
 1 _STATUS single_parent
 1 CHIL @I381@
 2 _REL biological
 2 _CONF verified
-0 @F297@ FAM
+0 @F307@ FAM
 1 HUSB @I413@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F298@ FAM
+0 @F308@ FAM
 1 WIFE @I414@
 1 _STATUS single_parent
 1 CHIL @I382@
 2 _REL biological
 2 _CONF verified
-0 @F299@ FAM
+0 @F309@ FAM
 1 HUSB @I417@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F300@ FAM
+0 @F310@ FAM
 1 WIFE @I418@
 1 _STATUS single_parent
 1 CHIL @I415@
 2 _REL biological
 2 _CONF verified
-0 @F301@ FAM
+0 @F311@ FAM
 1 HUSB @I419@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F302@ FAM
+0 @F312@ FAM
 1 WIFE @I420@
 1 _STATUS single_parent
 1 CHIL @I416@
 2 _REL biological
 2 _CONF verified
-0 @F303@ FAM
+0 @F313@ FAM
 1 HUSB @I421@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F304@ FAM
+0 @F314@ FAM
 1 WIFE @I422@
 1 _STATUS single_parent
 1 CHIL @I417@
 2 _REL biological
 2 _CONF verified
-0 @F305@ FAM
+0 @F315@ FAM
 1 HUSB @I434@
 1 _STATUS single_parent
 1 CHIL @I432@
 2 _REL biological
 2 _CONF probable
-0 @F306@ FAM
+0 @F316@ FAM
 1 HUSB @I445@
 1 _STATUS single_parent
 1 CHIL @I443@
 2 _REL biological
 2 _CONF verified
-0 @F307@ FAM
+0 @F317@ FAM
 1 HUSB @I448@
 1 _STATUS single_parent
 1 CHIL @I277@
 2 _REL biological
 2 _CONF verified
-0 @F308@ FAM
+0 @F318@ FAM
 1 HUSB @I499@
 1 _STATUS single_parent
 1 CHIL @I340@
 2 _REL biological
 2 _CONF verified
-0 @F309@ FAM
+0 @F319@ FAM
 1 HUSB @I521@
 1 _STATUS single_parent
 1 CHIL @I520@
 2 _REL biological
 2 _CONF verified
-0 @F310@ FAM
+0 @F320@ FAM
 1 HUSB @I524@
 1 _STATUS single_parent
 1 CHIL @I523@
 2 _REL biological
 2 _CONF verified
-0 @F311@ FAM
+0 @F321@ FAM
 1 HUSB @I602@
 1 _STATUS single_parent
 1 CHIL @I600@
 2 _REL biological
 2 _CONF verified
-0 @F312@ FAM
+0 @F322@ FAM
 1 HUSB @I619@
 1 _STATUS single_parent
 1 CHIL @I617@
 2 _REL biological
 2 _CONF verified
-0 @F313@ FAM
+0 @F323@ FAM
 1 HUSB @I621@
 1 _STATUS single_parent
 1 CHIL @I184@
 2 _REL biological
 2 _CONF verified
-0 @F314@ FAM
+0 @F324@ FAM
 1 HUSB @I623@
 1 _STATUS single_parent
 1 CHIL @I453@
 2 _REL biological
 2 _CONF verified
-0 @F315@ FAM
+0 @F325@ FAM
 1 HUSB @I624@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F316@ FAM
+0 @F326@ FAM
 1 WIFE @I625@
 1 _STATUS single_parent
 1 CHIL @I454@
 2 _REL biological
 2 _CONF verified
-0 @F317@ FAM
+0 @F327@ FAM
 1 HUSB @I634@
 1 _STATUS single_parent
 1 CHIL @I92@
 2 _REL biological
 2 _CONF verified
-0 @F318@ FAM
+0 @F328@ FAM
 1 HUSB @I635@
 1 _STATUS single_parent
 1 CHIL @I93@
 2 _REL biological
 2 _CONF verified
-0 @F319@ FAM
+0 @F329@ FAM
 1 WIFE @I167@
 1 _STATUS single_parent
 1 CHIL @I637@
 2 _REL biological
 2 _CONF verified
-0 @F320@ FAM
+0 @F330@ FAM
 1 HUSB @I166@
 1 _STATUS single_parent
 1 CHIL @I637@
 2 _REL step
 2 _CONF verified
-0 @F321@ FAM
+0 @F331@ FAM
 1 HUSB @I104@
 1 _STATUS single_parent
 1 CHIL @I685@
@@ -29717,8 +30603,8 @@
 1 _REPO New Mexico Department of Health / FamilySearch
 1 _URL https://www.familysearch.org/ark:/61903/1:1:FLYM-7NY
 1 NOTE The visible certificate names Clara Marachini, a native of Italy, who died in Dawson on October 11, 1919.
-1 _TRANS Clara Marachini … 11th day of Oct A.D. 1919 … Dawson … County of Colfax … age of 33 years … native of Italy.
-1 _ANAL Established: death date and place. Conflicted: age 33 implies about 1886, while the cemetery transcription gives 1884. This visible sheet does not name her parents.
+1 _TRANS CERTIFICATE OF DEATH — State of New Mexico, County of Colfax: This is to Certify, That on the 11th day of Oct A.D. 1919 at Dawson, in Precinct No. 13, in the County of Colfax, Clara Marachini, a Female person, of the age of 33 years, died of Pelvic Hemorrhage; native of Italy, Caucasian race, occupation House wife. Signed: Carey B Elliott M.D.
+1 _ANAL Established: death date (Oct 11, 1919), place (Dawson, Precinct 13, Colfax Co., NM), attending surgeon (Dr. Carey B. Elliott, M.D., Phelps Dodge Stag Cañon Branch Hospital), and certified cause of death ('Pelvic Hemorrhage'—ruling out Spanish Flu/pneumonia). Provisional obstetric link: NMDI records a 2-month-old infant 'Clara Marachini' who died Jan 5, 1920 in Colfax County, strongly pointing to childbirth/postpartum hemorrhage pending inspection of FHL 2032881.
 1 _PERSON @I178@
 0 @M133@ OBJE
 1 EXID art-review-dawson-news
@@ -34819,6 +35705,191 @@
 1 _URL https://www.linkedin.com/in/jason-koopman
 1 NOTE Public LinkedIn profile (linkedin.com/in/jason-koopman) verified via exact biographical chain: Sartell Senior High School (2011-2015, matching birth March 6, 1997 in Sartell, MN), University of Minnesota Carlson School of Management (BSB 2015-2019, MBA 2023-2026), Senior Financial Analyst at Land O'Lakes (Arden Hills, MN) & Cargill; cross-verified by grandmother Audrey Kay Koopman's 2022 obituary naming son Bryan (Joleen) Koopman of Sartell and grandchildren Jason and Ally Koopman of Sartell, MN.
 1 _PERSON @I127@
+0 @M408@ OBJE
+1 EXID art-rose-maracchini-dawson-1923
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/rose-maracchini-dawson-1923.jpg
+2 FORM image/jpeg
+3 MEDI photo
+2 TITL Rosa Cecelia Maracchini (age 18) in Dawson, New Mexico (1923)
+2 _PATH family/artifacts/rose-maracchini-dawson-1923.jpg
+1 _TYPE photo
+1 _YEAR 1923
+1 _DATE_TEXT 1923
+1 _PLAC Dawson, Colfax County, New Mexico
+1 _REPO Roseann (Panichi) Rutar / Mark DiVecchio Dawson Archive
+1 _URL http://www.silogic.com/genealogy/Dawson,%20NM.html
+1 NOTE 1923 snapshot in Dawson, New Mexico showing eighteen-year-old Rosa Cecelia Maracchini (right, hand-labeled 'Rose') standing with friend Sabina (possibly diLorenzo) before the Dawson coal trestle. Shared by daughter Roseann Panichi Rutar.
+1 _TRANS Handwritten below photo: '\ Rose'
+1 _ANAL Primary family photograph establishing Rose Maracchini’s appearance at age 18 in Dawson during the year her father perished in Mine #1 and her son Joe was born.
+1 _PERSON @I167@
+0 @M409@ OBJE
+1 EXID art-c1905-maracchini-neirotti-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1905-maracchini-neirotti-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1905 Minnesota State Census — Neirotti & Maracchini Households (North St., Hibbing)
+2 _PATH family/artifacts/c1905-maracchini-neirotti-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1905
+1 _DATE_TEXT June 1905
+1 _PLAC North Street, Hibbing, St. Louis County, Minnesota
+1 _REPO Minnesota Historical Society / FamilySearch (ED 42, Sheet 50)
+1 _URL https://familysearch.org/ark:/61903/1:1:SPQW-KJM
+1 NOTE 1905 Minnesota State Census of Hibbing Village showing Giuseppe & Maria Neirotti (with Teresa and Tom) at 104 North St., and Giuseppe, Clara, Mary (3), and Rosa (1) Maracchini three doors down at 110 North St.
+1 _TRANS 104 North St.: Neroti Joe (63, Italy, Drayman), Mary (55), Teresa (17), Tom (22). 110 North St.: Maracini Joe (27, Italy, Miner), Clara (21, Italy), Mary (3, MN), Rosa (1, MN).
+1 _ANAL Establishes early Hibbing residence of both families side by side on North Street before the seasonal Dawson commuting began.
+1 _PERSON @I177@
+1 _PERSON @I178@
+1 _PERSON @I779@
+1 _PERSON @I167@
+1 _PERSON @I224@
+1 _PERSON @I225@
+1 _PERSON @I797@
+0 @M410@ OBJE
+1 EXID art-c1920-neirotti-romani-viora-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1920-neirotti-romani-viora-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1920 U.S. Census — Neirotti, Romani & Viora Households with Maracchini Children (Garfield St., Hibbing)
+2 _PATH family/artifacts/c1920-neirotti-romani-viora-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1920
+1 _DATE_TEXT January 17, 1920
+1 _PLAC 504 & 512 Garfield Street, Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch (ED 170, Sheet 22B)
+1 _URL https://familysearch.org/ark:/61903/1:1:MW1J-88Z
+1 NOTE 1920 Federal Census taken three months after Clara Maracchini’s death in Dawson: Grandparents Joseph & Mary Neirotti and Aunt Teresa & Uncle Giochino Romani live at 504 Garfield St., while four doors down at 512 Garfield St. Aunt Rosa & Uncle Battista Viora shelter niece Rosa Maracchini (15) on Line 100—with Pierena, Elvira, Angelo, Louise, and Joseph continuing atop Sheet 23A.
+1 _TRANS 504 Garfield St.: Neirotti Joseph (78), Mary (68); Romani Giochino (44), Teresa (31), Joseph (9), Anton (8). 512 Garfield St.: Viora Battista (47), Rosa (44), Maracchini Rosa (niece, 15, MN) [continued on Sheet 23A with Pierena & siblings].
+1 _ANAL Resolves where all six unmarried Maracchini children stayed immediately after Clara’s Oct 1919 death and explains FamilySearch’s split-page indexing quirk.
+1 _PERSON @I224@
+1 _PERSON @I225@
+1 _PERSON @I797@
+1 _PERSON @I798@
+1 _PERSON @I795@
+1 _PERSON @I796@
+1 _PERSON @I167@
+1 _PERSON @I780@
+1 _PERSON @I781@
+0 @M411@ OBJE
+1 EXID art-c1920-limoncelli-dawson
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1920-limoncelli-dawson-nm.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1920 U.S. Census — Mike & Mary (Maracchini) Lemoncelli Household (Dawson, NM)
+2 _PATH family/artifacts/c1920-limoncelli-dawson-nm.jpg
+1 _TYPE census
+1 _YEAR 1920
+1 _DATE_TEXT January 21, 1920
+1 _PLAC Precinct 13, Dawson South of Tipple, Colfax County, New Mexico
+1 _REPO National Archives / FamilySearch (ED 27, Sheet 13A)
+1 _URL https://familysearch.org/ark:/61903/1:1:M4VG-1M3
+1 NOTE 1920 Federal Census of Dawson, New Mexico capturing coal miner Mike Lemoncelli (24, Italy), wife Mary (18, MN), son Ernest (3, PA), and three-month-old daughter Clara (NM) together shortly before Maria’s departure to Italy.
+1 _TRANS Dwelling 267, Lines 9–12: Lemoncelli Mike (Head, 24, Italy, Miner—Coal mine), Mary (Wife, 18, Minnesota), Ernest (Son, 3, Pennsylvania), Clara (Daughter, 3/12, New Mexico).
+1 _ANAL Establishes the intact Limoncelli household in Dawson on Jan 21, 1920 (no boarders, no Fiori neighbors on Sheet 13A) and confirms Ernest’s PA birthplace and Clara’s NM birth.
+1 _PERSON @I805@
+1 _PERSON @I779@
+1 _PERSON @I807@
+1 _PERSON @I811@
+0 @M412@ OBJE
+1 EXID art-c1930-romani-neirotti-hibbing
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/c1930-romani-neirotti-hibbing.jpg
+2 FORM image/jpeg
+3 MEDI census
+2 TITL 1930 U.S. Census — Joseph H. & Teresa (Neirotti) Romani Household (504 Garfield St., Hibbing)
+2 _PATH family/artifacts/c1930-romani-neirotti-hibbing.jpg
+1 _TYPE census
+1 _YEAR 1930
+1 _DATE_TEXT April 1930
+1 _PLAC 504 Garfield Street, Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch
+1 _URL https://familysearch.org/ark:/61903/1:1:X3DJ-BNX
+1 NOTE 1930 Federal Census of 504 Garfield Street, Hibbing showing Joseph H. (55) and Teresa F. (41) Romani, whose household continued on the following sheet with widowed mother Maria Neirotti and orphaned nephew Joseph Anthony Maracchini (15).
+1 _TRANS 504 Garfield St., Lines 99–100: Romani Joseph H. (Head, O $3000, 55, M at 33, Italy), Teresa F. (Wife-H, 41, M at 20, Italy) [household continues next sheet with Mary Neirotti & nephew Joseph Maracchini].
+1 _ANAL Documents Aunt Teresa and Uncle Joe Romani raising Joseph Anthony Maracchini in Hibbing after the 1923 Dawson disaster.
+1 _PERSON @I798@
+1 _PERSON @I797@
+1 _PERSON @I225@
+1 _PERSON @I366@
+0 @M413@ OBJE
+1 EXID art-draft-angelo-maracchini-1940
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/draft-angelo-maracchini-1940.jpg
+2 FORM image/jpeg
+3 MEDI military_record
+2 TITL Angelo Joseph Maracchini — 1940 WWII Draft Registration Card (Duluth, MN)
+2 _PATH family/artifacts/draft-angelo-maracchini-1940.jpg
+1 _TYPE military_record
+1 _YEAR 1940
+1 _DATE_TEXT October 16, 1940
+1 _PLAC Duluth, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch
+1 _URL https://familysearch.org/ark:/61903/1:1:QLFS-P3ND
+1 NOTE World War II draft card signed by Angelo Joseph Maracchini (age 29, born March 10, 1911 in Hibbing), living at 1110 West 3rd St., Duluth with wife Louise Esther Maracchini and working for the W.P.A.
+1 _TRANS Angelo Joseph Maracchini, 1110 West 3rd St., Duluth, MN; Age 29, DOB Mar 10, 1911, Hibbing, Minn.; Contact: Mrs. Louise Ester Maracchini (wife); Employer: W.P.A.; 5'7", 186 lbs, brown eyes/hair, freckled, burn scar over right temple, shoulder & arm.
+1 _ANAL Establishes Angelo’s middle name (Joseph), first wife, W.P.A. occupation, physical description, and signature.
+1 _PERSON @I782@
+0 @M414@ OBJE
+1 EXID art-draft-john-scipioni-1946
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/draft-john-scipioni-1946.jpg
+2 FORM image/jpeg
+3 MEDI military_record
+2 TITL John David Scipioni — 1946 WWII Draft Card & U.S. Naval Reserve Discharge Stamp (Hibbing, MN)
+2 _PATH family/artifacts/draft-john-scipioni-1946.jpg
+1 _TYPE military_record
+1 _YEAR 1946
+1 _DATE_TEXT August 26, 1946
+1 _PLAC Hibbing, St. Louis County, Minnesota
+1 _REPO National Archives / FamilySearch
+1 _URL https://familysearch.org/ark:/61903/1:1:QLF9-L5HW
+1 NOTE Selective Service card for Pierena Scipioni’s elder son John David Scipioni (born July 6, 1927, Hibbing), stamped '8-20-46 Hon. Disc. USNR' and listing mother Mrs. Priena Scipioni at 2521 4th Ave. East.
+1 _TRANS DSS 166 / 8-20-46 Hon. Disc. USNR — John David Scipioni, 2521 4th Ave. E., Hibbing, MN; Age 19, DOB July 6, 1927, Hibbing; Contact: Mrs. Priena Scipioni (Mother); 5'8½", 150 lbs, hazel eyes, brown hair.
+1 _ANAL Establishes John David Scipioni’s WWII-era U.S. Naval Reserve service and Pierena’s 1946 Hibbing street address.
+1 _PERSON @I801@
+1 _PERSON @I780@
+0 @M415@ OBJE
+1 EXID art-press-dawson-news-1921-may
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/dawson-news-1921-05-26-p92.png
+2 FORM image/png
+3 MEDI newspaper
+2 TITL The Dawson News (May 26, 1921, p. 92) — Joseph Maracchini Family Leaving for Hibbing
+2 _PATH family/artifacts/dawson-news-1921-05-26-p92.png
+1 _TYPE newspaper
+1 _YEAR 1921
+1 _DATE_TEXT May 26, 1921
+1 _PLAC Dawson, Colfax County, New Mexico
+1 _REPO The Dawson News, Vol. 1, p. 92 / Dawson NM Association
+1 _URL https://chuckspeed.com/Dawson_Association/dawson_news/Volume%201.pdf
+1 NOTE Local social notice in The Dawson News documenting Giuseppe Maracchini and his family departing Dawson on Sunday, May 22, 1921 for Hibbing, Minnesota.
+1 _TRANS Joseph Maracchini and family left Sunday for Hibbing, Minn., where they expect to make their future home.
+1 _ANAL Direct contemporary newspaper proof of the Maracchini family’s spring return from Dawson coal mines to Hibbing.
+1 _PERSON @I177@
+1 _PERSON @I167@
+0 @M416@ OBJE
+1 EXID art-press-dawson-news-1921-nov
+2 TYPE https://sather.family/artifact
+1 FILE https://xdjzzxrs3khbwgzw.public.blob.vercel-storage.com/family/artifacts/dawson-news-1921-11-03-p213.png
+2 FORM image/png
+3 MEDI newspaper
+2 TITL The Dawson News (Nov 3, 1921, p. 213) — Miss Rose Maracchini Returns from Hibbing
+2 _PATH family/artifacts/dawson-news-1921-11-03-p213.png
+1 _TYPE newspaper
+1 _YEAR 1921
+1 _DATE_TEXT November 3, 1921
+1 _PLAC Dawson, Colfax County, New Mexico
+1 _REPO The Dawson News, Vol. 1, p. 213 / Dawson NM Association
+1 _URL https://chuckspeed.com/Dawson_Association/dawson_news/Volume%201.pdf
+1 NOTE Local social column in The Dawson News recording seventeen-year-old Rose Maracchini returning to Lorita (Dawson) after spending five summer months in Hibbing.
+1 _TRANS Miss Rose Maracchini, who has been visiting at Hibbing, Minn., for the past five months, has returned to her home at Lorita.
+1 _ANAL Directly corroborates the family’s seasonal summer-Hibbing / winter-Dawson migration pattern.
+1 _PERSON @I167@
+1 _PERSON @I177@
 0 @S1@ SOUR
 1 EXID src-ringsaker-1811
 2 TYPE https://sather.family/source
@@ -37314,4 +38385,28 @@
 1 WWW https://www.hcscconline.org/uploads/1/1/4/2/114274013/nov-dec02.pdf
 1 _VERIFIED Y
 1 _PERSON @I35@
+0 @S278@ SOUR
+1 EXID src-clara-pelvic-hemorrhage-1919
+2 TYPE https://sather.family/source
+1 TITL Clara Maracchini (1919) & Infant Clara Marachini (1920) — Colfax County Death Certificate & NMDI
+1 _REPO New Mexico Department of Health / FamilySearch (FHL 2032879) & NMDI (mar1.txt)
+1 TEXT Colfax County Certificate of Death (Oct 11, 1919, Dawson Precinct 13, Clara Marachini, Pelvic Hemorrhage, Dr. Carey B. Elliott M.D., ARK 1:1:FLYM-7NY); NMDI mar1.txt infant MARACHINI CLARA (d. Jan 5, 1920, Colfax Co., age code 024 = 2 mos.) & MARACHNI FEMALE (d. Jan 1, 1914, age 8 mos.).
+1 WWW https://www.familysearch.org/ark:/61903/1:1:FLYM-7NY
+1 _VERIFIED Y
+0 @S279@ SOUR
+1 EXID src-limoncelli-fiori-research
+2 TYPE https://sather.family/source
+1 TITL Limoncelli / Lemoncelli & Maria (Maracchini) Fiori — Censuses, 1923 Passport, VA Gravesite Locator & Obituaries
+1 _REPO NARA / FamilySearch / Pueblo Chieftain / Scranton Times-Tribune
+1 TEXT 1920 Dawson Census (ED 27 Sh. 13A, ARK M4VG-1M3); Michele Limoncelli Dec 13, 1923 U.S. Passport App. (NARA M1490 Roll 2401 Img. 569–570) & Aug 17, 1924 Sassoferrato marriage (ARK XWTC-6RXK); Ernest Alfred Lemoncelli (FS L6ZQ-ZMX, VA Gravesite Locator SGT USAAF WWII); Ethel Lemoncelli obit (Scranton Times-Tribune Mar 31, 2012); Clara Trani obit (Pueblo Chieftain Mar 6, 2016).
+1 WWW https://www.chuckspeed.com/Dawson_Association/Clara_Trani2016.pdf
+1 _VERIFIED Y
+0 @S280@ SOUR
+1 EXID src-garfield-st-1920-1930-hibbing
+2 TYPE https://sather.family/source
+1 TITL 1905, 1920 & 1930 Hibbing Censuses + IRRC Records — Neirotti, Romani, Viora, Scipioni & Maracchini Network
+1 _REPO National Archives / MNHS / Iron Range Research Center / FamilySearch
+1 TEXT 1905 MN State Census (Hibbing ED 42 Sh. 50, North St.); 1918 Hibbing Alien Reg. (IRRC /details/0/149759–149760) & Women in Industry (/details/11/1324); 1920 Hibbing Census (ED 170 Sh. 22B–23A, 504 & 512 Garfield St., ARKs MW1J-88Z & MW1J-8DF); 1930 Hibbing Census (504 Garfield St., ARK X3DJ-BNX); Roseann Rutar Jan 9, 2006 email (silogic.com).
+1 WWW http://www.silogic.com/genealogy/Dawson,%20NM.html
+1 _VERIFIED Y
 0 TRLR
